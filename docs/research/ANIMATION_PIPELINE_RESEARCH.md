@@ -14,7 +14,7 @@ Hoạt hình cắt giấy (cut-out) là các **mảnh cứng** (mỗi mảnh m�
 | Kỹ thuật | Cách làm đề xuất | Pha |
 |---|---|---|
 | Rig puppet 2D | `rig.json`: danh sách mảnh, `parent`, `pivot` (tọa độ pixel trong ảnh mảnh), `rest` (vị trí/góc so với cha), `z`, giới hạn góc | P1 |
-| Profile rig (tương thích) | Rig khai báo `profile: "humanoid.side.v1"` = bộ khớp bắt buộc có tên cố định (`root, torso, head, arm_l_upper, arm_l_lower, hand_l, …, mouth`). Animation nhắm vào profile, không nhắm vào character | P1 |
+| Profile rig (tương thích) | Rig khai báo `profile: "humanoid.34.v1"` = bộ khớp bắt buộc có tên cố định (`root, torso, head, arm_l_upper, arm_l_lower, hand_l, …, mouth`). Animation nhắm vào profile, không nhắm vào character | P1 |
 | Clip tái sử dụng | `animation.json`: kênh theo khớp (`rot`, `pos`, `scale`, `sprite`), keyframe theo **thời gian chuẩn hóa 0–1** + độ dài mặc định, nội suy (`step`, `linear`, `ease_in_out`), loop (`none`, `loop`, `pingpong`), root motion (có/không) | P1–P2 |
 | Retargeting | Cùng profile → dùng nguyên; khác tỉ lệ → kênh `pos` nhân theo tỉ lệ chiều cao; khác profile → **không** retarget tự động, phải có bảng ánh xạ khai báo | P2 |
 | Motion blending | Cộng có trọng số các kênh xoay trong `blend_s` khi chuyển clip (crossfade tuyến tính) | P2 |

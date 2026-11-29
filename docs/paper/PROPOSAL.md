@@ -1,6 +1,6 @@
 # American History Paper Stories — Kiểm tra, đề xuất kiến trúc và kế hoạch P0
 
-**Ngày:** 2026-11-29 · **Trạng thái:** Đề xuất, **chưa có code**. Chờ Dung duyệt trước khi bắt đầu P0.
+**Ngày:** 2026-11-29 · **Trạng thái:** Dung đã chốt Q1–Q9 ngày 2026-11-29 (xem §11.3). Bước tiếp theo: spike S0 (`docs/paper/S0_PLAN.md`).
 **Phạm vi:** đúng "First task" §21 của master prompt "Paper Animation Asset Library & Production System".
 **Tài liệu nghiên cứu:** `docs/research/` (DAM, pipeline hoạt hình, trùng lặp, metadata lịch sử, quyết định công nghệ).
 Nhãn: **[KC]** đã kiểm chứng, **[SL]** suy luận, **[GĐ]** giả định/đề xuất.
@@ -104,7 +104,7 @@ Chi tiết và bảng so sánh ở `docs/research/`.
 | Khái niệm | Lưu ở đâu | Ví dụ |
 |---|---|---|
 | Asset | `assets` + `asset_versions` + `version_files` | `CHR-00042@3` |
-| Rig | Là một phần của version CHARACTER/PROP (file `rig.json` + record `rigs`), có `profile` | `humanoid.side.v1` |
+| Rig | Là một phần của version CHARACTER/PROP (file `rig.json` + record `rigs`), có `profile` | `humanoid.34.v1` |
 | Animation | Asset loại `ANIMATION`, nhắm vào một rig profile | `ANM-00007` "wave" |
 | Scene | `scenes/<id>.json` trong production, tham chiếu asset@version | instance `sailor_a`, `sailor_b` cùng `CHR-00042@3` |
 | Production | `productions/<slug>/production.json` + lockfile ghim version | `pilot-boston-1773` |
@@ -262,7 +262,7 @@ Mục đích: kiểm chứng phong cách và engine **trước khi** chốt sche
 - S0-2: Compositor Python tối thiểu: xoay tay vẫy + parallax + vân giấy → MP4 10 s qua FFmpeg. Đo thời gian, RAM.
 - S0-3: Cùng cảnh đó trong EffectCraft (cài trên máy Dung, `effectcraft-cli render`). Đo, so chất lượng, ghi lỗi Windows gặp phải.
 - S0-4: Kokoro đọc 2 câu tiếng Anh, nghe thử.
-- Kết quả: báo cáo 1 trang + chốt TD-1 (engine) và profile rig `humanoid.side.v1`.
+- Kết quả: báo cáo 1 trang + chốt TD-1 (engine) và profile rig `humanoid.34.v1`.
 
 S0 là code thử, **không** merge vào main. Có thể chạy trước P0, hoặc xen kẽ sau P0-06. (Q2)
 
@@ -320,7 +320,7 @@ Tổng khoảng 70–95 buổi, tức **3–5 tháng** nếu đều đặn — c
 
 | # | Rủi ro | Mức | Giảm thiểu |
 |---|---|---|---|
-| R1 | **Nguồn asset**: mỗi nhân vật cần 10–15 mảnh cắt sẵn + nghiên cứu trang phục. Một tập 3–5 phút cần ~5–10 nhân vật, 4–6 nền. Không phần mềm nào giải quyết việc này | **Cao** | Chốt nguồn (Q5); bắt đầu bằng ảnh public domain (Library of Congress, tranh thế kỷ 18) cắt mảnh; giới hạn pilot ≤ 3 nhân vật |
+| R1 | **Nguồn asset**: mỗi nhân vật cần 15–25 mảnh + nghiên cứu trang phục. Một tập 3–5 phút cần ~5–10 nhân vật, 4–6 nền. **Đã chốt: Dung tự vẽ** (Q5), nên nút thắt chuyển sang **thời gian vẽ của Dung**, chia chung quỹ 1 h/ngày với phần mềm | **Cao** | Chuẩn vẽ cố định (`ART_SPEC.md`) để vẽ một lần dùng nhiều cảnh; pilot ≤ 3 nhân vật; dùng variant thay vì vẽ lại; đo thời gian vẽ nhân vật đầu tiên ở S0 rồi lập lại kế hoạch |
 | R2 | Phạm vi quá lớn so với 1 h/ngày (master prompt là cả một studio) | **Cao** | P0 12 buổi; mỗi pha phải ra thứ dùng được; spike S0 để video thật xuất hiện sớm |
 | R3 | EffectCraft alpha thay đổi định dạng / lỗi Windows | Trung bình | Dữ liệu của mình; EffectCraft chỉ là adapter tùy chọn |
 | R4 | AI sinh ảnh nhân vật không nhất quán giữa các cảnh, khó tách mảnh, điều khoản license mơ hồ | Trung bình | Chỉ dùng AI để **phác** rồi Dung chỉnh; `provenance.origin = ai_generated` + ghi điều khoản nhà cung cấp |
@@ -342,3 +342,17 @@ Tổng khoảng 70–95 buổi, tức **3–5 tháng** nếu đều đặn — c
 | Q7 | P0 chỉ có CLI (UI thư viện ở P1) chấp nhận được không? | **Đồng ý** — CLI nhanh hơn để xác nhận mô hình dữ liệu |
 | Q8 | EffectCraft đã cài chưa, có thư mục asset/project nào khác cần kiểm tra không? | Cho biết đường dẫn nếu có |
 | Q9 | Thư mục dữ liệu `D:\PaperStudio\`; backup đi đâu? | Theo kiểm kê 2026-11-06, C/D/E là ba phân vùng của **cùng một NVMe**, nên backup sang E không chống được hỏng ổ. Khuyến nghị thêm ổ ngoài/USB hoặc thư mục đồng bộ cloud cá nhân cho bản backup |
+
+### 11.3 Đã chốt (Dung, 2026-11-29)
+
+| # | Quyết định |
+|---|---|
+| Q1 | Rig/scene là JSON của dự án; EffectCraft là adapter render |
+| Q2 | Làm spike S0 trước P0 |
+| Q3 | ID `CHR-00042` + `handle` đổi được |
+| Q4 | **Claude viết kịch bản, Dung chỉnh sửa và hoàn thiện trước khi dựng.** Dung muốn một lộ trình kịch bản chi tiết để đi theo → `docs/paper/SCRIPT_WORKFLOW.md`. Qwen local cho việc nhỏ |
+| Q5 | **Dung tự vẽ và tạo hình nhân vật** → chuẩn vẽ `docs/paper/ART_SPEC.md`; `provenance.origin = user_created` |
+| Q6 | Dừng hướng Facebook/tiếng Việt, tạm gác AI Council; ADR-0035 Accepted |
+| Q7 | P0 chỉ có CLI; UI thư viện ở P1 |
+| Q8 | EffectCraft **đã cài và thử** trên máy Dung. Thư mục dữ liệu: `D:\PaperStudio\` (Dung tạo) |
+| Q9 | Backup ra ổ ngoài hoặc thư mục đồng bộ cloud cá nhân (Dung chọn ổ cụ thể trước P0-11) |
