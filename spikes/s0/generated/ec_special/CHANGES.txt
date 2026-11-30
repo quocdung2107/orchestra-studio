@@ -1,0 +1,10 @@
+﻿CHANGES to build.jsx (S0 ec_special), 2026-11-30
+1. Image path fix (lines 3-6). EffectCraft 0.25.1 run as `effectcraft-cli script build.jsx` (relative path) gives
+   $.fileName = "build.jsx", so new File($.fileName).parent.fsName == "" and img() built "/sky.png"
+   -> "build.jsx:4:51: /sky.png: I/O error ... (os error 2)". Added
+     var base = (here && here.fsName) ? here.fsName + "/" : "";
+   and img() now uses new File(base + name). Relative File paths resolve against the cwd (run_special.ps1 does
+   Set-Location $PSScriptRoot), and absolute script paths still use the script folder.
+   ec_adapter.py should emit the same fallback (the header says build.jsx is generated).
+No other changes. Ripple "Center of Ripple" takes pixels in EffectCraft (props show center = [1273.5,840.0]),
+so no 0..1 conversion was needed. Transform (ADBE Geometry2) has uniform=true, so the Scale Height 100->112 key scales both axes.

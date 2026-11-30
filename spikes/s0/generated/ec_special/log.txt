@@ -1,0 +1,23 @@
+﻿S0 EffectCraft special shot - log (2026-11-30, Dung's PC)
+effectcraft-cli: 0.25.1 (%LOCALAPPDATA%\Programs\ArtCraft\EffectCraft\effectcraft-cli.exe)
+
+Run 1 (original build.jsx): build FAILED in 0.8 s (/sky.png not found, see CHANGES.txt). run_special.ps1 did not stop:
+  it rendered a blank 17 KB special.mp4 from the empty project (1.5 s). The script should check $LASTEXITCODE after the build.
+Run 2 (fixed build.jsx):
+  build : 0.8 s  -> "S0 special: 18 layers, 1.933 s", special.ecproj 506 KB
+  render: 10.7 s wall (CLI reports 10.07 s), 1920x1080, 58 frames, H.264 15 Mbps, special.mp4 3.6 MB
+  peak RAM: ~2.66 GB working set (sum of effectcraft* processes, sampled every 200 ms over build+render)
+  check.png: render-frame --time 0.6 took 324 ms
+
+Verification (props/get on special.ecproj):
+  mid: Wave Warp h6 w180 speed 0.6; Ripple center [1273.5,840] px = PLAN.impact, radius 0 -> 45 (7.5 at 0.6 s)
+  far: Glow threshold 62 radius 40 intensity 1.4
+  Tea chest: position [953.5,-160] -> [1273.5,840] at hit (1273.96,841.4 at t=0.35), Motion Blur dir 140 len 36->0
+  Camera adjustment layer: Transform uniform scale 100->112, position shake expression is in place
+  check.png: chest lands at ~(1290,860) inside the drop ring, so the ripple centre sits at the landing point.
+
+Warnings / observations:
+  - Keys snap to frames: t_hit 0.35 s is stored at 0.3333 s (frame 10 at 30 fps). Chest and ripple keys snap together, so they stay in sync.
+  - Layer "fg" does not exist (plates are sky/far/mid/near), so the lantern Glow and chest.moveAfter(fg) are skipped (the guard handles it).
+  - The ripple is subtle at 0.6 s (radius 7.5). Glow on "far" also lights the rooftop outlines, not only the windows (threshold 62).
+  - PowerShell shows "saved special.ecproj" as a NativeCommandError: it is just the CLI writing to stderr, not an error.
