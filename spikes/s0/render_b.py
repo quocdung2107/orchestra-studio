@@ -500,8 +500,17 @@ def render(scene_path: Path, work: Path, out_path: Path, special: Path | None) -
         prop_img = paperize(pim, edge_px=2)[0]
     impact: dict = {}
 
-    special_frames = None
-    sp_cfg = scene.get("special_shots", [None])[0]
+    special_frames, sp_start = [], None
+    if special:
+        # hybrid: the EffectCraft shot replaces the picture from the impact on; captions, vignette and
+        # sound stay ours. The impact time is deterministic, so it comes from the B-only render.
+        prev = json.loads((work / "render_stats.json").read_text())
+        sp_start = prev["impact_t"]
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(special), "-vf", f"scale={W}:{H},fps={fps}",
+                              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+        n = len(raw) // (W * H * 3)
+        special_frames = [Image.frombuffer("RGB", (W, H), raw[i * W * H * 3:(i + 1) * W * H * 3]).convert("RGBA")
+                          for i in range(n)]
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
@@ -517,7 +526,11 @@ def render(scene_path: Path, work: Path, out_path: Path, special: Path | None) -
         ta = math.floor(t * afps) / afps  # characters move "on twos" (15 fps): cut-out feel
         cx = cam_x(scene, t)
         frame = Image.new("RGBA", (W, H), (0, 0, 0, 255))
-        for name, depth, im, pad in layers:
+        sp_i = int(round((t - sp_start) * fps)) if sp_start is not None and t >= sp_start else -1
+        in_special = 0 <= sp_i < len(special_frames)
+        if in_special:
+            frame = special_frames[sp_i].copy()
+        for name, depth, im, pad in ([] if in_special else layers):
             off = cx * depth * OUT_SCALE
             x = -off - pad
             y = -pad
@@ -610,7 +623,7 @@ def render(scene_path: Path, work: Path, out_path: Path, special: Path | None) -
             c = caps[cur["id"]]
             frame.alpha_composite(c, ((W - c.width) // 2, H - c.height - 40))
         z = scene["camera"].get("end_zoom")
-        if z and t > z["from_t"]:
+        if z and t > z["from_t"] and not in_special:
             u = ease(min(1, (t - z["from_t"]) / (z["to_t"] - z["from_t"])))
             zoom = lerp(1, z["zoom"], u)
             fxp, fyp = z["focus"]
@@ -625,27 +638,11 @@ def render(scene_path: Path, work: Path, out_path: Path, special: Path | None) -
         sys.exit("ffmpeg failed")
     t_frames = time.perf_counter() - t_start
 
-    impact_t = impact.get("t")
+    impact_t = impact.get("t") or sp_start
     mix = mix_audio(narr, sr, scene["duration_s"], impact_t)
     write_wav(work / "mix.wav", mix, sr)
 
     video_in = work / "video_only.mp4"
-    if special:
-        # hybrid: EffectCraft special shot replaces [impact, impact + duration]
-        s0 = impact_t
-        s1 = min(scene["duration_s"], s0 + sp_cfg["duration"])
-        hybrid = work / "video_hybrid.mp4"
-        fc = (f"[0:v]trim=0:{s0:.3f},setpts=PTS-STARTPTS[a];"
-              f"[1:v]scale={W}:{H},fps={fps},trim=0:{s1 - s0:.3f},setpts=PTS-STARTPTS,format=yuv420p[b];")
-        if s1 < scene["duration_s"] - 0.5 / fps:
-            fc += (f"[0:v]trim={s1:.3f}:{scene['duration_s']},setpts=PTS-STARTPTS[c];"
-                   f"[a][b][c]concat=n=3:v=1:a=0[v]")
-        else:
-            fc += "[a][b]concat=n=2:v=1:a=0[v]"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video_in), "-i", str(special),
-                        "-filter_complex", fc, "-map", "[v]", "-c:v", "libx264", "-crf", "18",
-                        "-pix_fmt", "yuv420p", str(hybrid)], check=True)
-        video_in = hybrid
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video_in), "-i", str(work / "mix.wav"),
                     "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-ar", "48000", "-ac", "2", "-shortest", "-movflags", "+faststart", str(out_path)], check=True)
@@ -653,10 +650,10 @@ def render(scene_path: Path, work: Path, out_path: Path, special: Path | None) -
     stats = {"frames": nframes, "render_frames_s": round(t_frames, 2), "total_s": round(total, 2),
              "ms_per_frame_avg": round(1000 * sum(per_frame) / len(per_frame), 1),
              "char_poses_rendered": len(char_cache), "impact_t": round(impact_t, 3) if impact_t else None,
-             "impact_stage": [round(impact["x"] / OUT_SCALE, 1), round(impact["y"] / OUT_SCALE, 1)] if impact_t else None,
+             "impact_stage": [round(impact["x"] / OUT_SCALE, 1), round(impact["y"] / OUT_SCALE, 1)] if "x" in impact else None,
              "special_used": bool(special),
              "rig_warnings": {k: r.warnings for k, r in inst_rigs.items()}}
-    (work / "render_stats.json").write_text(json.dumps(stats, indent=1, ensure_ascii=False))
+    (work / ("render_stats_hybrid.json" if special else "render_stats.json")).write_text(json.dumps(stats, indent=1, ensure_ascii=False))
     return stats
 
 

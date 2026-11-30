@@ -1,8 +1,8 @@
 {
  "frames": 300,
- "render_frames_s": 34.76,
- "total_s": 35.24,
- "ms_per_frame_avg": 79.6,
+ "render_frames_s": 37.42,
+ "total_s": 37.97,
+ "ms_per_frame_avg": 85.3,
  "char_poses_rendered": 300,
  "impact_t": 8.067,
  "impact_stage": [
