@@ -1,0 +1,231 @@
+{
+ "schema": "s0.scene.v0",
+ "scene_id": "SC01",
+ "title": "Boston Harbor, December 16, 1773",
+ "duration_s": 10.0,
+ "fps": 30,
+ "anim_fps": 15,
+ "resolution": [
+  1920,
+  1080
+ ],
+ "historical_context": {
+  "year": 1773,
+  "region": "us.massachusetts.boston",
+  "strictness": "lenient"
+ },
+ "assets": {
+  "BG-00001": {
+   "kind": "BACKGROUND",
+   "dir": "inbox/boston_harbor",
+   "version": 1
+  },
+  "CHR-00001": {
+   "kind": "CHARACTER",
+   "dir": "inbox/colonist",
+   "version": 1,
+   "rig_profile": "humanoid.34.v1"
+  },
+  "PRP-00001": {
+   "kind": "PROP",
+   "dir": "inbox/tea_chest",
+   "file": "tea_chest.png",
+   "version": 1
+  }
+ },
+ "background": {
+  "asset": "BG-00001",
+  "ground_y": 1760
+ },
+ "camera": {
+  "keys": [
+   {
+    "t": 0.0,
+    "x": 0
+   },
+   {
+    "t": 10.0,
+    "x": 560
+   }
+  ],
+  "ease": "in_out",
+  "end_zoom": {
+   "from_t": 6.5,
+   "to_t": 10.0,
+   "zoom": 1.08,
+   "focus": [
+    0.62,
+    0.62
+   ]
+  }
+ },
+ "instances": [
+  {
+   "id": "speaker",
+   "asset": "CHR-00001",
+   "x": 1480,
+   "scale": 0.66,
+   "facing": "right"
+  },
+  {
+   "id": "thrower",
+   "asset": "CHR-00001",
+   "x": 2260,
+   "scale": 0.6,
+   "facing": "right",
+   "overrides": {
+    "tint": {
+     "torso": [
+      96,
+      60,
+      52
+     ],
+     "upper_arm_l": [
+      80,
+      50,
+      44
+     ],
+     "forearm_l": [
+      80,
+      50,
+      44
+     ],
+     "upper_arm_r": [
+      96,
+      60,
+      52
+     ],
+     "forearm_r": [
+      96,
+      60,
+      52
+     ]
+    }
+   }
+  }
+ ],
+ "tracks": [
+  {
+   "instance": "speaker",
+   "clip": "idle",
+   "start": 0,
+   "duration": 10
+  },
+  {
+   "instance": "thrower",
+   "clip": "idle",
+   "start": 0,
+   "duration": 10,
+   "params": {
+    "phase": 0.4
+   }
+  },
+  {
+   "instance": "speaker",
+   "clip": "talk",
+   "start": 0,
+   "duration": 10,
+   "params": {
+    "audio": "narration"
+   }
+  },
+  {
+   "instance": "speaker",
+   "clip": "blink",
+   "at": [
+    1.2,
+    3.9,
+    6.8,
+    9.1
+   ]
+  },
+  {
+   "instance": "thrower",
+   "clip": "blink",
+   "at": [
+    2.1,
+    5.4,
+    8.6
+   ]
+  },
+  {
+   "instance": "speaker",
+   "clip": "raise_fist",
+   "cue": "N02",
+   "offset": 0.3,
+   "duration": 2.4,
+   "blend_s": 0.25
+  },
+  {
+   "instance": "speaker",
+   "clip": "point",
+   "cue": "N03",
+   "offset": 1.6,
+   "duration": 3.0,
+   "blend_s": 0.3
+  },
+  {
+   "instance": "thrower",
+   "clip": "lift_throw",
+   "cue": "N03",
+   "offset": 0.2,
+   "duration": 1.6,
+   "blend_s": 0.2,
+   "prop": {
+    "asset": "PRP-00001",
+    "attach": "hand_r",
+    "release_at": 0.72,
+    "velocity": [
+     620,
+     -1000
+    ],
+    "gravity": 2600,
+    "spin_dps": 260,
+    "water_y": 1800
+   }
+  }
+ ],
+ "overlays": {
+  "title": {
+   "text": "Boston Harbor · December 16, 1773",
+   "in": 0.3,
+   "out": 3.6
+  },
+  "captions": true
+ },
+ "special_shots": [
+  {
+   "id": "splash_closeup",
+   "engine": "effectcraft",
+   "start_from": "impact",
+   "duration": 2.0,
+   "note": "Cảnh đặc biệt: cận cảnh thùng trà rơi xuống nước, gợn sóng + hạt nước + đèn lồng phát sáng"
+  }
+ ],
+ "narration": {
+  "voice": "am_michael",
+  "speed": 1.12,
+  "start_s": 0.2,
+  "gap_s": 0.15,
+  "lines": [
+   {
+    "id": "N01",
+    "say": "Boston Harbor, seventeen seventy-three.",
+    "caption": "Boston Harbor, 1773."
+   },
+   {
+    "id": "N02",
+    "say": "Colonists were angry about a tax on tea.",
+    "caption": "Colonists were angry about a tax on tea."
+   },
+   {
+    "id": "N03",
+    "say": "So one night, they dumped three hundred forty-two chests of tea into the harbor.",
+    "caption": "So one night, they dumped 342 chests of tea into the harbor."
+   }
+  ],
+  "sources": [
+   "Massachusetts Historical Society / National Park Service: Boston Tea Party, 16 Dec 1773, 342 chests (common figure; to be verified in step B5)"
+  ]
+ }
+}

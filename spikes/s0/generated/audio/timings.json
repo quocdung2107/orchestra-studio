@@ -1,0 +1,27 @@
+{
+ "sample_rate": 24000,
+ "voice": "am_michael",
+ "duration_s": 9.641,
+ "lines": [
+  {
+   "id": "N01",
+   "start": 0.2,
+   "end": 2.729,
+   "caption": "Boston Harbor, 1773."
+  },
+  {
+   "id": "N02",
+   "start": 2.879,
+   "end": 5.274,
+   "caption": "Colonists were angry about a tax on tea."
+  },
+  {
+   "id": "N03",
+   "start": 5.424,
+   "end": 9.641,
+   "caption": "So one night, they dumped 342 chests of tea into the harbor."
+  }
+ ],
+ "tts_wall_s": 3.72,
+ "engine": "kokoro-onnx v1.0 (Kokoro-82M)"
+}
