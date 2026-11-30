@@ -1,0 +1,59 @@
+{
+  "id": "paper_storybook",
+  "version": 1,
+  "name": "Paper Storybook",
+  "source": "Palette extracted 2026-11-30 (k-means, 10 clusters + saturated accent sampling) from Dung's reference image: ref/style_reference_ship.png",
+  "palette": {
+    "sky_light": "#9FCBCD",
+    "teal": "#83AFB0",
+    "teal_grey": "#668786",
+    "sea_deep": "#3A555C",
+    "night": "#192D3D",
+    "ink": "#1D2830",
+    "cream": "#F1EBDC",
+    "parchment": "#DAC19A",
+    "rust": "#C26639",
+    "mustard": "#D29A54",
+    "ochre": "#CB945C",
+    "wood": "#A66434",
+    "bark": "#5B3727"
+  },
+  "roles": {
+    "background": ["sky_light", "teal", "teal_grey", "sea_deep", "night"],
+    "paper": ["cream", "parchment"],
+    "accent": ["rust", "mustard", "ochre", "wood", "bark"],
+    "text_on_light": "ink",
+    "text_on_dark": "cream",
+    "caption_strip": "cream",
+    "highlight": "rust"
+  },
+  "ratios": {"background": 0.6, "paper": 0.25, "accent": 0.15},
+  "historical_colors": {
+    "_note": "Period-accurate colours, desaturated toward the paper tones so they sit in the same world",
+    "british_red": "#A8423A",
+    "continental_blue": "#3E5672",
+    "buff": "#D8C49A"
+  },
+  "paper": {
+    "fiber_density": 0.0035,
+    "fiber_length": [6, 22],
+    "fiber_strength": 0.10,
+    "grain_strength": 0.07,
+    "emboss_strength": 0.9,
+    "mottle_strength": 0.06
+  },
+  "edge": {
+    "style": "torn",
+    "torn_amplitude_px": 5.0,
+    "torn_scale_px": 14,
+    "fringe_px": 3,
+    "fringe_lighten": 0.28
+  },
+  "shadow": {"offset_px": [5, 7], "blur_px": 5, "opacity": 0.42, "color": "#141A1E"},
+  "fonts": {
+    "_note": "Preview fonts on the build VM; pick licensed (OFL) fonts for production in C0",
+    "title": "DejaVuSerif-Bold.ttf",
+    "body": "LiberationSerif-Regular.ttf"
+  },
+  "motion": {"character_fps": 15, "output_fps": 30}
+}
