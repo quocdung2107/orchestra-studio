@@ -1,0 +1,37 @@
+{
+ "id": "CHR-00006",
+ "handle": "sailor",
+ "name": "Dockworker / sailor",
+ "role": "sailor, wharf labourer",
+ "period": "1760-1780",
+ "build": "slim",
+ "skin": "#C9946C",
+ "hair": {
+  "style": "short",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "knit_cap",
+  "color": "rust"
+ },
+ "face": {
+  "nose": "long"
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "sea_deep",
+  "shirt": "cream",
+  "stripes": "teal_grey",
+  "neckerchief": "mustard",
+  "waistcoat": null,
+  "buttons": null
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "parchment",
+  "stockings": "cream",
+  "shoes": "bark",
+  "buckle": null
+ },
+ "notes": "Short jacket, striped shirt, loose trousers (slops), knit cap."
+}

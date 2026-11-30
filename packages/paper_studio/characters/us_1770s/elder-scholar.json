@@ -1,0 +1,35 @@
+{
+ "id": "CHR-00005",
+ "handle": "elder-scholar",
+ "name": "Elder scholar",
+ "role": "printer / scientist / statesman (generic, not a portrait)",
+ "period": "1760-1790",
+ "skin": "#E6BC9A",
+ "hair": {
+  "style": "loose",
+  "color": "#CFCBC2"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "nose": "round",
+  "age": "old",
+  "glasses": true,
+  "brows": "heavy"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "wood",
+  "waistcoat": "parchment",
+  "shirt": "cream",
+  "buttons": "bark"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "wood",
+  "stockings": "cream",
+  "shoes": "ink",
+  "buckle": "mustard"
+ }
+}

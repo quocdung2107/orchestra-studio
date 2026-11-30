@@ -1,0 +1,38 @@
+{
+ "id": "CHR-00004",
+ "handle": "colonial-woman",
+ "name": "Colonial woman",
+ "role": "shopkeeper / Daughters of Liberty",
+ "period": "1765-1780",
+ "build": "slim",
+ "skin": "#EDC3A0",
+ "hair": {
+  "style": "bun",
+  "color": "wood"
+ },
+ "headwear": {
+  "type": "mob_cap",
+  "color": "cream",
+  "trim": "rust"
+ },
+ "face": {
+  "nose": "small",
+  "brows": "high",
+  "lashes": true
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "rust",
+  "bodice": "rust",
+  "skirt": "#9C5A3C",
+  "apron": "cream",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "breeches",
+  "stockings": "cream",
+  "shoes": "bark",
+  "buckle": null
+ },
+ "notes": "Bodice, petticoat, linen apron, fichu and mob cap; homespun cloth fits the 1760s boycotts."
+}

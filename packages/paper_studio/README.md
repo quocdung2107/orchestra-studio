@@ -11,3 +11,14 @@ uv run python -m paperstudio.preview out/
 uv run pytest
 uv run ruff check .
 ```
+
+## Character kit (`paperstudio.charkit`)
+
+One JSON spec per character in `characters/<topic>/` (build, skin, hair, headwear, face, outfit, legs; colours are Style Pack names).
+The kit writes the ART_SPEC layout (layers on 2000x2000, red pivot dots at fixed joints, `layers.json`, `character.json`), so every
+clip for profile `humanoid.34.v1` works on every kit character. Checked against the S0 rig builder: 0 warnings for all 6.
+
+```
+uv run python -m paperstudio.charkit characters/us_1770s out/chars
+uv run python -m paperstudio.lineup out/chars out/lineup.png
+```

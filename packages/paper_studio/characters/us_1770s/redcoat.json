@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00003",
+ "handle": "redcoat",
+ "name": "British regular soldier",
+ "role": "British Army private (redcoat)",
+ "period": "1768-1776",
+ "skin": "#E7B994",
+ "hair": {
+  "style": "queue",
+  "color": "#D9D3C6"
+ },
+ "headwear": {
+  "type": "tricorn",
+  "color": "ink",
+  "trim": "cream",
+  "cockade": "ink"
+ },
+ "face": {
+  "brows": "heavy",
+  "blush": true
+ },
+ "outfit": {
+  "type": "regimental",
+  "coat": "british_red",
+  "lapels": "buff",
+  "waistcoat": "cream",
+  "shirt": "cream",
+  "crossbelts": "cream",
+  "buttons": "cream"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "cream",
+  "stockings": "cream",
+  "gaiters": "ink",
+  "shoes": "ink",
+  "buckle": null
+ },
+ "notes": "Simplified uniform: red coat, regimental facings (buff here; varied by regiment), white crossbelts, black gaiters."
+}

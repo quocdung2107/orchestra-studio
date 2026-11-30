@@ -1,0 +1,29 @@
+{
+ "id": "CHR-00001",
+ "handle": "colonist-worker",
+ "name": "Boston colonist (worker)",
+ "role": "ordinary colonist, Sons of Liberty crowd",
+ "period": "1765-1776",
+ "hair": {
+  "style": "queue",
+  "color": "bark"
+ },
+ "headwear": {
+  "type": "tricorn",
+  "color": "ink"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#46607A",
+  "waistcoat": "mustard",
+  "shirt": "cream",
+  "buttons": "mustard"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "parchment",
+  "stockings": "cream",
+  "shoes": "ink",
+  "buckle": "mustard"
+ }
+}

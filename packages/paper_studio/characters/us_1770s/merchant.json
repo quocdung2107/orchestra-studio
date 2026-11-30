@@ -1,0 +1,36 @@
+{
+ "id": "CHR-00002",
+ "handle": "merchant",
+ "name": "Boston merchant",
+ "role": "wealthy merchant, town meeting speaker",
+ "period": "1760-1780",
+ "build": "stout",
+ "skin": "#EFC6A2",
+ "hair": {
+  "style": "wig",
+  "color": "#E8E4DA"
+ },
+ "headwear": {
+  "type": "tricorn",
+  "color": "ink",
+  "trim": "mustard"
+ },
+ "face": {
+  "nose": "round",
+  "brows": "heavy"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "bark",
+  "waistcoat": "ochre",
+  "shirt": "cream",
+  "buttons": "mustard"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "bark",
+  "stockings": "cream",
+  "shoes": "ink",
+  "buckle": "mustard"
+ }
+}

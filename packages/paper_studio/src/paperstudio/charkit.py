@@ -1,0 +1,432 @@
+"""Character kit: build a rig-ready paper character (profile humanoid.34.v1) from a small spec.
+
+One spec (JSON) = one character. The kit draws every layer named in docs/paper/ART_SPEC.md on a
+2000x2000 canvas, feet on y=1900, 3/4 view facing right, with the 13 pivot dots at fixed joint
+positions, so any clip written for the profile animates any kit character. Colours are Style Pack
+names (or #hex), so a character always matches the channel look.
+
+  python -m paperstudio.charkit <spec.json | specs_dir> <out_dir>
+"""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+from PIL import Image, ImageDraw
+
+from .style import StylePack, load
+
+PROFILE_ID = "humanoid.34.v1"
+CANVAS = 2000
+RED = (255, 0, 0, 255)
+
+# Joint positions shared by every kit character (canvas px). Far side = _l, near side = _r.
+JOINTS = {
+    "neck": (1005, 590),
+    "shoulder_l": (960, 645), "shoulder_r": (1040, 645),
+    "elbow_l": (960, 910), "elbow_r": (1040, 910),
+    "wrist_l": (960, 1145), "wrist_r": (1040, 1145),
+    "hip_l": (965, 1135), "hip_r": (1035, 1135),
+    "knee_l": (965, 1470), "knee_r": (1035, 1470),
+    "ankle_l": (965, 1800), "ankle_r": (1035, 1800),
+}
+
+DEFAULTS: dict[str, Any] = {
+    "build": "average",  # slim | average | stout
+    "skin": "#E9BE96",
+    "hair": {"style": "queue", "color": "bark"},  # queue | loose | bun | wig | short | none
+    "headwear": {"type": "tricorn", "color": "ink", "trim": None},  # tricorn | mob_cap | knit_cap | none
+    "face": {"nose": "straight", "brows": "normal", "age": "adult", "glasses": False, "blush": True, "lashes": False},
+    "outfit": {"type": "coat", "coat": "#46607A", "waistcoat": "mustard", "shirt": "cream",
+               "lapels": None, "crossbelts": None, "buttons": "mustard"},
+    "legs": {"type": "breeches", "breeches": "parchment", "stockings": "cream", "shoes": "ink", "buckle": "mustard"},
+}
+
+
+def _merge(base: dict, over: dict) -> dict:
+    out = dict(base)
+    for k, v in over.items():
+        out[k] = _merge(base[k], v) if isinstance(v, dict) and isinstance(base.get(k), dict) else v
+    return out
+
+
+def _shade(rgb, f: float):
+    return tuple(max(0, min(255, int(c * f))) for c in rgb[:3]) + (255,)
+
+
+def _mix(a, b, t: float):
+    return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3)) + (255,)
+
+
+def _capsule(d: ImageDraw.ImageDraw, a, b, width, fill):
+    d.line([a, b], fill=fill, width=width)
+    r = width // 2
+    for x, y in (a, b):
+        d.ellipse([x - r, y - r, x + r, y + r], fill=fill)
+
+
+class _Builder:
+    def __init__(self, spec: dict, style: StylePack):
+        self.s = _merge(DEFAULTS, spec)
+        self.style = style
+        self.layers: dict[str, Image.Image] = {}
+
+    def c(self, name):
+        if name is None:
+            return None
+        rgb = self.style.color(name)
+        return tuple(rgb) + (255,)
+
+    def layer(self, name: str) -> ImageDraw.ImageDraw:
+        self.layers[name] = Image.new("RGBA", (CANVAS, CANVAS), (0, 0, 0, 0))
+        return ImageDraw.Draw(self.layers[name])
+
+    # ------------------------------------------------------------ body parts
+    def width(self) -> float:
+        return {"slim": 1.2, "average": 1.35, "stout": 1.6}[self.s["build"]] * 1.0
+
+    def arm(self, side: str):
+        o = self.s["outfit"]
+        x = JOINTS[f"shoulder_{side}"][0]
+        far = side == "l"
+        f = 0.82 if far else 1.0
+        sleeve = self.c(o["coat"]) if o["type"] != "dress" else self.c(o.get("bodice", o["coat"]))
+        sleeve = _shade(sleeve, f)
+        w = int(92 * min(self.width(), 1.25))
+        d = self.layer(f"upper_arm_{side}")
+        _capsule(d, (x, 640), (x, 910), w, sleeve)
+        d = self.layer(f"forearm_{side}")
+        _capsule(d, (x, 910), (x, 1140), w - 12, sleeve)
+        cuff = _shade(self.c(o["lapels"] or o["shirt"]), f)
+        if o["type"] == "dress":  # elbow-length sleeve with a lace ruffle, bare forearm
+            d.rectangle([x - 52, 960, x + 52, 1000], fill=_shade(self.c(o["shirt"]), f))
+            skin = _shade(self.c(self.s["skin"]), f)
+            _capsule(d, (x, 1000), (x, 1140), w - 30, skin)
+        else:
+            d.rounded_rectangle([x - w // 2 - 4, 1085, x + w // 2 + 4, 1140], 10, fill=cuff)
+        skin = _shade(self.c(self.s["skin"]), f)
+        d = self.layer(f"hand_{side}")
+        d.ellipse([x - 36, 1140, x + 40, 1230], fill=skin)
+        d.ellipse([x + 16, 1150, x + 52, 1190], fill=skin)
+        if side == "r":
+            ink = self.c("ink")
+            d = self.layer("hand_r_fist")
+            d.ellipse([x - 40, 1135, x + 42, 1215], fill=skin)
+            for k in range(3):
+                d.arc([x - 30 + k * 22, 1150, x - 6 + k * 22, 1180], 200, 340, fill=_mix(skin, ink, 0.5), width=4)
+            d = self.layer("hand_r_point")
+            d.ellipse([x - 36, 1140, x + 36, 1215], fill=skin)
+            _capsule(d, (x + 10, 1195), (x + 10, 1290), 26, skin)
+
+    def leg(self, side: str):
+        lg = self.s["legs"]
+        x = JOINTS[f"hip_{side}"][0]
+        f = 0.82 if side == "l" else 1.0
+        dress = self.s["outfit"]["type"] == "dress"
+        d = self.layer(f"thigh_{side}")
+        if dress:
+            # skirt panel: back half (far) / front half (near); swings with the hip like a paper puppet
+            sk = _shade(self.c(self.s["outfit"]["skirt"]), f)
+            if side == "l":
+                d.polygon([(905, 1100), (1000, 1100), (1010, 1500), (990, 1790), (800, 1790), (850, 1400)], fill=sk)
+            else:
+                d.polygon([(1000, 1100), (1100, 1100), (1150, 1400), (1215, 1790), (990, 1790), (1000, 1500)], fill=sk)
+                ap = self.s["outfit"].get("apron")
+                if ap:
+                    d.polygon([(1010, 1120), (1095, 1120), (1140, 1460), (1170, 1720), (1020, 1720), (1005, 1400)],
+                              fill=self.c(ap))
+                    d.line([(1000, 1125), (1100, 1125)], fill=_shade(self.c(ap), 0.85), width=14)
+        else:
+            col = lg["breeches"] if lg["type"] == "breeches" else lg["trousers"]
+            _capsule(d, (x, 1130), (x, 1470), int(104 * min(self.width(), 1.3)), _shade(self.c(col), f))
+            if lg["type"] == "breeches":
+                d.rectangle([x - 48, 1440, x + 48, 1468], fill=_shade(self.c(col), f * 0.85))  # knee band
+        d = self.layer(f"shin_{side}")
+        if lg["type"] == "trousers" and not dress:
+            _capsule(d, (x, 1470), (x, 1790), 88, _shade(self.c(lg["trousers"]), f))
+            d.rectangle([x - 46, 1760, x + 46, 1800], fill=_shade(self.c(lg["trousers"]), f * 0.85))
+        else:
+            _capsule(d, (x, 1470), (x, 1800), 76, _shade(self.c(lg["stockings"]), f))
+            if lg.get("gaiters"):
+                d.polygon([(x - 42, 1520), (x + 42, 1520), (x + 46, 1800), (x - 46, 1800)],
+                          fill=_shade(self.c(lg["gaiters"]), f))
+                for y in range(1560, 1790, 50):
+                    d.ellipse([x + 26, y, x + 38, y + 12], fill=_shade(self.c("cream"), f))
+        d = self.layer(f"foot_{side}")
+        shoe = _shade(self.c(lg["shoes"]), f)
+        d.ellipse([x - 40, 1765, x + 40, 1835], fill=shoe)
+        d.polygon([(x - 38, 1800), (x + 95, 1850), (x + 100, 1900), (x - 40, 1900)], fill=shoe)
+        if lg.get("buckle"):
+            d.rectangle([x + 18, 1838, x + 46, 1858], fill=_shade(self.c(lg["buckle"]), f))
+
+    def torso(self):
+        o = self.s["outfit"]
+        k = self.width()
+        cx = 1005
+
+        def X(x):  # widen around the body centre line
+            return cx + (x - cx) * k
+
+        d = self.layer("torso")
+        t = o["type"]
+        if t in ("coat", "regimental"):
+            coat = self.c(o["coat"])
+            d.polygon([(X(905), 575), (X(1105), 575), (X(1140), 1000), (X(1150), 1210), (X(1010), 1190),
+                       (990, 1110), (965, 1210), (X(855), 1215), (X(875), 1000)], fill=coat)
+            if o["waistcoat"]:
+                d.polygon([(985, 590), (X(1080), 590), (X(1095), 1080), (1000, 1105)], fill=self.c(o["waistcoat"]))
+            if o["lapels"]:
+                lap = self.c(o["lapels"])
+                d.polygon([(X(1070), 585), (X(1110), 600), (X(1105), 960), (X(1078), 960)], fill=lap)
+                d.polygon([(985, 590), (1010, 590), (1005, 960), (980, 960)], fill=_shade(lap, 0.9))
+            if o["buttons"]:
+                for j in range(6 if t == "regimental" else 5):
+                    y = 690 + j * 52 if t == "regimental" else 700 + j * 75
+                    bx = X(1090) if o["lapels"] else X(1056)
+                    d.ellipse([bx - 8, y, bx + 8, y + 16], fill=self.c(o["buttons"]))
+            d.line([(1000, 600), (990, 1110)], fill=_shade(coat, 0.78), width=8)
+            if o["crossbelts"]:
+                cb = self.c(o["crossbelts"])
+                d.line([(X(915), 600), (X(1120), 1060)], fill=cb, width=34)
+                d.line([(X(1095), 600), (X(900), 1060)], fill=_shade(cb, 0.92), width=34)
+                d.ellipse([1000, 820, 1040, 860], fill=self.c(o["buttons"] or "mustard"))
+        elif t == "jacket":  # short sailor's jacket over a shirt, trousers show below
+            d.polygon([(X(905), 575), (X(1105), 575), (X(1130), 1000), (X(1120), 1150), (X(880), 1150), (X(875), 1000)],
+                      fill=self.c(o["shirt"]))
+            if o.get("stripes"):
+                for y in range(640, 1150, 46):
+                    d.line([(X(880), y), (X(1125), y)], fill=self.c(o["stripes"]), width=16)
+            jk = self.c(o["coat"])
+            d.polygon([(X(905), 575), (X(1000), 585), (X(1005), 1050), (X(870), 1060), (X(875), 1000)], fill=jk)
+            d.polygon([(X(1080), 585), (X(1108), 580), (X(1135), 1000), (X(1125), 1050), (X(1085), 1050)], fill=jk)
+            d.rectangle([X(875), 1100, X(1125), 1150], fill=self.c(self.s["legs"]["trousers"]))  # waistband
+            if o.get("neckerchief"):
+                d.polygon([(990, 578), (1075, 578), (1040, 690)], fill=self.c(o["neckerchief"]))
+        elif t == "dress":
+            bod = self.c(o.get("bodice", o["coat"]))
+            d.polygon([(X(915), 585), (X(1095), 585), (X(1085), 1000), (X(1100), 1140), (X(905), 1140), (X(925), 1000)],
+                      fill=bod)
+            d.polygon([(X(935), 585), (X(1090), 585), (X(1060), 720), (X(965), 720)], fill=self.c(o["shirt"]))  # fichu
+            d.line([(X(910), 1110), (X(1095), 1110)], fill=_shade(bod, 0.75), width=12)
+        else:
+            raise ValueError(f"outfit type {t!r}")
+        if t != "dress" and o.get("neckerchief") is None and t != "jacket":
+            d.polygon([(995, 580), (1060, 580), (1030, 680)], fill=self.c(o["shirt"]))
+
+    def head(self):
+        s, fa = self.s, self.s["face"]
+        skin = self.c(s["skin"])
+        hair = self.c(s["hair"]["color"]) if s["hair"]["style"] != "none" else None
+        style = s["hair"]["style"]
+        # back hair (behind the head)
+        d = self.layer("hair_back")
+        drew_back = False
+        if style in ("queue", "wig", "loose", "bun"):
+            d.ellipse([890, 330, 1060, 560], fill=hair)
+            drew_back = True
+        if style == "queue":
+            _capsule(d, (905, 520), (895, 640), 36, hair)
+            d.rectangle([880, 540, 915, 565], fill=self.c("ink"))
+        elif style == "wig":
+            for y in (455, 510):  # side rolls of a powdered wig
+                d.ellipse([918, y - 28, 990, y + 28], fill=_shade(hair, 0.93))
+            _capsule(d, (905, 520), (895, 640), 34, hair)
+            d.rectangle([880, 540, 915, 565], fill=self.c("ink"))
+        elif style == "loose":
+            d.polygon([(890, 420), (965, 420), (985, 650), (880, 640)], fill=hair)
+        elif style == "bun":
+            d.ellipse([862, 400, 960, 500], fill=hair)
+        if not drew_back:
+            del self.layers["hair_back"]
+
+        d = self.layer("head")
+        d.rectangle([968, 520, 1045, 620], fill=_shade(skin, 0.93))  # neck
+        d.ellipse([905, 305, 1115, 555], fill=skin)
+        if fa["age"] == "old":
+            d.arc([1050, 470, 1100, 520], 100, 190, fill=_shade(skin, 0.8), width=5)  # cheek line
+        nose = {"straight": [(1105, 410), (1150, 470), (1104, 482)],
+                "round": [(1104, 415), (1140, 468), (1128, 486), (1104, 484)],
+                "long": [(1102, 400), (1162, 480), (1102, 490)],
+                "small": [(1108, 430), (1138, 470), (1106, 478)]}[fa["nose"]]
+        d.polygon(nose, fill=skin)
+        d.ellipse([948, 410, 990, 470], fill=_shade(skin, 0.86))  # ear
+        if fa["blush"]:
+            d.ellipse([1050, 455, 1095, 485], fill=_mix(skin, self.c("rust"), 0.28))
+        if hair is not None and style != "none":
+            if style == "short":
+                d.pieslice([900, 298, 1112, 540], 165, 275, fill=hair)
+            elif style == "loose" and fa["age"] == "old":
+                d.pieslice([900, 300, 1110, 520], 175, 230, fill=hair)  # receding: hair only at the back
+            else:
+                d.pieslice([900, 300, 1110, 520], 180, 300, fill=hair)
+        if fa["glasses"]:
+            ink = self.c("ink")
+            d.ellipse([1046, 404, 1094, 448], outline=ink, width=6)
+            d.line([(1050, 418), (975, 430)], fill=ink, width=5)
+
+        brow_y = {"normal": 398, "high": 392, "heavy": 400}[fa["brows"]]
+        brow_w = 16 if fa["brows"] == "heavy" else 12
+        brow_col = hair if hair is not None and s["hair"]["style"] != "wig" else _shade(skin, 0.6)
+        if fa["age"] == "old" and hair is not None:
+            brow_col = _shade(hair, 0.8)
+        ink = self.c("ink")
+        for name in ("eyes_open", "eyes_closed"):
+            d = self.layer(name)
+            if name == "eyes_open":
+                d.ellipse([1057, 408, 1079, 438], fill=ink)
+                d.ellipse([1066, 413, 1074, 421], fill=self.c("cream"))  # catch light
+                if fa["lashes"]:
+                    d.line([(1077, 410), (1090, 401)], fill=ink, width=5)
+            else:
+                d.arc([1052, 408, 1084, 434], 10, 170, fill=ink, width=7)
+            d.line([(1048, brow_y), (1092, brow_y - 6)], fill=brow_col, width=brow_w)
+
+        lip = _mix(skin, self.c("bark"), 0.75)
+        dark = _shade(lip, 0.6)
+        d = self.layer("mouth_closed")
+        d.line([(1060, 501), (1100, 496)], fill=lip, width=13)
+        d = self.layer("mouth_half")
+        d.ellipse([1064, 490, 1100, 510], fill=lip)
+        d = self.layer("mouth_open")
+        d.ellipse([1062, 482, 1102, 520], fill=lip)
+        d.ellipse([1072, 500, 1094, 516], fill=dark)
+
+    def hat(self):
+        hw = self.s["headwear"]
+        if hw["type"] == "none":
+            return
+        col = self.c(hw["color"])
+        d = self.layer("hat")
+        if hw["type"] == "tricorn":
+            d.ellipse([945, 262, 1090, 350], fill=col)
+            d.polygon([(862, 372), (930, 300), (1010, 318), (1090, 296), (1182, 352), (1070, 382), (960, 386)], fill=col)
+            trim = self.c(hw["trim"]) if hw["trim"] else _shade(col, 1.6)
+            d.line([(866, 372), (960, 384), (1070, 380), (1178, 353)], fill=trim, width=10)
+            if hw.get("cockade"):
+                d.ellipse([1066, 312, 1096, 342], fill=self.c(hw["cockade"]))
+        elif hw["type"] == "mob_cap":  # soft linen cap with a frill
+            d.ellipse([890, 255, 1100, 395], fill=col)
+            for x in range(895, 1105, 26):
+                d.ellipse([x - 15, 352, x + 15, 380], fill=col)
+            if hw.get("trim"):
+                d.line([(905, 358), (1095, 358)], fill=self.c(hw["trim"]), width=10)
+        elif hw["type"] == "knit_cap":
+            d.pieslice([898, 280, 1112, 470], 180, 360, fill=col)
+            d.rounded_rectangle([895, 362, 1115, 400], 14, fill=_shade(col, 0.85))
+        else:
+            raise ValueError(f"headwear {hw['type']!r}")
+
+    HEAD_LAYERS = ("hair_back", "head", "eyes_open", "eyes_closed", "mouth_closed", "mouth_half", "mouth_open", "hat")
+
+    def scale_head(self, k: float = 1.3, centre=(1008, 575)):
+        """Storybook proportions: enlarge the head group around the neck (the neck pivot stays put)."""
+        cx, cy = centre
+        for n in self.HEAD_LAYERS:
+            if n in self.layers:
+                im = self.layers[n]
+                # inverse affine: output (x, y) samples input ((x - cx) / k + cx, (y - cy) / k + cy)
+                self.layers[n] = im.transform(im.size, Image.AFFINE, (1 / k, 0, cx - cx / k, 0, 1 / k, cy - cy / k),
+                                              resample=Image.BICUBIC)
+
+    # ------------------------------------------------------------ assemble
+    def build(self) -> tuple[dict[str, Image.Image], list[str]]:
+        dress = self.s["outfit"]["type"] == "dress"
+        self.arm("l")
+        self.leg("l")
+        self.torso()
+        self.leg("r")
+        self.head()
+        self.hat()
+        self.arm("r")
+        self.scale_head()
+        mouth_eyes = ["eyes_open", "eyes_closed", "mouth_closed", "mouth_half", "mouth_open"]
+        back = ["hair_back"] if "hair_back" in self.layers else []
+        hat = ["hat"] if "hat" in self.layers else []
+        arm_l = ["upper_arm_l", "forearm_l", "hand_l"]
+        arm_r = ["upper_arm_r", "forearm_r", "hand_r", "hand_r_fist", "hand_r_point"]
+        if dress:  # legs under the skirt; the near skirt panel goes over the bodice's hem
+            order = (arm_l + ["shin_l", "foot_l", "shin_r", "foot_r", "thigh_l"] + back + ["torso", "thigh_r", "head"]
+                     + mouth_eyes + hat + arm_r)
+        else:
+            order = (arm_l + ["thigh_l", "shin_l", "foot_l"] + back + ["torso", "thigh_r", "shin_r", "foot_r", "head"]
+                     + mouth_eyes + hat + arm_r)
+        assert set(order) == set(self.layers), set(order) ^ set(self.layers)
+        return self.layers, order
+
+
+def pivots_image() -> Image.Image:
+    im = Image.new("RGBA", (CANVAS, CANVAS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for x, y in JOINTS.values():
+        d.ellipse([x - 6, y - 6, x + 6, y + 6], fill=RED)
+    return im
+
+
+def build_character(spec: dict, out: Path, style: StylePack) -> Path:
+    """Write one character folder in ART_SPEC layout: <layer>.png, pivots.png, layers.json, character.json."""
+    layers, order = _Builder(spec, style).build()
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob("*.png"):
+        old.unlink()
+    for name, im in layers.items():
+        im.save(out / f"{name}.png")
+    pivots_image().save(out / "pivots.png")
+    (out / "layers.json").write_text(json.dumps({"order": order, "profile": PROFILE_ID}, indent=1))
+    meta = {k: spec[k] for k in ("id", "handle", "name", "role", "period", "notes", "sources") if k in spec}
+    meta.update({"profile": PROFILE_ID, "style_pack": f"{style.id}@{style.version}", "kit_spec": spec})
+    (out / "character.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
+    return out
+
+
+def rest_pose(folder: Path) -> Image.Image:
+    """Flat composite of the default layers (first sprite of each swap slot) in z order."""
+    order = json.loads((folder / "layers.json").read_text())["order"]
+    skip = {"eyes_closed", "mouth_half", "mouth_open", "hand_r_fist", "hand_r_point"}
+    im = Image.new("RGBA", (CANVAS, CANVAS), (0, 0, 0, 0))
+    for n in order:
+        if n not in skip:
+            im.alpha_composite(Image.open(folder / f"{n}.png").convert("RGBA"))
+    return im
+
+
+def main(src: Path, out: Path) -> None:
+    style = load()
+    specs = sorted(src.glob("*.json")) if src.is_dir() else [src]
+    for p in specs:
+        spec = json.loads(p.read_text(encoding="utf-8"))
+        build_character(spec, out / spec["handle"], style)
+        print("built", spec["id"], spec["handle"])
+
+
+if __name__ == "__main__":
+    main(Path(sys.argv[1]), Path(sys.argv[2]))
+
+
+def paper_pose(folder: Path, style: StylePack, scale: float = 0.5, swaps: dict[str, str] | None = None) -> Image.Image:
+    """Rest pose with every layer cut as its own piece of paper (as the renderer does), at `scale`."""
+    order = json.loads((folder / "layers.json").read_text())["order"]
+    swap_slots = {"eyes": ["eyes_open", "eyes_closed"], "mouth": ["mouth_closed", "mouth_half", "mouth_open"],
+                  "hand_r": ["hand_r", "hand_r_fist", "hand_r_point"]}
+    want = {slot: names[0] for slot, names in swap_slots.items()}
+    want.update(swaps or {})
+    hidden = {n for slot, names in swap_slots.items() for n in names if n != want[slot]}
+    from . import paper as _paper
+
+    size = int(CANVAS * scale)
+    im = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    for z, n in enumerate(order):
+        if n in hidden:
+            continue
+        part = Image.open(folder / f"{n}.png").convert("RGBA")
+        bbox = part.getbbox()
+        if bbox is None:
+            continue
+        piece = part.crop(bbox)
+        piece = piece.resize((max(1, round(piece.width * scale)), max(1, round(piece.height * scale))), Image.LANCZOS)
+        small = n.startswith(("eyes", "mouth"))
+        p, pad = _paper.paperize(piece, style, seed=z + 11, shadow=not small, roughness=0.0 if small else 0.45)
+        im.alpha_composite(p, (round(bbox[0] * scale) - pad, round(bbox[1] * scale) - pad))
+    return im
