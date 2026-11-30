@@ -12,7 +12,7 @@ Nhãn: **[KC]** đã kiểm chứng (có nguồn), **[SL]** suy luận, **[GĐ]*
   - Lý do làm được: phần nặng (vẽ khung hình, giọng đọc, render) chạy bằng **CPU, không tốn token**. Token chỉ tốn cho viết kịch bản, kiểm chứng sự kiện, phân cảnh, và tạo asset mới.
 - **Kinh tế, nói thẳng:** YouTube trả tiền khi kênh vào được YPP. Theo nguồn thứ ba trích blog YouTube, người đăng ký mới **từ 01/02/2027** cần 1.000 subscriber và **8.000 giờ xem**/12 tháng. Kênh mới gần như chắc chắn chưa đạt trước mốc đó. Với RPM giáo dục khoảng 3–10 USD, để trả 20 USD/tháng cần khoảng 2.000–7.000 lượt xem/tháng **sau khi** đã được bật kiếm tiền. **Nhiều khả năng 6–12 tháng đầu kênh chưa tự trả được gói Pro** [SL]. Đề xuất coi giai đoạn đầu là đầu tư, đo chỉ số giữ chân người xem, rồi mới quyết mở rộng.
 - **Mở rộng nhiều kênh:** thiết kế theo "Style Pack + Topic Pack" (§5). Nhưng **chỉ mở kênh thứ hai khi kênh đầu chứng minh được chỉ số giữ chân**. Lý do: YouTube coi nội dung sản xuất hàng loạt theo khuôn là "generic/repetitive", có thể bị bỏ kiếm tiền, thậm chí bị xử lý theo chính sách spam [KC, nguồn thứ ba trích YouTube Help].
-- **Bảng màu:** link ChatGPT cần đăng nhập nên mình không xem được ảnh. Dung tải ảnh lên thread để mình rút bảng màu. Tạm thời dùng bảng màu §4.3, lấy từ bản S0 mà Dung thấy ổn.
+- **Bảng màu:** rút từ ảnh mẫu Dung gửi (§4.3): nền ngọc/xanh biển, giấy kem, nhấn cam đất và mù tạt.
 
 ## 1. Sự thật đã kiểm chứng (2026-11-30)
 
@@ -117,20 +117,26 @@ Dung cần đóng góp thật (chọn chủ đề, góc nhìn, duyệt) không c
 | Trang duyệt tập | HTML tĩnh sinh ra mỗi tập | Video, kịch bản song ngữ, QA, nút tải file mô tả |
 | UI Orchestra | Đã có | **Chưa đụng** giai đoạn này. Giao diện tiếng Việt hiện tại của Dung là trang duyệt tập + chat |
 
-### 4.3 Bảng màu tạm (chờ ảnh mẫu của Dung)
+### 4.3 Bảng màu kênh (rút từ ảnh mẫu Dung gửi 2026-11-30)
 
-| Vai trò | Hex | Dùng cho |
-|---|---|---|
-| Đêm/chiều | `#242C56` → `#EC965C` | Trời, gradient |
-| Giấy da (parchment) | `#EEE2C6` | Thẻ, phụ đề, tiêu đề |
-| Mực | `#3E281C` | Chữ, nét |
-| Xanh thuộc địa | `#405676` | Trang phục |
-| Đỏ gạch | `#B2282C` | Điểm nhấn, cờ, Anh quốc |
-| Vàng đèn | `#F0C46E` | Ánh đèn, highlight |
-| Xanh nước | `#284668` | Biển, bản đồ |
-| Xanh xám nhạt | `#96B4C8` | Nền phụ, bọt nước |
+Rút bằng k-means 10 cụm trên ảnh mẫu (thuyền buồm cắt giấy), cộng lấy mẫu riêng các màu nhấn bão hòa. Phong cách ảnh: giấy thủ công có sợi, mép xé, nền giấy màu nước xanh ngọc, sóng nhiều lớp, tiền cảnh lá cây.
 
-Rút từ bản S0. Khi có ảnh, mình rút 8–10 màu bằng k-means, kiểm độ tương phản chữ (≥ 4,5:1), rồi khóa vào Style Pack.
+| Vai trò | Hex | % ảnh | Dùng cho |
+|---|---|---|---|
+| Trời ngọc | `#9FCBCD` | 13% | Trời ban ngày, nền sáng |
+| Ngọc chính | `#83AFB0` | 17% | Nền chủ đạo, khung |
+| Ngọc xám | `#668786` | 10% | Lớp xa, núi, bóng |
+| Biển sâu | `#3A555C` | 10% | Sóng giữa, nền tối của thẻ chữ sáng |
+| Đêm/mực xanh | `#192D3D` / `#1D2830` | 8–11% | Sóng gần, cảnh đêm, chữ trên nền sáng |
+| Giấy kem | `#F1EBDC` | 9% | Mây, buồm, thẻ, phụ đề |
+| Giấy da | `#DAC19A` | 6% | Gỗ sáng, tài liệu, bản đồ |
+| Cam đất | `#C26639` | 4% | **Nhấn chính**: buồm, lá, mũi tên bản đồ |
+| Vàng mù tạt | `#D29A54` / `#CB945C` | 2–9% | Nhấn phụ, highlight, ánh đèn |
+| Gỗ/nâu | `#A66434`, `#5B3727` | 9%, 5% | Gỗ, áo khoác, viền |
+
+Tương phản chữ (WCAG): `#1D2830` trên `#F1EBDC` = 12,6:1; `#5B3727` trên `#F1EBDC` = 8,7:1; `#F1EBDC` trên `#3A555C` = 6,7:1. Đều đạt ≥ 4,5:1 [KC, tính toán].
+
+Quy tắc dùng: nền lạnh (ngọc/xanh) chiếm ~60%, giấy kem/da ~25%, nhấn ấm (cam, mù tạt, nâu) ~15%. Màu cờ và quân phục lịch sử (đỏ Anh, xanh Lục quân) giữ đúng sử nhưng giảm bão hòa về cùng tông giấy. Chất liệu: giấy có sợi/vân nổi + mép xé không đều (thay cho mép cắt trắng gọn của S0).
 
 ### 4.4 Nâng chất lượng (theo thứ tự lợi ích/chi phí)
 
@@ -182,17 +188,31 @@ Channel = Style Pack (dùng chung) + Topic Pack (riêng) + Brand (riêng) + Voic
 
 Thư viện asset đầy đủ (near-duplicate, quan hệ, UI) và tích hợp agent Orchestra: làm **khi có nhu cầu thật** từ C2 trở đi.
 
-## 8. Quyết định Dung cần chốt
+## 8. Quyết định đã chốt (Dung, 2026-11-30)
 
-| # | Câu hỏi | Khuyến nghị |
-|---|---|---|
-| K1 | Đồng ý lộ trình "kênh trước" C0→C4 (P0 thư viện thu nhỏ, đưa vào C0)? | **Đồng ý** |
-| K2 | Tải ảnh mẫu màu lên thread (link ChatGPT cần đăng nhập) | Tải file ảnh |
-| K3 | Tên kênh + đối tượng: "gia đình, 10+ và người lớn", **không** Made for Kids? | Đồng ý; tên kênh để mình đề xuất 5 phương án |
-| K4 | Nhịp mục tiêu: 1 tập/tuần trong 4–8 tuần đầu, thêm Shorts cắt từ tập | **Đồng ý** |
-| K5 | Model: Sonnet mặc định, Opus chỉ cho kịch bản khi cần | **Đồng ý** |
-| K6 | Thiếu hạn mức trong tháng dựng xưởng: giãn lịch (không tốn thêm tiền) hay mua thêm credit? | **Giãn lịch** |
-| K7 | Kênh YouTube đã tạo chưa? (cần cho banner, cài đặt, Studio) | Cho mình biết |
+K1, K3 (đối tượng), K4, K5, K6 theo khuyến nghị. K2: Dung gửi ảnh mẫu → bảng màu §4.3. K7: kênh chưa tạo, Dung tạo sau khi chọn tên.
+
+| # | Quyết định |
+|---|---|
+| K1 | Lộ trình "kênh trước" C0→C4; thư viện P0 thu nhỏ nằm trong C0 |
+| K3 | Khán giả "gia đình, 10+ và người lớn", **không** đánh dấu Made for Kids. Tên kênh: chờ Dung chọn từ §8.1 |
+| K4 | 1 tập/tuần trong 4–8 tuần đầu + Shorts cắt từ tập |
+| K5 | Sonnet mặc định, Opus chỉ cho kịch bản khi cần |
+| K6 | Thiếu hạn mức → giãn lịch, không mua thêm |
+
+### 8.1 Tên kênh đề xuất
+
+Tiêu chí: tiếng Anh, ngắn, nói lên "giấy" + "lịch sử", có handle dễ đọc, và **mở rộng được thành thương hiệu nhiều kênh** (§5). Mình **chưa kiểm tra** tên/handle nào còn trống: Dung kiểm khi tạo kênh (ô handle trên YouTube báo ngay), và nên tìm thêm trên Google/YouTube xem có kênh trùng tên không.
+
+| # | Tên | Handle gợi ý | Ưu | Nhược | Mở rộng |
+|---|---|---|---|---|---|
+| 1 | **Papercut Chronicles** | @PapercutChronicles | Rõ phong cách, "chronicles" hợp kể sử, dài hạn tốt | Hơi dài | Chung một kênh nhiều chủ đề, hoặc "Papercut Chronicles: Science" |
+| 2 | **Paper Trail History** | @PaperTrailHistory | Chơi chữ "paper trail" (dấu vết giấy tờ), dễ nhớ | Cụm từ phổ biến, dễ trùng | "Paper Trail Science"… |
+| 3 | **Cut-Paper America** | @CutPaperAmerica | Nói thẳng chủ đề kênh 1 | Gắn chặt nước Mỹ | Kênh anh em: Cut-Paper Rome, Cut-Paper Science |
+| 4 | **The Folded Past** | @TheFoldedPast | Thơ, khác biệt | Ít rõ "lịch sử Mỹ" | Tốt cho mọi chủ đề lịch sử |
+| 5 | **Storybook Republic** | @StorybookRepublic | Gợi phong cách sách tranh + nước Mỹ | Khó mở rộng ngoài Mỹ | Kém |
+
+**Khuyến nghị: số 1 "Papercut Chronicles"**: tên thương hiệu đủ rộng cho Style Pack dùng chung. Kênh 1 ghi rõ chủ đề trong mô tả và banner ("American history in paper"). Phương án dự phòng nếu handle đã bị lấy: số 3.
 
 ## 9. Quan hệ với tài liệu trước
 
