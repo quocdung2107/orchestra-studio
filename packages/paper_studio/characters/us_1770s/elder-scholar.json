@@ -13,10 +13,16 @@
   "type": "none"
  },
  "face": {
+  "head_shape": "long",
   "nose": "round",
+  "eyes": "dot",
+  "brows": "worried",
+  "brow_color": "#E4E0D8",
+  "mouth": "thin",
   "age": "old",
   "glasses": true,
-  "brows": "heavy"
+  "facial_hair": "sideburns",
+  "facial_hair_color": "#D8D4CC"
  },
  "outfit": {
   "type": "coat",

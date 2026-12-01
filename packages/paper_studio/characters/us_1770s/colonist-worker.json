@@ -25,5 +25,15 @@
   "stockings": "cream",
   "shoes": "ink",
   "buckle": "mustard"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "white",
+  "iris": "#405676",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "stubble",
+  "freckles": true
  }
 }

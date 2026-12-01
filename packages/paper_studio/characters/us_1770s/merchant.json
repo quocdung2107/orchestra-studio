@@ -16,8 +16,14 @@
   "trim": "mustard"
  },
  "face": {
+  "head_shape": "round",
   "nose": "round",
-  "brows": "heavy"
+  "eyes": "sleepy",
+  "brows": "heavy",
+  "brow_color": "#B8B2A6",
+  "mouth": "wide",
+  "double_chin": true,
+  "blush": true
  },
  "outfit": {
   "type": "coat",

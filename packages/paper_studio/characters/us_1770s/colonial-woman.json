@@ -16,9 +16,13 @@
   "trim": "rust"
  },
  "face": {
-  "nose": "small",
-  "brows": "high",
-  "lashes": true
+  "head_shape": "heart",
+  "nose": "button",
+  "eyes": "big",
+  "brows": "arched",
+  "mouth": "full",
+  "lashes": true,
+  "blush": true
  },
  "outfit": {
   "type": "dress",

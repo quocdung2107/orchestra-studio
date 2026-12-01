@@ -16,8 +16,14 @@
   "cockade": "ink"
  },
  "face": {
-  "brows": "heavy",
-  "blush": true
+  "head_shape": "square",
+  "nose": "hook",
+  "eyes": "narrow",
+  "brows": "angled",
+  "mouth": "frown",
+  "facial_hair": "mustache",
+  "facial_hair_color": "#8A7A68",
+  "blush": false
  },
  "outfit": {
   "type": "regimental",

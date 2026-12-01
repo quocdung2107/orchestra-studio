@@ -39,7 +39,9 @@ DEFAULTS: dict[str, Any] = {
     "skin": "#E9BE96",
     "hair": {"style": "queue", "color": "bark"},  # queue | loose | bun | wig | short | none
     "headwear": {"type": "tricorn", "color": "ink", "trim": None},  # tricorn | mob_cap | knit_cap | none
-    "face": {"nose": "straight", "brows": "normal", "age": "adult", "glasses": False, "blush": True, "lashes": False},
+    "face": {"head_shape": "oval", "nose": "straight", "eyes": "oval", "iris": "bark", "brows": "normal", "brow_color": None,
+             "mouth": "line", "facial_hair": "none", "facial_hair_color": None, "age": "adult", "glasses": False,
+             "blush": True, "lashes": False, "freckles": False, "double_chin": False},
     "outfit": {"type": "coat", "coat": "#46607A", "waistcoat": "mustard", "shirt": "cream",
                "lapels": None, "crossbelts": None, "buttons": "mustard"},
     "legs": {"type": "breeches", "breeches": "parchment", "stockings": "cream", "shoes": "ink", "buckle": "mustard"},
@@ -244,17 +246,40 @@ class _Builder:
 
         d = self.layer("head")
         d.rectangle([968, 520, 1045, 620], fill=_shade(skin, 0.93))  # neck
-        d.ellipse([905, 305, 1115, 555], fill=skin)
+        shape = fa["head_shape"]
+        if shape == "round":
+            d.ellipse([898, 300, 1122, 560], fill=skin)
+        elif shape == "long":
+            d.ellipse([912, 290, 1108, 572], fill=skin)
+        elif shape == "square":  # broad jaw
+            d.ellipse([905, 305, 1115, 545], fill=skin)
+            d.rounded_rectangle([935, 440, 1112, 568], 36, fill=skin)
+        elif shape == "heart":  # wide cheeks, small pointed chin
+            d.ellipse([903, 300, 1117, 520], fill=skin)
+            d.polygon([(925, 470), (1110, 470), (1072, 556), (1030, 566)], fill=skin)
+        else:
+            d.ellipse([905, 305, 1115, 555], fill=skin)
+        if fa["double_chin"]:
+            d.arc([1010, 520, 1100, 590], 20, 150, fill=_shade(skin, 0.84), width=7)
         if fa["age"] == "old":
             d.arc([1050, 470, 1100, 520], 100, 190, fill=_shade(skin, 0.8), width=5)  # cheek line
+            for k in range(2):  # forehead lines
+                d.arc([1010, 350 + k * 18, 1100, 400 + k * 18], 200, 330, fill=_shade(skin, 0.84), width=4)
         nose = {"straight": [(1105, 410), (1150, 470), (1104, 482)],
                 "round": [(1104, 415), (1140, 468), (1128, 486), (1104, 484)],
                 "long": [(1102, 400), (1162, 480), (1102, 490)],
-                "small": [(1108, 430), (1138, 470), (1106, 478)]}[fa["nose"]]
+                "small": [(1108, 430), (1138, 470), (1106, 478)],
+                "hook": [(1104, 400), (1146, 430), (1152, 478), (1132, 470), (1104, 486)],
+                "button": [(1108, 440), (1134, 462), (1128, 480), (1106, 480)]}[fa["nose"]]
         d.polygon(nose, fill=skin)
+        if fa["nose"] in ("round", "button"):
+            d.ellipse([1112, 456, 1140, 484], fill=_mix(skin, self.c("rust"), 0.18))
         d.ellipse([948, 410, 990, 470], fill=_shade(skin, 0.86))  # ear
         if fa["blush"]:
             d.ellipse([1050, 455, 1095, 485], fill=_mix(skin, self.c("rust"), 0.28))
+        if fa["freckles"]:
+            for fx, fy in ((1062, 462), (1078, 470), (1088, 458), (1070, 476), (1096, 472)):
+                d.ellipse([fx - 3, fy - 3, fx + 3, fy + 3], fill=_mix(skin, self.c("wood"), 0.5))
         if hair is not None and style != "none":
             if style == "short":
                 d.pieslice([900, 298, 1112, 540], 165, 275, fill=hair)
@@ -262,37 +287,96 @@ class _Builder:
                 d.pieslice([900, 300, 1110, 520], 175, 230, fill=hair)  # receding: hair only at the back
             else:
                 d.pieslice([900, 300, 1110, 520], 180, 300, fill=hair)
+        fh = fa["facial_hair"]
+        fh_col = self.c(fa["facial_hair_color"]) if fa["facial_hair_color"] else (hair or self.c("bark"))
+        if fh == "stubble":
+            stub = _mix(skin, fh_col, 0.32)
+            d.chord([975, 440, 1116, 568], 15, 165, fill=stub)  # shadow along the jaw and chin
+        elif fh in ("beard", "goatee"):
+            if fh == "beard":
+                d.polygon([(965, 455), (990, 470), (1060, 486), (1112, 486), (1120, 530), (1096, 586), (1040, 604),
+                           (985, 572), (958, 515)], fill=fh_col)
+            else:
+                d.polygon([(1060, 520), (1112, 515), (1104, 572), (1072, 582)], fill=fh_col)
+        if fh in ("mustache", "beard"):
+            d.polygon([(1058, 492), (1082, 482), (1118, 488), (1124, 500), (1092, 497), (1062, 502)],
+                      fill=_shade(fh_col, 0.92))
+        if fh == "sideburns":
+            d.polygon([(968, 420), (998, 420), (1018, 520), (1060, 540), (1040, 556), (990, 540), (966, 480)], fill=fh_col)
         if fa["glasses"]:
             ink = self.c("ink")
             d.ellipse([1046, 404, 1094, 448], outline=ink, width=6)
             d.line([(1050, 418), (975, 430)], fill=ink, width=5)
 
-        brow_y = {"normal": 398, "high": 392, "heavy": 400}[fa["brows"]]
-        brow_w = 16 if fa["brows"] == "heavy" else 12
+        # eyebrows: (inner end y, outer end y) relative; inner end is the one toward the nose (right)
+        by = 398
+        brows = {"normal": ((1048, by), (1092, by - 6), 12), "high": ((1048, by - 8), (1092, by - 14), 11),
+                 "heavy": ((1046, by + 2), (1094, by - 4), 18), "angled": ((1046, by - 1), (1094, by + 9), 14),
+                 "arched": None, "worried": ((1048, by + 4), (1092, by - 12), 11)}
         brow_col = hair if hair is not None and s["hair"]["style"] != "wig" else _shade(skin, 0.6)
         if fa["age"] == "old" and hair is not None:
             brow_col = _shade(hair, 0.8)
+        if fa["brow_color"]:
+            brow_col = self.c(fa["brow_color"])
         ink = self.c("ink")
+        white = self.c("cream")
+        eye = fa["eyes"]
         for name in ("eyes_open", "eyes_closed"):
             d = self.layer(name)
             if name == "eyes_open":
-                d.ellipse([1057, 408, 1079, 438], fill=ink)
-                d.ellipse([1066, 413, 1074, 421], fill=self.c("cream"))  # catch light
+                if eye == "dot":
+                    d.ellipse([1060, 414, 1076, 432], fill=ink)
+                elif eye == "white":  # almond white + iris looking forward
+                    d.ellipse([1048, 408, 1090, 438], fill=white)
+                    d.ellipse([1066, 410, 1088, 436], fill=self.c(fa["iris"]))
+                    d.ellipse([1072, 416, 1084, 430], fill=ink)
+                elif eye == "sleepy":  # heavy upper lid
+                    d.ellipse([1054, 410, 1082, 440], fill=ink)
+                    d.chord([1048, 402, 1088, 436], 180, 360, fill=_shade(skin, 0.9))
+                    d.line([(1048, 420), (1088, 420)], fill=ink, width=5)
+                elif eye == "narrow":
+                    d.ellipse([1052, 416, 1086, 432], fill=ink)
+                elif eye == "big":
+                    d.ellipse([1052, 400, 1084, 442], fill=ink)
+                    d.ellipse([1066, 406, 1078, 418], fill=white)
+                    d.ellipse([1058, 428, 1064, 434], fill=white)
+                else:  # "oval"
+                    d.ellipse([1057, 408, 1079, 438], fill=ink)
+                    d.ellipse([1066, 413, 1074, 421], fill=white)
                 if fa["lashes"]:
-                    d.line([(1077, 410), (1090, 401)], fill=ink, width=5)
+                    d.line([(1078, 406), (1092, 396)], fill=ink, width=5)
+                    d.line([(1070, 403), (1078, 392)], fill=ink, width=4)
             else:
                 d.arc([1052, 408, 1084, 434], 10, 170, fill=ink, width=7)
-            d.line([(1048, brow_y), (1092, brow_y - 6)], fill=brow_col, width=brow_w)
+                if fa["lashes"]:
+                    d.line([(1082, 424), (1094, 430)], fill=ink, width=4)
+            if fa["brows"] == "arched":
+                d.arc([1042, 386, 1098, 420], 200, 330, fill=brow_col, width=10)
+            else:
+                (x0, y0), (x1, y1), bw = brows[fa["brows"]]
+                d.line([(x0, y0), (x1, y1)], fill=brow_col, width=bw)
 
         lip = _mix(skin, self.c("bark"), 0.75)
         dark = _shade(lip, 0.6)
+        m = fa["mouth"]
+        mx0, mx1, my = {"small": (1068, 1094, 503), "wide": (1052, 1110, 503)}.get(m, (1060, 1100, 501))
         d = self.layer("mouth_closed")
-        d.line([(1060, 501), (1100, 496)], fill=lip, width=13)
+        if m == "smile":
+            d.arc([1054, 476, 1104, 510], 25, 150, fill=lip, width=10)
+        elif m == "frown":
+            d.arc([1058, 496, 1102, 524], 205, 330, fill=lip, width=10)
+        elif m == "full":  # fuller lips
+            d.ellipse([1062, 494, 1100, 510], fill=_mix(skin, self.c("rust"), 0.6))
+            d.line([(1062, 502), (1100, 500)], fill=dark, width=4)
+        else:
+            d.line([(mx0, my), (mx1, my - 4)], fill=lip, width=9 if m == "thin" else 13)
         d = self.layer("mouth_half")
-        d.ellipse([1064, 490, 1100, 510], fill=lip)
+        d.ellipse([mx0 + 4, 490, mx1, 512], fill=lip)
         d = self.layer("mouth_open")
-        d.ellipse([1062, 482, 1102, 520], fill=lip)
-        d.ellipse([1072, 500, 1094, 516], fill=dark)
+        d.ellipse([mx0 + 2, 482, mx1 + 2, 522], fill=lip)
+        d.ellipse([mx0 + 12, 500, mx1 - 6, 518], fill=dark)
+        if m in ("smile", "wide"):
+            d.rectangle([mx0 + 10, 484, mx1 - 4, 492], fill=white)  # teeth
 
     def hat(self):
         hw = self.s["headwear"]

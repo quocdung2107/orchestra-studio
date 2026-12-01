@@ -15,7 +15,14 @@
   "color": "rust"
  },
  "face": {
-  "nose": "long"
+  "head_shape": "square",
+  "nose": "long",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "wide",
+  "facial_hair": "beard",
+  "facial_hair_color": "#2A2420",
+  "blush": false
  },
  "outfit": {
   "type": "jacket",
