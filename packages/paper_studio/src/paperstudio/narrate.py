@@ -15,8 +15,10 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import time
 from pathlib import Path
+from typing import ClassVar
 
 import numpy as np
 
@@ -49,6 +51,37 @@ class KokoroEngine:
         return np.asarray(samples, dtype=np.float32), sr
 
 
+class ChatterboxEngine:
+    """Chatterbox (Resemble AI, MIT) on CPU: emotion via `exaggeration` / `cfg_weight` per mood.
+
+    Measured 2026-12-23 on 4 CPU cores: ~5x slower than real time. Long inputs get cut short, so each
+    sentence is a separate call. Output carries Resemble's inaudible Perth watermark.
+    """
+
+    name = "chatterbox (ResembleAI/chatterbox, 0.5B)"
+    EXAG: ClassVar[dict[str, float]] = {"hushed": 0.35, "wonder": 0.7, "calm": 0.45, "warm": 0.6, "tense": 0.75, "grave": 0.4, "bright": 0.8}
+    CFG: ClassVar[dict[str, float]] = {"hushed": 0.5, "wonder": 0.35, "calm": 0.5, "warm": 0.4, "tense": 0.3, "grave": 0.5, "bright": 0.3}
+
+    def __init__(self, voice: str | None = None):
+        import torch
+        from chatterbox.tts import ChatterboxTTS
+
+        self.torch = torch
+        self.m = ChatterboxTTS.from_pretrained(device="cpu")
+        self.voice = voice or "default"
+        self.ref = voice if voice and Path(voice).exists() else None  # optional reference clip for the voice
+
+    def synthesize(self, text: str, speed: float, mood: str = "calm") -> tuple[np.ndarray, int]:
+        parts = [p for p in re.split(r"(?<=[.?!])\s+", text) if p]
+        gap = np.zeros(int(0.28 * self.m.sr), np.float32)
+        out = []
+        for p in parts:
+            w = self.m.generate(p, exaggeration=self.EXAG.get(mood, 0.5), cfg_weight=self.CFG.get(mood, 0.5),
+                                audio_prompt_path=self.ref)
+            out += [w.squeeze(0).numpy().astype(np.float32), gap]
+        return np.concatenate(out[:-1]), self.m.sr
+
+
 def build_timeline(script: dict, durations: dict[str, float]) -> dict:
     """Place every line on one clock. Pure function, so pacing rules are testable without a TTS engine."""
     moods = script["moods"]
@@ -72,9 +105,10 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("script")
     ap.add_argument("work")
-    ap.add_argument("--model", required=True)
-    ap.add_argument("--voices", required=True)
+    ap.add_argument("--model", help="Kokoro .onnx (kokoro engine)")
+    ap.add_argument("--voices", help="Kokoro voices .bin (kokoro engine)")
     ap.add_argument("--voice", default=None)
+    ap.add_argument("--engine", choices=["kokoro", "chatterbox"], default=None)
     a = ap.parse_args()
 
     script = json.loads(Path(a.script).read_text(encoding="utf-8"))
@@ -84,7 +118,11 @@ def main() -> None:
     cache = Path(a.work) / "voice_cache"
     cache.mkdir(exist_ok=True)
     t0 = time.perf_counter()
-    eng = KokoroEngine(a.model, a.voices, a.voice or vcfg["voice"], vcfg.get("lang", "en-us"))
+    engine = a.engine or vcfg.get("engine", "kokoro")
+    if engine == "chatterbox":
+        eng = ChatterboxEngine(a.voice)
+    else:
+        eng = KokoroEngine(a.model, a.voices, a.voice or vcfg["voice"], vcfg.get("lang", "en-us"))
     import soundfile as sf
 
     durations: dict[str, float] = {}
@@ -96,7 +134,8 @@ def main() -> None:
             if cached.exists():  # same text, voice and speed: reuse (edits re-synthesize only changed lines)
                 samples, sr = sf.read(cached, dtype="float32")
             else:
-                samples, sr = eng.synthesize(ln["en"], speed)
+                samples, sr = (eng.synthesize(ln["en"], speed, ln["mood"]) if isinstance(eng, ChatterboxEngine)
+                               else eng.synthesize(ln["en"], speed))
                 samples = trim(samples, sr)
                 sf.write(cached, samples, sr)
             sf.write(out / f"{ln['id']}.wav", samples, sr)

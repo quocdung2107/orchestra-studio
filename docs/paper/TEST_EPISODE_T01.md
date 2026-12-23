@@ -65,6 +65,13 @@ Vì sao không "kéo repo animation" vào lõi: ba repo trên đều là engine 
 
 **Thời gian làm việc thực tế:** từ 17:49 đến 18:47 UTC (khoảng 1 giờ), gồm nghiên cứu, viết kịch bản, dựng code và render.
 
+## 4b. Thử giọng Chatterbox (A/B, sau khi Dung mở Hugging Face)
+- Mô hình `ResembleAI/chatterbox` (0,5B, MIT) chạy CPU, cảm xúc theo mood: `exaggeration` 0,35–0,8, `cfg_weight` 0,3–0,5.
+- 14 câu (mở đầu, đoạn lửa trại, "Clovis sụp đổ"): 71 s audio mất ~5 phút → chậm ~5 lần thời gian thực. Cả tập 14,6 phút ước tính ~65–75 phút trên cloud 4 lõi; trên máy Dung (CPU) có thể lâu hơn.
+- Câu dài bị cắt nếu đưa cả đoạn → `narrate.py` đọc từng câu rồi nối. Kiểm tra bằng Whisper: 14/14 câu đủ chữ; L005 đổi nhẹ ("this same" → "the same"), L034 có tiếng thừa ở đầu ("causes them"). Cần khâu kiểm tra ASR tự động nếu dùng Chatterbox.
+- File so sánh: `voice-ab/A_kokoro.mp3`, `voice-ab/B_chatterbox.mp3` (cùng 14 câu, cùng thứ tự). Lệnh: `python -m paperstudio.narrate script.json work --engine chatterbox [--voice mau_giong.wav]`.
+- Chatterbox gắn watermark Perth (không nghe thấy) vào mọi file.
+
 ## 5. Những gì còn yếu (Dung nên xem kỹ)
 1. **Giọng đọc**: Kokoro rõ, tự nhiên nhưng cảm xúc phẳng. Muốn "có biểu cảm" thật cần Chatterbox; cloud cần được phép vào Hugging Face (hoặc chạy trên máy Dung).
 2. **Hình**: nhân vật và động vật vẽ bằng code, đúng phong cách giấy nhưng còn đơn giản (ví dụ voi ma mút khá "khối"). Bản đồ băng hà là nét vẽ minh hoạ.
