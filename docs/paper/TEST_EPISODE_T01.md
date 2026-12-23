@@ -83,3 +83,10 @@ Vì sao không "kéo repo animation" vào lõi: ba repo trên đều là engine 
 1. Dung xem video + bản song ngữ, ghi chỉnh sửa theo mã câu (L001…L099) và mã cảnh (S01…S12).
 2. Cho phép cloud vào Hugging Face để thử Chatterbox cho cùng kịch bản (so sánh A/B giọng).
 3. Chốt tên kênh và đưa phong cách này thành Style Pack + Topic Pack "Ice Age" để tái dùng.
+
+## 5. Bản v2 (2026-12-23): nâng cấp hình theo góp ý của Dung
+
+- Camera ảo (`episode/camera.py`): mỗi câu thoại một khung hình. Kiểu chuyển theo cảm xúc: `snap` (bật nhanh, hơi vượt) cho câu ngạc nhiên/căng, `drift`/`creep` (trôi chậm) cho câu trầm/thì thầm. Cứ 3 câu thì có một khung rộng. Camera bám nhân vật và rung khi đóng dấu. Zoom tối đa ~1.42, có làm nét khi phóng.
+- Thẻ minh hoạ (`episode/inserts.py`): 18 câu trước đây chưa có hình giờ có thẻ biểu tượng giấy (~35 biểu tượng) hoặc bản đồ nhỏ (Yana, Úc, White Sands, các điểm Clovis).
+- Hình: nhân vật và thú to hơn; nền bớt loang, có viền tối; thêm hồ nước, bão tuyết, nhãn khối băng.
+- Đo đạc: 21.051 khung hình, 14:37. Setup 187 s, render 1298 s, âm thanh 82 s, tổng 26,7 phút (bản 1 mất 15,8 phút). File nặng 318 MB (bản 1: 125 MB) do khung hình chuyển động nhiều.

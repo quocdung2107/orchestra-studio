@@ -636,7 +636,7 @@ class Coast:
     def __init__(self, scene: Scene):
         st = scene.style
         self.s = scene
-        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), self.bgst, seed=71)
+        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=71)
         self.par = Parallax()
         self.par.add(_hills(st, 2600, H, 520, 260, "teal_grey", 72, 6), 0.15)  # coastal mountains
         self.par.add(_hills(st, 2600, H, 610, 120, "wood", 73, 9), 0.3)
@@ -681,7 +681,7 @@ class Coast:
             self.fire.draw(fr, lx + 20, 712, t)
         for i, k in enumerate(self.kelp):
             k.paste(fr, (60 + i * 130 - cam * 0.5 + 8 * math.sin(t * 1.2 + i), sea_y + 250))
-        bx = -380 + min(70 * local, 1150)
+        bx = -380 + min(70 * local, 640)
         self.boat.draw(fr, bx, sea_y + 20 + 6 * math.sin(t * 1.4), t)
         self.waves[1].paste(fr, (-260 + 30 * math.sin(t * 0.7) - cam * 0.5, sea_y + 70))
         self.waves[2].paste(fr, (-300 - 30 * math.sin(t * 0.9) - cam * 0.8, sea_y + 190))
@@ -855,7 +855,7 @@ class Evidence(Scene):
         self.left = img.crop((0, 0, half + 20, img.height))
         self.right = img.crop((half - 20, 0, img.width, img.height))
         self.f_card = font("type", 30)
-        self.max_zoom = 1.15
+        self.max_zoom = 1.0  # pins and cards sit near the edges; the map itself pushes in instead
         self.cards = {}
         for c in self.sc.get("cards", []):
             def draw(d, c=c):
@@ -885,9 +885,9 @@ class Evidence(Scene):
         m = self.m
         # follow the evidence: south for Monte Verde, then north for Oregon / New Mexico
         if t < self.L(5)[0]:
-            center, zoom = m.center_of(-80, -15), 1.9
+            center, zoom = m.center_of(-80, -15), 1.9 + 0.12 * smooth(t / self.L(5)[0])
         else:
-            center, zoom = m.center_of(-112, 38), 2.8
+            center, zoom = m.center_of(-112, 38), 2.8 + 0.15 * smooth((t - self.L(5)[0]) / (self.dur - self.L(5)[0]))
         fr, ts = m.render(center, zoom, ice=0.6, beringia=0.8)
         for c in self.sc.get("cards", []):
             t0 = self.by_id[c["line"]][0]
@@ -934,7 +934,7 @@ class Spread(Scene):
         bx, by = self.m.center_of(-165, 64)
         self.dots = sorted(pts, key=lambda p: math.dist(p, (bx, by)))
         self.board = self.sheet((W, H), "parchment", 112)
-        self.max_zoom = 1.2
+        self.max_zoom = 1.0
         self.beasts = [(n, props.silhouette(k, st, s, 113 + i, "bark")) for i, (n, k, s) in enumerate(
             [("mammoth", "mammoth", 0.75), ("mastodon", "mastodon", 0.65), ("ground sloth", "sloth", 0.8),
              ("horse", "horse", 0.75), ("camel", "camel", 0.75)])]
@@ -942,10 +942,11 @@ class Spread(Scene):
     def paint(self, t):
         if t < self.L(6)[0] - 0.3:
             m = self.m
-            fr, ts = m.render(m.center_of(-95, 12), 1.55, ice=1 - smooth(t / self.dur * 1.5), beringia=0.7)
+            z = 1.55 + 0.1 * smooth(t / self.L(6)[0])
+            fr, ts = m.render(m.center_of(-95, 12), z, ice=1 - smooth(t / self.dur * 1.5), beringia=0.7)
             prog = smooth((t - self.L(1)[0]) / (self.L(3)[1] - self.L(1)[0]))
             n = int(len(self.dots) * prog)
-            x0, y0, vw, _vh = m.view(m.center_of(-95, 12), 1.55)
+            x0, y0, vw, _vh = m.view(m.center_of(-95, 12), z)
             s = W / vw
             d = ImageDraw.Draw(fr)
             for x, y in self.dots[:n]:
@@ -1004,7 +1005,7 @@ class Analysis(Scene):
         self.child = self.ctx.rig("child", 0.2, seed=12)
         self.sun = radial_glow(380, st.color("cream"), 0.8)
         self.focus = [(W / 2, H / 2), (520, 450), (1400, 450), (W / 2, 560)]
-        self.max_zoom = 1.25
+        self.max_zoom = 1.1
 
     def paint(self, t):
         if self.L(6)[0] - 0.3 <= t < self.L(8)[0] - 0.3:
