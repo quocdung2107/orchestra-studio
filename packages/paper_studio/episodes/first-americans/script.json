@@ -103,6 +103,46 @@
      "text": "21,000 – 23,000 years ago",
      "style": "stamp"
     }
+   ],
+   "inserts": [
+    {
+     "line": "L006",
+     "kind": "minimap",
+     "center": [
+      -100,
+      40
+     ],
+     "zoom": 3.2,
+     "title": "deep inside North America",
+     "pins": [
+      [
+       "White Sands",
+       -106.3,
+       32.9
+      ]
+     ],
+     "route": [],
+     "dots": []
+    },
+    {
+     "line": "L007",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "question",
+       "label": "who?"
+      },
+      {
+       "icon": "globe",
+       "label": "from where?"
+      },
+      {
+       "icon": "footprint",
+       "label": "how?"
+      }
+     ],
+     "side": "right"
+    }
    ]
   },
   {
@@ -259,6 +299,96 @@
      "text": "not a barrier — a land of food",
      "style": "quote"
     }
+   ],
+   "inserts": [
+    {
+     "line": "L019",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "mammoth",
+       "label": "mammoth"
+      },
+      {
+       "icon": "bison",
+       "label": "steppe bison"
+      },
+      {
+       "icon": "horse",
+       "label": "wild horse"
+      },
+      {
+       "icon": "caribou",
+       "label": "caribou"
+      },
+      {
+       "icon": "lion",
+       "label": "lion"
+      },
+      {
+       "icon": "bear",
+       "label": "short-faced bear"
+      }
+     ],
+     "side": "right"
+    },
+    {
+     "line": "L020",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sun",
+       "label": "dry air"
+      },
+      {
+       "icon": "snow",
+       "label": "little snow"
+      },
+      {
+       "icon": "grass",
+       "label": "grass all winter"
+      }
+     ],
+     "side": "left"
+    },
+    {
+     "line": "L022",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "meat",
+       "label": "meat for weeks"
+      },
+      {
+       "icon": "hide",
+       "label": "clothes, covers"
+      },
+      {
+       "icon": "bone",
+       "label": "tools, fuel"
+      },
+      {
+       "icon": "tent",
+       "label": "shelter frames"
+      }
+     ],
+     "side": "right"
+    },
+    {
+     "line": "L023",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree_x",
+       "label": "almost no trees"
+      },
+      {
+       "icon": "mammoth",
+       "label": "all from animals"
+      }
+     ],
+     "side": "left"
+    }
    ]
   },
   {
@@ -350,6 +480,109 @@
      "line": "L034",
      "text": "not lost — experts",
      "style": "quote"
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L025",
+     "kind": "minimap",
+     "center": [
+      125,
+      66
+     ],
+     "zoom": 3.0,
+     "title": "Yana, Arctic Siberia · ~32,000 years ago",
+     "pins": [
+      [
+       "Yana",
+       135.5,
+       70.7
+      ]
+     ],
+     "route": [],
+     "dots": [],
+     "side": "left"
+    },
+    {
+     "line": "L026",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "needle",
+       "label": "needles"
+      },
+      {
+       "icon": "hide",
+       "label": "fur clothing"
+      },
+      {
+       "icon": "fire",
+       "label": "fire"
+      },
+      {
+       "icon": "tent",
+       "label": "shelters"
+      }
+     ],
+     "title": "Ice Age technology",
+     "side": "right"
+    },
+    {
+     "line": "L029",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "herd",
+       "label": "where herds move"
+      },
+      {
+       "icon": "plant",
+       "label": "healing plants"
+      },
+      {
+       "icon": "ice",
+       "label": "reading the ice"
+      }
+     ],
+     "side": "left"
+    },
+    {
+     "line": "L031",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "herd",
+       "label": "the herds"
+      },
+      {
+       "icon": "arrow",
+       "label": "move east"
+      },
+      {
+       "icon": "sun",
+       "label": "toward sunrise"
+      }
+     ],
+     "side": "right"
+    },
+    {
+     "line": "L033",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "footprint",
+       "label": "a few days"
+      },
+      {
+       "icon": "footprint",
+       "label": "another season"
+      },
+      {
+       "icon": "elder_child",
+       "label": "generations"
+      }
+     ],
+     "side": "left"
     }
    ]
   },
@@ -505,6 +738,62 @@
      "text": "Route 2 · the Kelp Highway",
      "style": "label"
     }
+   ],
+   "inserts": [
+    {
+     "line": "L048",
+     "kind": "minimap",
+     "center": [
+      135,
+      -5
+     ],
+     "zoom": 1.7,
+     "title": "Australia: reached by sea, >50,000 years ago",
+     "pins": [],
+     "route": [
+      [
+       105,
+       12
+      ],
+      [
+       112,
+       -2
+      ],
+      [
+       120,
+       -8
+      ],
+      [
+       128,
+       -10
+      ],
+      [
+       132,
+       -13
+      ]
+     ],
+     "dots": [],
+     "side": "left"
+    },
+    {
+     "line": "L049",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "boat",
+       "label": "boats"
+      },
+      {
+       "icon": "fish",
+       "label": "fish"
+      },
+      {
+       "icon": "seal",
+       "label": "seals"
+      }
+     ],
+     "side": "right"
+    }
    ]
   },
   {
@@ -609,6 +898,118 @@
      "text": "“Clovis First”",
      "style": "title"
     }
+   ],
+   "inserts": [
+    {
+     "line": "L054",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hat",
+       "label": "George McJunkin"
+      },
+      {
+       "icon": "bone",
+       "label": "old bones"
+      }
+     ],
+     "side": "right"
+    },
+    {
+     "line": "L058",
+     "kind": "minimap",
+     "center": [
+      -98,
+      40
+     ],
+     "zoom": 2.9,
+     "title": "Clovis sites across North America",
+     "pins": [],
+     "route": [],
+     "dots": [
+      [
+       -103.2,
+       34.3
+      ],
+      [
+       -110.6,
+       45.9
+      ],
+      [
+       -96,
+       33
+      ],
+      [
+       -90,
+       38
+      ],
+      [
+       -84,
+       36
+      ],
+      [
+       -79,
+       38
+      ],
+      [
+       -88,
+       42
+      ],
+      [
+       -100,
+       44
+      ],
+      [
+       -112,
+       40
+      ],
+      [
+       -105,
+       40
+      ],
+      [
+       -118,
+       37
+      ],
+      [
+       -93,
+       31
+      ],
+      [
+       -82,
+       30
+      ],
+      [
+       -75,
+       41
+      ],
+      [
+       -86,
+       33
+      ],
+      [
+       -97,
+       37
+      ],
+      [
+       -108,
+       35
+      ],
+      [
+       -114,
+       44
+      ],
+      [
+       -122,
+       47
+      ],
+      [
+       -80,
+       34
+      ]
+     ],
+     "side": "right"
+    }
    ]
   },
   {
@@ -708,6 +1109,27 @@
      "text": "CLOVIS FIRST — BROKEN",
      "style": "stamp"
     }
+   ],
+   "inserts": [
+    {
+     "line": "L068",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "calendar",
+       "label": "years of digging"
+      },
+      {
+       "icon": "book",
+       "label": "published"
+      },
+      {
+       "icon": "question",
+       "label": "doubts"
+      }
+     ],
+     "side": "right"
+    }
    ]
   },
   {
@@ -782,6 +1204,50 @@
      "line": "L083",
      "text": "hunting? climate? both?",
      "style": "quote"
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L077",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "plant",
+       "label": "safe plants"
+      },
+      {
+       "icon": "salmon",
+       "label": "salmon runs"
+      },
+      {
+       "icon": "mountain",
+       "label": "the Andes"
+      },
+      {
+       "icon": "forest",
+       "label": "the Amazon"
+      }
+     ],
+     "side": "right"
+    },
+    {
+     "line": "L078",
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "speech",
+       "label": "many languages"
+      },
+      {
+       "icon": "hand",
+       "label": "arts"
+      },
+      {
+       "icon": "book",
+       "label": "laws, beliefs"
+      }
+     ],
+     "side": "left"
     }
    ]
   },

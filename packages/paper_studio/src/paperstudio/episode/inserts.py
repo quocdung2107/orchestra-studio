@@ -1,0 +1,299 @@
+"""Illustration inserts: paper cards that show what a line of narration says when the scene alone cannot.
+
+An insert is declared per line in script.json ("inserts": [{"line": "L022", "kind": "icons", "items": [...]}]):
+  * icons   : a row of paper icons with short labels, popping in one by one across the line;
+  * minimap : a small paper map (any centre/zoom of the episode map) with pins, a route and labels.
+Cards slide in, items pop on the beat, the card leaves when the line ends. All screen-space, drawn after
+the camera, so they stay sharp.
+"""
+
+from __future__ import annotations
+
+import math
+
+from PIL import Image, ImageDraw
+
+from ..style import StylePack
+from .kit import Sprite, W, back_out, clamp, cut, font, paste_clipped, rgba, smooth
+from .mapview import draw_route, pin
+
+ICON = 150  # icon box (px)
+
+
+def _c(st, n, a=255):
+    return rgba(st, n, a)
+
+
+def draw_icon(d: ImageDraw.ImageDraw, name: str, st: StylePack, s: int = ICON) -> None:
+    """Simple bold silhouettes, drawn in an s x s box."""
+    k = s / 150
+    ink, rust, cream, wood, bark, teal = (_c(st, "ink"), _c(st, "rust"), _c(st, "cream"), _c(st, "wood"), _c(st, "bark"),
+                                         _c(st, "teal"))
+
+    def P(pts, fill):
+        d.polygon([(x * k, y * k) for x, y in pts], fill=fill)
+
+    def E(box, fill):
+        d.ellipse([v * k for v in box], fill=fill)
+
+    def L(pts, fill, w):
+        d.line([(x * k, y * k) for x, y in pts], fill=fill, width=max(2, int(w * k)))
+
+    if name == "question":
+        d.text((75 * k, 78 * k), "?", font=font("title", int(130 * k)), fill=rust, anchor="mm")
+    elif name == "globe":
+        E([15, 15, 135, 135], teal)
+        P([(40, 40), (75, 30), (90, 60), (70, 85), (50, 75)], _c(st, "parchment"))
+        P([(80, 90), (110, 85), (105, 125), (85, 120)], _c(st, "parchment"))
+    elif name == "footprint":
+        E([45, 55, 105, 140], wood)
+        for i in range(5):
+            E([40 + i * 14, 25 + (i in (1, 2)) * -4, 54 + i * 14, 45], wood)
+    elif name in ("mammoth", "bison", "horse", "caribou", "lion", "bear", "herd"):
+        col = {"lion": _c(st, "mustard"), "bear": bark, "caribou": wood, "horse": _c(st, "ochre")}.get(name, wood)
+        if name == "herd":
+            for j, (ox, oy, sc) in enumerate(((0, 30, 0.6), (45, 15, 0.7), (25, 55, 0.55))):
+                _quad(d, "bison", ox * k, oy * k, sc * k, bark if j % 2 else wood)
+        else:
+            _quad(d, name, 0, 0, k, col)
+    elif name == "sun":
+        E([45, 45, 105, 105], _c(st, "mustard"))
+        for a in range(0, 360, 45):
+            r = math.radians(a)
+            L([(75 + 42 * math.cos(r), 75 + 42 * math.sin(r)), (75 + 62 * math.cos(r), 75 + 62 * math.sin(r))],
+              _c(st, "mustard"), 8)
+    elif name == "snow":
+        for a in range(0, 180, 30):
+            r = math.radians(a)
+            L([(75 - 55 * math.cos(r), 75 - 55 * math.sin(r)), (75 + 55 * math.cos(r), 75 + 55 * math.sin(r))],
+              _c(st, "sky_light"), 9)
+    elif name == "grass":
+        for i in range(7):
+            P([(20 + i * 17, 140), (30 + i * 17, 140), (18 + i * 18 + (i % 3) * 6, 30 + (i % 2) * 25)], _c(st, "ochre"))
+    elif name == "meat":
+        E([25, 45, 120, 120], rust)
+        E([95, 30, 135, 70], cream)
+        L([(100, 60), (80, 80)], cream, 14)
+    elif name == "hide":
+        P([(30, 30), (60, 45), (90, 25), (125, 40), (115, 80), (130, 120), (90, 110), (60, 130), (25, 115), (40, 75)], wood)
+    elif name == "bone":
+        L([(40, 110), (110, 40)], cream, 20)
+        for x, y in ((32, 112), (42, 122), (108, 30), (118, 40)):
+            E([x - 12, y - 12, x + 12, y + 12], cream)
+    elif name == "tent":
+        P([(75, 20), (135, 135), (15, 135)], _c(st, "ochre"))
+        P([(75, 75), (92, 135), (58, 135)], _c(st, "night"))
+    elif name == "tree_x":
+        P([(75, 15), (115, 95), (35, 95)], _c(st, "teal_grey"))
+        d.rectangle([68 * k, 95 * k, 82 * k, 130 * k], fill=bark)
+        L([(20, 20), (130, 130)], rust, 12)
+        L([(20, 130), (130, 20)], rust, 12)
+    elif name == "fire":
+        P([(75, 15), (115, 90), (100, 130), (50, 130), (35, 90)], rust)
+        P([(75, 55), (95, 100), (85, 128), (65, 128), (55, 100)], _c(st, "mustard"))
+    elif name == "needle":
+        L([(25, 125), (125, 25)], cream, 10)
+        E([112, 28, 124, 40], _c(st, "night"))
+        L([(118, 34), (140, 70), (110, 110)], rust, 4)
+    elif name == "plant":
+        L([(75, 140), (75, 40)], _c(st, "teal_grey"), 8)
+        for y, s_ in ((60, -1), (85, 1), (110, -1)):
+            E([75 + s_ * 5 - (45 if s_ < 0 else 0), y - 14, 75 + s_ * 5 + (0 if s_ < 0 else 45), y + 14], _c(st, "teal_grey"))
+    elif name == "ice":
+        P([(15, 120), (45, 40), (75, 70), (105, 25), (135, 120)], _c(st, "sky_light"))
+        L([(50, 120), (60, 85), (80, 100)], _c(st, "teal_grey"), 5)
+    elif name == "arrow":
+        P([(15, 60), (95, 60), (95, 30), (140, 75), (95, 120), (95, 90), (15, 90)], rust)
+    elif name == "boat":
+        P([(10, 90), (140, 90), (115, 120), (35, 120)], _c(st, "ochre"))
+        for x in (50, 80, 110):
+            E([x - 10, 55, x + 10, 75], wood)
+            d.rectangle([(x - 8) * k, 72 * k, (x + 8) * k, 92 * k], fill=wood)
+    elif name == "fish":
+        E([20, 50, 110, 100], teal)
+        P([(105, 75), (140, 50), (140, 100)], teal)
+        E([35, 65, 45, 75], ink)
+    elif name == "seal":
+        E([20, 70, 130, 120], _c(st, "teal_grey"))
+        E([95, 45, 140, 90], _c(st, "teal_grey"))
+        E([120, 58, 128, 66], ink)
+    elif name == "hat":
+        E([40, 40, 110, 90], _c(st, "parchment"))
+        E([10, 80, 140, 105], wood)
+    elif name == "calendar":
+        d.rectangle([25 * k, 30 * k, 125 * k, 135 * k], fill=cream, outline=ink, width=max(2, int(4 * k)))
+        d.rectangle([25 * k, 30 * k, 125 * k, 55 * k], fill=rust)
+    elif name == "shovel":
+        L([(40, 30), (95, 100)], bark, 10)
+        P([(85, 90), (125, 95), (130, 135), (90, 130)], _c(st, "teal_grey"))
+    elif name == "book":
+        d.rectangle([25 * k, 25 * k, 125 * k, 130 * k], fill=_c(st, "sea_deep"))
+        d.rectangle([35 * k, 50 * k, 115 * k, 56 * k], fill=_c(st, "mustard"))
+    elif name == "salmon":
+        E([15, 55, 115, 95], rust)
+        P([(110, 75), (145, 50), (145, 100)], rust)
+        L([(10, 120), (40, 110), (70, 120), (100, 110), (140, 120)], teal, 7)
+    elif name == "mountain":
+        P([(5, 135), (60, 30), (90, 80), (110, 55), (145, 135)], _c(st, "teal_grey"))
+        P([(60, 30), (75, 58), (45, 58)], cream)
+    elif name == "forest":
+        for x, h in ((35, 60), (75, 85), (115, 65)):
+            P([(x, 135 - h - 30), (x + 30, 135), (x - 30, 135)], _c(st, "sea_deep"))
+    elif name == "speech":
+        d.rounded_rectangle([15 * k, 20 * k, 135 * k, 100 * k], int(20 * k), fill=cream, outline=ink, width=max(2, int(4 * k)))
+        P([(40, 98), (60, 98), (35, 130)], ink)
+        for i in range(3):
+            E([45 + i * 25, 52, 61 + i * 25, 68], ink)
+    elif name == "hand":
+        E([40, 60, 110, 135], rust)
+        for i in range(4):
+            d.rounded_rectangle([(42 + i * 17) * k, 15 * k, (56 + i * 17) * k, 80 * k], int(7 * k), fill=rust)
+        d.rounded_rectangle([105 * k, 70 * k, 140 * k, 85 * k], int(7 * k), fill=rust)
+    elif name == "dna":
+        for i in range(8):
+            y = 15 + i * 16
+            x = 40 * math.sin(i * 0.8)
+            L([(75 - x, y), (75 + x, y)], _c(st, "teal_grey"), 4)
+            E([75 - x - 8, y - 8, 75 - x + 8, y + 8], rust)
+            E([75 + x - 8, y - 8, 75 + x + 8, y + 8], teal)
+    elif name == "elder_child":
+        E([30, 20, 70, 60], bark)
+        P([(25, 60), (75, 60), (85, 140), (15, 140)], bark)
+        E([95, 65, 125, 95], rust)
+        P([(90, 95), (130, 95), (135, 140), (85, 140)], rust)
+    else:
+        raise ValueError(f"icon {name!r}")
+
+
+def _quad(d, kind, ox, oy, k, col):
+    """Tiny side-view animal icon in a 150 box."""
+    def E(b):
+        d.ellipse([ox + b[0] * k, oy + b[1] * k, ox + b[2] * k, oy + b[3] * k], fill=col)
+
+    def R(b):
+        d.rectangle([ox + b[0] * k, oy + b[1] * k, ox + b[2] * k, oy + b[3] * k], fill=col)
+    if kind == "mammoth":
+        E((15, 35, 115, 105)); E((50, 20, 115, 85)); E((95, 30, 140, 80))
+        d.line([(ox + 132 * k, oy + 65 * k), (ox + 140 * k, oy + 120 * k)], fill=col, width=max(2, int(14 * k)))
+        d.arc([ox + 105 * k, oy + 60 * k, ox + 150 * k, oy + 115 * k], 20, 160, fill=(241, 235, 220, 255), width=max(2, int(6 * k)))
+        for x in (25, 50, 80, 100):
+            R((x, 90, x + 16, 135))
+    elif kind in ("bison", "caribou", "horse", "lion", "bear"):
+        E((15, 50, 120, 105))
+        if kind == "bison":
+            E((60, 25, 120, 90)); E((100, 55, 140, 100))
+        elif kind == "caribou":
+            E((105, 30, 135, 60))
+            d.line([(ox + 115 * k, oy + 35 * k), (ox + 100 * k, oy + 5 * k), (ox + 130 * k, oy + 10 * k)], fill=col,
+                   width=max(2, int(5 * k)))
+        elif kind == "horse":
+            d.polygon([(ox + 100 * k, oy + 60 * k), (ox + 120 * k, oy + 20 * k), (ox + 145 * k, oy + 30 * k),
+                       (ox + 120 * k, oy + 75 * k)], fill=col)
+        elif kind == "lion":
+            E((95, 30, 145, 80))
+            d.line([(ox + 15 * k, oy + 70 * k), (ox + 0, oy + 40 * k)], fill=col, width=max(2, int(6 * k)))
+        else:
+            E((40, 30, 115, 95)); E((100, 45, 140, 85))
+        for x in (25, 45, 90, 105):
+            R((x, 95, x + 12, 135))
+
+
+class Inserts:
+    """All inserts of one scene; drawn in screen space after the camera."""
+
+    def __init__(self, scene, specs: list[dict]):
+        self.scene, self.style = scene, scene.style
+        self.items = []
+        for k, sp in enumerate(specs):
+            if sp["line"] not in scene.by_id:
+                continue
+            t0, t1 = scene.by_id[sp["line"]]
+            side = sp.get("side", "right" if k % 2 == 0 else "left")
+            if sp["kind"] == "icons":
+                self.items.append(("icons", t0, t1, side, self._icons_card(sp)))
+            elif sp["kind"] == "minimap":
+                self.items.append(("minimap", t0, t1, side, self._minimap(sp)))
+
+    # ------------------------------------------------------------ builders
+    def _icons_card(self, sp):
+        st = self.style
+        items = sp["items"]
+        n = len(items)
+        cw = 60 + n * 250
+        title = sp.get("title")
+        ch = 300 + (60 if title else 0)
+        card = cut((cw, ch), lambda d: d.rectangle([0, 0, cw, ch], fill=rgba(st, "cream")), st, seed=hash(sp["line"]) % 97,
+                   rough=0.8)
+        icons = []
+        for i, it in enumerate(items):
+            im = Image.new("RGBA", (ICON, ICON), (0, 0, 0, 0))
+            draw_icon(ImageDraw.Draw(im), it["icon"], st)
+            icons.append((Sprite(im), it.get("label", ""), 30 + i * 250 + 50, (60 if title else 0) + 40))
+        return {"card": card, "icons": icons, "w": cw, "h": ch, "title": title}
+
+    def _minimap(self, sp):
+        st = self.style
+        m = self.scene.ctx.map
+        center = m.center_of(*sp["center"])
+        frame, ts = m.render(center, sp.get("zoom", 2.0), ice=sp.get("ice", 0.0), beringia=sp.get("beringia", 0.0))
+        w, h = 760, 428
+        s = w / W
+        img = frame.resize((w, h), Image.LANCZOS)
+        bw = 18
+        board = Image.new("RGBA", (w + 2 * bw, h + 2 * bw), rgba(st, "cream"))
+        board.alpha_composite(img, (bw, bw))
+        card = cut((w + 2 * bw, h + 2 * bw), lambda d: None, st, seed=5, rough=0.6)
+        card.img.alpha_composite(board, (card.pad, card.pad))
+        pts = {n: (ts(lo, la)[0] * s + bw, ts(lo, la)[1] * s + bw) for n, lo, la in sp.get("pins", [])}
+        route = [(ts(lo, la)[0] * s + bw, ts(lo, la)[1] * s + bw) for lo, la in sp.get("route", [])]
+        dots = [(ts(lo, la)[0] * s + bw, ts(lo, la)[1] * s + bw) for lo, la in sp.get("dots", [])]
+        return {"card": card, "pins": pts, "route": route, "dots": dots, "w": w + 2 * bw, "h": h + 2 * bw,
+                "title": sp.get("title")}
+
+    # ------------------------------------------------------------ draw
+    def draw(self, fr: Image.Image, t: float) -> None:
+        for kind, t0, t1, side, c in self.items:
+            if t < t0 - 0.1 or t > t1 + 1.0:
+                continue
+            u_in = back_out(clamp((t - t0 + 0.1) / 0.45), 1.3)
+            u_out = smooth((t - t1 - 0.4) / 0.5)
+            x = (W - c["w"] - 70) if side == "right" else 70
+            y = 70 if kind == "icons" else 90
+            dx = (1 - u_in) * (W * 0.6 if side == "right" else -W * 0.6) + u_out * (W if side == "right" else -W)
+            c["card"].paste(fr, (x + dx, y))
+            d = ImageDraw.Draw(fr)
+            span = max(0.8, (t1 - t0) * 0.75)
+            if kind == "icons":
+                if c["title"]:
+                    d.text((x + dx + c["w"] / 2, y + 45), c["title"], font=font("type", 38), fill=rgba(self.style, "rust"),
+                           anchor="mm")
+                n = len(c["icons"])
+                for i, (sp, label, ix, iy) in enumerate(c["icons"]):
+                    ti = t0 + 0.25 + i * span / max(1, n)
+                    p = back_out(clamp((t - ti) / 0.35), 2.2)
+                    if p <= 0:
+                        continue
+                    s = max(0.05, p)
+                    im = sp.img if abs(s - 1) < 0.02 else sp.img.resize((max(1, int(ICON * s)), max(1, int(ICON * s))),
+                                                                          Image.BILINEAR)
+                    cx, cy = x + dx + ix + ICON / 2, y + iy + ICON / 2
+                    paste_clipped(fr, im, int(cx - im.width / 2), int(cy - im.height / 2))
+                    if label and p > 0.6:
+                        d.text((cx, y + iy + ICON + 38), label, font=font("hand", 36), fill=rgba(self.style, "ink"),
+                               anchor="mm")
+            else:
+                ox, oy = x + dx, y
+                if c["title"]:
+                    tw = d.textlength(c["title"], font=font("type", 34))
+                    d.rounded_rectangle([ox + 30, oy + c["h"] - 10, ox + 70 + tw, oy + c["h"] + 50], 10,
+                                        fill=rgba(self.style, "cream"))
+                    d.text((ox + 50, oy + c["h"] + 20), c["title"], font=font("type", 34), fill=rgba(self.style, "ink"),
+                           anchor="lm")
+                if c["route"]:
+                    draw_route(fr, [(ox + px, oy + py) for px, py in c["route"]], smooth((t - t0 - 0.4) / max(1, span)),
+                               rgba(self.style, "rust"), width=6, dash=16)
+                for j, (px, py) in enumerate(c["dots"]):
+                    if t > t0 + 0.3 + j * span / max(1, len(c["dots"])):
+                        d.ellipse([ox + px - 8, oy + py - 8, ox + px + 8, oy + py + 8], fill=rgba(self.style, "rust"))
+                for j, (name, (px, py)) in enumerate(c["pins"].items()):
+                    pin(fr, (ox + px, oy + py), t - t0 - 0.3 - j * 0.5, self.style, name, font("type", 26))

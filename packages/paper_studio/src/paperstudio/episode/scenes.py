@@ -7,7 +7,9 @@ local time t (seconds from scene start) in `paint(t)`. `Scene.frame(t)` adds the
 
 from __future__ import annotations
 
+import dataclasses
 import math
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -16,6 +18,8 @@ from PIL import Image, ImageDraw
 from ..motion import PaperRig, Pose
 from ..style import StylePack
 from . import props
+from .camera import Camera
+from .inserts import Inserts
 from .kinetic import Kinetic, wipe
 from .kit import (
     H,
@@ -38,6 +42,19 @@ from .kit import (
 from .mapview import COAST_ROUTE, CORRIDOR_ROUTE, MH, MW, SITES, PaperMap, draw_route, pin, region_labels
 
 WIPE_S = 0.5
+
+
+@lru_cache(maxsize=1)
+def vignette() -> Image.Image:
+    """Soft dark edges: pulls the eye to the centre and gives the flat paper some depth."""
+    q = 4
+    yy, xx = np.mgrid[0:H // q, 0:W // q].astype(np.float32)
+    r = np.sqrt(((xx - W / q / 2) / (W / q / 2)) ** 2 + ((yy - H / q / 2) / (H / q / 2)) ** 2)
+    a = (np.clip((r - 0.75) / 0.7, 0, 1) ** 1.6 * 110).astype(np.uint8)
+    arr = np.zeros((H // q, W // q, 4), np.uint8)
+    arr[..., :3] = (20, 22, 26)
+    arr[..., 3] = a
+    return Image.fromarray(arr, "RGBA").resize((W, H), Image.BILINEAR)
 
 
 # ------------------------------------------------------------------ poses
@@ -109,7 +126,19 @@ class Scene:
         self.dur = self.end - self.start
         self.lines = [(ln["start"] - self.start, ln["end"] - self.start) for ln in tl["lines"]]
         self.by_id = {ln["id"]: (ln["start"] - self.start, ln["end"] - self.start) for ln in tl["lines"]}
+        # backgrounds: same paper, less mottling, so big areas read crisp instead of cloudy
+        self.bgst = dataclasses.replace(ctx.style, paper={**ctx.style.paper, "mottle_strength": 0.02,
+                                                          "grain_strength": 0.05})
+        self.focus: list[tuple[float, float]] = [(W / 2, H / 2)]
+        self.max_zoom = 1.42
         self.setup()
+        moods = {ln["id"]: ln["mood"] for ln in sc["lines"]}
+        cam_lines = [(a, b, moods[ln["id"]]) for (a, b), ln in zip(self.lines, tl["lines"], strict=True)]
+        over = {i: {k: ln[k] for k in ("focus", "zoom") if k in ln} for i, ln in enumerate(sc["lines"]) if
+                "focus" in ln or "zoom" in ln}
+        impacts = [self.by_id[k["line"]][0] + 0.47 for k in sc.get("kinetic", []) if k["style"] == "stamp"]
+        self.camera = Camera(cam_lines, self.focus, self.dur, over, impacts, self.max_zoom)
+        self.inserts = Inserts(self, sc.get("inserts", []))
 
     def setup(self) -> None:  # cut paper here
         pass
@@ -122,9 +151,11 @@ class Scene:
         raise NotImplementedError
 
     def frame(self, t: float, first: bool, last: bool) -> Image.Image:
-        fr = self.paint(t)
+        fr = self.camera.apply(self.paint(t), t, self.track(t))
         if fr.mode != "RGBA":
             fr = fr.convert("RGBA")
+        fr.alpha_composite(vignette())
+        self.inserts.draw(fr, t)
         if self.sc.get("chapter_en"):
             self.ctx.kin.chapter(fr, self.sc["chapter_en"], t - 0.5)
         for k in self.sc.get("kinetic", []):
@@ -136,6 +167,10 @@ class Scene:
             wipe(fr, self.style, (t - (self.dur - WIPE_S)) / WIPE_S, entering=True)
         return fr
 
+    def track(self, t: float):
+        """Optional moving subject the camera should follow (screen px of the painted frame)."""
+        return
+
     def kinetic_pos(self, k: dict):
         return {"label": (90, 150), "stamp": (W * 0.5, H * 0.3), "title": (W * 0.5, H * 0.18), "quote": (W * 0.5, H * 0.86)}.get(
             k["style"])
@@ -143,7 +178,7 @@ class Scene:
     # helpers
     def sheet(self, size, color, seed):
         from .. import paper
-        return paper.sheet(size, self.style.color(color), self.style, seed=seed)
+        return paper.sheet(size, self.style.color(color), self.bgst, seed=seed)
 
     def c(self, name, a=255):
         return rgba(self.style, name, a)
@@ -175,7 +210,7 @@ class Footprints(Scene):
     def setup(self):
         st = self.style
         top, mid = (("rust", "mustard") if self.dawn else ("night", "sea_deep"))
-        self.sky = vertical_gradient((W, H), st.color(top), st.color(mid if self.dawn else "teal_grey"), st, seed=11)
+        self.sky = vertical_gradient((W, H), st.color(top), st.color(mid if self.dawn else "teal_grey"), self.bgst, seed=11)
         if not self.dawn:
             d = ImageDraw.Draw(self.sky)
             rng = np.random.default_rng(3)
@@ -194,8 +229,15 @@ class Footprints(Scene):
                          rough=1.2), 1.0, 790)
         self.prints = [props.footprint(st, 34, 20 + i, left=bool(i)) for i in range(2)]
         self.trail = [(240 + i * 40, 965 - 60 * math.sin(i * 0.12) - (i % 2) * 20) for i in range(52)]
-        self.adult = self.ctx.rig("mother", 0.2, seed=2)
-        self.child = self.ctx.rig("child", 0.13, seed=3)
+        self.adult = self.ctx.rig("mother", 0.3, seed=2)
+        self.child = self.ctx.rig("child", 0.2, seed=3)
+        water = Image.new("RGBA", (W + 200, 330), self.c("teal", 170))
+        wd = ImageDraw.Draw(water)
+        for k in range(9):  # ripples
+            y = 20 + k * 36
+            wd.line([(x, y + 6 * math.sin(x / 90 + k)) for x in range(0, W + 201, 30)], fill=self.c("sky_light", 150), width=4)
+        self.water = Sprite(water)
+        self.focus = [(W * 0.5, 760), (W * 0.55, 820), (W * 0.5, 600)]
         self.dust = Particles(40, 5, speed=(-6, 6), drift=30, size=(1.5, 3), color=st.color("cream"), alpha=(60, 140))
 
     def cam(self, t):
@@ -226,8 +268,19 @@ class Footprints(Scene):
             if g > 0.01:
                 layer.putalpha(layer.getchannel("A").point(lambda v: int(v * (1 - g))))
             fr.alpha_composite(layer)
+        if not self.dawn:  # the ancient lake, then it drains away
+            a, b = self.L(1)
+            self.water.paste(fr, (-100, 800), alpha=window(t, a - 0.3, b + 1.2, 0.8))
         self.dust.draw(fr, t, 0.8, wind=14)
         return fr
+
+    def track(self, t):
+        w = self.walker_time(t)
+        if 0 < w < 1 and self.ghost(t) < 0.5:
+            k = min(len(self.trail) - 1, int(w * (len(self.trail) - 1)))
+            x, y = self.trail[k]
+            return (x - self.cam(t), y - 200)
+        return None
 
     def walker_time(self, t):  # 0..1 progress of the walk along the trail
         a, _ = self.L(2)
@@ -273,7 +326,7 @@ class Closing(Footprints):
 class Title(Scene):
     def setup(self):
         st = self.style
-        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), st, seed=21)
+        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), self.bgst, seed=21)
         self.sun = cut((300, 300), lambda d: d.ellipse([0, 0, 300, 300], fill=self.c("mustard")), st, seed=22, rough=0.4)
         self.par = Parallax()
         self.par.add(_hills(st, 2600, H, 640, 300, "teal_grey", 23, 7), 0.2)
@@ -302,6 +355,7 @@ class MapIce(Scene):
         self.m = self.ctx.map
         self.f_reg = font("type", 34)
         self.gauge = cut((150, 560), lambda d: d.rectangle([0, 0, 150, 560], fill=self.c("cream")), self.style, seed=31)
+        self.max_zoom = 1.15
 
     def paint(self, t):
         m = self.m
@@ -325,6 +379,13 @@ class MapIce(Scene):
             d.line([(x0 + 30, y0 + 60), (x0 + 120, y0 + 60)], fill=self.c("ink"), width=3)
             d.text((x0 + 75, y0 + 30), "SEA", font=font("type", 28), fill=self.c("ink"), anchor="mm")
             d.text((x0 + 75, y0 + 530), f"−{int(120 * lvl)} m", font=font("stamp", 44), fill=self.c("rust"), anchor="mm")
+        lab = window(t, self.L(3)[0], self.L(5)[0] + 1.0, 0.5)
+        if lab > 0:
+            d = ImageDraw.Draw(fr)
+            for name, lo, la in (("LAURENTIDE", -92, 58), ("CORDILLERAN", -133, 58.5)):
+                x, y = ts(lo, la)
+                d.text((x, y), name, font=font("title", 46), fill=self.c("sea_deep", int(255 * lab)), anchor="mm",
+                       stroke_width=3, stroke_fill=self.c("cream", int(230 * lab)))
         if ber > 0.6:
             x, y = ts(-170, 64.5)
             d = ImageDraw.Draw(fr)
@@ -342,15 +403,17 @@ class MapIce(Scene):
 class Steppe(Scene):
     def setup(self):
         st = self.style
-        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), st, seed=41)
+        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), self.bgst, seed=41)
         wide = 3600
         self.par = Parallax()
         self.par.add(_hills(st, wide, H, 520, 150, "teal_grey", 42, 8), 0.12)
         self.par.add(_hills(st, wide, H, 620, 80, "teal", 43, 10), 0.25)
         self.par.add(_hills(st, wide, H, 700, 60, "ochre", 44, 12), 0.5)  # far grass
         self.par.add(_hills(st, wide, H, 840, 30, "mustard", 45, 16), 1.0)  # near grass
-        self.mammoths = [props.Quadruped("mammoth", st, 0.62, 46, "wood"), props.Quadruped("mammoth", st, 0.5, 47, "bark")]
-        self.bison = [props.Quadruped("bison", st, 0.34, 48 + i, "bark") for i in range(3)]
+        self.mammoths = [props.Quadruped("mammoth", st, 0.9, 46, "wood"), props.Quadruped("mammoth", st, 0.72, 47, "bark")]
+        self.bison = [props.Quadruped("bison", st, 0.42, 48 + i, "bark") for i in range(3)]
+        self.storm = Particles(260, 40, speed=(160, 320), drift=60, size=(2, 6), color=st.color("cream"), alpha=(150, 240))
+        self.focus = [(760, 760), (1300, 680), (W / 2, 700), (600, 860)]
         self.horses = [props.Quadruped("horse", st, 0.3, 52 + i, "ochre") for i in range(3)]
         rng = np.random.default_rng(49)
         tufts = []
@@ -363,7 +426,7 @@ class Steppe(Scene):
             tufts.append((cut((70, h), draw, st, seed=60 + i, rough=0.3, anchor=(35, h)), rng.random() * wide, 870 + rng.random() * 200))
         self.tufts = sorted(tufts, key=lambda x: x[2])
         self.people = [(self.ctx.rig(h, s, seed=i), s, ph) for i, (h, s, ph) in
-                       enumerate([("elder", 0.22, 0.1), ("hunter", 0.24, 0.0), ("mother", 0.22, 0.45), ("child", 0.15, 0.7)])]
+                       enumerate([("elder", 0.3, 0.1), ("hunter", 0.32, 0.0), ("mother", 0.3, 0.45), ("child", 0.2, 0.7)])]
         self.snow = Particles(50, 41, speed=(20, 40), drift=30, size=(1.5, 3.5), color=st.color("cream"), alpha=(90, 180))
 
     def paint(self, t):
@@ -379,15 +442,20 @@ class Steppe(Scene):
         self.par.draw(fr, cam, upto=4, start=3)
         for i, mm in enumerate(self.mammoths):
             x = 300 + i * 480 + 28 * t - cam * 0.85
-            mm.draw(fr, x, 930 + i * 20, t + i * 0.4, walk=1.0, stride_hz=0.55)
+            mm.draw(fr, x, 960 + i * 25, t + i * 0.4, walk=1.0, stride_hz=0.55)
         for sp, x, y in self.tufts:
             sp.paste(fr, ((x - cam) % 3600 - 200 + 4 * math.sin(t * 2 + x), y))
         a = self.L(4)[0] - 1.5
         if t > a:
             for k, (rig, s, ph) in enumerate(self.people):
-                x = -220 + 90 * (t - a) + cam * 0 - k * 150
-                rig.draw(fr, walk(t, 1.0 if s > 0.2 else 0.7, ph), (x, 1040 + (k % 2) * 6))
+                x = -260 + 110 * (t - a) - k * 190
+                rig.draw(fr, walk(t, 0.95 if s > 0.25 else 0.65, ph), (x, 1060 + (k % 2) * 6))
         self.snow.draw(fr, t, 0.6, wind=-20)
+        a, b = self.L(0)  # "a frozen wasteland?" -> a blizzard that clears on "It was not."
+        storm = window(t, -1, a + (b - a) * 0.6, 0.8)
+        if storm > 0:
+            fr.alpha_composite(Image.new("RGBA", fr.size, self.c("cream", int(120 * storm))))
+            self.storm.draw(fr, t, storm, wind=-260)
         return fr
 
 
@@ -395,7 +463,7 @@ class Steppe(Scene):
 class Camp(Scene):
     def setup(self):
         st = self.style
-        self.sky = vertical_gradient((W, H), st.color("night"), st.color("sea_deep"), st, seed=51)
+        self.sky = vertical_gradient((W, H), st.color("night"), st.color("sea_deep"), self.bgst, seed=51)
         d = ImageDraw.Draw(self.sky)
         rng = np.random.default_rng(52)
         for _ in range(220):
@@ -419,10 +487,11 @@ class Camp(Scene):
         self.glow = radial_glow(520, st.color("mustard"), 0.55)
         self.sparks = Particles(36, 57, area=(200, 520), speed=(40, 90), drift=12, size=(1.5, 3.5), color=st.color("mustard"),
                                 rise=True)
-        self.elder = self.ctx.rig("elder", 0.26, seed=5)
-        self.mother = self.ctx.rig("mother", 0.25, seed=6)
-        self.child = self.ctx.rig("child", 0.16, seed=7)
-        self.hunter = self.ctx.rig("hunter", 0.27, seed=8)
+        self.elder = self.ctx.rig("elder", 0.33, seed=5)
+        self.mother = self.ctx.rig("mother", 0.31, seed=6)
+        self.child = self.ctx.rig("child", 0.21, seed=7)
+        self.hunter = self.ctx.rig("hunter", 0.34, seed=8)
+        self.focus = [(980, 760), (690, 640), (1150, 650), (860, 760)]
         self.needle = props.bone_needle(st, 260, 58)
         self.inset = cut((520, 520), lambda d: d.ellipse([0, 0, 520, 520], fill=self.c("parchment")), st, seed=59)
         self.hide = cut((380, 220), lambda d: d.rounded_rectangle([0, 0, 380, 220], 30, fill=self.c("wood")), st, seed=60)
@@ -440,10 +509,10 @@ class Camp(Scene):
         self.tent.paste(fr, (1540 - cam, 860))
         vign = self.L(6)[0] - 0.5  # dramatized vignette: the elder tells the story
         talking = window(t, vign, self.L(8)[1], 0.6)
-        self.elder.draw(fr, gesture(t, 1.0, 0.3 + 0.7 * talking), (700 - cam, 960))
-        self.child.draw(fr, idle(t, 2.0, look=-6), (860 - cam, 975), facing=-1)
-        self.hunter.draw(fr, idle(t, 3.0), (1300 - cam, 965), facing=-1)
-        self.mother.draw(fr, sew(t) if t < self.L(5)[0] else idle(t, 4.0), (1150 - cam, 960), facing=-1)
+        self.elder.draw(fr, gesture(t, 1.0, 0.3 + 0.7 * talking), (660 - cam, 1010))
+        self.child.draw(fr, idle(t, 2.0, look=-6), (850 - cam, 1020), facing=-1)
+        self.hunter.draw(fr, idle(t, 3.0), (1340 - cam, 1012), facing=-1)
+        self.mother.draw(fr, sew(t) if t < self.L(5)[0] else idle(t, 4.0), (1160 - cam, 1008), facing=-1)
         self.fire.draw(fr, fx, fy, t)
         self._sparks(fr, t, fx, fy)
         # needle close-up inset during the "bone needles" line
@@ -477,7 +546,9 @@ class DNA(Scene):
             d.line([(x, 0), (x, H)], fill=self.c("ochre", 50), width=2)
         for y in range(0, H, 60):
             d.line([(0, y), (W, y)], fill=self.c("ochre", 50), width=2)
-        self.sci = self.ctx.rig("scientist", 0.3, seed=9)
+        self.sci = self.ctx.rig("scientist", 0.34, seed=9)
+        self.focus = [(1100, 540), (1100, 500), (1135, 450), (1135, 820)]
+        self.max_zoom = 1.3
 
         def card(text, sub, color, seed, w=430):
             def draw(d):
@@ -565,7 +636,7 @@ class Coast:
     def __init__(self, scene: Scene):
         st = scene.style
         self.s = scene
-        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), st, seed=71)
+        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), self.bgst, seed=71)
         self.par = Parallax()
         self.par.add(_hills(st, 2600, H, 520, 260, "teal_grey", 72, 6), 0.15)  # coastal mountains
         self.par.add(_hills(st, 2600, H, 610, 120, "wood", 73, 9), 0.3)
@@ -628,6 +699,8 @@ class Routes(Scene):
         self.m = self.ctx.map
         self.coast = Coast(self)
         self.f_reg = font("type", 34)
+        self.focus = [(W * 0.45, H * 0.5), (W * 0.55, H * 0.45), (W * 0.4, H * 0.6)]
+        self.max_zoom = 1.25
 
     def view_of(self, t):
         """Which view is on screen: map for most lines, coast side view for lines 5-7 and 9."""
@@ -674,7 +747,7 @@ class Routes(Scene):
 class Dig(Scene):
     def setup(self):
         st = self.style
-        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), st, seed=81)
+        self.sky = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), self.bgst, seed=81)
         self.mesa = _hills(st, 2400, H, 470, 120, "ochre", 82, 4)
         strata = ["mustard", "ochre", "wood", "parchment", "bark"]
         self.strata = [cut((2200, 160), lambda d, c=c, i=i: d.polygon(
@@ -683,7 +756,8 @@ class Dig(Scene):
         self.ribs = props.bones_rib(st, 420, 150, 88)
         self.point = props.clovis_point(st, 90, 89)
         self.big_point = props.clovis_point(st, 620, 90)
-        self.exc = self.ctx.rig("excavator", 0.26, seed=10)
+        self.exc = self.ctx.rig("excavator", 0.33, seed=10)
+        self.focus = [(800, 620), (1120, 860), (W / 2, H / 2), (W / 2, 520)]
         self.board = self.sheet((W, H), "parchment", 91)
         self.book = props.book(st, 520, 680, 92, "AMERICAN\nPREHISTORY\n\nClovis First", font("title", 54))
         self.atom = cut((40, 40), lambda d: d.ellipse([0, 0, 40, 40], fill=self.c("rust")), st, seed=93, anchor=(20, 20))
@@ -729,8 +803,8 @@ class Dig(Scene):
                 a = int(255 * clamp((t - t0 - 1.5) / 0.6))
                 d.line([(W / 2 + 40, H / 2 + 220), (W / 2 + 330, H / 2 + 300)], fill=self.c("bark", a), width=5)
                 d.text((W / 2 + 345, H / 2 + 300), "the flute", font=font("hand", 60), fill=self.c("bark", a), anchor="lm")
-                d.text((W / 2 - 520, H / 2 - 260), "CLOVIS POINT", font=font("type", 54), fill=self.c("ink", a), anchor="mm")
-                d.text((W / 2 - 520, H / 2 - 200), "~13,000 years ago", font=font("type", 38), fill=self.c("rust", a),
+                d.text((W / 2 - 520, H / 2 + 160), "CLOVIS POINT", font=font("type", 54), fill=self.c("ink", a), anchor="mm")
+                d.text((W / 2 - 520, H / 2 + 220), "~13,000 years ago", font=font("type", 38), fill=self.c("rust", a),
                        anchor="mm")
             return fr
         if sec == "carbon":
@@ -781,6 +855,7 @@ class Evidence(Scene):
         self.left = img.crop((0, 0, half + 20, img.height))
         self.right = img.crop((half - 20, 0, img.width, img.height))
         self.f_card = font("type", 30)
+        self.max_zoom = 1.15
         self.cards = {}
         for c in self.sc.get("cards", []):
             def draw(d, c=c):
@@ -859,6 +934,7 @@ class Spread(Scene):
         bx, by = self.m.center_of(-165, 64)
         self.dots = sorted(pts, key=lambda p: math.dist(p, (bx, by)))
         self.board = self.sheet((W, H), "parchment", 112)
+        self.max_zoom = 1.2
         self.beasts = [(n, props.silhouette(k, st, s, 113 + i, "bark")) for i, (n, k, s) in enumerate(
             [("mammoth", "mammoth", 0.75), ("mastodon", "mastodon", 0.65), ("ground sloth", "sloth", 0.8),
              ("horse", "horse", 0.75), ("camel", "camel", 0.75)])]
@@ -922,11 +998,13 @@ class Analysis(Scene):
                                                  d.text((350, 55), "From Ice Age Europe?", font=font("hand", 54),
                                                         fill=self.c("ink"), anchor="mm")), st, seed=140)
         # dawn landscape with an elder and a child for the "whose history" lines
-        self.dawn = vertical_gradient((W, H), st.color("mustard"), st.color("cream"), st, seed=141)
+        self.dawn = vertical_gradient((W, H), st.color("mustard"), st.color("cream"), self.bgst, seed=141)
         self.hills = [_hills(st, 2400, H, 700, 160, "wood", 142, 6), _hills(st, 2400, H, 820, 80, "bark", 143, 9)]
         self.elder = self.ctx.rig("elder", 0.32, seed=11)
         self.child = self.ctx.rig("child", 0.2, seed=12)
         self.sun = radial_glow(380, st.color("cream"), 0.8)
+        self.focus = [(W / 2, H / 2), (520, 450), (1400, 450), (W / 2, 560)]
+        self.max_zoom = 1.25
 
     def paint(self, t):
         if self.L(6)[0] - 0.3 <= t < self.L(8)[0] - 0.3:
