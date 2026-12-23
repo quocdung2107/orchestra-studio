@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00104",
+ "handle": "child",
+ "name": "Beringian child",
+ "role": "child",
+ "period": "~20,000 BP",
+ "build": "slim",
+ "skin": "#C4906A",
+ "hair": {
+  "style": "short",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "fur_hood",
+  "color": "rust",
+  "trim": "cream"
+ },
+ "face": {
+  "head_shape": "round",
+  "nose": "button",
+  "eyes": "big",
+  "brows": "high",
+  "mouth": "smile",
+  "blush": true,
+  "freckles": false
+ },
+ "outfit": {
+  "type": "parka",
+  "coat": "rust",
+  "trim": "cream",
+  "shirt": "parchment"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "cream"
+ },
+ "notes": "Rendered at ~60% scale."
+}

@@ -22,3 +22,18 @@ clip for profile `humanoid.34.v1` works on every kit character. Checked against 
 uv run python -m paperstudio.charkit characters/us_1770s out/chars
 uv run python -m paperstudio.lineup out/chars out/lineup.png
 ```
+
+## Episodes (`paperstudio.episode`)
+
+One `episodes/<slug>/script.json` (EN narration + VI editorial copy, a mood per line, on-screen text, evidence cards) becomes a
+finished video: `paperstudio.narrate` (Kokoro-82M, cached per line) -> `paperstudio.episode.render` (12 scene kinds, parallel
+chunks, generated score and effects, EN/VI soft subtitles). See `docs/paper/TEST_EPISODE_T01.md` and ADR-0036.
+
+```
+python -m paperstudio.narrate episodes/first-americans/script.json work --model kokoro-v1.0.onnx --voices voices-v1.0.bin
+uv run python -m paperstudio.charkit characters/beringia out/chars
+uv run python -m paperstudio.episode.render episodes/first-americans work out.mp4 --chars out/chars --geo ne_50m_land.geojson
+uv run python -m paperstudio.episode.render ... --only S05 --stills 3   # quick look at one scene
+uv run python -m paperstudio.episode.scriptdoc episodes/first-americans work SCRIPT_EN_VI.md
+```
+Kokoro weights: kokoro-onnx GitHub release `model-files-v1.0`. Map: Natural Earth `ne_50m_land.geojson` (public domain).

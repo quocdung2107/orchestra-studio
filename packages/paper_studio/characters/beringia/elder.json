@@ -1,0 +1,42 @@
+{
+ "id": "CHR-00103",
+ "handle": "elder",
+ "name": "Beringian elder",
+ "role": "storyteller, keeper of knowledge",
+ "period": "~20,000 BP",
+ "build": "average",
+ "skin": "#A8744E",
+ "hair": {
+  "style": "loose",
+  "color": "#CFC8BC"
+ },
+ "headwear": {
+  "type": "fur_hood",
+  "color": "bark",
+  "trim": "parchment"
+ },
+ "face": {
+  "head_shape": "long",
+  "nose": "hook",
+  "eyes": "sleepy",
+  "brows": "heavy",
+  "brow_color": "cream",
+  "mouth": "line",
+  "age": "old",
+  "blush": false
+ },
+ "outfit": {
+  "type": "parka",
+  "coat": "bark",
+  "trim": "parchment",
+  "shirt": "parchment",
+  "pattern": "mustard"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "bark",
+  "shoes": "#3E281E",
+  "boot_trim": "parchment"
+ },
+ "notes": "Grey hair, dark hood."
+}

@@ -1,0 +1,42 @@
+{
+ "id": "CHR-00105",
+ "handle": "excavator",
+ "name": "1920s excavator",
+ "role": "archaeologist, Folsom/Clovis digs",
+ "period": "1927",
+ "build": "slim",
+ "skin": "#E3B48E",
+ "hair": {
+  "style": "short",
+  "color": "bark"
+ },
+ "headwear": {
+  "type": "brim_hat",
+  "color": "parchment",
+  "trim": "bark"
+ },
+ "face": {
+  "head_shape": "long",
+  "nose": "long",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "line",
+  "facial_hair": "none",
+  "glasses": true,
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "wood",
+  "shirt": "cream",
+  "stripes": null,
+  "neckerchief": "rust"
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "parchment",
+  "shoes": "bark",
+  "stockings": "cream"
+ },
+ "notes": "Generic period excavator (not a portrait)."
+}

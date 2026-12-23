@@ -11,6 +11,7 @@ names (or #hex), so a character always matches the channel look.
 from __future__ import annotations
 
 import json
+import math
 import sys
 from pathlib import Path
 from typing import Any
@@ -102,11 +103,15 @@ class _Builder:
         _capsule(d, (x, 640), (x, 910), w, sleeve)
         d = self.layer(f"forearm_{side}")
         _capsule(d, (x, 910), (x, 1140), w - 12, sleeve)
-        cuff = _shade(self.c(o["lapels"] or o["shirt"]), f)
+        cuff = _shade(self.c(o.get("lapels") or o["shirt"]), f)
         if o["type"] == "dress":  # elbow-length sleeve with a lace ruffle, bare forearm
             d.rectangle([x - 52, 960, x + 52, 1000], fill=_shade(self.c(o["shirt"]), f))
             skin = _shade(self.c(self.s["skin"]), f)
             _capsule(d, (x, 1000), (x, 1140), w - 30, skin)
+        elif o["type"] == "parka":
+            fur = _shade(self.c(o.get("trim") or "cream"), f)
+            for k in range(4):
+                d.ellipse([x - w // 2 - 10 + k * (w // 3), 1075, x - w // 2 + 26 + k * (w // 3), 1145], fill=fur)
         else:
             d.rounded_rectangle([x - w // 2 - 4, 1085, x + w // 2 + 4, 1140], 10, fill=cuff)
         skin = _shade(self.c(self.s["skin"]), f)
@@ -142,12 +147,19 @@ class _Builder:
                               fill=self.c(ap))
                     d.line([(1000, 1125), (1100, 1125)], fill=_shade(self.c(ap), 0.85), width=14)
         else:
-            col = lg["breeches"] if lg["type"] == "breeches" else lg["trousers"]
+            col = lg["breeches"] if lg["type"] == "breeches" else lg["trousers"]  # "hide" uses trousers too
             _capsule(d, (x, 1130), (x, 1470), int(104 * min(self.width(), 1.3)), _shade(self.c(col), f))
             if lg["type"] == "breeches":
                 d.rectangle([x - 48, 1440, x + 48, 1468], fill=_shade(self.c(col), f * 0.85))  # knee band
         d = self.layer(f"shin_{side}")
-        if lg["type"] == "trousers" and not dress:
+        if lg["type"] == "hide" and not dress:  # hide leggings into tall fur-topped boots
+            _capsule(d, (x, 1470), (x, 1790), 90, _shade(self.c(lg["trousers"]), f))
+            boot = _shade(self.c(lg["shoes"]), f)
+            d.rounded_rectangle([x - 50, 1590, x + 50, 1810], 24, fill=boot)
+            fur = _shade(self.c(lg.get("boot_trim") or "cream"), f)
+            for k in range(4):
+                d.ellipse([x - 58 + k * 30, 1570, x - 20 + k * 30, 1615], fill=fur)
+        elif lg["type"] == "trousers" and not dress:
             _capsule(d, (x, 1470), (x, 1790), 88, _shade(self.c(lg["trousers"]), f))
             d.rectangle([x - 46, 1760, x + 46, 1800], fill=_shade(self.c(lg["trousers"]), f * 0.85))
         else:
@@ -213,8 +225,26 @@ class _Builder:
                       fill=bod)
             d.polygon([(X(935), 585), (X(1090), 585), (X(1060), 720), (X(965), 720)], fill=self.c(o["shirt"]))  # fichu
             d.line([(X(910), 1110), (X(1095), 1110)], fill=_shade(bod, 0.75), width=12)
+        elif t == "parka":  # Ice Age hide parka: long body, fur hem, sewn seams (Beringia topic pack)
+            hide = self.c(o["coat"])
+            fur = self.c(o.get("trim") or "cream")
+            d.polygon([(X(900), 575), (X(1110), 575), (X(1150), 980), (X(1175), 1290), (X(835), 1290), (X(860), 980)],
+                      fill=hide)
+            for x0 in range(int(X(835)), int(X(1175)), 34):  # shaggy fur hem
+                d.ellipse([x0 - 6, 1250, x0 + 40, 1320], fill=fur)
+            seam = _shade(hide, 0.7)
+            for y in range(620, 1240, 34):  # running stitches down the front seam
+                d.line([(1062, y), (1064, y + 16)], fill=seam, width=6)
+            d.line([(X(870), 1120), (X(1160), 1120)], fill=_shade(hide, 0.82), width=16)  # belt
+            if o.get("pattern"):  # zigzag band of dyed hide above the fur hem
+                pc = self.c(o["pattern"])
+                xs = list(range(int(X(850)) + 20, int(X(1165)) - 20, 36))
+                pts = [(x, 1190 if i % 2 else 1225) for i, x in enumerate(xs)]
+                d.line(pts, fill=pc, width=14)
         else:
             raise ValueError(f"outfit type {t!r}")
+        if t == "parka":
+            return
         if t != "dress" and o.get("neckerchief") is None and t != "jacket":
             d.polygon([(995, 580), (1060, 580), (1030, 680)], fill=self.c(o["shirt"]))
 
@@ -400,6 +430,18 @@ class _Builder:
         elif hw["type"] == "knit_cap":
             d.pieslice([898, 280, 1112, 470], 180, 360, fill=col)
             d.rounded_rectangle([895, 362, 1115, 400], 14, fill=_shade(col, 0.85))
+        elif hw["type"] == "fur_hood":  # parka hood with a fur ruff framing the face
+            d.ellipse([872, 268, 1128, 600], fill=col)
+            d.polygon([(880, 470), (960, 620), (1060, 640), (1110, 560)], fill=col)
+            ruff = self.c(hw.get("trim") or "cream")
+            for a in range(0, 360, 20):  # tufts on the rim of the face opening
+                rx, ry = 1060 + 88 * math.cos(math.radians(a)), 445 + 120 * math.sin(math.radians(a))
+                d.ellipse([rx - 30, ry - 30, rx + 30, ry + 30], fill=ruff)
+            d.ellipse([985, 335, 1140, 560], fill=(0, 0, 0, 0))  # face opening (transparent)
+        elif hw["type"] == "brim_hat":  # 1920s field hat
+            d.ellipse([930, 255, 1095, 365], fill=col)
+            d.ellipse([850, 335, 1185, 395], fill=_shade(col, 0.88))
+            d.rectangle([935, 330, 1092, 352], fill=self.c(hw.get("trim") or "bark"))
         else:
             raise ValueError(f"headwear {hw['type']!r}")
 

@@ -1,0 +1,42 @@
+{
+ "id": "CHR-00106",
+ "handle": "scientist",
+ "name": "Modern geneticist",
+ "role": "researcher, present day",
+ "period": "2020s",
+ "build": "slim",
+ "skin": "#8D5B3C",
+ "hair": {
+  "style": "bun",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none",
+  "color": "ink"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "round",
+  "eyes": "white",
+  "brows": "normal",
+  "mouth": "smile",
+  "glasses": true,
+  "blush": false
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "cream",
+  "waistcoat": "teal_grey",
+  "shirt": "teal",
+  "lapels": "cream",
+  "buttons": null,
+  "crossbelts": null
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "sea_deep",
+  "shoes": "ink",
+  "stockings": "cream"
+ },
+ "notes": "Lab coat; generic, not a portrait."
+}

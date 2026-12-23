@@ -1,0 +1,42 @@
+{
+ "id": "CHR-00101",
+ "handle": "hunter",
+ "name": "Beringian hunter",
+ "role": "hunter, father",
+ "period": "~20,000 BP",
+ "build": "average",
+ "skin": "#B07850",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "fur_hood",
+  "color": "wood",
+  "trim": "cream"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "stubble",
+  "facial_hair_color": "#2A2420",
+  "blush": false
+ },
+ "outfit": {
+  "type": "parka",
+  "coat": "wood",
+  "trim": "cream",
+  "shirt": "parchment",
+  "pattern": "bark"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "bark",
+  "shoes": "#4A2E22",
+  "boot_trim": "parchment"
+ },
+ "notes": "Hide parka with fur ruff; leads the band."
+}

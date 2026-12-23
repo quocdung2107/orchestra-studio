@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00102",
+ "handle": "mother",
+ "name": "Beringian mother",
+ "role": "seamstress, mother",
+ "period": "~20,000 BP",
+ "build": "slim",
+ "skin": "#BF8A60",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none",
+  "color": "ink"
+ },
+ "face": {
+  "head_shape": "heart",
+  "nose": "small",
+  "eyes": "big",
+  "brows": "arched",
+  "mouth": "full",
+  "lashes": true,
+  "blush": true
+ },
+ "outfit": {
+  "type": "parka",
+  "coat": "ochre",
+  "trim": "cream",
+  "shirt": "parchment",
+  "pattern": "rust"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "cream"
+ },
+ "notes": "Sews with a bone needle; hood down."
+}
