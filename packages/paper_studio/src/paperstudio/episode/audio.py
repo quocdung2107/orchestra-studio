@@ -21,6 +21,7 @@ SR = 48000
 A2 = 110.0
 
 # chord roots/notes in semitones above A2; 4 s per chord unless the mood says otherwise
+ALIASES = {"warm": "open", "bright": "discovery", "calm": "reflect", "grave": "night", "tense": "tension"}
 MOODS = {
     "mystery": {"chords": [[0, 12, 15, 19], [-4, 8, 12, 15], [-7, 5, 8, 12], [-5, 7, 11, 14]], "bar": 5.0, "pluck": 0.9,
                 "bright": 0.6},
@@ -73,7 +74,7 @@ def env_adsr(n: int, a: float, r: float) -> np.ndarray:
 
 # ------------------------------------------------------------------ score
 def score(mood: str, dur: float, seed: int) -> np.ndarray:
-    m = MOODS[mood]
+    m = MOODS[ALIASES.get(mood, mood)] if ALIASES.get(mood, mood) in MOODS else MOODS["reflect"]
     n = int(dur * SR)
     out = np.zeros((n, 2), np.float32)
     rng = np.random.default_rng(seed)

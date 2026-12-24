@@ -52,11 +52,24 @@ def safe_frame_report(scenes, step: float = 0.1) -> list[str]:
     return bad
 
 
+def _chunk_frames(path: str) -> int:
+    if not Path(path).exists():
+        return -1
+    r = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries",
+                        "stream=nb_read_packets", "-of", "csv=p=0", path], capture_output=True, text=True, check=False)
+    try:
+        return int(r.stdout.strip())
+    except ValueError:
+        return -1
+
+
 def _render_chunk(args) -> tuple[str, int, float]:
     _idx, f0, f1, out, fps = args
     scenes = _STATE["scenes"]
     n = len(scenes)
     t_start = time.perf_counter()
+    if _chunk_frames(out) == f1 - f0:  # resume: chunk already complete
+        return out, f1 - f0, max(time.perf_counter() - t_start, 1e-3)
     proc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
                              f"{kit.W}x{kit.H}", "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
                              "-crf", "20", "-pix_fmt", "yuv420p", "-threads", "1", out], stdin=subprocess.PIPE)
@@ -82,6 +95,7 @@ def main() -> None:
     ap.add_argument("--only", default=None, help="comma-separated scene ids")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--fps", type=int, default=kit.FPS)
+    ap.add_argument("--reuse-video", action="store_true", help="skip frames if <work>/video_silent.mp4 exists (redo audio + mux)")
     ap.add_argument("--allow-crop", action="store_true", help="render even if safe-frame QA fails")
     ap.add_argument("--chunk-s", type=float, default=20.0)
     a = ap.parse_args()
@@ -108,26 +122,30 @@ def main() -> None:
                 s.frame(t, False, False).convert("RGB").save(sd / f"{s.sc['id']}_{k}.jpg", quality=85)
         print("stills in", sd)
         return
-    _STATE["scenes"] = scenes
-    start = scenes[0].start
-    end = scenes[-1].end
+    start, end = scenes[0].start, scenes[-1].end
     f0, f1 = int(start * a.fps), int(end * a.fps)
-    step = int(a.chunk_s * a.fps)
-    chunks_dir = work / "chunks"
-    chunks_dir.mkdir(exist_ok=True)
-    jobs = [(i, f, min(f + step, f1), str(chunks_dir / f"c{i:04d}.mp4"), a.fps) for i, f in enumerate(range(f0, f1, step))]
-    t_r = time.perf_counter()
-    with mp.get_context("fork").Pool(a.workers) as pool:
-        done = 0
-        for out, n, dt in pool.imap(_render_chunk, jobs):
-            done += n
-            print(f"{Path(out).name}: {n} frames in {dt:.1f}s ({n / dt:.1f} fps) · {done}/{f1 - f0}", flush=True)
-    t_render = time.perf_counter() - t_r
-    lst = chunks_dir / "list.txt"
-    lst.write_text("".join(f"file '{j[3]}'\n" for j in jobs))
     silent = work / "video_silent.mp4"
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
-                    str(silent)], check=True)
+    t_render = 0.0
+    if a.reuse_video and silent.exists():
+        print("reusing", silent, flush=True)
+    else:
+        _STATE["scenes"] = scenes
+        step = int(a.chunk_s * a.fps)
+        chunks_dir = work / "chunks"
+        chunks_dir.mkdir(exist_ok=True)
+        jobs = [(i, f, min(f + step, f1), str(chunks_dir / f"c{i:04d}.mp4"), a.fps)
+                for i, f in enumerate(range(f0, f1, step))]
+        t_r = time.perf_counter()
+        with mp.get_context("fork").Pool(a.workers) as pool:
+            done = 0
+            for out, n, dt in pool.imap(_render_chunk, jobs):
+                done += n
+                print(f"{Path(out).name}: {n} frames in {dt:.1f}s ({n / dt:.1f} fps) · {done}/{f1 - f0}", flush=True)
+        t_render = time.perf_counter() - t_r
+        lst = chunks_dir / "list.txt"
+        lst.write_text("".join(f"file '{j[3]}'\n" for j in jobs))
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
+                        str(silent)], check=True)
     from . import audio
     t_a = time.perf_counter()
     mix = audio.build_mix(script, tl, work, start, end)
