@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00010",
+ "handle": "cahokia-woman",
+ "name": "Cahokian woman",
+ "role": "farmer, c. 1100",
+ "period": "1050-1350",
+ "build": "slim",
+ "skin": "#BF8A60",
+ "hair": {
+  "style": "bun",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "heart",
+  "nose": "small",
+  "eyes": "big",
+  "brows": "arched",
+  "mouth": "full",
+  "lashes": true,
+  "blush": true
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "wood",
+  "bodice": "wood",
+  "skirt": "ochre",
+  "apron": "rust",
+  "shirt": "wood"
+ },
+ "legs": {
+  "type": "breeches",
+  "stockings": "wood",
+  "shoes": "bark",
+  "buckle": null
+ },
+ "notes": "Simplified woven/deerskin skirt and wrap; a stand-in, not a portrait of any nation's clothing."
+}

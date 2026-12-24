@@ -1,0 +1,42 @@
+{
+ "id": "CHR-00008",
+ "handle": "cook",
+ "name": "Plantation cook",
+ "role": "enslaved cook, Virginia kitchen",
+ "period": "1750-1790",
+ "build": "slim",
+ "skin": "#7A4E36",
+ "hair": {
+  "style": "bun",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "mob_cap",
+  "color": "cream",
+  "trim": "teal"
+ },
+ "face": {
+  "head_shape": "round",
+  "nose": "button",
+  "eyes": "big",
+  "brows": "arched",
+  "mouth": "full",
+  "lashes": true,
+  "blush": false
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "teal_grey",
+  "bodice": "teal_grey",
+  "skirt": "#6F6253",
+  "apron": "cream",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "breeches",
+  "stockings": "cream",
+  "shoes": "bark",
+  "buckle": null
+ },
+ "notes": "Working dress, linen apron and cap; stands for the cooks named in the sources (Lucy at Mount Vernon, Lydia Broadnax in Williamsburg) without portraying any one of them."
+}

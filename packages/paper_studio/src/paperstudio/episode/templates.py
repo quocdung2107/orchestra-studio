@@ -52,14 +52,15 @@ class SetPainter:
         self.par = Parallax()
         self.rain = self.flash = None
         c = scene.c
-        if name in ("town", "harbor", "field", "storm"):
+        if name in ("town", "harbor", "field", "storm", "mounds"):
             sky = {"town": ("sky_light", "cream"), "harbor": ("sky_light", "parchment"), "field": ("mustard", "cream"),
-                   "storm": ("night", "sea_deep")}[name]
+                   "storm": ("night", "sea_deep"), "mounds": ("mustard", "cream")}[name]
             self.bg = vertical_gradient((W, H), st.color(sky[0]), st.color(sky[1]), scene.bgst, seed=300)
             far = "sea_deep" if name == "storm" else "teal_grey"
             self.par.add(_hills(st, 2600, H, 700, 160, far, 301, 7), 0.15)
         else:
-            wall = {"shop": ("parchment", "ochre"), "study": ("cream", "parchment"), "hall": ("cream", "parchment")}[name]
+            wall = {"shop": ("parchment", "ochre"), "study": ("cream", "parchment"), "hall": ("cream", "parchment"),
+                    "kitchen": ("ochre", "wood")}[name]
             self.bg = vertical_gradient((W, H), st.color(wall[0]), st.color(wall[1]), scene.bgst, seed=310)
         d = ImageDraw.Draw(self.bg)
         if name == "town":
@@ -83,6 +84,21 @@ class SetPainter:
             for i, (y, col) in enumerate(((760, "teal_grey"), (840, "teal"), (920, "sea_deep"))):
                 self.par.add(_waves(scene, y, col, 320 + i), 0.3 + 0.3 * i)
             self.ship = _ship(scene, 330)
+        elif name == "mounds":  # Cahokia: a terraced platform mound, smaller cones, a palisade of posts
+            im = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            md = ImageDraw.Draw(im)
+            md.polygon([(700, GROUND), (860, 560), (1060, 560), (1110, 470), (1500, 470), (1640, GROUND)], fill=c("wood"))
+            md.rectangle([1180, 400, 1320, 470], fill=c("bark"))
+            md.polygon([(1170, 400), (1250, 340), (1330, 400)], fill=c("ink"))
+            for x0, w, h in ((150, 380, 170), (1850, 300, 220), (2250, 260, 130)):
+                md.ellipse([x0, GROUND - h, x0 + w, GROUND + h], fill=c("ochre"))
+            self.par.add(_cutimg(scene, im, 340), 0.45)
+            posts = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            pd = ImageDraw.Draw(posts)
+            for x in range(0, 2600, 34):
+                pd.rectangle([x, GROUND - 150 - (x * 7) % 25, x + 22, GROUND], fill=c("bark"))
+            self.par.add(_cutimg(scene, posts, 341), 0.75)
+            self.par.add(_band(scene, "wood", GROUND - 5, 342), 0.9)
         elif name in ("field", "storm"):
             self.par.add(_hills(st, 2600, H, 860, 90, "wood" if name == "field" else "teal_grey", 304, 9), 0.6)
             self.par.add(_band(scene, "bark" if name == "field" else "night", GROUND - 5, 305), 0.9)
@@ -101,6 +117,21 @@ class SetPainter:
                 for i in range(9):
                     col = ("rust", "sea_deep", "mustard", "bark", "teal")[i % 5]
                     d.rectangle([110 + i * 56, 140 + (i % 3) * 14, 150 + i * 56, 250], fill=c(col))
+            if name == "kitchen":  # a deep brick hearth with a crane and a hanging pot, the fire is animated
+                d.rectangle([520, 210, 1400, GROUND - 10], fill=c("rust"))
+                for r in range(0, GROUND - 220, 46):
+                    for q in range(0, 880, 92):
+                        d.rectangle([520 + q + (46 if r // 46 % 2 else 0), 210 + r, 520 + q + 84 + (46 if r // 46 % 2 else 0), 210 + r + 38],
+                                    outline=c("bark"), width=3)
+                d.rectangle([600, 330, 1320, GROUND - 10], fill=c("night"))
+                d.rectangle([480, 170, 1440, 222], fill=c("bark"))
+                d.line([(640, 360), (640, 520), (1000, 520)], fill=c("ink"), width=12)
+                d.line([(960, 520), (960, 600)], fill=c("ink"), width=6)
+                d.ellipse([880, 590, 1040, 730], fill=c("ink"))
+                for x in (560, 700, 1240, 1340):
+                    d.line([(x, 222), (x, 300)], fill=c("ink"), width=4)
+                    d.ellipse([x - 22, 290, x + 22, 334], fill=c("ink"))
+                self.fire = props.Fire(st, 260, 340)
             if name == "hall":
                 for x in (140, 560, 1700):
                     d.rectangle([x, 80, x + 90, GROUND - 10], fill=c("parchment"))
@@ -112,6 +143,8 @@ class SetPainter:
         self.par.draw(fr, cam)
         if self.name == "harbor":
             self.ship.paste(fr, (1180 - 0.4 * cam + 20 * math.sin(t * 0.4), 520 + 8 * math.sin(t * 1.1)))
+        if getattr(self, "fire", None) is not None:
+            self.fire.draw(fr, 960, GROUND - 30, t)
         if self.rain is not None:
             self.rain.draw(fr, t, 0.8, wind=-140)
         if flash > 0:
@@ -316,8 +349,9 @@ class Cards(Scene):
         self.max_zoom = 1.35
 
     def keep_boxes(self):
-        # a card stays readable from the moment it lands until the scene ends (no half-cut cards)
-        return [(t0, self.dur, (x - 10, y - 10, x + self.cw + 10, y + self.ch + 10)) for _, x, y, t0, _t1 in self.items]
+        # a card stays readable from the moment it lands until the scene ends (no half-cut cards); so does the heading
+        head = [(0.0, self.dur, (W / 2 - 520, 40, W / 2 + 520, 140))] if self.sc.get("heading") else []
+        return head + [(t0, self.dur, (x - 10, y - 10, x + self.cw + 10, y + self.ch + 10)) for _, x, y, t0, _t1 in self.items]
 
     def paint(self, t):
         fr = self.bg.copy()
@@ -441,7 +475,8 @@ class Timeline(Scene):
         return max(0.0, k)
 
     def keep_boxes(self):
-        return [(t0 + 0.9, t1, (W / 2 - 260, 330, W / 2 + 260, 820)) for _, _, t0, t1 in self.events]
+        head = [(0.0, self.dur, (W / 2 - 520, 90, W / 2 + 520, 190))] if self.sc.get("heading") else []
+        return head + [(t0 + 0.9, t1, (W / 2 - 260, 330, W / 2 + 260, 820)) for _, _, t0, t1 in self.events]
 
     def paint(self, t):
         fr = self.bg.copy()
@@ -500,7 +535,8 @@ class Board(Scene):
         self.max_zoom = 1.3
 
     def keep_boxes(self):
-        return [(t0, self.dur, (x - 20, y - 20, x + 740, y + h + 20)) for _, x, y, t0, _t1, h in self.notes]
+        heads = [(0.0, self.dur, (300, 180, 1620, 270))]  # both column titles stay readable the whole scene
+        return heads + [(t0, self.dur, (x - 20, y - 20, x + 740, y + h + 20)) for _, x, y, t0, _t1, h in self.notes]
 
     def paint(self, t):
         fr = self.bg.copy()

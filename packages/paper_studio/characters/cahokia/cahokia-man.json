@@ -1,0 +1,39 @@
+{
+ "id": "CHR-00009",
+ "handle": "cahokia-man",
+ "name": "Cahokian man",
+ "role": "farmer and mound builder, c. 1100",
+ "period": "1050-1350",
+ "build": "average",
+ "skin": "#B07850",
+ "hair": {
+  "style": "queue",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "stubble",
+  "facial_hair_color": "#2A2420",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "ochre",
+  "trim": "rust",
+  "shirt": "ochre"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "rust"
+ },
+ "notes": "Simplified Mississippian dress (deerskin shirt and leggings); a stand-in, not a portrait of any nation's clothing."
+}

@@ -1,0 +1,528 @@
+{
+ "id": "EP-A02",
+ "slug": "cahokia",
+ "status": "draft 2026-12-24, fact-checked (FACT_CHECK.md), awaiting Dung's review",
+ "title_en": "Cahokia",
+ "subtitle_en": "The city of the mounds",
+ "title_vi": "Cahokia",
+ "subtitle_vi": "Thành phố của những gò đất",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "mounds",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "cahokia-man",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "cahokia-woman",
+     "x": 0.72,
+     "scale": 0.38,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "Imagine standing here around the year 1100, on the floodplain of the Mississippi River, just east of where St. Louis is today.",
+     "vi": "Hãy hình dung bạn đứng ở đây vào khoảng năm 1100, trên vùng đồng bằng ngập lũ của sông Mississippi, ngay phía đông chỗ thành phố St. Louis ngày nay."
+    },
+    {
+     "id": "L002",
+     "mood": "wonder",
+     "en": "In front of you is a hill of earth taller than a ten-story building. People made it, by hand, one basket of soil at a time.",
+     "vi": "Trước mặt bạn là một ngọn đồi bằng đất cao hơn một tòa nhà mười tầng. Con người đã đắp nên nó, bằng tay, từng giỏ đất một.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L003",
+     "mood": "calm",
+     "en": "Around it are plazas, houses, fields of corn, and dozens of smaller mounds. Thousands of people live here.",
+     "vi": "Xung quanh là những quảng trường, nhà ở, ruộng ngô, và hàng chục gò đất nhỏ hơn. Hàng nghìn người sống ở đây.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L004",
+     "mood": "calm",
+     "en": "This is Cahokia, the largest city north of Mexico before Europeans arrived.",
+     "vi": "Đây là Cahokia, thành phố lớn nhất phía bắc Mexico trước khi người châu Âu đến."
+    },
+    {
+     "id": "L005",
+     "mood": "wonder",
+     "en": "Two hundred and fifty years later, it was nearly empty. What happened?",
+     "vi": "Hai trăm năm mươi năm sau, nơi này gần như trống rỗng. Chuyện gì đã xảy ra?"
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "CAHOKIA · AROUND 1100",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "mounds",
+   "music": "bright",
+   "title_en": "Cahokia",
+   "subtitle_en": "The city of the mounds",
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "bright",
+     "en": "This is the story of Cahokia.",
+     "vi": "Đây là câu chuyện về Cahokia."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "1. A City of Earth",
+   "chapter_vi": "1. Thành phố bằng đất",
+   "music": "bright",
+   "heading": "CAHOKIA BY THE NUMBERS",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "The people who built Cahokia belonged to what archaeologists call the Mississippian culture. It flourished across the river valleys of the Southeast and Midwest, from about the year 1000.",
+     "vi": "Những người dựng nên Cahokia thuộc nền văn hóa mà giới khảo cổ gọi là văn hóa Mississippi. Nó phát triển khắp các thung lũng sông ở vùng Đông Nam và Trung Tây, từ khoảng năm 1000."
+    },
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "At its height, the city and its farms covered about four thousand acres. That is more than six square miles.",
+     "vi": "Thời cực thịnh, thành phố cùng ruộng đồng rộng khoảng bốn nghìn mẫu Anh. Tức là hơn mười sáu cây số vuông.",
+     "card": {
+      "icon": "mountain",
+      "title": "4,000 acres",
+      "sub": "city, homes and farms"
+     }
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "The state historic site today protects fifty-one mounds. Some were flat-topped platforms for buildings. Some were ridges. Some were cone-shaped, used for burials.",
+     "vi": "Khu di tích của bang ngày nay bảo vệ năm mươi mốt gò đất. Có gò đỉnh phẳng làm nền cho công trình. Có gò dạng sống lưng. Có gò hình nón, dùng để chôn cất.",
+     "card": {
+      "icon": "tent",
+      "title": "51 mounds",
+      "sub": "platforms, ridges, cones"
+     }
+    },
+    {
+     "id": "L010",
+     "mood": "wonder",
+     "en": "The biggest, Monks Mound, stands about thirty meters high, roughly a hundred feet. Its base covers around fourteen acres, bigger than the base of the Great Pyramid of Giza.",
+     "vi": "Gò lớn nhất, gò Monks, cao khoảng ba mươi mét, cỡ một trăm feet. Phần chân của nó rộng khoảng mười bốn mẫu Anh, lớn hơn cả chân Đại kim tự tháp Giza.",
+     "card": {
+      "icon": "mountain",
+      "title": "Monks Mound",
+      "sub": "about 30 m tall"
+     }
+    },
+    {
+     "id": "L011",
+     "mood": "tense",
+     "en": "National Geographic puts the earth in it at about twenty-two million cubic feet. It went up in more than a dozen stages, over generations.",
+     "vi": "Theo National Geographic, khối đất trong gò lên tới khoảng hai mươi hai triệu feet khối. Nó được đắp qua hơn chục giai đoạn, kéo dài nhiều thế hệ.",
+     "card": {
+      "icon": "shovel",
+      "title": "22 million cu ft",
+      "sub": "of earth, in stages"
+     }
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "How many people lived here? Estimates differ. The National Park Service gives ten to twenty thousand for the city itself, and maybe forty to fifty thousand counting nearby towns.",
+     "vi": "Có bao nhiêu người sống ở đây? Các ước tính khác nhau. Cục Công viên Quốc gia đưa ra con số mười đến hai mươi nghìn cho riêng thành phố, và có thể bốn đến năm mươi nghìn nếu tính cả các thị trấn lân cận.",
+     "card": {
+      "icon": "elder_child",
+      "title": "10,000–20,000",
+      "sub": "people, by one estimate"
+     }
+    },
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "Other researchers put the peak closer to fifteen thousand. Either way, it was a city. In Europe at the time, London was not much bigger.",
+     "vi": "Các nhà nghiên cứu khác ước tính đỉnh cao vào khoảng mười lăm nghìn. Dù thế nào, đây vẫn là một thành phố thực thụ. Ở châu Âu khi đó, London cũng không lớn hơn là mấy."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "mounds",
+   "chapter_en": "2. Building by Hand",
+   "chapter_vi": "2. Xây bằng tay",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "cahokia-man",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "cahokia-woman",
+     "x": 0.72,
+     "scale": 0.38,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "There were no metal tools here, no wheels for hauling, and no horses or oxen. The mounds were built with digging tools, baskets, and a lot of people.",
+     "vi": "Ở đây không có công cụ kim loại, không có bánh xe để chở, cũng không có ngựa hay bò. Các gò đất được đắp bằng dụng cụ đào, giỏ đựng, và rất nhiều người.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L015",
+     "mood": "warm",
+     "en": "Workers dug soil from pits nearby, carried it in baskets on their backs, dumped it, and packed it down. Then they went back for more.",
+     "vi": "Người ta đào đất ở các hố gần đó, cõng trong giỏ trên lưng, đổ xuống, rồi nện chặt. Rồi lại quay đi lấy thêm.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.6
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "Different layers of clay were chosen carefully, so the mound would drain and not slump in the rain.",
+     "vi": "Các lớp đất sét khác nhau được chọn cẩn thận, để gò thoát nước và không bị sụt khi mưa.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L017",
+     "mood": "wonder",
+     "en": "On top of Monks Mound stood a large building, probably for the city's leaders or for ceremonies. From up there you could see the whole city.",
+     "vi": "Trên đỉnh gò Monks có một công trình lớn, có lẽ dành cho tầng lớp lãnh đạo hay cho các nghi lễ. Từ trên đó, người ta nhìn thấy cả thành phố.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L018",
+     "mood": "calm",
+     "en": "Below, people farmed corn, squash and other crops on the rich river soil, and fished and hunted along the water.",
+     "vi": "Bên dưới, người dân trồng ngô, bí và các loại cây khác trên đất phù sa màu mỡ, rồi đánh cá và săn bắn dọc bờ sông."
+    },
+    {
+     "id": "L019",
+     "mood": "bright",
+     "en": "Not far from the big mound, archaeologists found rings of large post holes. They call the structure Woodhenge. Its posts lined up with the sunrise on key days of the year, like a calendar.",
+     "vi": "Cách gò lớn không xa là những vòng tròn cọc gỗ cao. Giới khảo cổ gọi công trình này là Woodhenge. Các cây cọc thẳng hàng với mặt trời mọc vào những ngày quan trọng trong năm, như một cuốn lịch.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L019",
+     "text": "WOODHENGE",
+     "style": "stamp"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "timeline",
+   "chapter_en": "3. Rise and Fall",
+   "chapter_vi": "3. Thịnh và suy",
+   "music": "tension",
+   "heading": "CAHOKIA, YEAR BY YEAR",
+   "lines": [
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "Cahokia was not built slowly. Around 1050, it grew fast, almost all at once, as people moved in from the surrounding region.",
+     "vi": "Cahokia không lớn lên từ từ. Khoảng năm 1050, nó phát triển rất nhanh, gần như cùng một lúc, khi người dân từ khắp vùng xung quanh đổ về.",
+     "year": "1050",
+     "label": "fast growth"
+    },
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "For more than a century, it was the center of a world. Trade goods from far away, shells, copper and stone, show up in its workshops and graves.",
+     "vi": "Trong hơn một thế kỷ, nơi đây là trung tâm của cả một thế giới. Hàng hóa từ những nơi rất xa, như vỏ sò, đồng và đá, có mặt trong các xưởng và mộ phần ở đây.",
+     "year": "1100",
+     "label": "the city at its height"
+    },
+    {
+     "id": "L022",
+     "mood": "tense",
+     "en": "Then something changed. Between about 1175 and 1275, the people built a tall wooden wall around the city center, and rebuilt it several times.",
+     "vi": "Rồi có điều gì đó thay đổi. Khoảng giữa năm 1175 và 1275, người dân dựng một bức tường gỗ cao bao quanh trung tâm thành phố, và xây lại nó nhiều lần.",
+     "year": "1175",
+     "label": "a wooden wall goes up"
+    },
+    {
+     "id": "L023",
+     "mood": "grave",
+     "en": "You do not build a wall like that unless you are worried about someone.",
+     "vi": "Người ta không dựng một bức tường như thế, trừ khi đang lo sợ ai đó."
+    },
+    {
+     "id": "L024",
+     "mood": "grave",
+     "en": "The population was already shrinking. By the 1300s, most people had left. By around 1400, the great city was empty.",
+     "vi": "Dân số đã bắt đầu giảm. Đến những năm 1300, phần lớn đã ra đi. Đến khoảng năm 1400, thành phố lớn đã trống không.",
+     "year": "1400",
+     "label": "the city is abandoned"
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "Today it is the Cahokia Mounds State Historic Site in Illinois, and a UNESCO World Heritage Site.",
+     "vi": "Ngày nay, đây là Khu di tích Lịch sử Bang Cahokia Mounds ở Illinois, và là Di sản Thế giới được UNESCO công nhận.",
+     "year": "today",
+     "label": "World Heritage Site"
+    }
+   ]
+  },
+  {
+   "id": "S05b",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "4. Lost and Found",
+   "chapter_vi": "4. Bị lãng quên rồi tìm lại",
+   "music": "mystery",
+   "headline": "CAHOKIA, REDISCOVERED",
+   "lines": [
+    {
+     "id": "L026",
+     "mood": "calm",
+     "en": "After the city emptied, the mounds stayed. Grass grew over them. Centuries later, newcomers did not always know what they were looking at.",
+     "vi": "Sau khi thành phố vắng người, các gò đất vẫn ở lại. Cỏ mọc phủ lên. Nhiều thế kỷ sau, những người mới đến không phải lúc nào cũng biết mình đang nhìn thấy gì."
+    },
+    {
+     "id": "L027",
+     "mood": "bright",
+     "en": "The biggest mound got its modern name from French Trappist monks, who grew vegetables on it around 1809. That is why it is called Monks Mound. The monks did not build it.",
+     "vi": "Gò lớn nhất có tên hiện nay là nhờ các tu sĩ dòng Trappist người Pháp, những người trồng rau trên đó vào khoảng năm 1809. Vì thế nó được gọi là gò Monks, tức gò Tu sĩ. Các tu sĩ không hề đắp nó.",
+     "quote": "Monks Mound: named for the monks who farmed it, not for its builders.",
+     "cite": "Trappist monks, around 1809"
+    },
+    {
+     "id": "L028",
+     "mood": "tense",
+     "en": "Serious digging began in the middle of the twentieth century, partly as a race against bulldozers, before a highway was built through the area.",
+     "vi": "Việc khai quật nghiêm túc bắt đầu vào giữa thế kỷ hai mươi, phần nào là cuộc chạy đua với máy ủi, trước khi một xa lộ được xây xuyên qua khu vực."
+    },
+    {
+     "id": "L029",
+     "mood": "wonder",
+     "en": "In 1961, the archaeologist Warren Wittry found the post holes of Woodhenge. The posts had been red cedar.",
+     "vi": "Năm 1961, nhà khảo cổ Warren Wittry tìm thấy những lỗ cọc của Woodhenge. Các cây cọc từng là gỗ tuyết tùng đỏ.",
+     "quote": "1961: a circle of red cedar posts",
+     "cite": "Warren Wittry"
+    },
+    {
+     "id": "L030",
+     "mood": "grave",
+     "en": "One small mound, known as Mound 72, held the remains of nearly three hundred people. Some researchers think it included as many as fifty-three young women who were sacrificed when an important leader died.",
+     "vi": "Một gò nhỏ, được biết với tên Gò 72, chứa hài cốt của gần ba trăm người. Một số nhà nghiên cứu cho rằng trong đó có tới năm mươi ba phụ nữ trẻ đã bị hiến tế khi một vị thủ lĩnh quan trọng qua đời."
+    },
+    {
+     "id": "L031",
+     "mood": "calm",
+     "en": "That reading is debated, and it is a reminder that Cahokia was a powerful, unequal society, with leaders who could command huge amounts of labor.",
+     "vi": "Cách hiểu đó vẫn còn tranh cãi, và nó nhắc ta rằng Cahokia là một xã hội quyền lực và bất bình đẳng, với những thủ lĩnh có thể huy động một lượng sức lao động khổng lồ."
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "For hints about how Cahokians lived, some scholars look to the Natchez people, whom French explorers met on the lower Mississippi in the late 1600s. Their society still had chiefs, temples and mounds.",
+     "vi": "Để hình dung cuộc sống của người Cahokia, một số học giả nhìn sang người Natchez, những người mà các nhà thám hiểm Pháp gặp ở hạ lưu Mississippi cuối những năm 1600. Xã hội của họ khi đó vẫn có thủ lĩnh, đền thờ và gò đất."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "board",
+   "chapter_en": "5. Why Did People Leave?",
+   "chapter_vi": "5. Vì sao người ta bỏ đi?",
+   "music": "reflect",
+   "columns": [
+    "THE THEORY",
+    "THE EVIDENCE"
+   ],
+   "lines": [
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "So why did people leave? This is one of the big open questions in American archaeology, and the answer has changed more than once.",
+     "vi": "Vậy vì sao người ta bỏ đi? Đây là một trong những câu hỏi lớn còn bỏ ngỏ của khảo cổ học Mỹ, và câu trả lời đã thay đổi hơn một lần."
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "In 1993, researchers proposed a neat explanation. People cut down too many trees for fuel and walls. The bare hills eroded, the creeks flooded, and the harvests failed.",
+     "vi": "Năm 1993, các nhà nghiên cứu đưa ra một lời giải gọn gàng. Người dân chặt quá nhiều cây làm củi và tường thành. Đồi trọc bị xói mòn, suối dâng lũ, và mùa màng thất bát.",
+     "note": {
+      "col": 0,
+      "text": "1993: too many trees cut"
+     }
+    },
+    {
+     "id": "L035",
+     "mood": "calm",
+     "en": "For years, that idea was widely accepted. It also fit a familiar story, about a society that wrecked its own environment.",
+     "vi": "Suốt nhiều năm, giả thuyết đó được chấp nhận rộng rãi. Nó cũng khớp với một câu chuyện quen thuộc, về một xã hội tự phá hủy môi trường của mình."
+    },
+    {
+     "id": "L036",
+     "mood": "tense",
+     "en": "Then, in 2021, a geoarchaeologist named Caitlin Rankin dug into the soil layers near the mounds. She found no sign of flooding while the city was lived in.",
+     "vi": "Rồi năm 2021, nhà địa khảo cổ Caitlin Rankin nghiên cứu các lớp đất gần các gò. Bà không tìm thấy dấu hiệu lũ lụt nào trong thời gian thành phố có người ở.",
+     "note": {
+      "col": 1,
+      "text": "2021: no sign of flooding"
+     }
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "Her conclusion was that deforestation and floods could not have caused the decline. The neat story did not hold up.",
+     "vi": "Kết luận của bà là nạn phá rừng và lũ lụt không thể là nguyên nhân của sự suy tàn. Câu chuyện gọn gàng kia không đứng vững."
+    },
+    {
+     "id": "L038",
+     "mood": "tense",
+     "en": "Other ideas are still on the table. The wall points to conflict, between groups or inside the city. And the climate after the peak turned cooler, drier, and harder to predict.",
+     "vi": "Những giả thuyết khác vẫn đang được xem xét. Bức tường gợi đến xung đột, giữa các nhóm hoặc ngay trong thành phố. Và khí hậu sau thời cực thịnh trở nên lạnh hơn, khô hơn, khó đoán hơn.",
+     "note": {
+      "col": 0,
+      "text": "Conflict? A changing climate?"
+     }
+    },
+    {
+     "id": "L039",
+     "mood": "calm",
+     "en": "Most likely it was not one thing. Politics, climate, and conflict can feed each other. People may simply have decided, family by family, that life was better somewhere else.",
+     "vi": "Nhiều khả năng không chỉ có một nguyên nhân. Chính trị, khí hậu và xung đột có thể cộng hưởng với nhau. Có thể người dân chỉ đơn giản quyết định, từng gia đình một, rằng cuộc sống ở nơi khác tốt hơn.",
+     "note": {
+      "col": 1,
+      "text": "Probably several causes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "closingcard",
+   "set": "mounds",
+   "music": "reflect",
+   "end_title": "CAHOKIA",
+   "next_en": "Next: the cliff cities of Mesa Verde",
+   "cast": [
+    {
+     "char": "cahokia-man",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "cahokia-woman",
+     "x": 0.72,
+     "scale": 0.38,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L040",
+     "mood": "warm",
+     "en": "The people of Cahokia did not vanish. They moved away and became part of other communities along the rivers.",
+     "vi": "Người Cahokia không biến mất. Họ rời đi và hòa vào những cộng đồng khác dọc các con sông.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.9
+     }
+    },
+    {
+     "id": "L041",
+     "mood": "calm",
+     "en": "Three things to remember. Cahokia was a real city, with thousands of people, around the year 1100. Its mounds were built by hand, on a scale that matches the pyramids. And why it emptied out is still being worked out, with the evidence changing the answer.",
+     "vi": "Ba điều nên nhớ. Cahokia là một thành phố thực sự, với hàng nghìn cư dân, vào khoảng năm 1100. Các gò đất được đắp bằng tay, với quy mô sánh ngang kim tự tháp. Và vì sao nơi này trở nên vắng bóng người vẫn đang được tìm hiểu, với bằng chứng mới thay đổi câu trả lời.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L042",
+     "mood": "bright",
+     "en": "Thanks for watching. Next time, we head west, to the cliff cities of Mesa Verde. Subscribe, and come along.",
+     "vi": "Cảm ơn bạn đã xem. Lần sau, ta sẽ đi về phía tây, đến những thành phố trong vách đá ở Mesa Verde. Hãy đăng ký kênh và cùng đi nhé."
+    }
+   ]
+  }
+ ]
+}

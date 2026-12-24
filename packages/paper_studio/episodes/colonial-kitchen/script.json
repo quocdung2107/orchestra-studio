@@ -1,0 +1,538 @@
+{
+ "id": "EP-B03",
+ "slug": "colonial-kitchen",
+ "status": "draft 2026-12-24, fact-checked (FACT_CHECK.md), awaiting Dung's review",
+ "title_en": "A Colonial Kitchen",
+ "subtitle_en": "One day by the fire, in 1770s Virginia",
+ "title_vi": "Gian bếp thời thuộc địa",
+ "subtitle_vi": "Một ngày bên bếp lửa, Virginia thập niên 1770",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "kitchen",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "cook",
+     "x": 0.25,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "Four o'clock in the morning, on a Virginia plantation in the 1770s. It is still dark. In a small brick building behind the main house, someone is already awake.",
+     "vi": "Bốn giờ sáng, trên một đồn điền ở Virginia những năm 1770. Trời vẫn còn tối. Trong một căn nhà gạch nhỏ phía sau nhà chính, đã có người thức dậy."
+    },
+    {
+     "id": "L002",
+     "mood": "calm",
+     "en": "She rakes last night's coals forward, feeds them kindling, and blows until the fire catches.",
+     "vi": "Bà cời đống than tối qua lên phía trước, thêm củi nhỏ, rồi thổi cho đến khi lửa bén.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.36
+     }
+    },
+    {
+     "id": "L003",
+     "mood": "calm",
+     "en": "By the time the family in the big house wakes up, she will have been working for hours.",
+     "vi": "Đến lúc gia đình trong ngôi nhà lớn thức dậy, bà đã làm việc được vài tiếng đồng hồ.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L004",
+     "mood": "warm",
+     "en": "This is a colonial kitchen. Hot, smoky, loud, and the busiest room on the whole property.",
+     "vi": "Đây là một gian bếp thời thuộc địa. Nóng, khói mù, ồn ào, và là căn phòng bận rộn nhất trong cả điền trang."
+    },
+    {
+     "id": "L005",
+     "mood": "wonder",
+     "en": "Today, let's spend a day inside one. What people cooked, how they did it without a stove, and who did the work.",
+     "vi": "Hôm nay, hãy dành một ngày bên trong một gian bếp như thế. Người ta nấu gì, nấu ra sao khi chưa có bếp lò, và ai là người làm."
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "VIRGINIA, 1770s · 4 A.M.",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "kitchen",
+   "music": "bright",
+   "title_en": "A Colonial Kitchen",
+   "subtitle_en": "One day by the fire, in 1770s Virginia",
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "bright",
+     "en": "A day in a colonial kitchen.",
+     "vi": "Một ngày trong gian bếp thời thuộc địa."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "cards",
+   "bg": "bark",
+   "chapter_en": "1. Cooking Without a Stove",
+   "chapter_vi": "1. Nấu ăn khi chưa có bếp lò",
+   "music": "bright",
+   "heading": "THE HEARTH TOOLKIT",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "There was no stove and no oven door. Everything happened in or around one big open hearth, often wide enough to stand in.",
+     "vi": "Không có bếp lò, cũng không có lò nướng có cửa. Mọi việc diễn ra trong hoặc quanh một cái lò sưởi lớn mở toang, thường rộng đến mức người đứng lọt vào được."
+    },
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "An iron arm called a crane swung out over the fire. Pots and kettles hung from it on hooks and adjustable bars, so the cook could raise them or lower them to control the heat.",
+     "vi": "Một cánh tay sắt gọi là cần treo xoay ra phía trên ngọn lửa. Nồi và ấm được móc vào đó bằng móc và thanh điều chỉnh, để người nấu nâng lên hạ xuống mà chỉnh độ nóng.",
+     "card": {
+      "icon": "fire",
+      "title": "The crane",
+      "sub": "swing pots over, raise or lower"
+     }
+    },
+    {
+     "id": "L009",
+     "mood": "bright",
+     "en": "For baking, there was the Dutch oven, a heavy iron pot with legs and a rimmed lid. Coals went underneath, and more coals on the lid. Heat from the top and the bottom, like an oven.",
+     "vi": "Để nướng bánh, có nồi Hà Lan, một cái nồi gang nặng có chân và nắp có vành. Than đặt bên dưới, và thêm than trên nắp. Nóng cả trên lẫn dưới, giống như một cái lò.",
+     "card": {
+      "icon": "meat",
+      "title": "Dutch oven",
+      "sub": "coals under and on top"
+     }
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "For frying, a pan called a spider. It stood on three legs over the coals, with a long handle, partly to keep the cook's skirts away from the flames.",
+     "vi": "Để chiên, có một cái chảo gọi là con nhện. Nó đứng trên ba chân trên đống than, có cán dài, một phần để váy người nấu không bén vào lửa.",
+     "card": {
+      "icon": "hand",
+      "title": "The spider",
+      "sub": "a frying pan on legs"
+     }
+    },
+    {
+     "id": "L011",
+     "mood": "warm",
+     "en": "Meat was roasted on a spit in front of the fire, not over it. In a rich house, a clockwork jack turned it. In a poor one, somebody did, by hand, for hours.",
+     "vi": "Thịt được quay trên xiên trước ngọn lửa chứ không phải phía trên. Nhà giàu có bộ máy lên dây cót để quay. Nhà nghèo thì có người quay tay, hàng giờ liền.",
+     "card": {
+      "icon": "meat",
+      "title": "Spit and jack",
+      "sub": "roast in front of the fire"
+     }
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "Thin cuts could be tied to a board and propped up beside the flames to cook, with no flipping at all.",
+     "vi": "Miếng thịt mỏng có thể buộc vào một tấm ván rồi dựng cạnh ngọn lửa cho chín, khỏi phải lật.",
+     "card": {
+      "icon": "tree_x",
+      "title": "Planking",
+      "sub": "meat tied to a board"
+     }
+    },
+    {
+     "id": "L013",
+     "mood": "bright",
+     "en": "And bread went into a brick bake oven. You built a fire inside it for hours, raked out the coals, and baked in the heat left behind. Bread first, while it was hottest, then pies, cakes and cookies as it cooled.",
+     "vi": "Còn bánh mì thì vào lò gạch. Người ta đốt lửa bên trong hàng giờ, cào than ra, rồi nướng bằng hơi nóng còn lại. Bánh mì vào trước, khi lò nóng nhất, rồi đến bánh nướng, bánh ngọt và bánh quy khi lò nguội dần.",
+     "card": {
+      "icon": "sun",
+      "title": "Bake oven",
+      "sub": "bread first, then pies"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "kitchen",
+   "chapter_en": "2. A Long Day",
+   "chapter_vi": "2. Một ngày dài",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "cook",
+     "x": 0.3,
+     "scale": 0.42
+    },
+    {
+     "char": "colonial-woman",
+     "x": 0.85,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "At George Washington's Mount Vernon, the records name two enslaved cooks, Lucy and Nathan. Their day started at four in the morning.",
+     "vi": "Ở Mount Vernon của George Washington, sổ sách ghi tên hai đầu bếp là nô lệ, Lucy và Nathan. Ngày làm việc của họ bắt đầu lúc bốn giờ sáng.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "Bread alone took most of the morning. Lucy let the dough rise for hours, then kneaded it for about another hour, until it was smooth and stretchy.",
+     "vi": "Riêng bánh mì đã chiếm gần hết buổi sáng. Lucy để bột nở hàng giờ, rồi nhào thêm khoảng một tiếng nữa, cho đến khi bột mịn và dẻo.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "tense",
+     "en": "And while the dough rose, nobody got a break. Cooks were expected to knit stockings, and to keep an eye on children, including the children of the family who owned them.",
+     "vi": "Trong lúc chờ bột nở, chẳng ai được nghỉ. Người nấu còn phải đan tất, và trông trẻ, kể cả con cái của chính gia đình sở hữu họ."
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "The main meal, dinner, was served in the middle of the afternoon. Several dishes at once, meat, vegetables, breads and puddings, all from one fire.",
+     "vi": "Bữa chính, gọi là bữa tối, được dọn vào giữa buổi chiều. Nhiều món cùng lúc, thịt, rau, bánh mì và bánh pudding, tất cả từ một bếp lửa.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.62
+     }
+    },
+    {
+     "id": "L018",
+     "mood": "warm",
+     "en": "The food was cooked out here, then carried across the yard and up into the dining room. One historian calls it eating as theater. The guests saw the meal, not the work.",
+     "vi": "Đồ ăn được nấu ở đây, rồi mang qua sân lên phòng ăn. Một nhà sử học gọi đó là ăn uống như xem kịch. Khách thấy bữa ăn, chứ không thấy công sức.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "Washington also grew buckwheat. It was ground into flour for griddle cakes, a kind of pancake, and the dried leaves were even used for tea.",
+     "vi": "Washington còn trồng kiều mạch. Hạt được xay thành bột để làm bánh nướng chảo, một kiểu bánh kếp, và lá khô còn được dùng để pha trà.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L014",
+     "text": "MOUNT VERNON · LUCY & NATHAN",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "board",
+   "chapter_en": "3. Why Out Back?",
+   "chapter_vi": "3. Vì sao bếp nằm phía sau?",
+   "music": "reflect",
+   "columns": [
+    "THE OLD ANSWER",
+    "A NEWER ANSWER"
+   ],
+   "lines": [
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "Here is a question. Why was the kitchen in a separate building at all?",
+     "vi": "Có một câu hỏi. Vì sao gian bếp lại nằm ở một căn nhà riêng?"
+    },
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "The usual answer is fire. Keep the flames away from the big house, and if the kitchen burns, you lose a kitchen, not a mansion.",
+     "vi": "Câu trả lời quen thuộc là lửa. Để ngọn lửa tránh xa nhà chính, lỡ bếp có cháy thì chỉ mất cái bếp, không mất cả dinh thự.",
+     "note": {
+      "col": 0,
+      "text": "Fire: keep flames away"
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "People at the time also mentioned smell and heat. In 1724, a writer named Hugh Jones said planters kept kitchens apart because of the smell in hot weather.",
+     "vi": "Người thời đó cũng nhắc đến mùi và hơi nóng. Năm 1724, một người viết tên Hugh Jones nói các chủ đồn điền để bếp riêng vì mùi khó chịu khi trời nóng.",
+     "note": {
+      "col": 0,
+      "text": "1724: the smell in summer"
+     }
+    },
+    {
+     "id": "L023",
+     "mood": "tense",
+     "en": "But researchers at Colonial Williamsburg point out something odd. Kitchens rarely burned. And early Virginians often had their kitchens indoors.",
+     "vi": "Nhưng các nhà nghiên cứu ở Colonial Williamsburg chỉ ra một điều lạ. Bếp hiếm khi cháy. Và người Virginia thời đầu thường để bếp ngay trong nhà."
+    },
+    {
+     "id": "L024",
+     "mood": "grave",
+     "en": "Their argument is that the move outside had more to do with slavery and status. It kept enslaved workers, and their noise and smoke, out of the family's house.",
+     "vi": "Lập luận của họ là việc dời bếp ra ngoài liên quan đến chế độ nô lệ và địa vị nhiều hơn. Nó giữ những người lao động nô lệ, cùng tiếng ồn và khói của họ, ở ngoài ngôi nhà của gia đình chủ.",
+     "note": {
+      "col": 1,
+      "text": "Slavery and status"
+     }
+    },
+    {
+     "id": "L025",
+     "mood": "grave",
+     "en": "Many of these kitchens had a room upstairs where enslaved people slept. At the Peyton Randolph house in Williamsburg, twenty-seven enslaved people lived in the quarters there.",
+     "vi": "Nhiều gian bếp như vậy có một phòng trên gác cho người nô lệ ngủ. Ở nhà Peyton Randolph tại Williamsburg, hai mươi bảy người nô lệ sống trong khu nhà ở đó.",
+     "note": {
+      "col": 1,
+      "text": "Quarters above the kitchen"
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "calm",
+     "en": "The honest answer is probably all of it. Fire, smell, heat, and a society that wanted its labor out of sight.",
+     "vi": "Câu trả lời thật thà có lẽ là tất cả những điều đó. Lửa, mùi, hơi nóng, và một xã hội muốn giấu sức lao động khuất khỏi tầm mắt."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "kitchen",
+   "chapter_en": "4. The Fire",
+   "chapter_vi": "4. Ngọn lửa",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "cook",
+     "x": 0.32,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L027",
+     "mood": "tense",
+     "en": "A colonial kitchen was dangerous. Smoke went wherever the wind pushed it. Open flames sat at knee height, all day long.",
+     "vi": "Gian bếp thời thuộc địa rất nguy hiểm. Khói bay theo chiều gió đẩy. Ngọn lửa trần cháy ngang đầu gối, suốt cả ngày.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L028",
+     "mood": "grave",
+     "en": "Long skirts and open fire are a bad mix. Burns were common, and cooks were sometimes badly hurt.",
+     "vi": "Váy dài và lửa trần là sự kết hợp tệ. Bỏng xảy ra thường xuyên, và người nấu đôi khi bị thương nặng."
+    },
+    {
+     "id": "L029",
+     "mood": "tense",
+     "en": "The heat was worse than the danger. A historian of food at Colonial Williamsburg calls it the real deal-breaker. Imagine standing at that hearth in a Virginia July.",
+     "vi": "Hơi nóng còn tệ hơn cả nguy hiểm. Một nhà nghiên cứu ẩm thực ở Colonial Williamsburg gọi đó là thứ thật sự khiến người ta bỏ cuộc. Hãy nghĩ đến cảnh đứng cạnh bếp lửa ấy vào tháng Bảy ở Virginia.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "There were no thermostats. A cook judged heat by holding out a hand, by the color of the coals, by experience. Get it wrong, and dinner for twenty was ruined.",
+     "vi": "Không có bộ điều nhiệt. Người nấu đoán độ nóng bằng cách đưa tay ra, nhìn màu than, và dựa vào kinh nghiệm. Đoán sai là hỏng bữa tối cho hai mươi người."
+    },
+    {
+     "id": "L031",
+     "mood": "warm",
+     "en": "Girls learned at the hearth by practicing every morning. As one modern cook at a history museum puts it, if you had to eat your mistakes, you learned quickly.",
+     "vi": "Các bé gái học nấu bằng cách tập bên bếp mỗi sáng. Như một người nấu ở bảo tàng lịch sử ngày nay nói, nếu phải ăn chính món mình làm hỏng, bạn sẽ học rất nhanh.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "stage",
+   "set": "kitchen",
+   "chapter_en": "5. The Cooks",
+   "chapter_vi": "5. Những người nấu bếp",
+   "music": "reflect",
+   "cast": [
+    {
+     "char": "cook",
+     "x": 0.4,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "So who were the cooks? In the big Virginia houses, most were enslaved. And inside that cruel system, the cook held an unusual place.",
+     "vi": "Vậy những người nấu bếp là ai? Trong các dinh thự lớn ở Virginia, phần lớn là nô lệ. Và trong hệ thống tàn nhẫn đó, người nấu bếp giữ một vị trí khác thường.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "Historians describe cooks as being in a position of authority. Some were trusted to go shopping on the owner's account. They got first pick of the leftovers.",
+     "vi": "Các nhà sử học mô tả người nấu bếp có một vị thế quyền hạn nhất định. Một số được tin tưởng đi mua hàng ghi vào sổ nợ của chủ. Họ được chọn đồ ăn thừa trước tiên.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L034",
+     "mood": "tense",
+     "en": "But working in the kitchen also meant working right under the eyes of the owners, all day, every day, open to their moods.",
+     "vi": "Nhưng làm trong bếp cũng có nghĩa là làm ngay dưới mắt chủ, cả ngày, ngày nào cũng vậy, phó mặc cho tâm trạng của họ."
+    },
+    {
+     "id": "L035",
+     "mood": "warm",
+     "en": "They also brought knowledge. At Mount Vernon, an older enslaved woman the records call Old Doll was sent for to make mint water, a remedy for sore throats and upset stomachs.",
+     "vi": "Họ còn mang theo cả tri thức. Ở Mount Vernon, một bà cụ nô lệ được sổ sách gọi là Old Doll thường được gọi đến để làm nước bạc hà, một phương thuốc chữa đau họng và đau bụng.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "A lot of what Americans of that time knew about herbs and healing came from African traditions, not only from English herb books.",
+     "vi": "Nhiều hiểu biết của người Mỹ thời đó về thảo dược và chữa bệnh đến từ truyền thống châu Phi, chứ không chỉ từ sách thảo dược của người Anh."
+    },
+    {
+     "id": "L037",
+     "mood": "warm",
+     "en": "A few names survive. Lucy and Nathan at Mount Vernon. Lydia Broadnax, who cooked for the lawyer George Wythe in Williamsburg. Most of the others, we will never know.",
+     "vi": "Một vài cái tên còn lại. Lucy và Nathan ở Mount Vernon. Lydia Broadnax, người nấu ăn cho luật sư George Wythe ở Williamsburg. Phần lớn những người khác, ta sẽ không bao giờ biết tên."
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L037",
+     "text": "LUCY · NATHAN · LYDIA BROADNAX",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "closingcard",
+   "set": "kitchen",
+   "music": "reflect",
+   "end_title": "A COLONIAL KITCHEN",
+   "next_en": "Next: how the 13 colonies got their borders",
+   "cast": [
+    {
+     "char": "cook",
+     "x": 0.3,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "Next time you open a fridge or turn a dial on a stove, think about that hearth. Hours of fire for a loaf of bread.",
+     "vi": "Lần tới khi mở tủ lạnh hay vặn núm bếp, hãy nghĩ đến bếp lửa ấy. Hàng giờ đốt lửa cho một ổ bánh mì.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L039",
+     "mood": "warm",
+     "en": "Three things to take away. The whole kitchen ran on one open fire. The work started before dawn and never really stopped. And on the big plantations, the people who did it were mostly enslaved, and they were skilled.",
+     "vi": "Ba điều nên nhớ. Cả gian bếp vận hành bằng một bếp lửa trần. Công việc bắt đầu trước bình minh và gần như không bao giờ dừng. Và trên các đồn điền lớn, người làm phần lớn là nô lệ, và họ rất giỏi nghề.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L040",
+     "mood": "bright",
+     "en": "Thanks for watching. Next time, a map story: how the thirteen colonies got their borders. Subscribe so you don't miss it.",
+     "vi": "Cảm ơn bạn đã xem. Lần sau là một câu chuyện bản đồ: mười ba thuộc địa đã có đường biên như thế nào. Hãy đăng ký kênh để không bỏ lỡ."
+    }
+   ]
+  }
+ ]
+}
