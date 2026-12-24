@@ -1,0 +1,553 @@
+{
+ "id": "EP-B02",
+ "slug": "washington-myths",
+ "status": "draft 2026-12-24, fact-checked (FACT_CHECK.md), awaiting Dung's review",
+ "title_en": "The Washington Myths",
+ "subtitle_en": "Cherry trees, wooden teeth, and the man behind them",
+ "title_vi": "Những huyền thoại về Washington",
+ "subtitle_vi": "Cây anh đào, hàm răng gỗ, và con người thật phía sau",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "field",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "colonist-worker",
+     "x": 0.62,
+     "scale": 0.3,
+     "facing": -1
+    },
+    {
+     "char": "merchant",
+     "x": 0.25,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "warm",
+     "en": "Virginia, sometime in the 1730s. A six-year-old boy has just been given a new hatchet, and he is very excited about it.",
+     "vi": "Virginia, khoảng những năm 1730. Một cậu bé sáu tuổi vừa được tặng chiếc rìu nhỏ mới, và cậu háo hức vô cùng.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L002",
+     "mood": "tense",
+     "en": "He tries it out on everything he can find. Including his father's favorite young cherry tree.",
+     "vi": "Cậu đem nó thử lên mọi thứ tìm được. Kể cả cây anh đào non mà cha cậu quý nhất."
+    },
+    {
+     "id": "L003",
+     "mood": "tense",
+     "en": "His father walks up, sees the bark hacked off, and asks who did it.",
+     "vi": "Người cha bước tới, thấy vỏ cây bị chặt tróc, và hỏi ai đã làm.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L004",
+     "mood": "bright",
+     "en": "The boy looks up and says, I cannot tell a lie. I did cut it with my hatchet.",
+     "vi": "Cậu bé ngước lên và nói: Con không thể nói dối. Chính con đã chặt nó bằng chiếc rìu của con.",
+     "act": {
+      "who": 0,
+      "do": "point",
+      "face": -1
+     }
+    },
+    {
+     "id": "L005",
+     "mood": "warm",
+     "en": "The father hugs him and says his honesty is worth more than a thousand trees. The boy, of course, is George Washington.",
+     "vi": "Người cha ôm cậu vào lòng và nói sự trung thực của con quý hơn cả nghìn cái cây. Cậu bé đó, dĩ nhiên, là George Washington.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L006",
+     "mood": "calm",
+     "en": "It is one of the most famous stories in American history. And as far as anyone can tell, it never happened.",
+     "vi": "Đó là một trong những câu chuyện nổi tiếng nhất lịch sử nước Mỹ. Và theo tất cả những gì ta biết, nó chưa từng xảy ra."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "town",
+   "music": "bright",
+   "title_en": "The Washington Myths",
+   "subtitle_en": "Cherry trees, wooden teeth, and the man behind them",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "bright",
+     "en": "Today: the myths about George Washington, and what was really going on.",
+     "vi": "Hôm nay: những huyền thoại về George Washington, và sự thật đằng sau chúng."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "1. The Parson's Story",
+   "chapter_vi": "1. Câu chuyện của ông mục sư",
+   "music": "mystery",
+   "headline": "THE LIFE OF WASHINGTON, 1806",
+   "lines": [
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "The cherry tree comes from one man, Mason Locke Weems. People called him Parson Weems. He was a minister, and he also sold books, traveling from town to town.",
+     "vi": "Chuyện cây anh đào đến từ một người: Mason Locke Weems, thường được gọi là Mục sư Weems. Ông là mục sư, đồng thời đi bán sách từ thị trấn này sang thị trấn khác."
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "Washington died in December 1799. Weems had a short biography of him out the next year, and it sold well.",
+     "vi": "Washington mất vào tháng Mười Hai năm 1799. Ngay năm sau, Weems đã cho ra một cuốn tiểu sử ngắn về ông, và sách bán rất chạy."
+    },
+    {
+     "id": "L010",
+     "mood": "tense",
+     "en": "The cherry tree was not in it. The story first shows up in the fifth edition, in 1806, six years after the first.",
+     "vi": "Chuyện cây anh đào không có trong đó. Nó chỉ xuất hiện lần đầu ở lần tái bản thứ năm, năm 1806, sáu năm sau bản đầu tiên.",
+     "quote": "Father, I cannot tell a lie. I did cut it with my hatchet.",
+     "cite": "Weems, The Life of Washington, 5th edition, 1806"
+    },
+    {
+     "id": "L011",
+     "mood": "hushed",
+     "en": "Where did he get it? Weems said an elderly woman who knew the family told him. He never named her.",
+     "vi": "Ông lấy chuyện này từ đâu? Weems nói một bà cụ quen biết gia đình Washington đã kể cho ông. Ông chưa bao giờ nêu tên bà."
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "That is the whole source. One unnamed woman, retold by a bookseller, decades after the fact. The National Park Service calls it unreliable, and that is putting it politely.",
+     "vi": "Toàn bộ nguồn chỉ có vậy. Một bà cụ giấu tên, qua lời kể lại của một người bán sách, nhiều chục năm sau sự việc. Cục Công viên Quốc gia Mỹ gọi nguồn này là không đáng tin, và đó còn là nói nhẹ."
+    },
+    {
+     "id": "L013",
+     "mood": "warm",
+     "en": "Weems was not trying to write careful history. He wanted a lesson for children. A great man in public had to be a good boy at home.",
+     "vi": "Weems không định viết sử cẩn trọng. Ông muốn một bài học cho trẻ em: một vĩ nhân ngoài đời phải là một cậu bé ngoan ở nhà."
+    },
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "There was also a gap he could fill. Almost nothing was known about George and his father. Augustine Washington died when George was eleven.",
+     "vi": "Ông cũng lấp được một khoảng trống. Gần như không ai biết gì về George và cha mình. Augustine Washington mất khi George mới mười một tuổi."
+    },
+    {
+     "id": "L015",
+     "mood": "bright",
+     "en": "And honesty sells. The story went into school readers through the 1800s, and it never really left.",
+     "vi": "Và sự trung thực thì bán được. Câu chuyện đi vào sách tập đọc ở trường suốt thế kỷ mười chín, và chưa bao giờ thật sự biến mất."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "2. Quick Myths",
+   "chapter_vi": "2. Huyền thoại nhanh",
+   "music": "bright",
+   "heading": "MYTH, OR NOT?",
+   "lines": [
+    {
+     "id": "L016",
+     "mood": "bright",
+     "en": "The cherry tree has company. Let's run through a few more, quickly.",
+     "vi": "Cây anh đào không cô đơn. Hãy điểm nhanh vài huyền thoại nữa."
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "He threw a silver dollar across the Potomac River. No. The river is more than a mile wide at Mount Vernon, and the first American silver dollar was not made until 1794.",
+     "vi": "Ông ném một đồng đô la bạc qua sông Potomac. Không. Sông rộng hơn một dặm ở chỗ Mount Vernon, và đồng đô la bạc đầu tiên của Mỹ mãi đến năm 1794 mới được đúc.",
+     "card": {
+      "icon": "globe",
+      "title": "Silver dollar",
+      "sub": "no dollars yet; river a mile wide"
+     }
+    },
+    {
+     "id": "L018",
+     "mood": "calm",
+     "en": "There is a smaller version, from his step-grandson, about a piece of slate thrown across the narrower Rappahannock. Maybe. Nobody can check.",
+     "vi": "Có một phiên bản nhỏ hơn, do cháu riêng của vợ ông kể, về một mảnh đá phiến ném qua con sông Rappahannock hẹp hơn. Có thể. Không ai kiểm chứng được."
+    },
+    {
+     "id": "L019",
+     "mood": "bright",
+     "en": "He wore a white wig. No. It was his own hair, long and tied back, and he powdered it white, like a lot of men did. When he was young, it was reddish.",
+     "vi": "Ông đội tóc giả trắng. Không. Đó là tóc thật của ông, để dài và buộc ra sau, rồi rắc phấn cho trắng như nhiều người đàn ông thời đó. Hồi trẻ, tóc ông màu hơi đỏ.",
+     "card": {
+      "icon": "hat",
+      "title": "White wig",
+      "sub": "his own hair, powdered"
+     }
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "He lived in the White House. No. It was not finished in time. John Adams was the first president to live there.",
+     "vi": "Ông sống trong Nhà Trắng. Không. Nhà Trắng chưa xây xong kịp. John Adams mới là tổng thống đầu tiên sống ở đó.",
+     "card": {
+      "icon": "tent",
+      "title": "White House",
+      "sub": "John Adams moved in first"
+     }
+    },
+    {
+     "id": "L021",
+     "mood": "tense",
+     "en": "He won most of his battles. No, he lost more than he won. His big wins, at Trenton in 1776 and Yorktown in 1781, came at the moments that counted most.",
+     "vi": "Ông thắng phần lớn các trận đánh. Không, ông thua nhiều hơn thắng. Những chiến thắng lớn của ông, ở Trenton năm 1776 và Yorktown năm 1781, rơi đúng vào lúc quan trọng nhất.",
+     "card": {
+      "icon": "arrow",
+      "title": "Won every battle",
+      "sub": "lost more than he won"
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "warm",
+     "en": "He grew hemp. Actually, yes. He grew it for rope, canvas and fishing nets.",
+     "vi": "Ông trồng cây gai dầu. Cái này thì đúng. Ông trồng để làm dây thừng, vải buồm và lưới đánh cá.",
+     "card": {
+      "icon": "plant",
+      "title": "Grew hemp",
+      "sub": "true: rope and nets"
+     }
+    },
+    {
+     "id": "L023",
+     "mood": "calm",
+     "en": "A few more, before we get to the most famous myth of all.",
+     "vi": "Thêm vài huyền thoại nữa, trước khi đến huyền thoại nổi tiếng nhất."
+    }
+   ]
+  },
+  {
+   "id": "S04b",
+   "kind": "cards",
+   "bg": "teal",
+   "music": "bright",
+   "heading": "MORE MYTHS",
+   "lines": [
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "He is buried under the Capitol. No. There is an empty crypt under the Capitol that was meant for him. His will asked for Mount Vernon, and that is where his tomb is.",
+     "vi": "Ông được chôn dưới tòa Quốc hội. Không. Dưới tòa Quốc hội có một hầm mộ trống từng được dành cho ông. Nhưng di chúc của ông xin được an táng ở Mount Vernon, và mộ ông nằm ở đó.",
+     "card": {
+      "icon": "mountain",
+      "title": "Buried at the Capitol",
+      "sub": "no: his tomb is at Mount Vernon"
+     }
+    },
+    {
+     "id": "L025",
+     "mood": "tense",
+     "en": "He was a Republican, or a Democrat. Neither. He belonged to no party, and in his farewell address he warned Americans against the spirit of party.",
+     "vi": "Ông thuộc Đảng Cộng hòa, hoặc Đảng Dân chủ. Không đảng nào cả. Ông không thuộc đảng phái nào, và trong diễn văn từ biệt, ông còn cảnh báo người Mỹ về tinh thần bè phái.",
+     "card": {
+      "icon": "speech",
+      "title": "Party man",
+      "sub": "no party; warned against them"
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "warm",
+     "en": "George and Martha had children. Not together. Martha brought two children from her first marriage, and the couple later raised two of her grandchildren and several nieces and nephews.",
+     "vi": "George và Martha có con chung. Không. Martha có hai con riêng từ cuộc hôn nhân đầu, và về sau hai vợ chồng nuôi thêm hai đứa cháu nội ngoại của bà cùng vài cháu họ.",
+     "card": {
+      "icon": "elder_child",
+      "title": "Their own children",
+      "sub": "none; they raised Martha's"
+     }
+    },
+    {
+     "id": "L027",
+     "mood": "calm",
+     "en": "Notice a pattern? Most of these myths make him neater than he was. Taller, cleaner, more perfect. Like a statue instead of a man.",
+     "vi": "Bạn có thấy điểm chung? Phần lớn những huyền thoại này khiến ông gọn gàng hơn con người thật. Cao hơn, sạch sẽ hơn, hoàn hảo hơn. Như một bức tượng chứ không phải một con người."
+    },
+    {
+     "id": "L028",
+     "mood": "hushed",
+     "en": "The teeth story is the exception. The real version is stranger, and darker, than the myth.",
+     "vi": "Chuyện hàm răng là ngoại lệ. Phiên bản thật còn kỳ lạ hơn, và u tối hơn, chính huyền thoại."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "stage",
+   "set": "study",
+   "chapter_en": "3. The Teeth",
+   "chapter_vi": "3. Hàm răng",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "washington",
+     "x": 0.55,
+     "scale": 0.44,
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "candle",
+     "x": 0.27,
+     "y": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "Washington's teeth were a disaster for almost his whole adult life. He had his first tooth pulled in 1756, when he was twenty-four.",
+     "vi": "Răng của Washington là một thảm họa gần như suốt đời trưởng thành của ông. Ông nhổ chiếc răng đầu tiên năm 1756, khi mới hai mươi bốn tuổi.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L030",
+     "mood": "grave",
+     "en": "After that, it was nearly every year. Toothache, then the pliers. There were no painkillers worth the name.",
+     "vi": "Sau đó gần như năm nào cũng vậy. Đau răng, rồi đến cái kìm. Hồi ấy chưa có thuốc giảm đau nào đáng gọi là thuốc."
+    },
+    {
+     "id": "L031",
+     "mood": "tense",
+     "en": "By 1781, the year of Yorktown, he was wearing false teeth wired to the few real ones he had left.",
+     "vi": "Đến năm 1781, năm của trận Yorktown, ông đã đeo răng giả buộc dây vào mấy chiếc răng thật còn sót lại.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L032",
+     "mood": "grave",
+     "en": "When he took the oath as the first president, in 1789, he had exactly one tooth of his own.",
+     "vi": "Khi tuyên thệ nhậm chức tổng thống đầu tiên năm 1789, ông chỉ còn đúng một chiếc răng thật."
+    },
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "So what were his dentures made of? Not wood. Never wood. Wood swells when it gets wet, and it would rot in a mouth.",
+     "vi": "Vậy răng giả của ông làm bằng gì? Không phải gỗ. Không bao giờ là gỗ. Gỗ trương lên khi ướt, và sẽ mục trong miệng."
+    },
+    {
+     "id": "L034",
+     "mood": "wonder",
+     "en": "His dentist, John Greenwood, made him sets out of hippopotamus ivory, human teeth, animal teeth, and metals like lead, tin, copper and silver, with springs to hold them open.",
+     "vi": "Nha sĩ của ông, John Greenwood, làm cho ông những bộ răng từ ngà hà mã, răng người, răng động vật, và kim loại như chì, thiếc, đồng và bạc, có lò xo để giữ hàm mở ra.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L035",
+     "mood": "calm",
+     "en": "So where does wood come in? Ivory stains. After years of use, and plenty of wine, the dentures turned brown and cracked, and looked a lot like grained wood.",
+     "vi": "Vậy gỗ từ đâu ra? Ngà thì bị ố. Sau nhiều năm dùng, lại thêm rượu vang, bộ răng ngả nâu và rạn nứt, trông rất giống vân gỗ."
+    },
+    {
+     "id": "L036",
+     "mood": "grave",
+     "en": "The springs pushed his lips out, which is part of why his mouth looks so tight in his portraits. Greenwood pulled his last tooth in 1796.",
+     "vi": "Lò xo đẩy môi ông ra, đó là một phần lý do miệng ông trông mím chặt trong các bức chân dung. Greenwood nhổ chiếc răng cuối cùng của ông năm 1796."
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L032",
+     "text": "1789 · ONE TOOTH LEFT",
+     "style": "stamp"
+    },
+    {
+     "line": "L033",
+     "text": "NOT WOOD",
+     "style": "stamp"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "board",
+   "chapter_en": "4. Nine Teeth",
+   "chapter_vi": "4. Chín chiếc răng",
+   "music": "reflect",
+   "columns": [
+    "THE RECORD SAYS",
+    "WE DON'T KNOW"
+   ],
+   "lines": [
+    {
+     "id": "L037",
+     "mood": "grave",
+     "en": "There is one more part of this story, and it is not a myth. It is written down in Washington's own account books.",
+     "vi": "Còn một phần nữa của câu chuyện, và đó không phải huyền thoại. Nó được ghi lại trong chính sổ sách chi tiêu của Washington."
+    },
+    {
+     "id": "L038",
+     "mood": "grave",
+     "en": "In 1784, his estate manager recorded a payment to, quote, Negroes, for nine teeth. The money was paid on behalf of a French dentist, Jean-Pierre Le Mayeur.",
+     "vi": "Năm 1784, người quản lý điền trang của ông ghi một khoản chi trả cho, nguyên văn, những người da đen, cho chín chiếc răng. Tiền được trả thay cho một nha sĩ người Pháp, Jean-Pierre Le Mayeur.",
+     "note": {
+      "col": 0,
+      "text": "1784: paid for nine teeth"
+     }
+    },
+    {
+     "id": "L039",
+     "mood": "grave",
+     "en": "The people who gave up those teeth were enslaved. Their names were not written down.",
+     "vi": "Những người đã mất những chiếc răng đó là nô lệ. Tên của họ không được ghi lại.",
+     "note": {
+      "col": 0,
+      "text": "From enslaved people, unnamed"
+     }
+    },
+    {
+     "id": "L040",
+     "mood": "calm",
+     "en": "They were paid something. But when you are enslaved, saying no is not a real choice, and historians are careful about the word sold.",
+     "vi": "Họ có được trả tiền. Nhưng khi đã là nô lệ, từ chối không phải là một lựa chọn thật sự, và giới sử học rất thận trọng khi dùng chữ bán."
+    },
+    {
+     "id": "L041",
+     "mood": "hushed",
+     "en": "What we do not know is whether those nine teeth ended up in Washington's own mouth. The record does not say.",
+     "vi": "Điều ta không biết là chín chiếc răng đó có nằm trong miệng Washington hay không. Sổ sách không nói.",
+     "note": {
+      "col": 1,
+      "text": "Did they go into his dentures?"
+     }
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "We also do not know what Le Mayeur did with them. Dentists at the time sometimes tried to transplant teeth from one person to another.",
+     "vi": "Ta cũng không biết Le Mayeur đã dùng chúng vào việc gì. Nha sĩ thời đó đôi khi thử cấy răng của người này sang người khác.",
+     "note": {
+      "col": 1,
+      "text": "What the dentist did with them"
+     }
+    },
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "Mount Vernon, which looks after Washington's home today, puts this record up front in its own history of his teeth. It is part of his story, not a footnote.",
+     "vi": "Mount Vernon, nơi đang gìn giữ ngôi nhà của Washington ngày nay, đưa ghi chép này lên hàng đầu trong chính phần lịch sử về hàm răng của ông. Đó là một phần câu chuyện của ông, không phải chú thích bên lề."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "closingcard",
+   "set": "town",
+   "music": "reflect",
+   "end_title": "THE WASHINGTON MYTHS",
+   "next_en": "Next: how a colonial kitchen worked",
+   "cast": [
+    {
+     "char": "washington",
+     "x": 0.5,
+     "scale": 0.44
+    }
+   ],
+   "lines": [
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "So why do the myths stick? Because they are simple. A boy, a tree, a confession. Real life gave us something messier.",
+     "vi": "Vậy vì sao huyền thoại cứ bám mãi? Vì chúng đơn giản. Một cậu bé, một cái cây, một lời thú nhận. Đời thật thì rối rắm hơn nhiều.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L045",
+     "mood": "warm",
+     "en": "The real Washington lost a lot of battles, suffered through decades of toothache, and owned more than a hundred enslaved people at Mount Vernon.",
+     "vi": "Washington thật đã thua nhiều trận, chịu đau răng hàng chục năm, và sở hữu hơn một trăm nô lệ ở Mount Vernon."
+    },
+    {
+     "id": "L046",
+     "mood": "bright",
+     "en": "He also did something rare. After the war, he handed his command back to Congress and went home. Mount Vernon calls that his greatest legacy, and it is hard to argue.",
+     "vi": "Ông cũng làm một việc hiếm có. Sau chiến tranh, ông trao lại quyền chỉ huy cho Quốc hội rồi về nhà. Mount Vernon gọi đó là di sản lớn nhất của ông, và khó mà cãi lại.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L047",
+     "mood": "bright",
+     "en": "Thanks for watching. Next time, a step inside a colonial kitchen. Subscribe, and we'll see you there.",
+     "vi": "Cảm ơn bạn đã xem. Lần sau, ta sẽ bước vào một gian bếp thời thuộc địa. Hãy đăng ký kênh, hẹn gặp bạn ở đó."
+    }
+   ]
+  }
+ ]
+}

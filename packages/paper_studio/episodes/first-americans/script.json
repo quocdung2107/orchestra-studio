@@ -1,7 +1,7 @@
 {
  "id": "EP-T01",
  "slug": "first-americans",
- "status": "test draft (not fact-checked by Dung, not for publishing)",
+ "status": "EP-001 candidate: fact-checked 2026-12-24 (FACT_CHECK.md), awaiting Dung's review",
  "title_en": "The First Americans",
  "subtitle_en": "How people reached a new world in the Ice Age",
  "title_vi": "Những người châu Mỹ đầu tiên",
@@ -153,8 +153,8 @@
     {
      "id": "L008",
      "mood": "warm",
-     "en": "This is the story of the first Americans. And it is a story that is still being written.",
-     "vi": "Đây là câu chuyện về những người châu Mỹ đầu tiên. Và đó là một câu chuyện vẫn đang được viết tiếp."
+     "en": "This is the story of the first Americans. Some of it is still being argued over, right now.",
+     "vi": "Đây là câu chuyện về những người châu Mỹ đầu tiên. Có những phần vẫn đang được tranh luận, ngay lúc này."
     }
    ]
   },
@@ -169,8 +169,8 @@
     {
      "id": "L009",
      "mood": "calm",
-     "en": "To understand their journey, we first have to see the planet as it was.",
-     "vi": "Để hiểu hành trình của họ, trước hết ta phải nhìn thấy hành tinh này như nó từng là."
+     "en": "To follow them, we first have to see the planet the way it looked back then.",
+     "vi": "Muốn đi theo họ, trước hết ta phải nhìn Trái Đất như nó từng là."
     },
     {
      "id": "L010",
@@ -187,8 +187,8 @@
     {
      "id": "L012",
      "mood": "calm",
-     "en": "So much water was locked up in that ice that the oceans fell. Sea level dropped by around one hundred and twenty meters.",
-     "vi": "Băng giữ lại nhiều nước đến mức đại dương rút xuống. Mực nước biển hạ thấp khoảng một trăm hai mươi mét."
+     "en": "So much water was locked up in that ice that the oceans fell. Sea level dropped by as much as one hundred and thirty meters.",
+     "vi": "Băng giữ lại nhiều nước đến mức đại dương rút xuống. Mực nước biển hạ thấp tới khoảng một trăm ba mươi mét."
     },
     {
      "id": "L013",
@@ -228,7 +228,7 @@
     },
     {
      "line": "L012",
-     "text": "sea level −120 m",
+     "text": "sea level −130 m",
      "style": "stamp"
     },
     {
@@ -818,8 +818,8 @@
     {
      "id": "L054",
      "mood": "warm",
-     "en": "Then, near Folsom, New Mexico, came an astonishing find, at a site first noticed by a Black cowboy named George McJunkin.",
-     "vi": "Rồi gần Folsom, bang New Mexico, một phát hiện đáng kinh ngạc xuất hiện, tại địa điểm mà người đầu tiên chú ý đến là một chàng cao bồi da đen tên George McJunkin."
+     "en": "Then came a find near Folsom, New Mexico, at a site first spotted by a Black cowboy named George McJunkin.",
+     "vi": "Rồi đến một phát hiện gần Folsom, New Mexico, tại nơi lần đầu được một chàng cao bồi da đen tên George McJunkin để ý."
     },
     {
      "id": "L055",
@@ -872,8 +872,8 @@
     {
      "id": "L063",
      "mood": "tense",
-     "en": "And so a powerful idea was born: Clovis First. The Clovis people, it was said, were the first Americans. They came through the ice-free corridor, and spread across the continent hunting big game.",
-     "vi": "Và thế là một ý tưởng đầy sức nặng ra đời: thuyết Clovis đầu tiên. Người ta nói rằng người Clovis chính là những người châu Mỹ đầu tiên. Họ đi qua hành lang không băng, rồi tỏa khắp lục địa để săn thú lớn."
+     "en": "That gave rise to a big idea, known as Clovis First. The Clovis people, it was said, were the first Americans. They came through the ice-free corridor, and spread across the continent hunting big game.",
+     "vi": "Từ đó nảy ra một ý tưởng lớn, gọi là thuyết Clovis đầu tiên. Người ta cho rằng người Clovis là những người châu Mỹ đầu tiên. Họ đi qua hành lang không băng, rồi tỏa ra khắp lục địa săn thú lớn."
     },
     {
      "id": "L064",
@@ -1034,8 +1034,8 @@
     {
      "id": "L067",
      "mood": "wonder",
-     "en": "It was about fourteen and a half thousand years old. Older than Clovis, and more than twelve thousand kilometers south of Beringia.",
-     "vi": "Khu trại có tuổi khoảng mười bốn nghìn rưỡi năm. Cổ hơn Clovis, và nằm cách Beringia hơn mười hai nghìn cây số về phía nam."
+     "en": "His team dated it to about fourteen and a half thousand years ago. Older than Clovis, and more than twelve thousand kilometers south of Beringia.",
+     "vi": "Nhóm của ông xác định khu trại có tuổi khoảng mười bốn nghìn rưỡi năm. Cổ hơn Clovis, và nằm cách Beringia hơn mười hai nghìn cây số về phía nam."
     },
     {
      "id": "L068",
@@ -1046,14 +1046,14 @@
     {
      "id": "L069",
      "mood": "calm",
-     "en": "Many experts refused to believe it. In 1997, a group of leading archaeologists visited the site, examined the evidence, and agreed: Monte Verde was real.",
-     "vi": "Nhiều chuyên gia không chịu tin. Năm 1997, một nhóm nhà khảo cổ hàng đầu đến tận nơi, xem xét bằng chứng, và đi đến thống nhất: Monte Verde là có thật."
+     "en": "In 1997, a group of leading archaeologists visited the site and looked at the evidence. Most of them came away convinced.",
+     "vi": "Năm 1997, một nhóm nhà khảo cổ hàng đầu đến tận nơi xem xét bằng chứng. Phần lớn họ ra về với niềm tin rằng kết quả là đúng."
     },
     {
      "id": "L070",
      "mood": "bright",
-     "en": "Clovis First was broken.",
-     "vi": "Thuyết Clovis đầu tiên đã sụp đổ."
+     "en": "For most researchers, that was the end of Clovis First. But Monte Verde has a twist. In 2026, a study in the journal Science argued the site is only four to eight thousand years old. Dillehay's team says that study looked at the wrong layers. The fight is still going.",
+     "vi": "Với phần lớn giới nghiên cứu, thuyết Clovis đầu tiên đến đây là hết. Nhưng Monte Verde còn một khúc quanh. Năm 2026, một nghiên cứu trên tạp chí Science cho rằng khu trại chỉ khoảng bốn đến tám nghìn năm tuổi. Nhóm của Dillehay đáp lại rằng nghiên cứu đó lấy mẫu sai lớp đất. Cuộc tranh luận vẫn chưa ngã ngũ."
     },
     {
      "id": "L071",
@@ -1084,7 +1084,7 @@
     {
      "line": "L066",
      "place": "MONTE VERDE, CHILE",
-     "age": "~14,500 years ago",
+     "age": "~14,500 years? (disputed 2026)",
      "x": 0.62,
      "y": 0.86
     },
@@ -1106,7 +1106,7 @@
    "kinetic": [
     {
      "line": "L070",
-     "text": "CLOVIS FIRST — BROKEN",
+     "text": "CLOVIS FIRST — CRACKED",
      "style": "stamp"
     }
    ],
@@ -1142,8 +1142,8 @@
     {
      "id": "L075",
      "mood": "calm",
-     "en": "Whatever the route, what happened next is remarkable.",
-     "vi": "Dù đi theo con đường nào, điều xảy ra sau đó thật phi thường."
+     "en": "Whatever the route, what came next happened fast.",
+     "vi": "Dù đi đường nào, những gì diễn ra sau đó đến rất nhanh."
     },
     {
      "id": "L076",
@@ -1154,8 +1154,8 @@
     {
      "id": "L077",
      "mood": "warm",
-     "en": "They learned new lands at astonishing speed. Which plants were safe. Where the salmon ran. How to live at high altitude in the Andes, or in the heat of the Amazon.",
-     "vi": "Họ làm quen với những vùng đất mới với tốc độ đáng kinh ngạc. Cây nào ăn được. Cá hồi ngược dòng ở đâu. Cách sống ở độ cao của dãy Andes, hay trong cái nóng của rừng Amazon."
+     "en": "They learned new lands quickly. Which plants were safe. Where the salmon ran. How to live at high altitude in the Andes, or in the heat of the Amazon.",
+     "vi": "Họ học về những vùng đất mới rất nhanh. Cây nào ăn được. Cá hồi về đâu. Sống thế nào trên cao nguyên Andes, hay trong cái nóng của rừng Amazon."
     },
     {
      "id": "L078",
@@ -1261,8 +1261,8 @@
     {
      "id": "L084",
      "mood": "calm",
-     "en": "So what do we really know about the first Americans? Let us separate what is solid from what is still argued.",
-     "vi": "Vậy ta thực sự biết gì về những người châu Mỹ đầu tiên? Hãy tách bạch điều đã vững chắc với điều vẫn còn tranh cãi."
+     "en": "So what do we actually know about the first Americans? Let's sort what's solid from what's still argued.",
+     "vi": "Vậy rốt cuộc ta biết gì về những người châu Mỹ đầu tiên? Hãy tách cái chắc chắn ra khỏi cái còn đang tranh cãi."
     },
     {
      "id": "L085",
@@ -1273,8 +1273,8 @@
     {
      "id": "L086",
      "mood": "calm",
-     "en": "Solid: people were in the Americas before Clovis. Monte Verde settled that.",
-     "vi": "Vững chắc: con người đã có mặt ở châu Mỹ trước Clovis. Monte Verde đã khép lại tranh cãi đó."
+     "en": "Solid, for most researchers: people were here before Clovis. The Paisley Caves are the firmest case today, and White Sands may push the date much earlier.",
+     "vi": "Vững chắc, theo phần lớn giới nghiên cứu: con người đã ở đây trước Clovis. Hang Paisley là bằng chứng chắc nhất hiện nay, còn White Sands có thể đẩy mốc đó lùi xa hơn nhiều."
     },
     {
      "id": "L087",

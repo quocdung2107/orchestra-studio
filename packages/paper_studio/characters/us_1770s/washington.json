@@ -1,0 +1,45 @@
+{
+ "id": "CHR-00007",
+ "handle": "washington",
+ "name": "George Washington (general)",
+ "role": "Commander, Continental Army",
+ "period": "1775-1799",
+ "skin": "#E9BE9C",
+ "hair": {
+  "style": "queue",
+  "color": "#E6E0D4"
+ },
+ "headwear": {
+  "type": "tricorn",
+  "color": "ink",
+  "trim": "cream",
+  "cockade": "ink"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "hook",
+  "eyes": "narrow",
+  "brows": "angled",
+  "mouth": "frown",
+  "facial_hair": null,
+  "blush": true
+ },
+ "outfit": {
+  "type": "regimental",
+  "coat": "#2F4A6B",
+  "lapels": "buff",
+  "waistcoat": "buff",
+  "shirt": "cream",
+  "crossbelts": null,
+  "buttons": "mustard"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "buff",
+  "stockings": "cream",
+  "gaiters": null,
+  "shoes": "ink",
+  "buckle": null
+ },
+ "notes": "Continental general: blue coat with buff facings, buff waistcoat and breeches; own hair powdered, tied in a queue (Mount Vernon: he did not wear a wig)."
+}

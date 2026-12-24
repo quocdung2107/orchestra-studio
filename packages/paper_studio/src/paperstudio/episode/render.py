@@ -19,6 +19,7 @@ from pathlib import Path
 from ..style import load
 from . import kit
 from .scenes import SCENES, Ctx
+from .templates import TEMPLATES
 
 _STATE: dict = {}
 
@@ -33,9 +34,22 @@ def build(ep: Path, work: Path, chars: Path, geo: Path, only: set[str] | None = 
             continue
         t0 = time.perf_counter()
         sc = dict(sc, subtitle_en=script.get("subtitle_en"))
-        scenes.append(SCENES[sc["kind"]](ctx, sc, st))
+        scenes.append({**SCENES, **TEMPLATES}[sc["kind"]](ctx, sc, st))
         print(f"setup {sc['id']} {sc['kind']}: {time.perf_counter() - t0:.1f}s", flush=True)
     return script, tl, scenes
+
+
+def safe_frame_report(scenes, step: float = 0.1) -> list[str]:
+    """Every sampled moment where the camera would crop a registered keep box (chart, gauge, board text)."""
+    bad = []
+    for s in scenes:
+        n = int(s.dur / step)
+        for k in range(n + 1):
+            t = k * step
+            v = s.camera.violations(t, s.track(t))
+            if v:
+                bad.append(f"{s.sc['id']} t={s.start + t:7.2f}s crops {v[0]}")
+    return bad
 
 
 def _render_chunk(args) -> tuple[str, int, float]:
@@ -68,6 +82,7 @@ def main() -> None:
     ap.add_argument("--only", default=None, help="comma-separated scene ids")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--fps", type=int, default=kit.FPS)
+    ap.add_argument("--allow-crop", action="store_true", help="render even if safe-frame QA fails")
     ap.add_argument("--chunk-s", type=float, default=20.0)
     a = ap.parse_args()
     ep, work = Path(a.episode), Path(a.work)
@@ -77,6 +92,13 @@ def main() -> None:
     from .kinetic import _wipe_sheet
     _wipe_sheet(scenes[0].style.id, 77, scenes[0].style)  # cut once before forking
     t_setup = time.perf_counter() - t_all
+    bad = safe_frame_report(scenes)
+    if bad:
+        print("SAFE-FRAME QA FAILED:\n  " + "\n  ".join(bad[:20]), flush=True)
+        if not a.allow_crop:
+            raise SystemExit(2)
+    else:
+        print("safe-frame QA: ok", flush=True)
     if a.stills:
         sd = work / "stills"
         sd.mkdir(exist_ok=True)

@@ -1,0 +1,811 @@
+{
+ "id": "EP-B01",
+ "slug": "ben-franklin",
+ "status": "draft 2026-12-24, fact-checked (FACT_CHECK.md), awaiting Dung's review",
+ "title_en": "Benjamin Franklin",
+ "subtitle_en": "The printer who helped invent a country",
+ "title_vi": "Benjamin Franklin",
+ "subtitle_vi": "Người thợ in góp tay dựng nên một đất nước",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "storm",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "elder-scholar",
+     "x": 0.42,
+     "scale": 0.42
+    },
+    {
+     "char": "colonist-worker",
+     "x": 0.6,
+     "scale": 0.36,
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "kite",
+     "x": 0.62,
+     "y": 0.12,
+     "line": "L002",
+     "string_to": 0
+    },
+    {
+     "kind": "key",
+     "x": 0.47,
+     "y": 0.55,
+     "line": "L004"
+    }
+   ],
+   "lightning": [
+    "L003",
+    "L005"
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "Philadelphia, the summer of 1752. Dark clouds are rolling in over the fields outside town.",
+     "vi": "Philadelphia, mùa hè năm 1752. Mây đen đang kéo đến trên những cánh đồng ngoài thị trấn."
+    },
+    {
+     "id": "L002",
+     "mood": "tense",
+     "en": "A heavyset man in his forties walks out into the wind with a homemade silk kite. His son William helps him get it up.",
+     "vi": "Một người đàn ông đứng tuổi, dáng đậm, bước ra giữa gió với chiếc diều lụa tự làm. Con trai ông, William, giúp ông thả diều lên.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.36
+     }
+    },
+    {
+     "id": "L003",
+     "mood": "tense",
+     "en": "He stays dry under a shed. At the bottom of the wet string hangs an ordinary metal key.",
+     "vi": "Ông đứng dưới một mái che cho khỏi ướt. Ở cuối sợi dây diều ướt sũng là một chiếc chìa khóa kim loại bình thường.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L004",
+     "mood": "wonder",
+     "en": "He moves his knuckle close to the key, and a spark jumps across. Lightning, he is sure now, is electricity.",
+     "vi": "Ông đưa đốt ngón tay lại gần chiếc chìa khóa, và một tia lửa nhỏ bật ra. Giờ thì ông chắc chắn: tia chớp chính là điện.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L005",
+     "mood": "calm",
+     "en": "That man was Benjamin Franklin. Printer, writer, scientist, and later the most famous American in the world.",
+     "vi": "Người đàn ông đó là Benjamin Franklin. Thợ in, nhà văn, nhà khoa học, và về sau là người Mỹ nổi tiếng nhất thế giới."
+    },
+    {
+     "id": "L006",
+     "mood": "wonder",
+     "en": "So how did a runaway teenager with almost no schooling end up helping to invent a country?",
+     "vi": "Vậy làm sao một cậu thiếu niên bỏ trốn, gần như không được đi học, lại góp tay dựng nên cả một đất nước?"
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "PHILADELPHIA, 1752",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "town",
+   "music": "bright",
+   "title_en": "Benjamin Franklin",
+   "subtitle_en": "The printer who helped invent a country",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "bright",
+     "en": "This is the story of Benjamin Franklin.",
+     "vi": "Đây là câu chuyện về Benjamin Franklin."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "stage",
+   "set": "shop",
+   "chapter_en": "1. The Runaway",
+   "chapter_vi": "1. Cậu bé bỏ trốn",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "colonist-worker",
+     "x": 0.62,
+     "scale": 0.4,
+     "facing": -1
+    },
+    {
+     "char": "merchant",
+     "x": 0.3,
+     "scale": 0.42
+    }
+   ],
+   "props": [
+    {
+     "kind": "press",
+     "x": 0.12,
+     "y": 0.38
+    }
+   ],
+   "lines": [
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "Ben Franklin was born in Boston in January 1706. His father made candles and soap. Ben was the youngest son in a family of seventeen children.",
+     "vi": "Ben Franklin sinh ở Boston vào tháng Một năm 1706. Cha cậu làm nến và xà phòng. Ben là con trai út trong một gia đình có mười bảy người con."
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "He went to school for only about two years. After that, he taught himself, mostly by reading every book he could borrow.",
+     "vi": "Cậu chỉ đi học khoảng hai năm. Sau đó cậu tự học, chủ yếu bằng cách đọc mọi cuốn sách mượn được.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L010",
+     "mood": "warm",
+     "en": "At twelve, he was sent to work for his older brother James, a printer. The deal was an apprenticeship, which meant years of work for no wages.",
+     "vi": "Năm mười hai tuổi, cậu được gửi đến làm cho anh trai James, một thợ in. Đó là hợp đồng học việc, nghĩa là làm nhiều năm mà không có lương.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L011",
+     "mood": "bright",
+     "en": "In 1722, James's newspaper started getting funny letters from a widow called Silence Dogood. Readers loved her.",
+     "vi": "Năm 1722, tờ báo của James bắt đầu nhận được những lá thư hài hước của một bà góa tên Silence Dogood. Độc giả rất thích bà."
+    },
+    {
+     "id": "L012",
+     "mood": "bright",
+     "en": "There was no Silence Dogood. The letters came from sixteen-year-old Ben, who slipped them under the shop door at night.",
+     "vi": "Không hề có bà Silence Dogood nào. Những lá thư là của Ben mười sáu tuổi, cậu lén nhét chúng dưới cửa xưởng in vào ban đêm.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L013",
+     "mood": "tense",
+     "en": "When James found out, he was not amused. The brothers fought, and Ben decided he had had enough.",
+     "vi": "Khi James phát hiện ra, anh chẳng thấy buồn cười chút nào. Hai anh em cãi nhau, và Ben quyết định thế là đủ.",
+     "act": {
+      "who": 1,
+      "do": "gesture",
+      "face": 1
+     }
+    },
+    {
+     "id": "L014",
+     "mood": "tense",
+     "en": "In 1723, at seventeen, he broke his apprenticeship and slipped out of Boston on a boat, without telling his family.",
+     "vi": "Năm 1723, ở tuổi mười bảy, cậu bỏ hợp đồng học việc và lặng lẽ rời Boston bằng thuyền, không báo cho gia đình.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.95
+     }
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L008",
+     "text": "BOSTON, 1706",
+     "style": "label"
+    },
+    {
+     "line": "L011",
+     "text": "SILENCE DOGOOD",
+     "style": "stamp"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "town",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "colonist-worker",
+     "x": 0.08,
+     "scale": 0.4
+    },
+    {
+     "char": "colonial-woman",
+     "x": 0.7,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L015",
+     "mood": "warm",
+     "en": "He landed in Philadelphia tired, dirty, and almost broke. He had about one Dutch dollar and some copper coins in his pocket.",
+     "vi": "Cậu đặt chân đến Philadelphia, mệt lả, lấm lem và gần như rỗng túi. Trong túi chỉ còn khoảng một đồng đô la Hà Lan và vài đồng xu đồng.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.32
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "bright",
+     "en": "Hungry, he bought three big puffy rolls of bread. With no room in his pockets, he walked up Market Street with one under each arm, eating the third.",
+     "vi": "Đói bụng, cậu mua ba ổ bánh mì tròn to. Túi không còn chỗ, cậu đi dọc phố Market, mỗi bên nách kẹp một ổ, miệng ăn ổ thứ ba.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.52
+     }
+    },
+    {
+     "id": "L017",
+     "mood": "warm",
+     "en": "A young woman watched from a doorway and thought he looked ridiculous. Her name was Deborah Read. Years later, she became his wife.",
+     "vi": "Một cô gái đứng ở ngưỡng cửa nhìn ra và thấy cậu trông thật buồn cười. Tên cô là Deborah Read. Nhiều năm sau, cô trở thành vợ cậu.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L018",
+     "mood": "calm",
+     "en": "We know this scene because Franklin told it himself, in his autobiography. He liked a good story, especially one that started with him looking foolish.",
+     "vi": "Ta biết cảnh này vì chính Franklin kể lại trong tự truyện. Ông thích chuyện hay, nhất là chuyện mở đầu bằng cảnh ông trông ngốc nghếch."
+    },
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "He found work with a printer, and within a few years he had his own shop.",
+     "vi": "Cậu tìm được việc ở một xưởng in, và chỉ vài năm sau đã có xưởng riêng.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L015",
+     "text": "PHILADELPHIA, 1723",
+     "style": "label"
+    },
+    {
+     "line": "L016",
+     "text": "THREE PUFFY ROLLS",
+     "style": "stamp"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "2. The Busy Printer",
+   "chapter_vi": "2. Ông chủ xưởng in bận rộn",
+   "music": "bright",
+   "heading": "FRANKLIN'S PHILADELPHIA",
+   "lines": [
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "Franklin bought a newspaper, the Pennsylvania Gazette, in 1729, and made it one of the best in the colonies.",
+     "vi": "Năm 1729, Franklin mua lại tờ Pennsylvania Gazette và biến nó thành một trong những tờ báo hay nhất các thuộc địa.",
+     "card": {
+      "icon": "book",
+      "title": "The Gazette",
+      "sub": "his newspaper, from 1729"
+     }
+    },
+    {
+     "id": "L021",
+     "mood": "bright",
+     "en": "In 1732 he started Poor Richard's Almanack, a yearly book of weather, dates and jokes. Its short sayings are still quoted. Early to bed and early to rise.",
+     "vi": "Năm 1732, ông ra cuốn Niên lịch của Richard Nghèo, sách năm có thời tiết, ngày tháng và chuyện cười. Những câu châm ngôn ngắn của nó đến nay vẫn được trích. Ngủ sớm dậy sớm.",
+     "card": {
+      "icon": "calendar",
+      "title": "Poor Richard",
+      "sub": "an almanac, from 1732"
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "warm",
+     "en": "Books were expensive, so he got friends to pool their money and share them. That became the Library Company of Philadelphia, in 1731.",
+     "vi": "Sách thì đắt, nên ông rủ bạn bè góp tiền mua chung để cùng đọc. Từ đó ra đời Library Company of Philadelphia, năm 1731.",
+     "card": {
+      "icon": "book",
+      "title": "A library",
+      "sub": "shared books, 1731"
+     }
+    },
+    {
+     "id": "L023",
+     "mood": "tense",
+     "en": "Wooden cities burned easily. In 1736 he helped organize a volunteer fire company.",
+     "vi": "Thành phố toàn nhà gỗ rất dễ cháy. Năm 1736, ông giúp lập một đội cứu hỏa tình nguyện.",
+     "card": {
+      "icon": "fire",
+      "title": "Fire company",
+      "sub": "volunteers, 1736"
+     }
+    },
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "He also helped start a hospital, an academy that grew into the University of Pennsylvania, and a society for science.",
+     "vi": "Ông còn góp sức lập một bệnh viện, một học viện về sau thành Đại học Pennsylvania, và một hội khoa học.",
+     "card": {
+      "icon": "hand",
+      "title": "Hospital, school",
+      "sub": "and a science society"
+     }
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "And he ran the post office. As a postmaster, he made the mail faster and more regular across the colonies.",
+     "vi": "Ông còn phụ trách bưu điện. Làm giám đốc bưu điện, ông giúp thư từ đi nhanh và đều đặn hơn khắp các thuộc địa.",
+     "card": {
+      "icon": "globe",
+      "title": "The post",
+      "sub": "faster mail"
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "warm",
+     "en": "By his early forties, Franklin was rich enough to hand the daily work of his business to a partner. He wanted time for something else.",
+     "vi": "Khoảng ngoài bốn mươi tuổi, Franklin đã đủ giàu để giao việc kinh doanh hằng ngày cho một người cộng sự. Ông muốn dành thời gian cho chuyện khác."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "study",
+   "chapter_en": "3. Catching Lightning",
+   "chapter_vi": "3. Bắt tia chớp",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "elder-scholar",
+     "x": 0.55,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "jar",
+     "x": 0.33,
+     "y": 0.62,
+     "line": "L028"
+    },
+    {
+     "kind": "candle",
+     "x": 0.25,
+     "y": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "id": "L027",
+     "mood": "wonder",
+     "en": "That something else was electricity. In the 1740s it was a fashionable mystery. People paid to watch sparks fly at parties.",
+     "vi": "Chuyện khác đó là điện. Những năm 1740, điện là một bí ẩn thời thượng. Người ta trả tiền để xem tia lửa bắn ra trong các buổi tiệc."
+    },
+    {
+     "id": "L028",
+     "mood": "calm",
+     "en": "Franklin stored charge in glass jars, called Leyden jars, and ran experiment after experiment. He gave us words we still use, like battery, positive and negative.",
+     "vi": "Franklin tích điện trong những bình thủy tinh gọi là bình Leyden, và làm hết thí nghiệm này đến thí nghiệm khác. Ông để lại cho ta những từ vẫn dùng đến nay, như pin, dương và âm.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "His big idea was simple. If lightning is electricity, a pointed iron rod on a roof could lead it safely into the ground.",
+     "vi": "Ý tưởng lớn của ông rất đơn giản. Nếu tia chớp là điện, thì một thanh sắt nhọn trên mái nhà có thể dẫn nó xuống đất một cách an toàn.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L030",
+     "mood": "tense",
+     "en": "In May 1752, a French scientist named Dalibard tested Franklin's idea with a tall iron pole, and it worked. That was about a month before the famous kite.",
+     "vi": "Tháng Năm năm 1752, một nhà khoa học Pháp tên Dalibard thử ý tưởng của Franklin bằng một cây cột sắt cao, và nó thành công. Đó là khoảng một tháng trước chuyến thả diều nổi tiếng."
+    },
+    {
+     "id": "L031",
+     "mood": "hushed",
+     "en": "And here is where the story gets less tidy. Franklin's own report of the kite, published that October, is short. It does not even say he did it himself.",
+     "vi": "Và đến đây câu chuyện bắt đầu kém gọn gàng. Bản tường thuật của chính Franklin về chiếc diều, đăng vào tháng Mười năm đó, rất ngắn. Nó còn không nói rõ chính ông đã làm."
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "The detailed version, with the shed and the key and his son, comes from the scientist Joseph Priestley, writing fifteen years later from what Franklin told him.",
+     "vi": "Phiên bản chi tiết, có mái che, chìa khóa và cậu con trai, đến từ nhà khoa học Joseph Priestley, viết lại mười lăm năm sau theo lời Franklin kể."
+    },
+    {
+     "id": "L033",
+     "mood": "tense",
+     "en": "A few historians have argued the kite flight may never have happened. Most, including Franklin's biographers, think it did, and say he had no habit of inventing results.",
+     "vi": "Một vài nhà sử học cho rằng chuyến thả diều có thể chưa từng diễn ra. Phần lớn, kể cả những người viết tiểu sử Franklin, tin là có, và nói ông không có thói bịa kết quả."
+    },
+    {
+     "id": "L034",
+     "mood": "grave",
+     "en": "One thing is not in doubt. The kite was not struck by lightning. A direct strike would almost certainly have killed him. In 1753 a scientist in Russia, Georg Richmann, was killed repeating this kind of experiment.",
+     "vi": "Có một điều chắc chắn. Chiếc diều không bị sét đánh trúng. Nếu bị đánh trực tiếp, gần như chắc chắn ông đã chết. Năm 1753, một nhà khoa học ở Nga, Georg Richmann, đã thiệt mạng khi làm lại kiểu thí nghiệm này."
+    },
+    {
+     "id": "L035",
+     "mood": "bright",
+     "en": "Lightning rods spread across America and Europe. Franklin never took out a patent on them. He thought inventions should be shared.",
+     "vi": "Cột thu lôi lan khắp châu Mỹ và châu Âu. Franklin chưa bao giờ đăng ký bằng sáng chế cho nó. Ông cho rằng phát minh nên được chia sẻ.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L030",
+     "text": "MAY 1752 · FRANCE",
+     "style": "stamp"
+    },
+    {
+     "line": "L031",
+     "text": "OCTOBER 1752 · HIS OWN REPORT",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "4. Join, or Die",
+   "chapter_vi": "4. Đoàn kết hay là chết",
+   "music": "tension",
+   "headline": "THE PENNSYLVANIA GAZETTE, MAY 1754",
+   "snake": true,
+   "lines": [
+    {
+     "id": "L036",
+     "mood": "tense",
+     "en": "By 1754, Britain and France were sliding toward war over North America. Franklin thought the colonies were too divided to defend themselves.",
+     "vi": "Đến năm 1754, Anh và Pháp đang trượt dần vào chiến tranh để tranh giành Bắc Mỹ. Franklin cho rằng các thuộc địa quá chia rẽ để tự bảo vệ mình."
+    },
+    {
+     "id": "L037",
+     "mood": "bright",
+     "en": "So he printed a cartoon in his newspaper. A snake cut into pieces, each piece labeled with a colony. Underneath, three words. Join, or die.",
+     "vi": "Vì vậy ông in một bức tranh biếm họa trên báo. Một con rắn bị chặt thành nhiều khúc, mỗi khúc ghi tên một thuộc địa. Bên dưới là ba chữ: Đoàn kết, hay là chết."
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "It is often called the first American political cartoon. His plan to unite the colonies that year, the Albany Plan, went nowhere. The snake stuck around.",
+     "vi": "Bức tranh thường được gọi là tranh biếm họa chính trị đầu tiên của nước Mỹ. Kế hoạch thống nhất các thuộc địa ông đưa ra năm đó, Kế hoạch Albany, không đi đến đâu. Nhưng con rắn thì ở lại."
+    },
+    {
+     "id": "L039",
+     "mood": "calm",
+     "en": "In 1757 Pennsylvania sent him to London to argue its case. He would spend most of the next eighteen years in England.",
+     "vi": "Năm 1757, Pennsylvania cử ông sang London để lo việc cho thuộc địa. Ông sống phần lớn mười tám năm sau đó ở Anh."
+    },
+    {
+     "id": "L040",
+     "mood": "tense",
+     "en": "In 1766 he stood in front of the House of Commons and answered questions about the hated Stamp Act. Weeks later, Parliament repealed it.",
+     "vi": "Năm 1766, ông đứng trước Hạ viện Anh trả lời chất vấn về Đạo luật Tem bị căm ghét. Vài tuần sau, Quốc hội bãi bỏ đạo luật đó."
+    },
+    {
+     "id": "L041",
+     "mood": "grave",
+     "en": "Then came January 1774. At a hearing in a room called the Cockpit, the lawyer Alexander Wedderburn attacked Franklin for over an hour in front of Britain's top officials.",
+     "vi": "Rồi đến tháng Một năm 1774. Trong một phiên điều trần ở căn phòng gọi là Cockpit, luật sư Alexander Wedderburn công kích Franklin suốt hơn một tiếng trước mặt các quan chức cao nhất nước Anh."
+    },
+    {
+     "id": "L042",
+     "mood": "grave",
+     "en": "Franklin stood still and said nothing. The next day he was fired as postmaster.",
+     "vi": "Franklin đứng im, không nói một lời. Ngày hôm sau, ông bị cách chức giám đốc bưu điện."
+    },
+    {
+     "id": "L043",
+     "mood": "tense",
+     "en": "The man who had worked for years to keep the empire together was finished with it. In 1775 he sailed home.",
+     "vi": "Người đã bỏ ra nhiều năm để giữ đế chế khỏi tan vỡ giờ đã hết kiên nhẫn. Năm 1775, ông lên tàu về nhà."
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L041",
+     "text": "THE COCKPIT, 1774",
+     "style": "stamp"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "timeline",
+   "chapter_en": "5. The Old Man in Paris",
+   "chapter_vi": "5. Ông già ở Paris",
+   "music": "warm",
+   "heading": "A REVOLUTION, LATE IN LIFE",
+   "lines": [
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "Franklin was nearly seventy when the Revolutionary War began. He was the oldest of the famous founders, by a lot.",
+     "vi": "Franklin đã gần bảy mươi tuổi khi Chiến tranh Cách mạng bắt đầu. Ông là người lớn tuổi nhất trong các nhà lập quốc nổi tiếng, hơn hẳn những người còn lại.",
+     "year": "1775",
+     "label": "home from London, war begins"
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "In 1776 he was one of five men chosen to draft the Declaration of Independence. Thomas Jefferson wrote it. Franklin made a few edits.",
+     "vi": "Năm 1776, ông là một trong năm người được giao soạn Tuyên ngôn Độc lập. Thomas Jefferson viết bản thảo. Franklin sửa vài chỗ.",
+     "year": "1776",
+     "label": "Declaration of Independence"
+    },
+    {
+     "id": "L046",
+     "mood": "grave",
+     "en": "His own son did not follow him. William Franklin, the royal governor of New Jersey, stayed loyal to the king. Father and son never really made peace.",
+     "vi": "Chính con trai ông không đi theo ông. William Franklin, thống đốc hoàng gia của New Jersey, vẫn trung thành với nhà vua. Hai cha con không bao giờ thật sự làm lành."
+    },
+    {
+     "id": "L047",
+     "mood": "bright",
+     "en": "That December, Franklin arrived in France. Paris went wild for him. His face appeared on medals, rings and snuffboxes.",
+     "vi": "Tháng Mười Hai năm đó, Franklin đến Pháp. Paris phát cuồng vì ông. Gương mặt ông xuất hiện trên huy chương, nhẫn và hộp thuốc lá hít.",
+     "year": "1776",
+     "label": "Franklin arrives in Paris"
+    },
+    {
+     "id": "L048",
+     "mood": "warm",
+     "en": "He played the part well. He wore a plain fur cap instead of a wig, so the French saw a simple, wise man from the wild New World.",
+     "vi": "Ông đóng vai rất khéo. Ông đội một chiếc mũ lông giản dị thay cho tóc giả, để người Pháp thấy một ông già hiền triết, chất phác đến từ Tân Thế giới hoang dã."
+    },
+    {
+     "id": "L049",
+     "mood": "tense",
+     "en": "It worked. In 1778, France signed a treaty of alliance with the United States. French money, ships and soldiers followed.",
+     "vi": "Và nó hiệu quả. Năm 1778, Pháp ký hiệp ước liên minh với Hợp chúng quốc. Tiền, tàu và quân lính Pháp lần lượt kéo đến.",
+     "year": "1778",
+     "label": "alliance with France"
+    },
+    {
+     "id": "L050",
+     "mood": "calm",
+     "en": "In 1783 he helped negotiate the Treaty of Paris, which ended the war and made Britain recognize American independence.",
+     "vi": "Năm 1783, ông góp phần đàm phán Hiệp ước Paris, chấm dứt chiến tranh và buộc nước Anh công nhận nền độc lập của Mỹ.",
+     "year": "1783",
+     "label": "Treaty of Paris, peace"
+    },
+    {
+     "id": "L051",
+     "mood": "warm",
+     "en": "In 1787, at eighty-one, he sat through the long, hot summer of the Constitutional Convention in Philadelphia.",
+     "vi": "Năm 1787, ở tuổi tám mươi mốt, ông ngồi suốt mùa hè dài và nóng bức của Hội nghị Lập hiến ở Philadelphia.",
+     "year": "1787",
+     "label": "the Constitution"
+    },
+    {
+     "id": "L052",
+     "mood": "bright",
+     "en": "He is often described as the only person who signed all four of the key papers: the Declaration, the alliance with France, the peace with Britain, and the Constitution.",
+     "vi": "Ông thường được nhắc đến là người duy nhất ký cả bốn văn kiện then chốt: bản Tuyên ngôn, hiệp ước liên minh với Pháp, hòa ước với Anh, và bản Hiến pháp."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "board",
+   "chapter_en": "6. The Hard Part",
+   "chapter_vi": "6. Phần khó nói",
+   "music": "reflect",
+   "columns": [
+    "EARLIER",
+    "LATER"
+   ],
+   "lines": [
+    {
+     "id": "L053",
+     "mood": "grave",
+     "en": "There is a part of Franklin's story that is harder to tell, and it matters.",
+     "vi": "Có một phần trong câu chuyện của Franklin khó kể hơn, và nó quan trọng."
+    },
+    {
+     "id": "L054",
+     "mood": "grave",
+     "en": "For much of his life, Franklin enslaved people. Men he owned worked in his house and shop.",
+     "vi": "Trong phần lớn cuộc đời, Franklin sở hữu nô lệ. Những người đàn ông thuộc quyền sở hữu của ông làm việc trong nhà và xưởng in.",
+     "note": {
+      "col": 0,
+      "text": "He owned enslaved people"
+     }
+    },
+    {
+     "id": "L055",
+     "mood": "grave",
+     "en": "His newspaper, the Gazette, printed advertisements for the sale of enslaved people, and for the capture of those who ran away.",
+     "vi": "Tờ Gazette của ông đăng quảng cáo bán nô lệ, và cả quảng cáo truy bắt những người bỏ trốn.",
+     "note": {
+      "col": 0,
+      "text": "His paper ran slave-sale ads"
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "Over the years his views changed. Visiting a school for Black children in Philadelphia, he wrote that their abilities were in every way equal to those of white children.",
+     "vi": "Theo năm tháng, quan điểm của ông thay đổi. Sau khi thăm một trường học cho trẻ em da đen ở Philadelphia, ông viết rằng khả năng của các em hoàn toàn ngang bằng trẻ em da trắng.",
+     "note": {
+      "col": 1,
+      "text": "His views changed over time"
+     }
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "In 1787 he became president of the Pennsylvania society working to end slavery.",
+     "vi": "Năm 1787, ông trở thành chủ tịch hội chống chế độ nô lệ ở Pennsylvania.",
+     "note": {
+      "col": 1,
+      "text": "1787: leads an abolition society"
+     }
+    },
+    {
+     "id": "L058",
+     "mood": "tense",
+     "en": "In February 1790, he signed a petition asking the new Congress to end slavery and the slave trade. It was his last public act.",
+     "vi": "Tháng Hai năm 1790, ông ký một bản kiến nghị đề nghị Quốc hội mới chấm dứt chế độ nô lệ và nạn buôn nô lệ. Đó là việc công cuối cùng của ông.",
+     "note": {
+      "col": 1,
+      "text": "1790: petitions Congress"
+     }
+    },
+    {
+     "id": "L059",
+     "mood": "grave",
+     "en": "Congress shelved it. Lawmakers from the South attacked the petition, and a committee said the Constitution kept Congress from acting on the slave trade until 1808.",
+     "vi": "Quốc hội gác nó lại. Các nghị sĩ miền Nam công kích bản kiến nghị, và một ủy ban kết luận rằng Hiến pháp không cho Quốc hội can thiệp vào việc buôn nô lệ trước năm 1808."
+    },
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "Historians still argue about how to weigh the early Franklin against the late one. Both are part of the record.",
+     "vi": "Các nhà sử học vẫn tranh luận nên đánh giá Franklin thời trẻ và Franklin lúc về già ra sao. Cả hai đều là một phần của sự thật lịch sử."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "closingcard",
+   "set": "town",
+   "music": "reflect",
+   "end_title": "BENJAMIN FRANKLIN",
+   "next_en": "Next: Tisquantum, the man who knew two worlds",
+   "cast": [
+    {
+     "char": "elder-scholar",
+     "x": 0.5,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L061",
+     "mood": "grave",
+     "en": "Franklin died in Philadelphia on April 17, 1790, at eighty-four. Thousands of people came out for his funeral.",
+     "vi": "Franklin qua đời ở Philadelphia ngày 17 tháng Tư năm 1790, thọ tám mươi tư tuổi. Hàng nghìn người đã đến đưa tiễn ông.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L062",
+     "mood": "warm",
+     "en": "He had started out as a runaway with three rolls of bread. He ended up as the face of a new nation.",
+     "vi": "Ông khởi đầu là một cậu bé bỏ trốn với ba ổ bánh mì. Ông kết thúc cuộc đời như gương mặt của một quốc gia mới."
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "If you remember three things, make it these. He built things people could share: libraries, fire companies, the post. He turned a scientific guess into a tool that saved lives. And he changed his mind, late, about the biggest wrong of his time.",
+     "vi": "Nếu chỉ nhớ ba điều, hãy nhớ những điều này. Ông xây dựng những thứ mọi người cùng dùng: thư viện, đội cứu hỏa, bưu điện. Ông biến một giả thuyết khoa học thành công cụ cứu người. Và ông đã thay đổi suy nghĩ, dù muộn, về điều sai trái lớn nhất của thời mình.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "bright",
+     "en": "Thanks for watching. Next time: Tisquantum, the man who knew two worlds. Subscribe so you don't miss it.",
+     "vi": "Cảm ơn bạn đã xem. Lần sau: Tisquantum, người hiểu cả hai thế giới. Hãy đăng ký kênh để không bỏ lỡ."
+    }
+   ]
+  }
+ ]
+}

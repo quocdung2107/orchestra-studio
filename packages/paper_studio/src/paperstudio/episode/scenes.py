@@ -138,6 +138,8 @@ class Scene:
                 "focus" in ln or "zoom" in ln}
         impacts = [self.by_id[k["line"]][0] + 0.47 for k in sc.get("kinetic", []) if k["style"] == "stamp"]
         self.camera = Camera(cam_lines, self.focus, self.dur, over, impacts, self.max_zoom)
+        for t0, t1, box in self.keep_boxes():
+            self.camera.keep(t0, t1, box)
         self.inserts = Inserts(self, sc.get("inserts", []))
 
     def setup(self) -> None:  # cut paper here
@@ -166,6 +168,10 @@ class Scene:
         if not last and t > self.dur - WIPE_S:
             wipe(fr, self.style, (t - (self.dur - WIPE_S)) / WIPE_S, entering=True)
         return fr
+
+    def keep_boxes(self) -> list[tuple[float, float, tuple[float, float, float, float]]]:
+        """Painted elements the camera must never crop: (t0, t1, (x0, y0, x1, y1)), local seconds, frame px."""
+        return []
 
     def track(self, t: float):
         """Optional moving subject the camera should follow (screen px of the painted frame)."""
@@ -357,6 +363,9 @@ class MapIce(Scene):
         self.gauge = cut((150, 560), lambda d: d.rectangle([0, 0, 150, 560], fill=self.c("cream")), self.style, seed=31)
         self.max_zoom = 1.15
 
+    def keep_boxes(self):  # the sea-level gauge and its "−120 m" label (v2 cropped it at 1:35)
+        return [(self.L(3)[0] + 0.2, self.L(6)[1], (W - 236, 254, W - 74, 860))]
+
     def paint(self, t):
         m = self.m
         a = smooth((t - self.L(4)[0]) / (self.L(6)[1] - self.L(4)[0]))
@@ -378,7 +387,7 @@ class MapIce(Scene):
             d.rectangle([x0 + 40, top, x0 + 110, y0 + 500], fill=self.c("teal"))
             d.line([(x0 + 30, y0 + 60), (x0 + 120, y0 + 60)], fill=self.c("ink"), width=3)
             d.text((x0 + 75, y0 + 30), "SEA", font=font("type", 28), fill=self.c("ink"), anchor="mm")
-            d.text((x0 + 75, y0 + 530), f"−{int(120 * lvl)} m", font=font("stamp", 44), fill=self.c("rust"), anchor="mm")
+            d.text((x0 + 75, y0 + 530), f"−{int(130 * lvl)} m", font=font("stamp", 44), fill=self.c("rust"), anchor="mm")
         lab = window(t, self.L(3)[0], self.L(5)[0] + 1.0, 0.5)
         if lab > 0:
             d = ImageDraw.Draw(fr)
