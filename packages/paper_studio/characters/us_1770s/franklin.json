@@ -1,0 +1,46 @@
+{
+ "id": "CHR-00021",
+ "handle": "franklin",
+ "name": "Benjamin Franklin (1778)",
+ "role": "printer, scientist, diplomat",
+ "period": "1770-1790",
+ "skin": "#E6BC9A",
+ "hair": {
+  "style": "loose",
+  "color": "#D9D5CC"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "round",
+  "nose": "round",
+  "eyes": "dot",
+  "brows": "normal",
+  "brow_color": "#E4E0D8",
+  "mouth": "thin",
+  "age": "old",
+  "glasses": false,
+  "facial_hair": "none",
+  "facial_hair_color": "#D8D4CC",
+  "double_chin": true,
+  "collar": "fur",
+  "collar_color": "cream",
+  "iris": "#6A5A48"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#7A4632",
+  "waistcoat": "#8A5A3C",
+  "shirt": "cream",
+  "buttons": "bark"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#7A4632",
+  "stockings": "cream",
+  "shoes": "ink",
+  "buckle": "mustard"
+ },
+ "notes": "Based on Joseph-Siffred Duplessis's 1778 oil portrait (the 'fur collar' Franklin): long thin grey hair, high bald crown, full face with double chin, no wig, reddish-brown coat with fur collar, white stock. Simplified paper version."
+}

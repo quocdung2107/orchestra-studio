@@ -39,7 +39,7 @@ DEFAULTS: dict[str, Any] = {
     "build": "average",  # slim | average | stout
     "skin": "#E9BE96",
     "hair": {"style": "queue", "color": "bark"},  # queue | loose | bun | wig | short | none
-    "headwear": {"type": "tricorn", "color": "ink", "trim": None},  # tricorn | mob_cap | knit_cap | capotain | brim_hat | fur_hood | none
+    "headwear": {"type": "tricorn", "color": "ink", "trim": None},  # tricorn | mob_cap | knit_cap | capotain | brim_hat | fur_hood | fur_cap | none
     "face": {"head_shape": "oval", "nose": "straight", "eyes": "oval", "iris": "bark", "brows": "normal", "brow_color": None,
              "mouth": "line", "facial_hair": "none", "facial_hair_color": None, "age": "adult", "glasses": False,
              "blush": True, "lashes": False, "freckles": False, "double_chin": False,
@@ -433,6 +433,13 @@ class _Builder:
         elif fa["collar"] == "band":  # flat falling band collar (1620s, plainer dress)
             d.polygon([(960, 560), (1080, 560), (1110, 640), (1020, 660), (940, 640)], fill=col)
             d.line([(1020, 565), (1020, 655)], fill=edge, width=4)
+        elif fa["collar"] == "fur":  # fur-trimmed coat collar over a white stock (Duplessis 1778 portrait)
+            fur = _shade(self.c(self.s["outfit"]["coat"]), 0.62)
+            for k, (x, y) in enumerate([(905, 590), (930, 618), (1068, 600), (1088, 632), (1098, 668), (1102, 706),
+                                        (1100, 744), (1096, 782)]):  # round the back of the neck, then down the front edge
+                d.ellipse([x - 32, y - 26, x + 32, y + 26], fill=_shade(fur, 0.9 + 0.1 * (k % 2)))
+            d.polygon([(1012, 556), (1066, 556), (1078, 600), (1052, 640), (1018, 616)], fill=col)  # white stock
+            d.line([(1040, 590), (1046, 630)], fill=edge, width=3)
         else:
             raise ValueError(f"collar {fa['collar']!r}")
 
@@ -466,6 +473,12 @@ class _Builder:
                 rx, ry = 1060 + 88 * math.cos(math.radians(a)), 445 + 120 * math.sin(math.radians(a))
                 d.ellipse([rx - 30, ry - 30, rx + 30, ry + 30], fill=ruff)
             d.ellipse([985, 335, 1140, 560], fill=(0, 0, 0, 0))  # face opening (transparent)
+        elif hw["type"] == "fur_cap":  # soft marten-fur cap (Franklin in Paris, 1777 Cochin engraving)
+            d.chord([905, 250, 1105, 450], 180, 360, fill=col)
+            for x in range(915, 1100, 22):  # ragged fur edge over the brow
+                d.ellipse([x - 16, 330, x + 16, 372], fill=_shade(col, 0.9 + 0.08 * ((x // 22) % 2)))
+            for x, y in ((960, 290), (1010, 275), (1055, 292), (990, 315), (1040, 318)):
+                d.arc([x - 14, y - 10, x + 14, y + 10], 200, 340, fill=_shade(col, 0.75), width=4)
         elif hw["type"] == "capotain":  # tall crowned hat of the 1600s-1620s with a band
             d.polygon([(945, 345), (965, 175), (1080, 170), (1095, 345)], fill=col)
             d.ellipse([960, 155, 1085, 195], fill=_shade(col, 1.12))

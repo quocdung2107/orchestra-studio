@@ -155,6 +155,50 @@
    ]
   },
   {
+   "id": "S02b",
+   "kind": "portrait",
+   "bg": "bark",
+   "char": "franklin",
+   "name": "Benjamin Franklin",
+   "source": "After the 1778 oil portrait by Joseph-Siffred Duplessis, painted from life in Paris",
+   "music": "reflect",
+   "lines": [
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "Before we go back to the beginning, here's the face most people know.",
+     "vi": "Trước khi quay về điểm khởi đầu, đây là gương mặt mà hầu hết mọi người đều biết."
+    },
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "This is based on a portrait painted from life in Paris in 1778, by the French artist Joseph-Siffred Duplessis. Franklin was seventy-two.",
+     "vi": "Hình này dựa trên bức chân dung vẽ trực tiếp ở Paris năm 1778, của họa sĩ Pháp Joseph-Siffred Duplessis. Khi đó Franklin bảy mươi hai tuổi.",
+     "fact": "Painted from life: Paris, 1778"
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "Look at what's missing. No powdered wig. Just his own thin grey hair, a plain brown coat, and a fur collar.",
+     "vi": "Hãy để ý thứ không có ở đây. Không bộ tóc giả rắc phấn. Chỉ có mái tóc bạc thưa của chính ông, chiếc áo khoác nâu giản dị, và cổ áo lông thú.",
+     "fact": "No wig: his own grey hair"
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "That plain look was partly a choice. We'll see why when we get to France.",
+     "vi": "Vẻ giản dị đó một phần là có chủ ý. Ta sẽ thấy lý do khi câu chuyện đến nước Pháp."
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "And if his face seems familiar, that's because the portrait on today's hundred-dollar bill is based on a Duplessis painting too.",
+     "vi": "Và nếu gương mặt này trông quen, đó là vì chân dung trên tờ một trăm đô la ngày nay cũng dựa trên một bức tranh của Duplessis.",
+     "fact": "Model for the $100 bill portrait"
+    }
+   ]
+  },
+  {
    "id": "S03",
    "kind": "stage",
    "set": "shop",
@@ -434,7 +478,7 @@
    "music": "mystery",
    "cast": [
     {
-     "char": "elder-scholar",
+     "char": "franklin",
      "x": 0.55,
      "scale": 0.42,
      "facing": -1
@@ -535,11 +579,84 @@
    ]
   },
   {
+   "id": "S06b",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "4. More Than Lightning",
+   "chapter_vi": "4. Không chỉ có tia sét",
+   "music": "bright",
+   "heading": "FRANKLIN'S WORKSHOP",
+   "lines": [
+    {
+     "id": "L070",
+     "mood": "bright",
+     "en": "The kite is the famous story. But Franklin tinkered with almost everything around him.",
+     "vi": "Con diều là câu chuyện nổi tiếng. Nhưng Franklin mày mò với gần như mọi thứ xung quanh ông."
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "In 1742 he designed a new kind of fireplace, an iron stove set out from the wall, that heated a room better and wasted less wood. People still call it the Franklin stove.",
+     "vi": "Năm 1742, ông thiết kế một kiểu lò sưởi mới, một chiếc lò bằng sắt đặt cách tường, sưởi phòng tốt hơn và tốn ít củi hơn. Người ta vẫn gọi nó là lò Franklin.",
+     "card": {
+      "icon": "fire",
+      "title": "the Franklin stove",
+      "sub": "1742"
+     }
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "As his eyes got worse, he got tired of switching between two pairs of glasses. So he had the lenses cut in half and joined, one for far away on top, one for reading below. Bifocals.",
+     "vi": "Khi mắt kém đi, ông chán cảnh phải đổi qua lại giữa hai cặp kính. Thế là ông cho cắt đôi tròng kính rồi ghép lại, phần trên để nhìn xa, phần dưới để đọc. Kính hai tròng ra đời.",
+     "card": {
+      "icon": "book",
+      "title": "bifocals",
+      "sub": "two lenses in one frame"
+     }
+    },
+    {
+     "id": "L073",
+     "mood": "wonder",
+     "en": "In 1761 he built a musical instrument from spinning glass bowls. You touched the wet rims with your fingers, and they sang. He called it the armonica.",
+     "vi": "Năm 1761, ông chế ra một nhạc cụ từ những chiếc bát thủy tinh xoay tròn. Chạm ngón tay ướt vào vành bát, chúng sẽ ngân lên. Ông gọi nó là armonica.",
+     "card": {
+      "icon": "sun",
+      "title": "the glass armonica",
+      "sub": "1761"
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "Some inventions were personal. When his brother John suffered from bladder stones, Franklin designed a flexible catheter for him, in 1752.",
+     "vi": "Có những phát minh rất riêng tư. Khi anh trai John bị sỏi bàng quang, Franklin thiết kế cho anh một ống thông mềm, vào năm 1752."
+    },
+    {
+     "id": "L075",
+     "mood": "bright",
+     "en": "And as a boy of about eleven, he made wooden paddles for his hands to swim faster. Some call them the first swim fins.",
+     "vi": "Còn khi là một cậu bé chừng mười một tuổi, ông làm những mái chèo gỗ đeo vào tay để bơi nhanh hơn. Có người gọi đó là những chiếc chân vịt đầu tiên.",
+     "card": {
+      "icon": "fish",
+      "title": "swim paddles",
+      "sub": "age about 11"
+     }
+    },
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "The Franklin Institute in Philadelphia notes that he never patented any of it. He thought ideas like these should be shared.",
+     "vi": "Viện Franklin ở Philadelphia ghi nhận rằng ông chưa từng đăng ký bằng sáng chế cho thứ nào. Ông cho rằng những ý tưởng như vậy nên được chia sẻ."
+    }
+   ]
+  },
+  {
    "id": "S07",
    "kind": "document",
    "bg": "bark",
-   "chapter_en": "4. Join, or Die",
-   "chapter_vi": "4. Đoàn kết hay là chết",
+   "chapter_en": "5. Join, or Die",
+   "chapter_vi": "5. Đoàn kết hay là chết",
    "music": "tension",
    "headline": "THE PENNSYLVANIA GAZETTE, MAY 1754",
    "snake": true,
@@ -602,10 +719,165 @@
    ]
   },
   {
+   "id": "S07b",
+   "kind": "mapscene",
+   "center": [
+    -35,
+    45
+   ],
+   "zoom": 1.7,
+   "music": "journey",
+   "chapter_en": "6. Eight Crossings",
+   "chapter_vi": "6. Tám lần vượt biển",
+   "lines": [
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "Franklin's life stretched across an ocean. Let's follow it on the map.",
+     "vi": "Cuộc đời Franklin trải dài qua cả một đại dương. Hãy lần theo nó trên bản đồ."
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "Boston, where he was born. Philadelphia, where he ran away to at seventeen.",
+     "vi": "Boston, nơi ông chào đời. Philadelphia, nơi ông bỏ trốn đến năm mười bảy tuổi.",
+     "pin": [
+      "Boston",
+      -71.06,
+      42.36
+     ],
+     "route": [
+      [
+       -71.06,
+       42.36
+      ],
+      [
+       -75.16,
+       39.95
+      ]
+     ]
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "At eighteen he sailed to London for the first time, to buy printing equipment, and ended up working there in print shops for about a year and a half.",
+     "vi": "Năm mười tám tuổi, ông lần đầu đi thuyền sang London để mua máy in, rồi ở lại làm việc trong các xưởng in ở đó khoảng một năm rưỡi.",
+     "pin": [
+      "London",
+      -0.13,
+      51.5
+     ],
+     "route": [
+      [
+       -75.16,
+       39.95
+      ],
+      [
+       -40,
+       45
+      ],
+      [
+       -0.13,
+       51.5
+      ]
+     ]
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "Then back home, then to London again in 1757, as an agent for Pennsylvania, and later for other colonies too.",
+     "vi": "Rồi về nhà, rồi lại sang London năm 1757, làm đại diện cho Pennsylvania, và về sau cho cả những thuộc địa khác.",
+     "pin": [
+      "Philadelphia",
+      -75.16,
+      39.95
+     ]
+    },
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "On those voyages he noticed something. Ships sailing to America with the post were slower than merchant ships. His cousin Timothy Folger, a Nantucket captain, told him why.",
+     "vi": "Trong những chuyến đi đó, ông để ý một điều. Tàu chở thư sang Mỹ chạy chậm hơn tàu buôn. Người anh họ Timothy Folger, một thuyền trưởng ở Nantucket, đã giải thích cho ông.",
+     "view": {
+      "center": [
+       -55,
+       38
+      ],
+      "zoom": 3.0
+     }
+    },
+    {
+     "id": "L082",
+     "mood": "calm",
+     "en": "A great warm current flows north and east along the coast, and the mail captains were sailing against it. Franklin had Folger's knowledge printed as a chart of what he called the Gulf Stream.",
+     "vi": "Một dòng hải lưu ấm khổng lồ chảy về phía bắc và đông dọc bờ biển, và các thuyền trưởng tàu thư đã đi ngược nó. Franklin cho in hiểu biết của Folger thành một tấm hải đồ về thứ ông gọi là dòng Gulf Stream.",
+     "route": [
+      [
+       -80,
+       25
+      ],
+      [
+       -79,
+       31
+      ],
+      [
+       -74,
+       36
+      ],
+      [
+       -65,
+       40
+      ],
+      [
+       -50,
+       42
+      ],
+      [
+       -35,
+       46
+      ]
+     ],
+     "label": "the Gulf Stream, as Folger described it"
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "Last, in 1776, across to France. He came home to Philadelphia for good in 1785. Over his life he crossed the Atlantic eight times.",
+     "vi": "Cuối cùng, năm 1776, sang Pháp. Năm 1785, ông về hẳn Philadelphia. Cả đời, ông đã vượt Đại Tây Dương tám lần.",
+     "pin": [
+      "Paris",
+      2.35,
+      48.86
+     ],
+     "route": [
+      [
+       -75.16,
+       39.95
+      ],
+      [
+       -40,
+       44
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "view": {
+      "center": [
+       -35,
+       45
+      ],
+      "zoom": 1.7
+     }
+    }
+   ]
+  },
+  {
    "id": "S08",
    "kind": "timeline",
-   "chapter_en": "5. The Old Man in Paris",
-   "chapter_vi": "5. Ông già ở Paris",
+   "chapter_en": "7. The Old Man in Paris",
+   "chapter_vi": "7. Ông già ở Paris",
    "music": "warm",
    "heading": "A REVOLUTION, LATE IN LIFE",
    "lines": [
@@ -678,10 +950,74 @@
    ]
   },
   {
+   "id": "S08b",
+   "kind": "stage",
+   "set": "town",
+   "chapter_en": "8. An American in Paris",
+   "chapter_vi": "8. Một người Mỹ ở Paris",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "franklin-paris",
+     "x": 0.32,
+     "scale": 0.42
+    },
+    {
+     "char": "merchant",
+     "x": 0.74,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "Let's stay in France a little longer. Franklin lived in Passy, then a village just outside Paris, for about nine years.",
+     "vi": "Hãy ở lại nước Pháp thêm chút nữa. Franklin sống ở Passy, khi đó là một ngôi làng ngay ngoài Paris, trong khoảng chín năm.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L085",
+     "mood": "bright",
+     "en": "In an engraving from 1777 he wears a soft fur cap and spectacles. To the French, he looked like a philosopher from the American woods, not a courtier.",
+     "vi": "Trong một bản khắc năm 1777, ông đội chiếc mũ lông mềm và đeo kính. Với người Pháp, trông ông như một triết gia đến từ những cánh rừng châu Mỹ, chứ không phải một cận thần.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "He knew exactly what he was doing. In a letter he joked about how strange his plain dress looked among the powdered heads of Paris.",
+     "vi": "Ông biết rất rõ mình đang làm gì. Trong một lá thư, ông đùa về việc bộ đồ giản dị của mình trông lạ lùng thế nào giữa những mái đầu rắc phấn ở Paris.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "He also set up a small printing press at Passy. The old printer never really retired.",
+     "vi": "Ông còn đặt một chiếc máy in nhỏ ở Passy. Người thợ in già chưa bao giờ thật sự nghỉ hưu.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    }
+   ]
+  },
+  {
    "id": "S09",
    "kind": "board",
-   "chapter_en": "6. The Hard Part",
-   "chapter_vi": "6. Phần khó nói",
+   "chapter_en": "9. The Hard Part",
+   "chapter_vi": "9. Phần khó nói",
    "music": "reflect",
    "columns": [
     "EARLIER",
@@ -759,6 +1095,87 @@
    ]
   },
   {
+   "id": "S09b",
+   "kind": "board",
+   "chapter_en": "10. Myths and Jokes",
+   "chapter_vi": "10. Huyền thoại và những trò đùa",
+   "music": "mystery",
+   "columns": [
+    "MYTH",
+    "RECORD"
+   ],
+   "lines": [
+    {
+     "id": "L088",
+     "mood": "calm",
+     "en": "Franklin loved a joke, and some of his jokes have turned into myths. Let's check two of them.",
+     "vi": "Franklin rất thích đùa, và vài trò đùa của ông đã biến thành huyền thoại. Hãy kiểm tra hai trong số đó."
+    },
+    {
+     "id": "L089",
+     "mood": "calm",
+     "en": "Myth one. Franklin wanted the turkey, not the bald eagle, as the national bird.",
+     "vi": "Huyền thoại thứ nhất. Franklin muốn chọn gà tây, chứ không phải đại bàng đầu trắng, làm biểu tượng quốc gia.",
+     "note": {
+      "col": 0,
+      "text": "He wanted the turkey as national bird"
+     }
+    },
+    {
+     "id": "L090",
+     "mood": "calm",
+     "en": "Here's the record. In 1784 he wrote a letter, addressed to his daughter Sarah, calling the eagle a bird of bad moral character that does not get his living honestly, and the turkey a much more respectable bird.",
+     "vi": "Còn đây là ghi chép. Năm 1784, ông viết một lá thư gửi con gái Sarah, gọi đại bàng là loài chim có tư cách xấu, không kiếm sống một cách lương thiện, còn gà tây thì đáng kính hơn nhiều.",
+     "note": {
+      "col": 1,
+      "text": "1784 letter: a joke about an eagle badge"
+     }
+    },
+    {
+     "id": "L091",
+     "mood": "calm",
+     "en": "But he was mocking the eagle on the badge of a veterans' club, the Society of the Cincinnati. According to the National Archives, the letter was meant as satire, and he never proposed the turkey for the Great Seal.",
+     "vi": "Nhưng ông đang chế giễu con đại bàng trên huy hiệu của một hội cựu binh, Hội Cincinnati. Theo Cục Lưu trữ Quốc gia Mỹ, lá thư là một bài châm biếm, và ông chưa bao giờ đề xuất gà tây cho Đại ấn quốc gia."
+    },
+    {
+     "id": "L092",
+     "mood": "calm",
+     "en": "His own idea for the seal, back in 1776, was a scene from the Bible: Moses raising his hand as the sea swallows Pharaoh's army.",
+     "vi": "Ý tưởng của chính ông cho Đại ấn, từ năm 1776, là một cảnh trong Kinh Thánh: Moses giơ tay khi biển nuốt chửng đạo quân của Pharaoh.",
+     "note": {
+      "col": 1,
+      "text": "His 1776 seal idea: Moses and the sea"
+     }
+    },
+    {
+     "id": "L093",
+     "mood": "calm",
+     "en": "Myth two. Franklin invented daylight saving time.",
+     "vi": "Huyền thoại thứ hai. Franklin phát minh ra giờ mùa hè.",
+     "note": {
+      "col": 0,
+      "text": "He invented daylight saving time"
+     }
+    },
+    {
+     "id": "L094",
+     "mood": "bright",
+     "en": "In 1784 he did write to a Paris newspaper about saving candles by getting up earlier. He suggested taxing window shutters, and firing cannons at sunrise to wake everyone up.",
+     "vi": "Năm 1784, ông quả có viết cho một tờ báo ở Paris về việc tiết kiệm nến bằng cách dậy sớm hơn. Ông đề nghị đánh thuế cửa chớp, và bắn đại bác lúc mặt trời mọc để đánh thức mọi người."
+    },
+    {
+     "id": "L095",
+     "mood": "calm",
+     "en": "It was satire. The Franklin Institute credits the real proposal to change the clocks to a New Zealand scientist, George Hudson, in 1895.",
+     "vi": "Đó là châm biếm. Viện Franklin ghi nhận đề xuất thật sự về việc chỉnh đồng hồ là của một nhà khoa học New Zealand, George Hudson, năm 1895.",
+     "note": {
+      "col": 1,
+      "text": "1784 satire; real proposal: Hudson, 1895"
+     }
+    }
+   ]
+  },
+  {
    "id": "S10",
    "kind": "closingcard",
    "set": "town",
@@ -767,7 +1184,7 @@
    "next_en": "Next: Tisquantum, the man who knew two worlds",
    "cast": [
     {
-     "char": "elder-scholar",
+     "char": "franklin",
      "x": 0.5,
      "scale": 0.42
     }
@@ -807,5 +1224,6 @@
     }
    ]
   }
- ]
+ ],
+ "map_details": "water"
 }

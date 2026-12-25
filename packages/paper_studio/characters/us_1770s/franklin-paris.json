@@ -1,0 +1,47 @@
+{
+ "id": "CHR-00022",
+ "handle": "franklin-paris",
+ "name": "Benjamin Franklin in Paris (1777)",
+ "role": "printer, scientist, diplomat",
+ "period": "1770-1790",
+ "skin": "#E6BC9A",
+ "hair": {
+  "style": "loose",
+  "color": "#D9D5CC"
+ },
+ "headwear": {
+  "type": "fur_cap",
+  "color": "#8A6A4A"
+ },
+ "face": {
+  "head_shape": "round",
+  "nose": "round",
+  "eyes": "dot",
+  "brows": "normal",
+  "brow_color": "#E4E0D8",
+  "mouth": "thin",
+  "age": "old",
+  "glasses": true,
+  "facial_hair": "none",
+  "facial_hair_color": "#D8D4CC",
+  "double_chin": true,
+  "collar": null,
+  "collar_color": "cream",
+  "iris": "#6A5A48"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#5A4636",
+  "waistcoat": "#6A5240",
+  "shirt": "cream",
+  "buttons": "bark"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#5A4636",
+  "stockings": "cream",
+  "shoes": "ink",
+  "buckle": "mustard"
+ },
+ "notes": "Based on Augustin de Saint-Aubin's engraving after Charles-Nicolas Cochin (1777): fur cap, spectacles, plain dark coat, the 'simple American' look Franklin chose in Paris. Simplified paper version."
+}

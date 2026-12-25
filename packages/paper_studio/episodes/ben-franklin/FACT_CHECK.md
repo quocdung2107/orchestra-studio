@@ -35,3 +35,17 @@ Nhãn: **[mở]** đã mở và đọc · **[tìm]** thấy trong kết quả t�
 ## Việc còn lại trước khi đăng
 1. Mở nguồn cho các dòng "cần mở" (ưu tiên Founders Online và Franklin Institute).
 2. Dung đọc bản VI toàn tập (64 câu).
+
+## Bổ sung 25/12/2026: kéo dài lên ~15 phút (S02b, S06b, S07b, S08b, S09b)
+
+| Khẳng định | Quyết định | Nguồn |
+|---|---|---|
+| Chân dung Duplessis 1778, vẽ trực tiếp ở Paris; không đội tóc giả, cổ áo lông (S02b) | Giữ; nhân vật `franklin` (CHR-00021) dựa theo tranh này | [kiến thức] National Portrait Gallery / The Met (cần mở trang bảo tàng) |
+| Chân dung tờ 100 đô dựa trên tranh Duplessis (S02b) | Giữ, cần mở uscurrency.gov để xác nhận | [kiến thức] |
+| Lò Franklin 1742; armonica 1761; ống thông mềm 1752 cho anh John; mái chèo bơi khoảng 11 tuổi; không đăng ký bằng sáng chế (S06b) | Giữ | [mở] Franklin Institute "Inventions" |
+| Kính hai tròng: ghép hai nửa tròng kính (S06b) | Giữ, không nêu năm | [mở] Franklin Institute |
+| Lần đầu sang London năm 18 tuổi (1724–26), làm thợ in; sang lại 1757 làm đại diện Pennsylvania; sang Pháp 1776, về hẳn 1785; vượt Đại Tây Dương 8 lần (S07b) | Giữ | [kiến thức] Autobiography · cần mở thêm một nguồn cho con số 8 |
+| Tàu thư chậm hơn tàu buôn; Timothy Folger giải thích; hải đồ Gulf Stream (S07b) | Giữ | [mở] Smithsonian Magazine · LOC "Charting the Gulf Stream" |
+| Sống ở Passy ~9 năm; bản khắc 1777 với mũ lông và kính; lá thư đùa về "những mái đầu rắc phấn ở Paris"; máy in nhỏ ở Passy (S08b) | Giữ; nhân vật `franklin-paris` (CHR-00022) | [kiến thức] thư gửi Emma Thompson 8/2/1777 (Founders Online, cần mở) |
+| Thư 1784 về đại bàng và gà tây: châm biếm huy hiệu Hội Cincinnati; không đề xuất gà tây cho Đại ấn; ý tưởng Đại ấn 1776 là Moses và Pharaoh (S09b) | Giữ, **trình bày dạng huyền thoại / ghi chép** | [mở] Live Science (dẫn National Archives) · Franklin Institute (gọi là huyền thoại) |
+| Bài "An Economical Project" 1784 trên Journal de Paris là châm biếm; đề xuất giờ mùa hè thật là George Hudson 1895 (S09b) | Giữ | [mở] Franklin Institute · Founders Online (bản gốc thư) |
