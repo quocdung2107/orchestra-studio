@@ -203,6 +203,72 @@
    ]
   },
   {
+   "id": "S03b",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "music": "bright",
+   "heading": "ODD TOOLS",
+   "lines": [
+    {
+     "id": "L079",
+     "mood": "bright",
+     "en": "Before we meet the cooks, a quick look at a few tools you might not recognize.",
+     "vi": "Trước khi gặp những người nấu bếp, hãy xem nhanh vài dụng cụ có thể bạn chưa từng thấy."
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "Sugar didn't come loose in a bag. It came as a hard cone, the sugar loaf, wrapped in paper. You broke pieces off with iron sugar nippers.",
+     "vi": "Đường không đựng rời trong túi. Nó đến dưới dạng một khối hình nón cứng, gọi là cối đường, bọc trong giấy. Người ta bẻ từng miếng bằng chiếc kìm đường bằng sắt.",
+     "card": {
+      "icon": "mountain",
+      "title": "sugar loaf",
+      "sub": "broken with nippers"
+     }
+    },
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "A salamander was an iron plate on a long handle. You heated it red-hot in the fire, then held it over a dish to brown the top.",
+     "vi": "Salamander là một tấm sắt có cán dài. Người ta nung nó đỏ rực trong lửa, rồi giữ phía trên món ăn để làm vàng mặt.",
+     "card": {
+      "icon": "fire",
+      "title": "the salamander",
+      "sub": "a red-hot browning iron"
+     }
+    },
+    {
+     "id": "L082",
+     "mood": "calm",
+     "en": "A tin reflector oven stood open to the fire. Its shiny curved back bounced heat onto the meat or bread inside.",
+     "vi": "Lò phản nhiệt bằng thiếc đặt mở mặt về phía lửa. Mặt sau cong sáng bóng của nó hắt hơi nóng vào thịt hay bánh bên trong.",
+     "card": {
+      "icon": "sun",
+      "title": "reflector oven",
+      "sub": "tin that bounces heat"
+     }
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "And there were waffle irons, long-handled and heavy, pushed straight into the coals. Waffles were already a treat.",
+     "vi": "Và có cả khuôn bánh quế bằng sắt, cán dài và nặng, đẩy thẳng vào than hồng. Bánh quế khi ấy đã là một món khoái khẩu."
+    },
+    {
+     "id": "L092",
+     "mood": "calm",
+     "en": "You can still see tools like these in use today, at living history kitchens like Colonial Williamsburg and Mount Vernon, where cooks work over open hearths in front of visitors.",
+     "vi": "Ngày nay bạn vẫn có thể thấy những dụng cụ này được dùng, ở các căn bếp tái hiện lịch sử như Colonial Williamsburg và Mount Vernon, nơi người nấu bếp làm việc bên bếp lửa trần trước mặt du khách."
+    },
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "Every one of these tools was built around the same problem: how to control an open fire.",
+     "vi": "Mỗi dụng cụ ấy đều được tạo ra để giải cùng một bài toán: làm sao điều khiển một bếp lửa trần."
+    }
+   ]
+  },
+  {
    "id": "S04",
    "kind": "stage",
    "set": "kitchen",
@@ -290,10 +356,443 @@
    ]
   },
   {
+   "id": "S04f",
+   "kind": "stage",
+   "set": "hall",
+   "chapter_en": "3. Dinner Is Served",
+   "chapter_vi": "3. Bữa tối đã dọn",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "colonial-woman",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "merchant",
+     "x": 0.72,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "Now follow the food out of the kitchen, across the yard, and into the dining room of a wealthy house.",
+     "vi": "Giờ hãy theo món ăn ra khỏi bếp, băng qua sân, vào phòng ăn của một ngôi nhà giàu.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "A formal dinner didn't come one plate at a time. The table was covered with many dishes at once, set out in a careful pattern, and guests helped themselves and each other.",
+     "vi": "Một bữa tối trang trọng không dọn từng đĩa một. Bàn được bày kín nhiều món cùng lúc, xếp theo một trật tự cẩn thận, và khách tự lấy cho mình và cho nhau.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "Roast meat, a ham, fish, a pie, vegetables, sauces, pickles. Then the cloth was cleared and a second course was laid out the same way.",
+     "vi": "Thịt quay, một đùi lợn muối, cá, một chiếc bánh nướng nhân mặn, rau, nước sốt, dưa góp. Rồi khăn bàn được dọn đi và món thứ hai lại được bày ra theo cùng một cách.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L088",
+     "mood": "bright",
+     "en": "At the end came sweets, fruit, nuts and wine. For a hostess, a full table showed the family's wealth and taste.",
+     "vi": "Cuối cùng là đồ ngọt, trái cây, các loại hạt và rượu vang. Với bà chủ nhà, một bàn ăn đầy đặn thể hiện sự giàu có và khiếu thẩm mỹ của gia đình.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.62
+     }
+    },
+    {
+     "id": "L089",
+     "mood": "calm",
+     "en": "Every one of those dishes was cooked at a single hearth, timed by hand, and carried across the yard, often in all weather.",
+     "vi": "Mỗi món trong số đó đều được nấu trên một bếp lửa duy nhất, canh giờ bằng tay, và bưng qua sân, thường bất kể mưa nắng.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L090",
+     "mood": "calm",
+     "en": "The guests saw the table. Most of them never thought about the kitchen.",
+     "vi": "Khách khứa nhìn thấy bàn ăn. Phần lớn họ chưa bao giờ nghĩ đến căn bếp.",
+     "act": {
+      "who": 1,
+      "do": "idle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04b",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "4. A Year at the Table",
+   "chapter_vi": "4. Một năm bên mâm cơm",
+   "music": "bright",
+   "heading": "THE KITCHEN YEAR",
+   "lines": [
+    {
+     "id": "L041",
+     "mood": "calm",
+     "en": "A day in the kitchen is only half the story. What came out of it depended on the time of year.",
+     "vi": "Một ngày trong bếp mới chỉ là một nửa câu chuyện. Món gì được nấu ra còn tùy vào thời điểm trong năm."
+    },
+    {
+     "id": "L042",
+     "mood": "bright",
+     "en": "Spring was the hungry season. Last year's stores were running low, so the first wild greens and the first fish of the year were very welcome.",
+     "vi": "Mùa xuân là mùa đói. Đồ dự trữ của năm trước sắp cạn, nên những mớ rau dại đầu tiên và mẻ cá đầu tiên trong năm rất được trông đợi.",
+     "card": {
+      "icon": "plant",
+      "title": "spring",
+      "sub": "greens and the first fish"
+     }
+    },
+    {
+     "id": "L091",
+     "mood": "calm",
+     "en": "At Mount Vernon, Washington ran a fishery on the Potomac. Each spring, enslaved workers hauled in huge catches of shad and herring and packed them in salt in barrels, food for the whole estate for months.",
+     "vi": "Ở Mount Vernon, Washington có một khu đánh cá trên sông Potomac. Mỗi mùa xuân, những người nô lệ kéo lên những mẻ cá trích và cá shad khổng lồ, rồi ướp muối trong thùng, làm thức ăn cho cả điền trang trong nhiều tháng."
+    },
+    {
+     "id": "L043",
+     "mood": "warm",
+     "en": "Summer brought the kitchen garden: peas, beans, cucumbers, fresh herbs. Lots of fresh food, and no way to keep most of it for long.",
+     "vi": "Mùa hè mang đến vườn rau: đậu Hà Lan, đậu cô ve, dưa leo, rau thơm. Nhiều đồ tươi, nhưng phần lớn không cách nào giữ được lâu.",
+     "card": {
+      "icon": "sun",
+      "title": "summer",
+      "sub": "the kitchen garden"
+     }
+    },
+    {
+     "id": "L044",
+     "mood": "warm",
+     "en": "Fall was harvest. Corn, wheat, apples, pumpkins. Apples became cider. Grain went to the mill. The race was on to store food before winter.",
+     "vi": "Mùa thu là mùa gặt. Ngô, lúa mì, táo, bí ngô. Táo được làm thành rượu táo. Ngũ cốc đem đi xay. Mọi người chạy đua tích trữ thức ăn trước mùa đông.",
+     "card": {
+      "icon": "grass",
+      "title": "fall",
+      "sub": "harvest and cider"
+     }
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "And winter, especially December, was the time to kill the hogs. Cold weather kept the fresh meat from spoiling while it was salted.",
+     "vi": "Còn mùa đông, nhất là tháng Mười Hai, là lúc mổ lợn. Thời tiết lạnh giữ cho thịt tươi khỏi hỏng trong lúc được ướp muối.",
+     "card": {
+      "icon": "snow",
+      "title": "winter",
+      "sub": "hog killing, December"
+     }
+    },
+    {
+     "id": "L046",
+     "mood": "calm",
+     "en": "So a colonial kitchen wasn't just cooking for today. A big part of the work was making food last until next year.",
+     "vi": "Vậy nên một căn bếp thời thuộc địa không chỉ nấu cho hôm nay. Một phần lớn công việc là làm sao cho thức ăn dùng được đến năm sau."
+    }
+   ]
+  },
+  {
+   "id": "S04c",
+   "kind": "stage",
+   "set": "smokehouse",
+   "chapter_en": "5. Making It Last",
+   "chapter_vi": "5. Giữ cho thức ăn lâu hỏng",
+   "music": "night",
+   "cast": [
+    {
+     "char": "cook",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "colonist-worker",
+     "x": 0.72,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L047",
+     "mood": "calm",
+     "en": "With no fridge, how do you keep meat for a year? You go out to a small, dark building with no windows: the smokehouse.",
+     "vi": "Không có tủ lạnh, làm sao giữ thịt được cả năm? Bạn đi ra một gian nhà nhỏ, tối om, không cửa sổ: nhà xông khói.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "First came the salt. According to Colonial Williamsburg, fresh cuts were packed in tubs of coarse salt for about six weeks. The salt pulled the water out of the meat.",
+     "vi": "Đầu tiên là muối. Theo Colonial Williamsburg, những miếng thịt tươi được ướp trong thùng muối hột khoảng sáu tuần. Muối rút nước ra khỏi thịt.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "Hams were rubbed with a mixture of salt, a little brown sugar, and saltpeter.",
+     "vi": "Đùi lợn được xoa bằng hỗn hợp muối, chút đường nâu, và diêm tiêu.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L050",
+     "mood": "hushed",
+     "en": "Then the meat was hung from the rafters, and a small fire was kept smoldering below, often of green wood or corncobs, for one to two weeks.",
+     "vi": "Rồi thịt được treo lên xà nhà, và một bếp lửa nhỏ được giữ âm ỉ bên dưới, thường đốt gỗ tươi hoặc lõi ngô, trong một đến hai tuần.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.62
+     }
+    },
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "After that, the meat could hang there and age for up to two years. Dry, salty, smoky, and safe.",
+     "vi": "Sau đó, thịt có thể treo ở đó và để lâu đến hai năm. Khô, mặn, thơm khói, và an toàn để ăn.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L052",
+     "mood": "tense",
+     "en": "Smokehouses had strong doors and locks, for a reason. At Mount Vernon in 1795, someone pried a plank off the smokehouse and took several pieces of bacon.",
+     "vi": "Nhà xông khói có cửa chắc và khóa, là có lý do. Ở Mount Vernon năm 1795, có người cạy một tấm ván của nhà xông khói và lấy đi mấy miếng thịt ba chỉ.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Meat wasn't the only thing kept this way. Vegetables were pickled in vinegar or brine. Fruit was dried. Root crops went into cool cellars.",
+     "vi": "Thịt không phải thứ duy nhất được giữ theo cách đó. Rau được muối chua trong giấm hoặc nước muối. Trái cây được phơi khô. Củ quả được cất vào hầm mát.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L093",
+     "mood": "calm",
+     "en": "That salty, smoky taste wasn't a style choice. It was the taste of food that had to survive a whole year.",
+     "vi": "Vị mặn, vị khói ấy không phải là sở thích. Đó là vị của thức ăn phải sống sót qua cả một năm.",
+     "act": {
+      "who": 1,
+      "do": "idle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04d",
+   "kind": "mapscene",
+   "center": [
+    -60,
+    25
+   ],
+   "zoom": 2.2,
+   "music": "journey",
+   "chapter_en": "6. Sugar From Far Away",
+   "chapter_vi": "6. Đường từ phương xa",
+   "map_details": "water",
+   "lines": [
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "Some things in that kitchen came from far away. Take sugar and molasses.",
+     "vi": "Có những thứ trong căn bếp ấy đến từ rất xa. Lấy ví dụ đường và mật mía."
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "They came from the sugar islands of the Caribbean, places like Barbados and Jamaica, where sugar cane was grown and boiled down by enslaved Africans.",
+     "vi": "Chúng đến từ những hòn đảo trồng mía ở vùng Caribe, những nơi như Barbados và Jamaica, nơi mía được trồng và nấu cô đặc bởi những người châu Phi bị bắt làm nô lệ.",
+     "pin": [
+      "Barbados",
+      -59.6,
+      13.1
+     ]
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "Molasses, the thick syrup left over from making sugar, was shipped north by the barrel to New England.",
+     "vi": "Mật mía, thứ xi-rô đặc còn lại sau khi làm đường, được chở từng thùng lên phía bắc tới New England.",
+     "pin": [
+      "Boston",
+      -71.06,
+      42.36
+     ],
+     "route": [
+      [
+       -59.6,
+       13.1
+      ],
+      [
+       -65,
+       22
+      ],
+      [
+       -70,
+       35
+      ],
+      [
+       -71.06,
+       42.36
+      ]
+     ]
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "Cooks used it to sweeten baked beans, brown bread and puddings. But a lot of it went to distilleries, to be made into rum. By the mid-1700s, Massachusetts had dozens of them.",
+     "vi": "Người nấu bếp dùng nó để làm ngọt món đậu hầm, bánh mì nâu và bánh pudding. Nhưng phần lớn được đưa vào các xưởng chưng cất để nấu rượu rum. Đến giữa những năm 1700, Massachusetts có hàng chục xưởng như vậy."
+    },
+    {
+     "id": "L058",
+     "mood": "grave",
+     "en": "And some of that rum was carried to West Africa, where New England traders exchanged it for enslaved people, who were shipped to the Caribbean to grow more sugar.",
+     "vi": "Và một phần rượu rum ấy được chở sang Tây Phi, nơi các thương nhân New England đổi nó lấy người bị bắt làm nô lệ, rồi chở họ sang vùng Caribe để trồng thêm mía.",
+     "pin": [
+      "West Africa",
+      -12.0,
+      10.0
+     ],
+     "route": [
+      [
+       -71.06,
+       42.36
+      ],
+      [
+       -45,
+       30
+      ],
+      [
+       -20,
+       15
+      ],
+      [
+       -12.0,
+       10.0
+      ]
+     ],
+     "view": {
+      "center": [
+       -40,
+       25
+      ],
+      "zoom": 1.5
+     }
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "Historians warn that the famous triangle is a simplification. Ships often went back and forth on just two legs. But the link was real: the sweetness in a colonial pudding was tied to slavery.",
+     "vi": "Giới sử học lưu ý rằng hình tam giác nổi tiếng đó là một cách nói đơn giản hóa. Tàu thuyền thường chỉ đi đi về về trên hai chặng. Nhưng mối liên hệ là có thật: vị ngọt trong một chiếc bánh pudding thời thuộc địa gắn liền với chế độ nô lệ.",
+     "label": "sugar, molasses, rum and the slave trade"
+    },
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "When Parliament taxed foreign molasses, in 1733 and again in 1764, colonists mostly smuggled it. Those molasses taxes became one of the early quarrels with Britain.",
+     "vi": "Khi Nghị viện Anh đánh thuế mật mía nhập từ nước ngoài, năm 1733 và lần nữa năm 1764, người thuộc địa phần lớn buôn lậu nó. Những sắc thuế mật mía ấy trở thành một trong những bất hòa đầu tiên với nước Anh."
+    }
+   ]
+  },
+  {
+   "id": "S04e",
+   "kind": "cards",
+   "bg": "bark",
+   "music": "warm",
+   "heading": "AN AMERICAN GRAIN",
+   "lines": [
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "One ingredient shows up in almost every colonial kitchen, rich or poor. Corn.",
+     "vi": "Có một nguyên liệu xuất hiện trong gần như mọi căn bếp thời thuộc địa, giàu hay nghèo. Đó là ngô."
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "Corn wasn't European. Native peoples had been growing it in North America for centuries, often together with beans and squash.",
+     "vi": "Ngô không phải của châu Âu. Các dân tộc bản địa đã trồng nó ở Bắc Mỹ hàng thế kỷ, thường trồng chung với đậu và bí.",
+     "card": {
+      "icon": "plant",
+      "title": "corn",
+      "sub": "a Native American crop"
+     }
+    },
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "The colonists borrowed the dishes along with the plant. Hominy, corn soaked and hulled. Succotash, corn cooked with beans. Mush and corn breads of every kind.",
+     "vi": "Người thuộc địa học luôn các món ăn cùng với cây trồng. Hominy, ngô ngâm rồi bóc vỏ. Succotash, ngô nấu với đậu. Cháo ngô và đủ loại bánh làm từ bột ngô.",
+     "card": {
+      "icon": "fire",
+      "title": "hominy, succotash",
+      "sub": "dishes borrowed with the plant"
+     }
+    },
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "Even the names gave it away. Colonists called it Indian corn, and cornmeal was often called Indian meal.",
+     "vi": "Ngay cả cái tên cũng nói lên điều đó. Người thuộc địa gọi nó là ngô Indian, và bột ngô thường được gọi là bột Indian.",
+     "card": {
+      "icon": "grass",
+      "title": "'Indian meal'",
+      "sub": "the colonial name for cornmeal"
+     }
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "Wheat bread was a mark of a wealthier table. Corn was what most people ate, most days.",
+     "vi": "Bánh mì lúa mì là dấu hiệu của bữa ăn nhà khá giả. Còn ngô là thứ đa số người dân ăn, hầu như hằng ngày."
+    }
+   ]
+  },
+  {
    "id": "S05",
    "kind": "board",
-   "chapter_en": "3. Why Out Back?",
-   "chapter_vi": "3. Vì sao bếp nằm phía sau?",
+   "chapter_en": "7. Why Out Back?",
+   "chapter_vi": "7. Vì sao bếp nằm phía sau?",
    "music": "reflect",
    "columns": [
     "THE OLD ANSWER",
@@ -364,8 +863,8 @@
    "id": "S06",
    "kind": "stage",
    "set": "kitchen",
-   "chapter_en": "4. The Fire",
-   "chapter_vi": "4. Ngọn lửa",
+   "chapter_en": "8. The Fire",
+   "chapter_vi": "8. Ngọn lửa",
    "music": "tension",
    "cast": [
     {
@@ -423,8 +922,8 @@
    "id": "S07",
    "kind": "stage",
    "set": "kitchen",
-   "chapter_en": "5. The Cooks",
-   "chapter_vi": "5. Những người nấu bếp",
+   "chapter_en": "9. The Cooks",
+   "chapter_vi": "9. Những người nấu bếp",
    "music": "reflect",
    "cast": [
     {
@@ -492,6 +991,127 @@
    ]
   },
   {
+   "id": "S07b",
+   "kind": "board",
+   "chapter_en": "10. Other Kitchens",
+   "chapter_vi": "10. Những căn bếp khác",
+   "music": "reflect",
+   "columns": [
+    "BIG HOUSES",
+    "SMALL FARMS & TOWNS"
+   ],
+   "lines": [
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "So far we've been in the kitchens of the rich. But most colonists didn't live on big plantations.",
+     "vi": "Từ nãy đến giờ ta ở trong bếp của nhà giàu. Nhưng phần lớn người thuộc địa không sống ở những đồn điền lớn."
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "On a big Virginia estate, the kitchen was its own building, run mostly by enslaved cooks.",
+     "vi": "Ở một điền trang lớn tại Virginia, bếp là một gian nhà riêng, chủ yếu do người nấu bếp bị bắt làm nô lệ điều hành.",
+     "note": {
+      "col": 0,
+      "text": "Separate kitchen, enslaved cooks"
+     }
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "On a small farm, in New England or the backcountry, the hearth was usually in the main room of the house. The family cooked, ate, worked and often slept around the same fire.",
+     "vi": "Ở một nông trại nhỏ, tại New England hay vùng rừng núi, bếp lửa thường nằm ngay trong gian chính của ngôi nhà. Cả gia đình nấu, ăn, làm việc và thường ngủ quanh cùng một bếp lửa.",
+     "note": {
+      "col": 1,
+      "text": "One room, one fire, the whole family"
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "There, the cook was usually the wife and her daughters, sometimes with a hired girl.",
+     "vi": "Ở đó, người nấu thường là người vợ và các con gái, đôi khi có thêm một cô gái làm thuê.",
+     "note": {
+      "col": 1,
+      "text": "Wives, daughters, hired girls"
+     }
+    },
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "Some households had indentured servants, often young people from Britain or Germany who had agreed to work for several years to pay for their passage. Many of them worked in kitchens too.",
+     "vi": "Một số gia đình có người hầu theo giao kèo, thường là những người trẻ từ Anh hay Đức đã nhận làm việc vài năm để trả tiền vượt biển. Nhiều người trong số họ cũng làm việc trong bếp.",
+     "note": {
+      "col": 0,
+      "text": "Indentured servants, for a term of years"
+     }
+    },
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "Their lives were often hard. But an indenture ended. Slavery was for life, and it passed to a person's children. That difference matters.",
+     "vi": "Cuộc sống của họ thường vất vả. Nhưng giao kèo thì có ngày kết thúc. Còn chế độ nô lệ là trọn đời, và truyền sang cả con cái. Sự khác biệt đó rất quan trọng."
+    }
+   ]
+  },
+  {
+   "id": "S07c",
+   "kind": "document",
+   "chapter_en": "11. Recipes on Paper",
+   "chapter_vi": "11. Công thức trên giấy",
+   "music": "warm",
+   "lines": [
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "How do we know what they cooked? Partly from recipe books.",
+     "vi": "Làm sao ta biết họ nấu những gì? Một phần là nhờ những cuốn sách nấu ăn."
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "The most popular one in the colonies was English: The Art of Cookery Made Plain and Easy, by Hannah Glasse, first printed in London in 1747.",
+     "vi": "Cuốn được chuộng nhất ở các thuộc địa là sách của Anh: The Art of Cookery Made Plain and Easy, của Hannah Glasse, in lần đầu ở London năm 1747.",
+     "quote": "The Art of Cookery Made Plain and Easy",
+     "cite": "Hannah Glasse, London, 1747"
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "Martha Washington owned a copy of the 1765 edition. It's still kept in the library at Mount Vernon.",
+     "vi": "Martha Washington có một cuốn bản in năm 1765. Nó vẫn được lưu giữ trong thư viện ở Mount Vernon.",
+     "quote": "Martha Washington's copy: the 1765 edition",
+     "cite": "Washington Library, Mount Vernon"
+    },
+    {
+     "id": "L070",
+     "mood": "bright",
+     "en": "Then, in 1796, came the first cookbook written by an American and printed in America: American Cookery, by Amelia Simmons, who called herself an American orphan.",
+     "vi": "Rồi năm 1796, cuốn sách nấu ăn đầu tiên do một người Mỹ viết và in ở Mỹ ra đời: American Cookery, của Amelia Simmons, người tự gọi mình là một cô nhi người Mỹ.",
+     "quote": "American Cookery ... by Amelia Simmons, an American orphan",
+     "cite": "Hartford, 1796"
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "It used American ingredients. Cornmeal for Indian pudding and johnnycake. Pumpkin. Cranberries with turkey.",
+     "vi": "Nó dùng nguyên liệu của châu Mỹ. Bột ngô cho món pudding kiểu Indian và bánh johnnycake. Bí ngô. Nam việt quất ăn kèm gà tây.",
+     "quote": "Indian pudding · johnnycake · pompkin · cranberries",
+     "cite": "American ingredients"
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "And it used pearlash, a kind of potash made from wood ash, to make dough rise. It's an early ancestor of baking soda.",
+     "vi": "Và nó dùng pearlash, một loại bồ tạt làm từ tro gỗ, để làm bột nở. Đó là tổ tiên ban đầu của bột nở baking soda.",
+     "quote": "pearlash: wood-ash potash to raise the dough",
+     "cite": "an early ancestor of baking soda"
+    }
+   ],
+   "headline": "RECIPES ON PAPER"
+  },
+  {
    "id": "S08",
    "kind": "closingcard",
    "set": "kitchen",
@@ -517,6 +1137,12 @@
      }
     },
     {
+     "id": "L078",
+     "mood": "calm",
+     "en": "And think about the people around it. The enslaved cook up before dawn, the farm wife at her one fire, the servant working off a passage, the traders on the sugar routes.",
+     "vi": "Và hãy nghĩ về những con người quanh nó. Người đầu bếp nô lệ dậy từ trước bình minh, người vợ nông dân bên bếp lửa duy nhất, người hầu làm việc trả nợ tiền vượt biển, những thương nhân trên các tuyến đường mía."
+    },
+    {
      "id": "L039",
      "mood": "warm",
      "en": "Three things to take away. The whole kitchen ran on one open fire. The work started before dawn and never really stopped. And on the big plantations, the people who did it were mostly enslaved, and they were skilled.",
@@ -534,5 +1160,6 @@
     }
    ]
   }
- ]
+ ],
+ "map_details": "water"
 }

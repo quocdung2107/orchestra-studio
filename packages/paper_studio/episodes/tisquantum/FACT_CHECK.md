@@ -34,3 +34,25 @@ Nguồn đã mở: Plimoth (bảo tàng) · [Pilgrim Hall Museum](https://www.pi
 | 11/1622 mất khi dẫn chuyến buôn quanh mũi Cod; "Indian fever, bleeding at the nose" | Giữ | [mở] WHE (Bradford) · tháng 11: [kiến thức] → cần mở |
 
 Nhân vật CHR-00013 là hình đại diện, không có chân dung thật.
+
+## Bổ sung 26/12/2026: kéo dài lên ~15 phút (S04b, S06a, S06b, S06c, S08a, thêm dòng ở S01, S03, S05, S07, S08)
+
+| Khẳng định | Quyết định | Nguồn |
+|---|---|---|
+| Lời chào "Welcome, Englishmen" của Samoset (S01) | Giữ, nêu Mourt's Relation | [kiến thức] Mourt's Relation (1622) |
+| John Smith vẽ bản đồ bờ biển 1614, đặt tên New England; Hunt là thuyền trưởng con tàu Smith để lại (S03) | Giữ | [kiến thức] Smith "A Description of New England" (1616) · cần mở trang NPS/Mayflower Society |
+| Hành trình Patuxet → Málaga → London → Newfoundland → Patuxet 1614–1619 (S04b) | Giữ, khớp phần đã kiểm ở S04 | (như S04) |
+| Thư Dermer mô tả làng ven biển trống trơn (S05) | Giữ dạng diễn giải | [kiến thức] thư Dermer 1619 (in trong Purchas) · cần mở |
+| Ruộng Patuxet đã khai hoang, có nước ngọt (S05) | Giữ | [kiến thức] Mourt's Relation |
+| Chỉ có một chân dung người Hành hương vẽ từ người thật: Edward Winslow, London 1651, đồ đen trắng, cầm thư; 1624 mang bò đầu tiên đến; không có chân dung Tisquantum, Ousamequin, Bradford (S06a) | Giữ; nhân vật `winslow-1651` (CHR-00026) | [mở] Pilgrim Hall Museum "Edward Winslow Portrait" |
+| Hiệp ước 22/3/1621: 6 điều khoản; Bradford ~1645 nói đã kéo dài 24 năm (S06b) | Giữ | [mở] Pilgrim Hall Museum "Treaty with Massasoit" |
+| Ousamequin cần đồng minh vì dịch bệnh và người Narragansett (S06b) | Giữ dạng giải thích phổ biến | [kiến thức] Plimoth Patuxet "Plymouth/Pokanoket alliance" (cần mở) |
+| Bữa tiệc 1621: thư Winslow 12/1621 trong Mourt's Relation; 4 người đi săn chim; Ousamequin ~90 người; 5 con nai; 3 ngày; câu "so far from want..."; không gọi là Thanksgiving; Lincoln 1863 (S06c) | Giữ; "có thể đến vì nghe tiếng súng" để dạng "một số nhà sử học cho rằng" | [kiến thức] văn bản thư Winslow · cần mở Pilgrim Hall "Primary sources for 1621" |
+| Hobbamock được Ousamequin cử đến sống gần người Anh; cạnh tranh với Tisquantum (S07) | Giữ | [kiến thức] Winslow "Good News from New England" (1624) |
+| Chiến tranh Vua Philip 1675 do Metacom lãnh đạo (S08a) | Giữ | [mở] Mashpee Wampanoag timeline (1675) |
+| Mashpee được liên bang công nhận 2007; Aquinnah được công nhận (S08a) | Giữ; không nêu năm của Aquinnah (1987 chưa mở nguồn) | [mở] Mashpee Wampanoag timeline |
+| Jessie Little Doe Baird; Kinh Thánh Eliot 1663; MacArthur 2010 (S08a) | Giữ | [mở] Wikipedia "Jessie Little Doe Baird" |
+| "People of the First Light" (S08a) | Giữ, nói "các bộ tộc dịch" | [kiến thức] trang các bộ tộc |
+| Ngày Quốc tang từ 1970; Wamsutta Frank James, Aquinnah; bài phát biểu bị coi là "quá gay gắt", đọc trên đồi Cole (S08a) | Giữ | [mở] Pilgrim Hall Museum "National Day of Mourning" |
+| Plimoth Plantation đổi tên Plimoth Patuxet năm 2020 (S08a) | Giữ | [kiến thức] cần mở trang bảo tàng |
+| Giả thuyết bị đầu độc, không có bằng chứng (S08) | Giữ, nói rõ không có bằng chứng | [kiến thức] |

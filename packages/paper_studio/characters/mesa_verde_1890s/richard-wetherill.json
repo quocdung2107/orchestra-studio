@@ -1,0 +1,45 @@
+{
+ "skin": "#EBC4A4",
+ "hair": {
+  "style": "crop",
+  "color": "#5A4030"
+ },
+ "headwear": {
+  "type": "brim_hat",
+  "color": "#7A6A50"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "oval",
+  "iris": "#5A5A4A",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "mustache",
+  "facial_hair_color": "#5A4030",
+  "age": "adult",
+  "blush": false,
+  "collar": null,
+  "collar_color": "cream"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#8A6A48",
+  "waistcoat": "#5A4A3A",
+  "shirt": "#C8B89A",
+  "buttons": "bark"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#4A4A58",
+  "stockings": "#4A4A58",
+  "shoes": "ink",
+  "buckle": null
+ },
+ "id": "CHR-00025",
+ "handle": "richard-wetherill",
+ "name": "Richard Wetherill (1890s)",
+ "role": "Colorado rancher, digger and guide",
+ "period": "1888-1900",
+ "notes": "Based on 1890s photographs of Richard Wetherill: moustache, wide-brimmed hat, rancher's work clothes. Simplified paper version."
+}

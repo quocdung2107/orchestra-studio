@@ -1,0 +1,44 @@
+{
+ "skin": "#EBC4A4",
+ "hair": {
+  "style": "crop",
+  "color": "#4A3626"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "oval",
+  "iris": "#4A6A8A",
+  "brows": "normal",
+  "mouth": "line",
+  "facial_hair": "mustache",
+  "facial_hair_color": "#4A3626",
+  "age": "adult",
+  "blush": false,
+  "collar": "band",
+  "collar_color": "cream"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#4A4A40",
+  "waistcoat": "#6A6050",
+  "shirt": "cream",
+  "buttons": "bark"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#4A4A40",
+  "stockings": "#4A4A40",
+  "shoes": "ink",
+  "buckle": null
+ },
+ "id": "CHR-00024",
+ "handle": "nordenskiold",
+ "name": "Gustaf Nordenskiöld (1891)",
+ "role": "Swedish geologist, excavator at Mesa Verde",
+ "period": "1891",
+ "notes": "Based on photographs of Nordenskiöld from the early 1890s: young, slim face, dark hair cut short, moustache, dark suit and high white collar. Simplified paper version."
+}

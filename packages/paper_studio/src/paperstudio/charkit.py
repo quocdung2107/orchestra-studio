@@ -38,7 +38,7 @@ JOINTS = {
 DEFAULTS: dict[str, Any] = {
     "build": "average",  # slim | average | stout
     "skin": "#E9BE96",
-    "hair": {"style": "queue", "color": "bark"},  # queue | loose | bun | wig | short | none
+    "hair": {"style": "queue", "color": "bark"},  # queue | loose | bun | wig | short | crop | none
     "headwear": {"type": "tricorn", "color": "ink", "trim": None},  # tricorn | mob_cap | knit_cap | capotain | brim_hat | fur_hood | fur_cap | none
     "face": {"head_shape": "oval", "nose": "straight", "eyes": "oval", "iris": "bark", "brows": "normal", "brow_color": None,
              "mouth": "line", "facial_hair": "none", "facial_hair_color": None, "age": "adult", "glasses": False,
@@ -314,6 +314,9 @@ class _Builder:
         if hair is not None and style != "none":
             if style == "short":
                 d.pieslice([900, 298, 1112, 540], 165, 275, fill=hair)
+            elif style == "crop":  # 1890s short cut with a full top, parted and brushed forward
+                d.pieslice([898, 292, 1114, 520], 160, 320, fill=hair)
+                d.chord([960, 290, 1100, 350], 180, 360, fill=hair)
             elif style == "loose" and fa["age"] == "old":
                 d.pieslice([900, 300, 1110, 520], 175, 230, fill=hair)  # receding: hair only at the back
             else:

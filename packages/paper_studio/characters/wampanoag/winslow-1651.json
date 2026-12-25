@@ -1,0 +1,43 @@
+{
+ "id": "CHR-00026",
+ "handle": "winslow-1651",
+ "name": "Edward Winslow (1651)",
+ "role": "Plymouth colonist, writer, envoy",
+ "period": "1620-1655",
+ "skin": "#E8C0A0",
+ "hair": {
+  "style": "loose",
+  "color": "#6A4A32"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#26262C",
+  "waistcoat": "#303038",
+  "shirt": "cream",
+  "buttons": "#3A3A44"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#26262C",
+  "stockings": "#26262C",
+  "shoes": "ink",
+  "buckle": null
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "long",
+  "eyes": "narrow",
+  "iris": "#5A4A3A",
+  "brows": "normal",
+  "mouth": "line",
+  "facial_hair": "pointed",
+  "facial_hair_color": "#6A4A32",
+  "collar": "band",
+  "collar_color": "cream",
+  "blush": false
+ },
+ "notes": "Based on the 1651 portrait at Pilgrim Hall Museum, painted in London, the only likeness of a Pilgrim made from life: shoulder-length hair, moustache and small beard, black clothes with a white falling-band collar. Simplified paper version."
+}

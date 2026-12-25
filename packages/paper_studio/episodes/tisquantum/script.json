@@ -73,6 +73,12 @@
      }
     },
     {
+     "id": "L077",
+     "mood": "bright",
+     "en": "According to Mourt's Relation, the first words were a greeting: Welcome, Englishmen.",
+     "vi": "Theo Mourt's Relation, những lời đầu tiên là một lời chào: Chào mừng, người Anh."
+    },
+    {
      "id": "L003",
      "mood": "calm",
      "en": "That first visitor was Samoset, an Abenaki man who'd picked up some English from fishermen. A few days later he came back with someone whose English was much better.",
@@ -151,10 +157,22 @@
      }
     },
     {
+     "id": "L078",
+     "mood": "calm",
+     "en": "In 1614, one of those visitors was Captain John Smith, the same John Smith of Jamestown and Pocahontas. He was mapping this coast, and he gave it a new name: New England.",
+     "vi": "Năm 1614, một trong những vị khách đó là thuyền trưởng John Smith, chính là John Smith của Jamestown và Pocahontas. Ông đang vẽ bản đồ vùng bờ biển này, và đặt cho nó một cái tên mới: New England."
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "When Smith sailed home, he left one of his ships behind to finish loading fish. Its captain was Thomas Hunt.",
+     "vi": "Khi Smith lên đường về nước, ông để lại một con tàu để chất nốt cá. Thuyền trưởng của con tàu ấy là Thomas Hunt."
+    },
+    {
      "id": "L006",
      "mood": "tense",
-     "en": "In 1614, an English captain named Thomas Hunt sailed into these waters. He lured a group of Native men on board his ship, then locked them below and sailed away.",
-     "vi": "Năm 1614, một thuyền trưởng người Anh tên Thomas Hunt đi vào vùng biển này. Ông ta dụ một nhóm đàn ông bản địa lên tàu, rồi nhốt họ dưới khoang và nhổ neo.",
+     "en": "Hunt lured a group of Native men on board his ship, then locked them below and sailed away.",
+     "vi": "Hunt dụ một nhóm đàn ông bản địa lên tàu, rồi nhốt họ dưới khoang và nhổ neo.",
      "act": {
       "who": 0,
       "do": "walk",
@@ -230,11 +248,144 @@
    ]
   },
   {
+   "id": "S04b",
+   "kind": "mapscene",
+   "center": [
+    -35,
+    44
+   ],
+   "zoom": 1.6,
+   "music": "journey",
+   "chapter_en": "3. Five Years, Two Oceans' Edges",
+   "chapter_vi": "3. Năm năm, hai bờ đại dương",
+   "lines": [
+    {
+     "id": "L041",
+     "mood": "calm",
+     "en": "Let's trace that journey on the map, because it's hard to believe one man made it.",
+     "vi": "Hãy lần theo hành trình ấy trên bản đồ, vì thật khó tin một người đã đi hết chặng đường đó."
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "It starts here, at Patuxet, on the coast of what's now Massachusetts, in 1614.",
+     "vi": "Nó bắt đầu từ đây, ở Patuxet, trên bờ biển nay là Massachusetts, năm 1614.",
+     "pin": [
+      "Patuxet",
+      -70.66,
+      41.96
+     ]
+    },
+    {
+     "id": "L043",
+     "mood": "tense",
+     "en": "Hunt's ship crosses the Atlantic to Málaga, in southern Spain. Thousands of miles, as a captive below deck.",
+     "vi": "Con tàu của Hunt vượt Đại Tây Dương đến Málaga, ở miền nam Tây Ban Nha. Hàng nghìn dặm, trong thân phận một tù nhân dưới hầm tàu.",
+     "pin": [
+      "Málaga",
+      -4.42,
+      36.72
+     ],
+     "route": [
+      [
+       -70.66,
+       41.96
+      ],
+      [
+       -40,
+       38
+      ],
+      [
+       -4.42,
+       36.72
+      ]
+     ]
+    },
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "From Spain, somehow, north to London, and the house on Cornhill.",
+     "vi": "Từ Tây Ban Nha, bằng cách nào đó, lên phía bắc tới London, và ngôi nhà trên phố Cornhill.",
+     "pin": [
+      "London",
+      -0.13,
+      51.5
+     ],
+     "route": [
+      [
+       -4.42,
+       36.72
+      ],
+      [
+       -9,
+       43
+      ],
+      [
+       -0.13,
+       51.5
+      ]
+     ]
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "Then west again, all the way to Newfoundland, with the merchants who fished and traded there.",
+     "vi": "Rồi lại sang phía tây, tới tận Newfoundland, cùng những thương nhân đánh cá và buôn bán ở đó.",
+     "pin": [
+      "Newfoundland",
+      -53.0,
+      47.5
+     ],
+     "route": [
+      [
+       -0.13,
+       51.5
+      ],
+      [
+       -25,
+       52
+      ],
+      [
+       -53.0,
+       47.5
+      ]
+     ]
+    },
+    {
+     "id": "L046",
+     "mood": "calm",
+     "en": "And finally, in 1619, south along the coast with Thomas Dermer, back to Patuxet.",
+     "vi": "Và cuối cùng, năm 1619, xuôi về nam dọc bờ biển cùng Thomas Dermer, trở về Patuxet.",
+     "route": [
+      [
+       -53.0,
+       47.5
+      ],
+      [
+       -62,
+       44
+      ],
+      [
+       -70.66,
+       41.96
+      ]
+     ]
+    },
+    {
+     "id": "L047",
+     "mood": "calm",
+     "en": "Spain, England, Newfoundland and home. He probably saw more of the Atlantic world than any of the Pilgrims who later met him.",
+     "vi": "Tây Ban Nha, nước Anh, Newfoundland rồi về nhà. Có lẽ ông đã thấy thế giới Đại Tây Dương nhiều hơn bất kỳ người Hành hương nào gặp ông sau này.",
+     "label": "Tisquantum's Atlantic, 1614–1619"
+    }
+   ]
+  },
+  {
    "id": "S05",
    "kind": "document",
    "bg": "bark",
-   "chapter_en": "3. The Empty Village",
-   "chapter_vi": "3. Ngôi làng trống",
+   "chapter_en": "4. The Empty Village",
+   "chapter_vi": "4. Ngôi làng trống",
    "music": "night",
    "headline": "THE GREAT DYING, 1616–1619",
    "lines": [
@@ -259,6 +410,12 @@
      "vi": "Khoảng từ năm 1616 đến 1619, một trận dịch quét qua các dân tộc ven biển New England. Cả những ngôi làng chết sạch. Patuxet là một trong số đó."
     },
     {
+     "id": "L080",
+     "mood": "hushed",
+     "en": "Thomas Dermer, sailing with Tisquantum, wrote about it in a letter. He passed along the coast and found old villages, not long ago full of people, now completely empty.",
+     "vi": "Thomas Dermer, người đi cùng Tisquantum, đã viết về điều đó trong một lá thư. Ông đi dọc bờ biển và thấy những ngôi làng cũ, mới đây còn đông người, giờ hoàn toàn trống trơn."
+    },
+    {
      "id": "L021",
      "mood": "calm",
      "en": "We still don't know exactly what the disease was. Smallpox, leptospirosis and other illnesses have all been suggested. What's clear is that it almost certainly came with Europeans.",
@@ -269,6 +426,12 @@
      "mood": "calm",
      "en": "So when the Pilgrims arrived in late 1620 and built their homes at Patuxet, they were moving into a place that had been emptied by disease. Some of them saw it as a sign that God had cleared the land for them.",
      "vi": "Vậy nên khi những người hành hương đến vào cuối năm 1620 và dựng nhà ở Patuxet, họ đang dọn vào một nơi đã bị dịch bệnh làm trống. Một số người trong họ coi đó là dấu hiệu Chúa đã dọn đất cho họ."
+    },
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "Patuxet's fields were already cleared, and there was fresh water close by. That's part of why the colonists chose the spot.",
+     "vi": "Đồng ruộng của Patuxet đã được khai hoang sẵn, và có nước ngọt ngay gần đó. Đó là một phần lý do người thuộc địa chọn nơi này."
     },
     {
      "id": "L023",
@@ -282,8 +445,8 @@
    "id": "S06",
    "kind": "stage",
    "set": "field",
-   "chapter_en": "4. Interpreter",
-   "chapter_vi": "4. Người thông ngôn",
+   "chapter_en": "5. Interpreter",
+   "chapter_vi": "5. Người thông ngôn",
    "music": "warm",
    "cast": [
     {
@@ -365,10 +528,212 @@
    ]
   },
   {
+   "id": "S06b",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "6. The Treaty",
+   "chapter_vi": "6. Hiệp ước",
+   "music": "mystery",
+   "headline": "MARCH 22, 1621",
+   "lines": [
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "Let's look closer at that treaty, because it shaped the next fifty years. Bradford and the pamphlet known as Mourt's Relation both record its terms.",
+     "vi": "Hãy nhìn kỹ hơn bản hiệp ước đó, vì nó định hình năm mươi năm tiếp theo. Cả Bradford lẫn cuốn sách nhỏ gọi là Mourt's Relation đều ghi lại các điều khoản."
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "Remember, every word of it passed through one interpreter. Tisquantum, or Samoset, standing between two languages.",
+     "vi": "Hãy nhớ rằng mọi lời trong đó đều đi qua miệng một người phiên dịch. Tisquantum, hoặc Samoset, đứng giữa hai ngôn ngữ."
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "First, neither side would harm the other. If one of Ousamequin's people did harm, he would hand the offender over to be punished.",
+     "vi": "Thứ nhất, không bên nào làm hại bên nào. Nếu một người của Ousamequin gây hại, ông sẽ giao kẻ đó ra để bị trừng phạt.",
+     "quote": "Neither side to do hurt to the other",
+     "cite": "terms 1 and 2"
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "Anything stolen would be returned, by both sides.",
+     "vi": "Mọi thứ bị lấy cắp sẽ được trả lại, từ cả hai phía.",
+     "quote": "Stolen things to be restored",
+     "cite": "term 3"
+    },
+    {
+     "id": "L057",
+     "mood": "tense",
+     "en": "If anyone made war on one of them unjustly, the other would come to help. That was the heart of it: an alliance.",
+     "vi": "Nếu có ai gây chiến bất công với một bên, bên kia sẽ đến giúp. Đó là cốt lõi: một liên minh.",
+     "quote": "Each to aid the other, if any did unjustly war",
+     "cite": "term 4"
+    },
+    {
+     "id": "L058",
+     "mood": "calm",
+     "en": "Ousamequin would tell his allies about the peace. And when his men visited the English, they would leave their bows and arrows behind.",
+     "vi": "Ousamequin sẽ báo cho các đồng minh của mình về hòa ước. Và khi người của ông đến thăm người Anh, họ sẽ để cung tên lại phía sau.",
+     "quote": "Bows and arrows to be left behind",
+     "cite": "terms 5 and 6"
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "Why did Ousamequin agree? His people had been devastated by the epidemic, and their rivals, the Narragansett, had not. English guns were a useful ally.",
+     "vi": "Vì sao Ousamequin đồng ý? Dân tộc của ông bị dịch bệnh tàn phá, còn đối thủ của họ, người Narragansett, thì không. Súng của người Anh là một đồng minh hữu ích."
+    },
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "Writing around 1645, Bradford said the peace had already lasted twenty-four years. It would hold for decades, until it broke down in a terrible war in 1675.",
+     "vi": "Viết vào khoảng năm 1645, Bradford nói hòa ước đã kéo dài hai mươi bốn năm. Nó còn giữ được thêm nhiều thập kỷ, cho đến khi đổ vỡ trong một cuộc chiến khốc liệt năm 1675."
+    }
+   ]
+  },
+  {
+   "id": "S06a",
+   "kind": "portrait",
+   "bg": "bark",
+   "char": "winslow-1651",
+   "name": "Edward Winslow",
+   "source": "After the 1651 portrait at Pilgrim Hall Museum, the only likeness of a Pilgrim made from life",
+   "music": "reflect",
+   "lines": [
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "Before we go on, a word about faces. You may have noticed we don't show a portrait of Tisquantum. That's because none exists.",
+     "vi": "Trước khi đi tiếp, xin nói đôi lời về gương mặt. Có thể bạn để ý rằng chúng tôi không đưa ra chân dung của Tisquantum. Đó là vì không hề có bức nào."
+    },
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "There's none of Ousamequin either, or of William Bradford. Our figures of them are reconstructions.",
+     "vi": "Cũng không có chân dung của Ousamequin, hay của William Bradford. Hình nhân vật của họ ở đây là phỏng dựng."
+    },
+    {
+     "id": "L050",
+     "mood": "calm",
+     "en": "In fact, Pilgrim Hall Museum says there's only one likeness of a Pilgrim made from life. This one. Edward Winslow, painted in London in 1651.",
+     "vi": "Thật ra, Bảo tàng Pilgrim Hall cho biết chỉ có đúng một bức chân dung của một người Hành hương được vẽ từ người thật. Chính là bức này. Edward Winslow, vẽ ở London năm 1651.",
+     "fact": "Only Pilgrim portrait from life: 1651"
+    },
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "He's dressed in black and white, holding a letter. Fitting, because Winslow was one of the colony's main writers. Much of what we know about 1621 comes from him.",
+     "vi": "Ông mặc đồ đen trắng, tay cầm một lá thư. Rất hợp, vì Winslow là một trong những người viết chính của thuộc địa. Phần lớn những gì ta biết về năm 1621 đến từ ông.",
+     "fact": "A writer: much of 1621 comes from him"
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "He also dealt with Ousamequin directly, as an envoy. And in 1624, he brought the first cattle to Plymouth.",
+     "vi": "Ông cũng làm việc trực tiếp với Ousamequin, với vai trò sứ giả. Và năm 1624, ông mang những con bò đầu tiên đến Plymouth.",
+     "fact": "1624: first cattle to the colony"
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Keep that in mind. When we hear Tisquantum's story, we're mostly hearing it through the eyes of men like Winslow and Bradford.",
+     "vi": "Hãy ghi nhớ điều đó. Khi nghe câu chuyện của Tisquantum, phần lớn ta đang nghe qua con mắt của những người như Winslow và Bradford."
+    }
+   ]
+  },
+  {
+   "id": "S06c",
+   "kind": "board",
+   "chapter_en": "7. The Harvest Feast",
+   "chapter_vi": "7. Bữa tiệc mùa gặt",
+   "music": "warm",
+   "columns": [
+    "WHAT WE IMAGINE",
+    "WHAT WINSLOW WROTE"
+   ],
+   "lines": [
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "Now, that harvest celebration in the fall of 1621. It's become the First Thanksgiving. What do we actually know?",
+     "vi": "Giờ đến buổi mừng mùa gặt mùa thu năm 1621. Nó đã trở thành Lễ Tạ ơn Đầu tiên. Ta thực sự biết được gì?"
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "Almost everything comes from one short passage in a letter by Edward Winslow, written that December and printed in Mourt's Relation.",
+     "vi": "Gần như mọi thứ đến từ một đoạn ngắn trong lá thư của Edward Winslow, viết vào tháng Mười Hai năm đó và in trong Mourt's Relation.",
+     "note": {
+      "col": 1,
+      "text": "One eyewitness: Winslow's letter"
+     }
+    },
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "He wrote that the governor sent four men out fowling, so they could rejoice together after the harvest. Wild birds, maybe ducks and geese. Turkey is possible, but he doesn't say.",
+     "vi": "Ông viết rằng thống đốc cử bốn người đi săn chim, để mọi người cùng vui mừng sau mùa gặt. Chim hoang, có thể là vịt và ngỗng. Gà tây thì có thể có, nhưng ông không nói.",
+     "note": {
+      "col": 0,
+      "text": "Turkey on the table"
+     }
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "Then Ousamequin arrived with about ninety men. His men went out and killed five deer, and brought them as gifts.",
+     "vi": "Rồi Ousamequin đến cùng khoảng chín mươi người. Người của ông đi săn và hạ năm con nai, mang đến làm quà.",
+     "note": {
+      "col": 1,
+      "text": "About 90 men, five deer"
+     }
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "They feasted and entertained for three days. Not one dinner. Not one day.",
+     "vi": "Họ ăn uống và vui chơi suốt ba ngày. Không phải một bữa tối. Không phải một ngày.",
+     "note": {
+      "col": 1,
+      "text": "Three days"
+     }
+    },
+    {
+     "id": "L082",
+     "mood": "warm",
+     "en": "Winslow added a line that's still quoted. Although it isn't always this plentiful, he wrote, we are so far from want that we often wish you partakers of our plenty.",
+     "vi": "Winslow thêm một câu đến nay vẫn được trích dẫn. Ông viết rằng tuy không phải lúc nào cũng dư dả như vậy, chúng tôi đã xa cảnh thiếu thốn đến mức thường mong các bạn được cùng hưởng sự đủ đầy của chúng tôi."
+    },
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "Did the English invite them? The letter doesn't say. Some historians think the Wampanoag may have come because they heard gunfire, and came to see what was happening.",
+     "vi": "Người Anh có mời họ không? Lá thư không nói. Một số nhà sử học cho rằng người Wampanoag có thể đã đến vì nghe tiếng súng, và đến xem chuyện gì đang xảy ra.",
+     "note": {
+      "col": 0,
+      "text": "An invitation to the neighbors"
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "And the colonists didn't call it Thanksgiving. That name, and the national holiday, came much later. Abraham Lincoln proclaimed it in 1863, in the middle of the Civil War.",
+     "vi": "Và người thuộc địa không gọi nó là Lễ Tạ ơn. Cái tên đó, và ngày lễ quốc gia, đến muộn hơn nhiều. Abraham Lincoln tuyên bố ngày lễ năm 1863, giữa cuộc Nội chiến.",
+     "note": {
+      "col": 0,
+      "text": "Called 'Thanksgiving' at the time"
+     }
+    }
+   ]
+  },
+  {
    "id": "S07",
    "kind": "board",
-   "chapter_en": "5. Playing His Own Game",
-   "chapter_vi": "5. Chơi ván cờ của riêng mình",
+   "chapter_en": "8. Playing His Own Game",
+   "chapter_vi": "8. Chơi ván cờ của riêng mình",
    "music": "tension",
    "columns": [
     "THE HELPER",
@@ -408,6 +773,22 @@
      "vi": "Bradford kết luận rằng ông theo đuổi mục đích riêng và chơi ván cờ của riêng mình. Edward Winslow, một người khai hoang khác, còn nói nặng lời hơn."
     },
     {
+     "id": "L075",
+     "mood": "calm",
+     "en": "Ousamequin had his own answer to that. He sent one of his trusted men, Hobbamock, to live near the English too. Now the colony had two interpreters, and they watched each other.",
+     "vi": "Ousamequin có cách đáp trả riêng. Ông cử một người tâm phúc, Hobbamock, đến sống gần người Anh. Thế là thuộc địa có hai người phiên dịch, và họ để mắt đến nhau.",
+     "note": {
+      "col": 1,
+      "text": "Hobbamock: a rival interpreter"
+     }
+    },
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "Winslow's writings show the two men competing for English trust, each warning the colonists about the other.",
+     "vi": "Các bài viết của Winslow cho thấy hai người cạnh tranh để được người Anh tin tưởng, mỗi người lại cảnh báo người thuộc địa về người kia."
+    },
+    {
      "id": "L035",
      "mood": "tense",
      "en": "When Ousamequin found out, he was furious. Under the treaty he demanded that the English hand Tisquantum over to be executed. Bradford stalled. The English needed their interpreter.",
@@ -440,6 +821,93 @@
    ]
   },
   {
+   "id": "S08a",
+   "kind": "board",
+   "chapter_en": "9. The Wampanoag Today",
+   "chapter_vi": "9. Người Wampanoag ngày nay",
+   "music": "reflect",
+   "columns": [
+    "THEN",
+    "NOW"
+   ],
+   "lines": [
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "Tisquantum's story ends in 1622. His people's story doesn't.",
+     "vi": "Câu chuyện của Tisquantum kết thúc năm 1622. Câu chuyện của dân tộc ông thì không."
+    },
+    {
+     "id": "L062",
+     "mood": "grave",
+     "en": "The war of 1675, often called King Philip's War, was led by Ousamequin's own son, Metacom. It was one of the deadliest wars, for its size, in American history, and it cost the Wampanoag dearly.",
+     "vi": "Cuộc chiến năm 1675, thường gọi là Chiến tranh Vua Philip, do chính con trai của Ousamequin, Metacom, lãnh đạo. Xét theo quy mô, đó là một trong những cuộc chiến đẫm máu nhất lịch sử nước Mỹ, và người Wampanoag đã phải trả giá rất đắt.",
+     "note": {
+      "col": 0,
+      "text": "1675: war, led by Metacom"
+     }
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "But the Wampanoag are still here. Today there are two federally recognized tribes: the Aquinnah, on Martha's Vineyard, and the Mashpee, on Cape Cod, recognized in 2007.",
+     "vi": "Nhưng người Wampanoag vẫn còn đây. Ngày nay có hai bộ tộc được liên bang công nhận: người Aquinnah, trên đảo Martha's Vineyard, và người Mashpee, trên mũi Cod, được công nhận năm 2007.",
+     "note": {
+      "col": 1,
+      "text": "Mashpee and Aquinnah tribes"
+     }
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "The tribes translate Wampanoag as People of the First Light, the people of the east, where the sun comes up first.",
+     "vi": "Các bộ tộc dịch chữ Wampanoag là Dân tộc của Ánh sáng Đầu tiên, những người ở phía đông, nơi mặt trời mọc trước tiên."
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "Their language, Wampanoag, had no fluent speakers for generations. Then a Mashpee linguist, Jessie Little Doe Baird, began bringing it back, using old documents, including a Bible printed in the language in 1663.",
+     "vi": "Ngôn ngữ của họ, tiếng Wampanoag, đã không còn người nói thạo trong nhiều thế hệ. Rồi một nhà ngôn ngữ học người Mashpee, Jessie Little Doe Baird, bắt đầu hồi sinh nó, dựa vào các văn bản cũ, trong đó có một cuốn Kinh Thánh in bằng tiếng này năm 1663.",
+     "note": {
+      "col": 1,
+      "text": "The language comes back"
+     }
+    },
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "In 2010 she received a MacArthur Fellowship for that work. Children are learning the language again.",
+     "vi": "Năm 2010 bà nhận học bổng MacArthur cho công việc đó. Trẻ em đang học lại ngôn ngữ này."
+    },
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "And every Thanksgiving since 1970, Native people have gathered on Cole's Hill in Plymouth, above Plymouth Rock, for a National Day of Mourning.",
+     "vi": "Và mỗi dịp Lễ Tạ ơn kể từ năm 1970, người bản địa lại tụ họp trên đồi Cole ở Plymouth, phía trên Tảng đá Plymouth, cho Ngày Quốc tang.",
+     "note": {
+      "col": 1,
+      "text": "Since 1970: National Day of Mourning"
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "It began when an Aquinnah Wampanoag man, Wamsutta Frank James, was invited to speak at the 350th anniversary of the Pilgrims' landing. Organizers found his speech too inflammatory, so he gave it on that hill instead.",
+     "vi": "Nó bắt đầu khi một người Wampanoag Aquinnah, Wamsutta Frank James, được mời phát biểu tại lễ kỷ niệm 350 năm ngày người Hành hương đặt chân lên bờ. Ban tổ chức thấy bài phát biểu của ông quá gay gắt, nên ông đã đọc nó trên ngọn đồi ấy.",
+     "note": {
+      "col": 0,
+      "text": "1970: a speech too 'inflammatory'"
+     }
+    },
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "Even the museum at Plymouth changed its name. In 2020, Plimoth Plantation became Plimoth Patuxet, to put Tisquantum's village back on the map.",
+     "vi": "Ngay cả bảo tàng ở Plymouth cũng đổi tên. Năm 2020, Plimoth Plantation trở thành Plimoth Patuxet, để đưa ngôi làng của Tisquantum trở lại bản đồ."
+    }
+   ]
+  },
+  {
    "id": "S08",
    "kind": "closingcard",
    "set": "field",
@@ -465,6 +933,18 @@
      }
     },
     {
+     "id": "L084",
+     "mood": "calm",
+     "en": "Some historians have wondered whether he was poisoned, perhaps on Ousamequin's orders. There's no evidence either way. Bradford only says he fell sick and died within days.",
+     "vi": "Một số nhà sử học từng đặt câu hỏi liệu ông có bị đầu độc, có thể theo lệnh của Ousamequin. Không có bằng chứng nào cho cả hai khả năng. Bradford chỉ nói ông lâm bệnh và mất trong vài ngày."
+    },
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "In school plays he's usually just Squanto, the friendly helper. The real man was more complicated, and much more interesting.",
+     "vi": "Trong các vở kịch ở trường học, ông thường chỉ là Squanto, người giúp đỡ thân thiện. Con người thật phức tạp hơn, và thú vị hơn nhiều."
+    },
+    {
      "id": "L039",
      "mood": "calm",
      "en": "Three things to remember. Tisquantum spoke English because he'd been kidnapped and enslaved, not because he was a friendly local. His village was emptied by disease before the Pilgrims ever arrived. And he was neither a saint nor a villain, but a man making hard choices in an impossible spot.",
@@ -478,5 +958,6 @@
     }
    ]
   }
- ]
+ ],
+ "map_details": "water"
 }

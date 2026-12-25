@@ -47,7 +47,13 @@
    "kind": "stage",
    "set": "cliff",
    "music": "mystery",
-   "cast": [],
+   "cast": [
+    {
+     "char": "richard-wetherill",
+     "x": 0.38,
+     "scale": 0.4
+    }
+   ],
    "lines": [
     {
      "id": "L001",
@@ -101,6 +107,104 @@
      "mood": "bright",
      "en": "This is the story of Mesa Verde.",
      "vi": "Đây là câu chuyện về Mesa Verde."
+    }
+   ]
+  },
+  {
+   "id": "S02b",
+   "kind": "mapscene",
+   "center": [
+    -108.3,
+    36.0
+   ],
+   "zoom": 7.0,
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "First, where are we? Mesa Verde sits in the southwest corner of Colorado.",
+     "vi": "Trước hết, ta đang ở đâu? Mesa Verde nằm ở góc tây nam bang Colorado.",
+     "pin": [
+      "Mesa Verde",
+      -108.46,
+      37.18
+     ]
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "Just to the south and west is the spot where four of today's states meet: Colorado, Utah, Arizona and New Mexico. People call it the Four Corners.",
+     "vi": "Ngay phía nam và tây là nơi bốn bang ngày nay gặp nhau: Colorado, Utah, Arizona và New Mexico. Người ta gọi đó là vùng Bốn Góc.",
+     "label": "Four Corners: Colorado, Utah, Arizona, New Mexico"
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Those state lines are modern, of course. Eight hundred years ago, this was one connected world of farming villages.",
+     "vi": "Tất nhiên những đường ranh giới bang ấy là của thời hiện đại. Tám trăm năm trước, đây là một thế giới liền mạch của những làng nông nghiệp."
+    },
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "About a hundred miles south is Chaco Canyon, an older center that we'll visit in another episode.",
+     "vi": "Khoảng một trăm sáu mươi cây số về phía nam là hẻm núi Chaco, một trung tâm cổ hơn mà ta sẽ ghé thăm trong một tập khác.",
+     "pin": [
+      "Chaco Canyon",
+      -107.96,
+      36.06
+     ]
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "And keep these places in mind for the end of the story: the Hopi mesas in Arizona, Zuni and Acoma in New Mexico, and the Rio Grande valley.",
+     "vi": "Và hãy nhớ những nơi này cho phần cuối câu chuyện: các mesa của người Hopi ở Arizona, Zuni và Acoma ở New Mexico, và thung lũng sông Rio Grande.",
+     "pin": [
+      "Hopi",
+      -110.6,
+      35.85
+     ],
+     "route": [
+      [
+       -108.46,
+       37.18
+      ],
+      [
+       -110.0,
+       36.3
+      ],
+      [
+       -110.6,
+       35.85
+      ]
+     ]
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "That's where many of the people of Mesa Verde went, and where their descendants live today.",
+     "vi": "Đó là nơi nhiều người dân Mesa Verde đã đến, và là nơi con cháu họ đang sống ngày nay.",
+     "pin": [
+      "Acoma",
+      -107.58,
+      34.9
+     ],
+     "route": [
+      [
+       -108.46,
+       37.18
+      ],
+      [
+       -107.6,
+       36.0
+      ],
+      [
+       -106.3,
+       35.3
+      ]
+     ],
+     "label": "Ancestral Pueblo country"
     }
    ]
   },
@@ -273,11 +377,246 @@
    ]
   },
   {
+   "id": "S04b",
+   "kind": "cards",
+   "bg": "bark",
+   "chapter_en": "3. Things They Made",
+   "chapter_vi": "3. Những thứ họ làm ra",
+   "music": "discovery",
+   "heading": "MADE ON THE MESA",
+   "lines": [
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "Stone walls tell us how people built. The things they made tell us how they lived.",
+     "vi": "Những bức tường đá cho ta biết người ta xây dựng ra sao. Còn đồ vật họ làm ra cho ta biết họ sống thế nào."
+    },
+    {
+     "id": "L058",
+     "mood": "wonder",
+     "en": "The most famous is the pottery. Bowls, jars, ladles and even mugs, painted with crisp black designs on a white background. It's called black-on-white ware.",
+     "vi": "Nổi tiếng nhất là đồ gốm. Bát, vò, muôi và cả cốc có quai, vẽ hoa văn đen sắc nét trên nền trắng. Người ta gọi đó là gốm đen trên trắng.",
+     "card": {
+      "icon": "sun",
+      "title": "black-on-white",
+      "sub": "painted bowls, jars and mugs"
+     }
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "For cooking and storage, they used a rougher kind, corrugated ware, with the coils of clay left showing on the outside.",
+     "vi": "Để nấu nướng và cất trữ, họ dùng một loại thô hơn, gốm gợn sóng, để lộ những cuộn đất sét ở mặt ngoài.",
+     "card": {
+      "icon": "fire",
+      "title": "corrugated ware",
+      "sub": "for cooking and storage"
+     }
+    },
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "The Park Service says women were probably the potters, and designs were likely passed down from mother to daughter.",
+     "vi": "Cơ quan Công viên Quốc gia cho rằng phụ nữ có lẽ là người làm gốm, và hoa văn có thể được truyền từ mẹ sang con gái."
+    },
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "Before pottery, there were baskets, woven from split willow and sealed with pitch, good enough to carry water.",
+     "vi": "Trước đồ gốm là giỏ đan, làm từ cành liễu chẻ và trét nhựa cây, đủ kín để đựng nước.",
+     "card": {
+      "icon": "grass",
+      "title": "baskets",
+      "sub": "willow sealed with pitch"
+     }
+    },
+    {
+     "id": "L062",
+     "mood": "bright",
+     "en": "And there were turkeys. The only farm animals here were dogs and turkeys. Turkeys gave meat, bones for tools, and feathers, which were woven into warm robes for winter.",
+     "vi": "Và có cả gà tây. Vật nuôi duy nhất ở đây là chó và gà tây. Gà tây cho thịt, cho xương làm dụng cụ, và lông vũ, được dệt thành áo choàng ấm cho mùa đông.",
+     "card": {
+      "icon": "hide",
+      "title": "turkeys",
+      "sub": "feather robes for winter"
+     }
+    },
+    {
+     "id": "L088",
+     "mood": "calm",
+     "en": "Pueblo potters today still make painted pottery, carrying on a tradition that reaches back through many generations to places like this.",
+     "vi": "Ngày nay những người thợ gốm Pueblo vẫn làm gốm vẽ hoa văn, tiếp nối một truyền thống kéo dài qua nhiều thế hệ, ngược về những nơi như thế này."
+    }
+   ]
+  },
+  {
+   "id": "S04c",
+   "kind": "stage",
+   "set": "cliff",
+   "chapter_en": "4. A Day in the Alcove",
+   "chapter_vi": "4. Một ngày trong hốc đá",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "pueblo-man",
+     "x": 0.32,
+     "scale": 0.4
+    },
+    {
+     "char": "pueblo-woman",
+     "x": 0.7,
+     "scale": 0.38,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "Let's imagine a day in Cliff Palace, around 1250. This is a reconstruction, built from what archaeologists and Pueblo people have shared.",
+     "vi": "Hãy hình dung một ngày ở Cliff Palace, khoảng năm 1250. Đây là phỏng dựng, dựa trên những gì giới khảo cổ và người Pueblo đã chia sẻ.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.6
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "warm",
+     "en": "Dawn. The low winter sun reaches into the alcove and warms the stone. Smoke from cooking fires drifts up along the cliff.",
+     "vi": "Bình minh. Mặt trời mùa đông thấp chiếu sâu vào hốc đá và sưởi ấm vách đá. Khói từ những bếp lửa nấu ăn bay dọc lên vách.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "A family of several generations shares a few small rooms. Each room is only about six feet by eight, enough for two or three people to sleep.",
+     "vi": "Một gia đình nhiều thế hệ ở chung vài căn phòng nhỏ. Mỗi phòng chỉ khoảng hai mét nhân hai mét rưỡi, đủ chỗ cho hai ba người ngủ.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "On the open spaces in front, a woman kneels at a flat stone, a metate, and grinds corn with a hand stone, a mano. It's hours of work, every day.",
+     "vi": "Trên khoảng trống phía trước, một người phụ nữ quỳ bên một phiến đá phẳng, gọi là metate, và xay ngô bằng một hòn đá cầm tay, gọi là mano. Đó là hàng giờ lao động, ngày nào cũng vậy.",
+     "act": {
+      "who": 1,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "Others climb the toeholds to the mesa top, with digging sticks, to work the fields of corn, beans and squash.",
+     "vi": "Những người khác leo theo các bậc khoét trong đá lên đỉnh mesa, mang theo gậy chọc lỗ, để làm những ruộng ngô, đậu và bí.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "Turkeys scratch at the back of the alcove. Children play on the kiva roofs, which double as plazas.",
+     "vi": "Gà tây bới đất ở phía cuối hốc đá. Trẻ con chơi trên mái các kiva, vốn cũng là những khoảng sân chung.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.36
+     }
+    },
+    {
+     "id": "L087",
+     "mood": "hushed",
+     "en": "At night, the alcove would have been dark and close, lit by small fires, with the whole canyon silent below.",
+     "vi": "Ban đêm, hốc đá hẳn tối và chật, được thắp sáng bởi những bếp lửa nhỏ, với cả hẻm núi im lặng bên dưới.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "That's the picture we can build from the evidence. How people felt, what they talked about at night, we can't dig up.",
+     "vi": "Đó là bức tranh ta có thể dựng lên từ bằng chứng. Còn người ta cảm thấy gì, nói với nhau điều gì vào buổi tối, thì không thể khai quật được.",
+     "act": {
+      "who": 1,
+      "do": "idle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04d",
+   "kind": "timeline",
+   "chapter_en": "5. Reading the Trees",
+   "chapter_vi": "5. Đọc vân gỗ",
+   "music": "discovery",
+   "heading": "HOW WE GOT THE DATES",
+   "lines": [
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "Remember those wooden roof beams, and the tree rings inside them? Here's how they gave us dates.",
+     "vi": "Còn nhớ những thanh xà gỗ trên mái, và vân gỗ bên trong chúng chứ? Đây là cách chúng cho ta biết niên đại."
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "In the early 1900s, Andrew Ellicott Douglass, at the University of Arizona, started matching ring patterns from living trees, then older timbers, further and further back.",
+     "vi": "Đầu những năm 1900, Andrew Ellicott Douglass, ở Đại học Arizona, bắt đầu so khớp vân gỗ từ cây còn sống, rồi đến những thanh gỗ cũ hơn, lùi dần về quá khứ.",
+     "year": "1900s",
+     "label": "matching ring patterns"
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "He also had a long ring sequence from the ancient ruins. But it floated. It wasn't tied to any calendar year, because there was a gap between it and the modern record.",
+     "vi": "Ông cũng có một chuỗi vân gỗ dài từ các phế tích cổ. Nhưng nó lơ lửng. Nó không gắn được vào năm nào trên lịch, vì giữa nó và chuỗi hiện đại còn một khoảng trống.",
+     "year": "the gap",
+     "label": "ancient rings, no calendar"
+    },
+    {
+     "id": "L079",
+     "mood": "wonder",
+     "en": "The famous story says the gap was closed in one night in June 1929, by a charred beam from a ruin near Show Low, Arizona, labeled HH-39. Suddenly Cliff Palace could be dated to the 1200s.",
+     "vi": "Câu chuyện nổi tiếng kể rằng khoảng trống được lấp trong một đêm tháng Sáu năm 1929, nhờ một thanh xà cháy từ một phế tích gần Show Low, Arizona, mang số hiệu HH-39. Bỗng nhiên Cliff Palace được xác định niên đại vào những năm 1200.",
+     "year": "1929",
+     "label": "beam HH-39"
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "A writer for SAPIENS magazine points out that's partly legend. By his account, Douglass had bridged the gap two years earlier. HH-39 made it public, and convincing.",
+     "vi": "Một cây bút của tạp chí SAPIENS chỉ ra rằng chuyện đó phần nào là huyền thoại. Theo ông, Douglass đã nối được khoảng trống từ hai năm trước. HH-39 chỉ khiến điều đó được công bố, và đầy sức thuyết phục.",
+     "year": "1927",
+     "label": "the gap already bridged?"
+    },
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "Either way, the result is why we can say the cliff towns went up from the late 1190s, and why we know the rains failed from 1276 to 1299.",
+     "vi": "Dù thế nào, kết quả ấy là lý do ta có thể nói các thị trấn trong vách đá được xây từ cuối những năm 1190, và vì sao ta biết mưa đã không đến từ năm 1276 đến 1299.",
+     "year": "1276–1299",
+     "label": "the Great Drought"
+    }
+   ]
+  },
+  {
    "id": "S05",
    "kind": "cards",
    "bg": "sea_deep",
-   "chapter_en": "3. Big Towns, Small Towns",
-   "chapter_vi": "3. Làng lớn, làng nhỏ",
+   "chapter_en": "6. Big Towns, Small Towns",
+   "chapter_vi": "6. Làng lớn, làng nhỏ",
    "music": "discovery",
    "heading": "MESA VERDE BY THE NUMBERS",
    "lines": [
@@ -353,8 +692,8 @@
   {
    "id": "S06",
    "kind": "board",
-   "chapter_en": "4. Why Move Into the Cliffs?",
-   "chapter_vi": "4. Vì sao dọn vào vách đá?",
+   "chapter_en": "7. Why Move Into the Cliffs?",
+   "chapter_vi": "7. Vì sao dọn vào vách đá?",
    "music": "mystery",
    "columns": [
     "THE IDEA",
@@ -408,6 +747,12 @@
      }
     },
     {
+     "id": "L086",
+     "mood": "calm",
+     "en": "Researchers keep testing these ideas with new tools, from tree rings to ancient pollen to the chemistry of bones and corn.",
+     "vi": "Giới nghiên cứu vẫn tiếp tục kiểm nghiệm những giả thuyết này bằng công cụ mới, từ vân gỗ, phấn hoa cổ, đến thành phần hóa học của xương và hạt ngô."
+    },
+    {
      "id": "L034",
      "mood": "calm",
      "en": "Most researchers think it was a mix. Shelter, water, safety, and maybe something we can't see from the ruins at all, like how people wanted to live together.",
@@ -419,8 +764,8 @@
    "id": "S07",
    "kind": "document",
    "bg": "bark",
-   "chapter_en": "5. Walking Away",
-   "chapter_vi": "5. Rời đi",
+   "chapter_en": "8. Walking Away",
+   "chapter_vi": "8. Rời đi",
    "music": "tension",
    "headline": "WHY DID THEY LEAVE?",
    "lines": [
@@ -459,6 +804,12 @@
      "vi": "Một số học giả thêm vào một lực kéo, không chỉ lực đẩy. Những ý niệm tôn giáo mới và những kiểu cộng đồng mới đang hình thành ở phương nam, và người ta có thể đã chọn đến với chúng."
     },
     {
+     "id": "L085",
+     "mood": "calm",
+     "en": "Many Pueblo people tell it differently. In their oral traditions, moving on was part of a long journey their ancestors were meant to make, not a failure, and not a disappearance.",
+     "vi": "Nhiều người Pueblo kể câu chuyện theo cách khác. Trong truyền khẩu của họ, việc ra đi là một phần của hành trình dài mà tổ tiên họ phải thực hiện, không phải thất bại, và cũng không phải sự biến mất."
+    },
+    {
      "id": "L040",
      "mood": "calm",
      "en": "Nobody has a single answer. But the drought is the one piece almost everyone agrees on.",
@@ -469,8 +820,8 @@
   {
    "id": "S08",
    "kind": "timeline",
-   "chapter_en": "6. Found, Taken, Protected",
-   "chapter_vi": "6. Được tìm thấy, bị lấy đi, được bảo vệ",
+   "chapter_en": "9. Found, Taken, Protected",
+   "chapter_vi": "9. Được tìm thấy, bị lấy đi, được bảo vệ",
    "music": "reflect",
    "heading": "MESA VERDE AFTER 1300",
    "lines": [
@@ -523,6 +874,65 @@
    ]
   },
   {
+   "id": "S08b",
+   "kind": "portrait",
+   "bg": "bark",
+   "char": "nordenskiold",
+   "name": "Gustaf Nordenskiöld",
+   "source": "After photographs of Nordenskiöld from the early 1890s",
+   "chapter_en": "10. The Young Swede",
+   "chapter_vi": "10. Chàng trai Thụy Điển",
+   "music": "mystery",
+   "lines": [
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "Let's spend a moment with the young man from Sweden, because his story cuts both ways.",
+     "vi": "Hãy dành một chút thời gian cho chàng trai đến từ Thụy Điển, vì câu chuyện của anh có cả hai mặt."
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "Gustaf Nordenskiöld was a geologist in his early twenties. He came to Mesa Verde in the summer of 1891, and worked with the Wetherill brothers.",
+     "vi": "Gustaf Nordenskiöld là một nhà địa chất mới ngoài hai mươi tuổi. Anh đến Mesa Verde vào mùa hè năm 1891, và làm việc cùng anh em nhà Wetherill.",
+     "fact": "Summer and fall, 1891"
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "On one side, he was careful for his time. He mapped the sites, recorded where things were found, and took hundreds of photographs. His 1893 book is still used by researchers.",
+     "vi": "Một mặt, anh cẩn thận so với thời của mình. Anh vẽ bản đồ các di chỉ, ghi lại nơi tìm thấy từng hiện vật, và chụp hàng trăm bức ảnh. Cuốn sách năm 1893 của anh vẫn được giới nghiên cứu sử dụng.",
+     "fact": "Book: The Cliff Dwellers of the Mesa Verde, 1893"
+    },
+    {
+     "id": "L073",
+     "mood": "tense",
+     "en": "On the other side, he took more than six hundred items, including the remains of about twenty people and objects buried with them.",
+     "vi": "Mặt khác, anh đã mang đi hơn sáu trăm món, trong đó có hài cốt của khoảng hai mươi người và những đồ vật được chôn theo họ.",
+     "fact": "600+ items, about 20 sets of remains"
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "When he tried to ship it all, he was arrested in Durango and spent a night in jail. But officials found no law he had broken. Colorado had no law to stop him.",
+     "vi": "Khi anh tìm cách gửi tất cả đi, anh bị bắt ở Durango và ngồi tù một đêm. Nhưng nhà chức trách không tìm ra luật nào anh đã vi phạm. Colorado khi đó không có luật nào ngăn được anh.",
+     "fact": "Arrested in Durango, no law to charge him"
+    },
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "His trips also had a lasting effect on the law. The outcry over collections like his helped lead to the Antiquities Act and the national park, both in 1906.",
+     "vi": "Những chuyến đi của anh cũng để lại tác động lâu dài lên luật pháp. Làn sóng phản đối những bộ sưu tập như của anh đã góp phần dẫn tới Đạo luật Cổ vật và công viên quốc gia, cả hai đều năm 1906."
+    },
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "He died of tuberculosis just before his twenty-seventh birthday. The collection ended up in the National Museum of Finland, until the returns more than a century later.",
+     "vi": "Anh mất vì bệnh lao ngay trước sinh nhật hai mươi bảy tuổi. Bộ sưu tập nằm lại ở Bảo tàng Quốc gia Phần Lan, cho đến khi được trả lại hơn một thế kỷ sau."
+    }
+   ]
+  },
+  {
    "id": "S09",
    "kind": "closingcard",
    "set": "cliff",
@@ -565,6 +975,18 @@
      }
     },
     {
+     "id": "L082",
+     "mood": "calm",
+     "en": "If you go, you can still visit some of these towns with a ranger. At Balcony House, the way in is up a tall wooden ladder and through a narrow tunnel, much as it was eight hundred years ago.",
+     "vi": "Nếu đến đó, bạn vẫn có thể tham quan vài thị trấn này cùng kiểm lâm viên. Ở Balcony House, lối vào là một chiếc thang gỗ cao và một đường hầm hẹp, gần giống như tám trăm năm trước."
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "Just remember whose home it was, and still is, in the eyes of the people whose ancestors built it.",
+     "vi": "Chỉ cần nhớ đó từng là nhà của ai, và vẫn là nhà, trong mắt những người có tổ tiên đã dựng nên nó."
+    },
+    {
      "id": "L049",
      "mood": "calm",
      "en": "Three things to remember. People lived at Mesa Verde for about seven hundred years, and only built in the cliffs at the very end. A long drought, along with other pressures, helped push them to leave around 1300. And they didn't vanish. Their descendants are still here.",
@@ -578,5 +1000,6 @@
     }
    ]
   }
- ]
+ ],
+ "map_details": true
 }

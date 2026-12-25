@@ -32,3 +32,17 @@ Nguồn đã mở: NPS [Cliff Dwellings](https://www.nps.gov/meve/learn/historyc
 | Teaser Chaco Canyon | Kiểm khi viết tập sau | — |
 
 Nhân vật CHR-00011/12 là hình đại diện giản lược, không mô tả trang phục của một dân tộc cụ thể.
+
+## Bổ sung 26/12/2026: kéo dài lên ~15 phút (S02b, S04b, S04c, S04d, S08b, thêm dòng ở S06, S07, S09)
+
+| Khẳng định | Quyết định | Nguồn |
+|---|---|---|
+| Vị trí Mesa Verde, Bốn Góc, Chaco cách ~100 dặm, Hopi/Zuni/Acoma/Rio Grande (S02b) | Giữ; nói rõ ranh giới bang là hiện đại | [kiến thức địa lý] |
+| Gốm đen trên trắng (bát, vò, muôi, cốc); gốm gợn sóng để nấu/cất; phụ nữ có lẽ là thợ gốm, hoa văn truyền mẹ-con; giỏ liễu trét nhựa; chỉ nuôi chó và gà tây; gà tây cho thịt, xương, lông dệt áo choàng (S04b) | Giữ | [mở] NPS Mesa Verde "Ancestral Pueblo People" (2018) |
+| Phòng ~6×8 ft cho 2–3 người; nhiều thế hệ chung nhà; mano/metate; gậy chọc lỗ; mái kiva làm sân (S04c) | Giữ; **phỏng dựng**, lời đọc nói rõ | [mở] NPS (như trên) |
+| Douglass, Đại học Arizona; chuỗi vân gỗ "lơ lửng"; HH-39 gần Show Low 1929; SAPIENS: phần huyền thoại, khoảng trống đã nối năm 1927 (S04d) | Giữ, **trình bày cả câu chuyện nổi tiếng và đính chính** | [mở] SAPIENS "Good Science: Eureka HH-39" |
+| Nordenskiöld: địa chất, 1891, làm việc với nhà Wetherill; ảnh và sách 1893; >600 món gồm ~20 bộ hài cốt; bị bắt ở Durango, không có luật để buộc tội; mất vì lao trước 27 tuổi; bộ sưu tập ở Bảo tàng Quốc gia Phần Lan (S08b) | Giữ | [mở] Princeton Graphic Arts · Colorado Sun (2019) |
+| Phản ứng trước các bộ sưu tập góp phần dẫn tới Đạo luật Cổ vật và công viên 1906 (S08b) | Giữ dạng "góp phần" | [kiến thức] NPS (đã dùng ở S08) |
+| Truyền khẩu Pueblo coi việc ra đi là hành trình, không phải thất bại (S07) | Giữ, nói "nhiều người Pueblo" | [kiến thức] NPS/Crow Canyon (cần mở) |
+| Balcony House: thang gỗ cao và đường hầm hẹp (S09) | Giữ | [kiến thức] NPS (cần mở trang tour) |
+| Nhân vật `nordenskiold` (CHR-00024), `richard-wetherill` (CHR-00025) theo ảnh chụp đầu thập niên 1890 | Ghi chú | — |

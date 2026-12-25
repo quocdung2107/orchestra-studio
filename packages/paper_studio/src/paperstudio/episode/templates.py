@@ -64,7 +64,7 @@ class SetPainter:
             self.par.add(_hills(st, 2600, H, 700, 160, far, 301, 7), 0.15)
         else:
             wall = {"shop": ("parchment", "ochre"), "study": ("cream", "parchment"), "hall": ("cream", "parchment"),
-                    "kitchen": ("ochre", "wood")}[name]
+                    "kitchen": ("ochre", "wood"), "smokehouse": ("bark", "night")}[name]
             self.bg = vertical_gradient((W, H), st.color(wall[0]), st.color(wall[1]), scene.bgst, seed=310)
         d = ImageDraw.Draw(self.bg)
         if name == "town":
@@ -214,10 +214,27 @@ class SetPainter:
             d.rectangle([0, GROUND - 10, W, H], fill=c("wood"))
             for x in range(0, W, 160):
                 d.line([(x, GROUND - 10), (x - 60, H)], fill=c("bark"), width=4)
-            d.rectangle([1260, 170, 1620, 560], fill=c("sky_light"))
-            d.line([(1440, 170), (1440, 560)], fill=c("wood"), width=14)
-            d.line([(1260, 365), (1620, 365)], fill=c("wood"), width=14)
-            d.rectangle([1250, 160, 1630, 570], outline=c("bark"), width=18)
+            if name != "smokehouse":  # a smokehouse has no window
+                d.rectangle([1260, 170, 1620, 560], fill=c("sky_light"))
+                d.line([(1440, 170), (1440, 560)], fill=c("wood"), width=14)
+                d.line([(1260, 365), (1620, 365)], fill=c("wood"), width=14)
+                d.rectangle([1250, 160, 1630, 570], outline=c("bark"), width=18)
+            if name == "smokehouse":  # plank walls, rails of hanging hams and bacon, a smouldering pit in the middle
+                for x in range(0, W, 120):
+                    d.line([(x, 0), (x, GROUND - 10)], fill=c("night"), width=5)
+                for ry in (170, 330):
+                    d.rectangle([60, ry, W - 60, ry + 16], fill=c("wood"))
+                    for i, x in enumerate(range(140, W - 120, 150)):
+                        d.line([(x, ry + 16), (x, ry + 56)], fill=c("cream"), width=3)
+                        if i % 3 == 2:  # a slab of bacon
+                            d.rounded_rectangle([x - 34, ry + 56, x + 34, ry + 150], 10, fill=c("rust"))
+                            d.line([(x - 26, ry + 90), (x + 26, ry + 90)], fill=c("cream"), width=6)
+                        else:  # a ham
+                            d.polygon([(x - 8, ry + 56), (x + 8, ry + 56), (x + 46, ry + 150), (x, ry + 176), (x - 46, ry + 150)],
+                                      fill=c("wood" if i % 2 else "bark"))
+                            d.ellipse([x - 46, ry + 120, x + 46, ry + 180], fill=c("rust"))
+                d.ellipse([820, GROUND - 40, 1100, GROUND + 10], fill=c("ink"))
+                self.fire = props.Fire(st, 150, 160)
             if name in ("study", "shop"):
                 d.rectangle([90, 250, 640, 268], fill=c("bark"))
                 for i in range(9):
