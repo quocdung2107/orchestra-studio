@@ -39,7 +39,7 @@ from .kit import (
     vertical_gradient,
     window,
 )
-from .mapview import COAST_ROUTE, CORRIDOR_ROUTE, MH, MW, SITES, PaperMap, draw_route, pin, region_labels
+from .mapview import COAST_ROUTE, CORRIDOR_ROUTE, MH, MW, SITES, PaperMap, draw_route, pin, project, region_labels
 
 WIPE_S = 0.5
 
@@ -934,12 +934,13 @@ class Spread(Scene):
         land_rgb = np.asarray(self.m.base.resize((MW // 4, MH // 4)), np.int16)
         land = (np.abs(land_rgb - np.array(st.color("parchment"))).sum(axis=2) < 60)
         ys, xs = np.nonzero(land)
+        west, east = project(-172, 0)[0] / 4, project(-45, 0)[0] / 4
+        keep = (xs > west) & (xs < east)  # the Americas only
+        xs, ys = xs[keep], ys[keep]
         pts = []
-        for _ in range(900):
+        for _ in range(500):
             i = rng.integers(len(xs))
-            x, y = xs[i] * 4, ys[i] * 4
-            if 1400 < x < 3300:  # the Americas only
-                pts.append((x, y))
+            pts.append((xs[i] * 4, ys[i] * 4))
         bx, by = self.m.center_of(-165, 64)
         self.dots = sorted(pts, key=lambda p: math.dist(p, (bx, by)))
         self.board = self.sheet((W, H), "parchment", 112)

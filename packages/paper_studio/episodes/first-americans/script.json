@@ -1136,10 +1136,10 @@
    "id": "S09b",
    "kind": "mapscene",
    "center": [
-    -110,
-    48
+    -108,
+    50
    ],
-   "zoom": 2.8,
+   "zoom": 2.0,
    "music": "discovery",
    "lines": [
     {

@@ -20,7 +20,7 @@ from ..style import StylePack
 from .kit import H, W, font, rgba
 
 SPAN0 = 240.0  # degrees of longitude across the screen at zoom 1 (the original 95E..25W map), kept so old episodes frame the same
-MW, MH = 10800, 2440
+MW, MH = 10800, 4880  # same px per degree both ways (MH was left at the old 3600-wide value: maps came out squashed)
 LON0, LON1 = 95.0, 455.0  # the full circle from 95E, Pacific-centred: Americas, Atlantic, Europe (lon wraps)
 LAT0, LAT1 = -57.0, 78.0
 
@@ -200,9 +200,12 @@ class PaperMap:
         """zoom 1 = SPAN0 degrees of longitude across the screen (the original Pacific-to-Atlantic view)."""
         vw = MW * SPAN0 / (LON1 - LON0) / zoom
         vh = vw * H / W
+        if vh > MH:  # the map is only MH tall: wide views zoom in just enough to stay on paper
+            vh = MH
+            vw = vh * W / H
         cx = min(max(center[0], vw / 2), MW - vw / 2) if vw < MW else MW / 2
         cy = min(max(center[1], vh / 2), MH - vh / 2) if vh < MH else MH / 2
-        return cx - vw / 2, cy - vh / 2, vw, vh
+        return max(0.0, cx - vw / 2), max(0.0, cy - vh / 2), vw, vh
 
     def render(self, center, zoom, ice: float = 0.0, beringia: float = 0.0, corridor: float = 0.0) -> tuple[Image.Image, callable]:
         x0, y0, vw, vh = self.view(center, zoom)
