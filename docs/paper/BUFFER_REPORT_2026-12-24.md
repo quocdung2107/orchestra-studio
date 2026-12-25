@@ -62,3 +62,14 @@ Claude không đọc được bộ đếm token trong phiên. Dung xem tại cla
 - Thời gian: ~65 phút từ lúc Dung nhắn đến 2 video 15 phút (trong đó ~25 phút nâng cấp công cụ, chỉ tốn một lần). Render một tập 15 phút: 15–21 phút trên 4 nhân.
 - Ước lượng ban đầu (giả thuyết): 4–5 tập 15 phút/tuần.
 - **Đo lại (Dung, 12:30 giờ VN):** 46% sau đợt 3, tức đợt 3 (2 tập 15 phút + nâng cấp công cụ) chỉ tăng ~1 điểm. Ước lượng ban đầu quá thấp, hoặc % làm tròn/cập nhật chậm. Cần thêm 1–2 lần đọc (trước và sau mỗi đợt) mới kết luận được. Nếu đúng ~1 điểm/2 tập, hạn mức không phải nút thắt; nút thắt là thời gian render (~20 phút/tập) và thời gian Dung duyệt.
+
+## Đợt 4 — 25/12/2026 (từ ~12:30 giờ VN): kéo dài tập đệm, sửa trên bản cũ
+
+| Tập | Bản cũ | Bản mới | Thêm gì |
+|---|---|---|---|
+| EP-001 First Americans | 14:56 | ~16:10 | cảnh bản đồ 4 di chỉ sớm (Cooper's Ferry, Page-Ladson, Meadowcroft, Bluefish Caves), nói rõ cái nào còn tranh cãi |
+| EP-A02 Cahokia | 7:20 | ~15:15 | 7 cảnh: vì sao ở đây (ba con sông), mạng lưới Mississippi, đồ vật (Birdman, đá chunkey, vỏ sò), Quảng trường Lớn và tường gỗ, trò chunkey, một ngày ở Cahokia (phỏng dựng), Woodhenge, con cháu ngày nay (Osage, Sugarloaf) |
+
+- Chỉ đọc giọng cho câu mới (bộ nhớ giọng theo câu): EP-001 30 giây, Cahokia ~3 phút.
+- **Lỗi tìm thấy và đã sửa:** từ đợt 3, bản đồ thế giới bị ép dẹt 2 lần theo chiều dọc (chiều cao bản đồ không được nhân đôi khi chiều ngang tăng gấp 3). Ảnh hưởng các cảnh bản đồ của Pocahontas và Chaco đã giao. Đã sửa, thêm test tỉ lệ; chỉ render lại các đoạn 20 giây có bản đồ của hai tập này (giọng, phụ đề, thời lượng giữ nguyên). Bản đồ đúng tỉ lệ cần ~7,8 GB RAM khi dựng, nên không chạy hai tập có bản đồ cùng lúc.
+- Bản đồ của tập trước thời thuộc địa giờ chỉ vẽ sông, hồ (`"map_details": "water"`), không vẽ ranh giới bang hiện đại.
