@@ -79,3 +79,19 @@ Claude không đọc được bộ đếm token trong phiên. Dung xem tại cla
 - 5 cảnh mới: chân dung (theo Duplessis 1778), xưởng phát minh (lò 1742, kính hai tròng, armonica 1761...), bản đồ 8 lần vượt Đại Tây Dương + Gulf Stream, Franklin ở Passy (mũ lông theo bản khắc 1777), bảng huyền thoại/ghi chép (gà tây, giờ mùa hè).
 - 2 nhân vật mới CHR-00021 `franklin`, CHR-00022 `franklin-paris`; charkit thêm cổ áo lông và mũ lông.
 - Render 21,5 phút (setup 6,4 phút vì bản đồ). Tổng ~35 phút từ lúc bắt đầu đến video.
+
+## Đợt 6 — 26/12/2026 (~01:00–04:30 giờ VN): kéo dài nốt các tập đệm còn ngắn
+
+| Tập | Bản cũ | Bản mới | Thêm gì |
+|---|---|---|---|
+| EP-B02 Washington | 7:17 | 15:02 | chân dung (theo Stuart 1796), bản đồ Virginia, nghề đo đạc, cầu nguyện ở Valley Forge và "so help me God", thư Nicola + Newburgh, di chúc 1799 |
+| EP-B03 Bếp thuộc địa | 6:48 | 15:07 | dụng cụ lạ, bữa tối nhà khá giả, bốn mùa trong bếp, nhà xông khói (bối cảnh mới), bản đồ đường/mật mía, ngô, bếp khác nhau theo tầng lớp, sách công thức |
+| EP-A03 Mesa Verde | 8:48 | 15:05 | bản đồ Four Corners, đồ vật, một ngày ở hốc đá (phỏng dựng), niên đại vòng cây, chân dung Nordenskiöld; 2 nhân vật theo ảnh 1890s |
+| EP-B04 Tisquantum | 7:30 | 15:02 | bản đồ hành trình 1614–1619, hiệp ước 1621, chân dung Winslow (bức duy nhất vẽ từ người thật), bữa tiệc 1621, Wampanoag ngày nay |
+| EP-B05 Bản đồ đặt tên châu Mỹ | 6:42 | 15:08 | bản đồ các chuyến đi (Columbus, Vespucci, Balboa), chân dung Vespucci (phỏng dựng theo tranh Ghirlandaio, nói rõ không chắc), nguồn của người vẽ bản đồ, trích Cosmographiae Introductio, 1507/1516/1538, Indies và America, Đảo Rùa và Abya Yala |
+
+- Kiểm thêm hai nguồn Franklin (tờ 100 đô theo Duplessis; 8 lần vượt biển): cả hai khớp, không phải sửa lời.
+- Nhân vật mới theo chân dung: CHR-00023 Washington 1796, CHR-00024 Nordenskiöld, CHR-00025 Richard Wetherill, CHR-00026 Winslow 1651, CHR-00027 Vespucci (phỏng dựng). charkit thêm cổ áo jabot, tóc "crop", tóc "page" kiểu Florence.
+- Lỗi bắt được trước khi render: Nicola bị vẽ thành lính áo đỏ (sai, ông là sĩ quan Lục quân Lục địa), nhãn bản đồ đè nhau, cảnh tài liệu trống, chú thích nguồn chân dung quá dài.
+- Thời gian: mỗi tập kéo dài ~25–35 phút viết + kiểm nguồn, lồng tiếng câu mới 3–5 phút, render ~23–24 phút (tập có bản đồ). Render phải chạy nối tiếp vì RAM.
+- Sau đợt này, cả 13 tập đệm đều ≥ 15 phút.
