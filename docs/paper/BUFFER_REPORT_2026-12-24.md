@@ -49,3 +49,15 @@ Claude không đọc được bộ đếm token trong phiên. Dung xem tại cla
 - Tài sản mới dùng lại được: bối cảnh `cliff` (vách đá có nhà), bãi cát trước cảnh `harbor` (nhân vật không còn đứng trên mặt nước), 5 nhân vật (CHR-00011..15).
 - Hai đợt cộng lại: 8 video, ~70 phút nội dung trong khoảng 3,5 giờ máy.
 - Vẫn ngắn hơn mục tiêu (B 7 phút so với 10–13). Kế hoạch: thêm 1 cảnh "nguồn nói gì" + 1 cảnh bản đồ cho mỗi tập ở vòng sửa.
+
+## Đợt 3 — 25/12/2026 (~10:00–11:08 giờ VN), quy tắc mới 15–20 phút
+
+| Tập | Tên | Thời lượng | Lời | Cảnh |
+|---|---|---|---|---|
+| EP-B06 | Pocahontas | 15:23 | 2109 | 18 (2 chân dung, 4 bản đồ) |
+| EP-A04 | Chaco Canyon | 15:11 | 2135 | 17 (4 bản đồ) |
+
+- Mức dùng Pro Dung báo: 45% hạn mức tuần sau 8 tập đệm (chưa rõ tuần bắt đầu khi nào, có thể gồm việc khác).
+- Nâng cấp dùng lại được: cảnh `map` (ghim, tuyến đường, nhãn, máy quay lướt), cảnh `portrait` (khung oval + dòng nguồn: chân dung thật hay phỏng dựng), bản đồ toàn thế giới có sông, hồ, ranh giới bang, 3 bối cảnh mới, chi tiết nhân vật theo chân dung (cổ áo ren, mũ cao, râu nhọn, khuyên tai), 5 nhân vật Virginia 1600s.
+- Thời gian: ~65 phút từ lúc Dung nhắn đến 2 video 15 phút (trong đó ~25 phút nâng cấp công cụ, chỉ tốn một lần). Render một tập 15 phút: 15–21 phút trên 4 nhân.
+- Ước lượng (giả thuyết): nếu 8 tập ngắn ≈ 45% tuần, một tập 15 phút có nghiên cứu tốn khoảng gấp 2 tập ngắn → khoảng 4–5 tập 15 phút/tuần trong hạn mức Pro, đủ cho lịch 2 tập/tuần và còn dư để kéo dài các tập đệm. Cần Dung đọc lại % sau đợt này để kiểm.
