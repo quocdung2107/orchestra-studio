@@ -146,6 +146,224 @@
    ]
   },
   {
+   "id": "S03b",
+   "kind": "mapscene",
+   "center": [
+    -40,
+    15
+   ],
+   "zoom": 1.5,
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L039",
+     "mood": "calm",
+     "en": "Let's put those voyages on a map, because the shapes matter for this story.",
+     "vi": "Hãy đặt những chuyến đi đó lên bản đồ, vì hình dạng của chúng rất quan trọng trong câu chuyện này."
+    },
+    {
+     "id": "L040",
+     "mood": "calm",
+     "en": "Columbus sails from Palos, in southern Spain, stops in the Canary Islands, and then heads west across open water for about five weeks.",
+     "vi": "Columbus rời Palos, ở miền nam Tây Ban Nha, dừng ở quần đảo Canary, rồi đi thẳng về phía tây qua biển khơi khoảng năm tuần.",
+     "pin": [
+      "Palos",
+      -6.9,
+      37.2
+     ],
+     "route": [
+      [
+       -6.9,
+       37.2
+      ],
+      [
+       -15.4,
+       28.1
+      ]
+     ]
+    },
+    {
+     "id": "L041",
+     "mood": "calm",
+     "en": "In October 1492 he lands on an island in the Bahamas. Later voyages take him to Cuba, Hispaniola, and finally the coast of Central America.",
+     "vi": "Tháng Mười năm 1492, ông lên một hòn đảo ở Bahamas. Những chuyến sau đưa ông đến Cuba, Hispaniola, và cuối cùng là bờ biển Trung Mỹ.",
+     "route": [
+      [
+       -15.4,
+       28.1
+      ],
+      [
+       -45,
+       26
+      ],
+      [
+       -74.5,
+       24.1
+      ]
+     ],
+     "label": "Columbus, 1492: from Spain to the Bahamas"
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "Notice what he sees. Islands, and short stretches of coast. Nothing that forces him to give up on Asia.",
+     "vi": "Hãy để ý những gì ông thấy. Những hòn đảo, và vài đoạn bờ biển ngắn. Không có gì buộc ông phải từ bỏ ý nghĩ về châu Á.",
+     "view": {
+      "center": [
+       -75,
+       18
+      ],
+      "zoom": 3.0
+     }
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "Columbus died in Spain in 1506, one year before the map was printed. As far as we know, he still called the lands he'd reached the Indies.",
+     "vi": "Columbus mất ở Tây Ban Nha năm 1506, chỉ một năm trước khi tấm bản đồ được in. Theo những gì ta biết, ông vẫn gọi những vùng đất mình đã đến là Ấn Độ."
+    },
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "Now Vespucci. On the voyage of 1501, sailing for Portugal, his fleet crosses from the Cape Verde islands to the coast of what's now Brazil.",
+     "vi": "Giờ đến Vespucci. Trong chuyến đi năm 1501, cho Bồ Đào Nha, đoàn tàu của ông băng từ quần đảo Cape Verde sang bờ biển nơi nay là Brazil.",
+     "view": {
+      "center": [
+       -30,
+       0
+      ],
+      "zoom": 1.7
+     },
+     "pin": [
+      "Lisbon",
+      -9.14,
+      38.7
+     ],
+     "route": [
+      [
+       -9.14,
+       38.7
+      ],
+      [
+       -23.5,
+       15.0
+      ],
+      [
+       -35.0,
+       -5.5
+      ]
+     ]
+    },
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "Then they turn south and follow that coast, week after week. The land doesn't end. It isn't curving east toward India. It just keeps going.",
+     "vi": "Rồi họ quay về phía nam và đi dọc bờ biển đó, hết tuần này đến tuần khác. Đất liền không chấm dứt. Nó không uốn về phía đông hướng tới Ấn Độ. Nó cứ kéo dài mãi.",
+     "route": [
+      [
+       -35.0,
+       -5.5
+      ],
+      [
+       -38.5,
+       -13
+      ],
+      [
+       -43.2,
+       -23
+      ],
+      [
+       -48.5,
+       -27.5
+      ]
+     ],
+     "label": "Vespucci, 1501–1502: down the coast of Brazil"
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "How far south they really got is still argued about. Vespucci's own accounts claim more than most historians are willing to accept.",
+     "vi": "Họ thực sự đi xa về phía nam đến đâu thì đến nay vẫn còn tranh cãi. Lời kể của chính Vespucci nhận nhiều hơn mức mà phần lớn các nhà sử học chịu chấp nhận."
+    },
+    {
+     "id": "L046",
+     "mood": "calm",
+     "en": "And one more name for later. In 1513, a Spaniard named Vasco Núñez de Balboa crossed the narrow strip of land at Panama and saw another ocean on the far side.",
+     "vi": "Và thêm một cái tên cho phần sau. Năm 1513, một người Tây Ban Nha tên là Vasco Núñez de Balboa băng qua dải đất hẹp ở Panama và nhìn thấy một đại dương khác ở phía bên kia.",
+     "view": {
+      "center": [
+       -79,
+       9
+      ],
+      "zoom": 4.0
+     },
+     "pin": [
+      "Panama",
+      -79.5,
+      9.0
+     ],
+     "label": "Balboa, 1513: an ocean on the other side"
+    }
+   ]
+  },
+  {
+   "id": "S03c",
+   "kind": "portrait",
+   "bg": "bark",
+   "char": "vespucci",
+   "name": "Amerigo Vespucci",
+   "source": "Reconstruction after Ghirlandaio's Vespucci altarpiece, Florence (identity uncertain)",
+   "music": "reflect",
+   "lines": [
+    {
+     "id": "L047",
+     "mood": "calm",
+     "en": "So who was the man the continent is named after?",
+     "vi": "Vậy người mà cả châu lục mang tên là ai?"
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "Amerigo Vespucci was born in Florence in 1454. He didn't start out as a sailor. He worked for the Medici family, handling money and business, and he was sent to Seville to work for them there.",
+     "vi": "Amerigo Vespucci sinh ra ở Florence năm 1454. Ông không khởi đầu là một thủy thủ. Ông làm việc cho gia tộc Medici, lo tiền bạc và buôn bán, rồi được cử sang Seville làm việc cho họ ở đó.",
+     "fact": "Born Florence, 1454"
+    },
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "In Seville he helped supply ships, including fleets for Columbus. Only in his forties did he go to sea himself.",
+     "vi": "Ở Seville, ông giúp cung cấp đồ cho các con tàu, kể cả những đoàn tàu của Columbus. Phải đến khi ngoài bốn mươi, ông mới tự mình ra khơi.",
+     "fact": "Supplied ships in Seville"
+    },
+    {
+     "id": "L050",
+     "mood": "calm",
+     "en": "What did he look like? Honestly, we're not sure. The Vespucci family paid for a painting in their parish church in Florence, by a young Domenico Ghirlandaio, with family members kneeling under the Virgin's cloak.",
+     "vi": "Ông trông như thế nào? Nói thật, chúng ta không chắc. Gia đình Vespucci đã đặt vẽ một bức tranh trong nhà thờ xứ của họ ở Florence, do chàng họa sĩ trẻ Domenico Ghirlandaio thực hiện, với các thành viên trong gia đình quỳ dưới tấm áo choàng của Đức Mẹ."
+    },
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "Tradition says one dark-haired young man in it is Amerigo. That's a guess handed down, not a fact. Later portraits were painted after he died. So this face is our reconstruction.",
+     "vi": "Truyền thống nói rằng một chàng trai tóc đen trong tranh là Amerigo. Đó là một phỏng đoán truyền lại, không phải sự thật đã được chứng minh. Các chân dung sau này đều vẽ khi ông đã mất. Vì vậy gương mặt này là phần dựng lại của chúng tôi.",
+     "fact": "Likeness uncertain: a reconstruction"
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "Later in life, Spain gave him an important job. In 1508 he became chief pilot in Seville, in charge of training and testing ship's pilots. He died there in 1512.",
+     "vi": "Về cuối đời, Tây Ban Nha giao cho ông một công việc quan trọng. Năm 1508, ông trở thành hoa tiêu trưởng ở Seville, phụ trách đào tạo và sát hạch các hoa tiêu. Ông mất ở đó năm 1512.",
+     "fact": "Chief pilot of Spain, 1508"
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Did he know a continent had been named after him? We don't know. There's no sign that he ever heard.",
+     "vi": "Ông có biết một châu lục đã được đặt theo tên mình không? Chúng ta không biết. Không có dấu hiệu nào cho thấy ông từng nghe tới."
+    }
+   ]
+  },
+  {
    "id": "S04",
    "kind": "stage",
    "set": "study",
@@ -170,6 +388,12 @@
       "do": "walk",
       "to": 0.45
      }
+    },
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "Their patron was the local ruler, René the Second, Duke of Lorraine. Saint-Dié was a church town with a school of scholars around him, and they had just set up their own press.",
+     "vi": "Người bảo trợ của họ là vị chúa đất ở vùng, René Đệ nhị, Công tước xứ Lorraine. Saint-Dié là một thị trấn nhà thờ với một nhóm học giả quanh ông, và họ vừa dựng được xưởng in riêng."
     },
     {
      "id": "L013",
@@ -216,6 +440,12 @@
      "mood": "calm",
      "en": "Many historians think the naming was Ringmann's idea. He was the one who loved word games. But we can't be sure.",
      "vi": "Nhiều nhà sử học cho rằng việc đặt tên là ý của Ringmann. Ông là người mê chơi chữ. Nhưng ta không thể chắc chắn."
+    },
+    {
+     "id": "L082",
+     "mood": "calm",
+     "en": "Ringmann also wrote a poem about the voyages, and he seems to have liked the idea that a new world deserved a fresh name, not an old one borrowed from Asia.",
+     "vi": "Ringmann còn viết một bài thơ về những chuyến đi, và có vẻ ông thích ý tưởng rằng một thế giới mới xứng đáng có một cái tên mới, chứ không phải một cái tên cũ mượn từ châu Á."
     }
    ],
    "kinetic": [
@@ -223,6 +453,114 @@
      "line": "L012",
      "text": "SAINT-DIÉ · 1507",
      "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S04b",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "music": "discovery",
+   "heading": "THE MAPMAKERS' SOURCES",
+   "lines": [
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "Think about how hard their job was. They were drawing places they would never see, using other people's reports.",
+     "vi": "Hãy nghĩ xem công việc của họ khó đến mức nào. Họ vẽ những nơi họ sẽ không bao giờ nhìn thấy, dựa vào lời kể của người khác."
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "Their base was Ptolemy, a Greek scholar from Egypt in the second century. His Geography gave coordinates for thousands of places, but it knew nothing of the Americas.",
+     "vi": "Nền tảng của họ là Ptolemy, một học giả Hy Lạp ở Ai Cập vào thế kỷ thứ hai. Cuốn Địa lý của ông ghi tọa độ của hàng nghìn địa danh, nhưng hoàn toàn không biết đến châu Mỹ.",
+     "card": {
+      "icon": "book",
+      "title": "Ptolemy's Geography",
+      "sub": "2nd century"
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "On top of that, sea charts made by Portuguese and Spanish pilots, showing new coasts, copied and passed around in secret or in trade.",
+     "vi": "Bên trên đó là những hải đồ do hoa tiêu Bồ Đào Nha và Tây Ban Nha vẽ, cho thấy những bờ biển mới, được sao chép và chuyền tay nhau, khi lén lút, khi qua buôn bán.",
+     "card": {
+      "icon": "boat",
+      "title": "pilots' sea charts",
+      "sub": "Portugal and Spain"
+     }
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "And the printed letters, read in Latin, French, German, and Italian, by people who wanted the latest news from the edge of the world.",
+     "vi": "Và những lá thư được in ra, đọc bằng tiếng Latin, Pháp, Đức và Ý, bởi những người muốn biết tin mới nhất từ rìa thế giới.",
+     "card": {
+      "icon": "speech",
+      "title": "printed letters",
+      "sub": "Mundus Novus and others"
+     }
+    },
+    {
+     "id": "L058",
+     "mood": "calm",
+     "en": "Finally, the printing press itself. Without it, a map made in a small town would have stayed in a small town.",
+     "vi": "Cuối cùng là chính chiếc máy in. Không có nó, một tấm bản đồ làm ra ở thị trấn nhỏ sẽ mãi nằm trong thị trấn nhỏ.",
+     "card": {
+      "icon": "hand",
+      "title": "the printing press",
+      "sub": "copies by the hundred"
+     }
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "Their map was a mix, then. Ancient learning in the old world, fresh rumor in the new one.",
+     "vi": "Vậy bản đồ của họ là một sự pha trộn. Tri thức cổ xưa cho thế giới cũ, tin đồn mới mẻ cho thế giới mới."
+    }
+   ]
+  },
+  {
+   "id": "S04c",
+   "kind": "document",
+   "bg": "bark",
+   "music": "reflect",
+   "headline": "COSMOGRAPHIAE INTRODUCTIO, 1507",
+   "lines": [
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "Here's how the little book puts it, in an English translation of the Latin.",
+     "vi": "Đây là cách cuốn sách nhỏ ấy viết, theo một bản dịch tiếng Anh từ tiếng Latin."
+    },
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "Now these parts of the earth have been more extensively explored, and a fourth part has been discovered by Americus Vespucius.",
+     "vi": "Giờ đây các phần của trái đất đã được khám phá rộng hơn, và một phần thứ tư đã được Americus Vespucius phát hiện.",
+     "quote": "a fourth part has been discovered by Americus Vespucius",
+     "cite": "Cosmographiae Introductio, 1507"
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "I do not see what right any one would have to object to calling this part, after Americus who discovered it, Amerige, that is, the Land of Americus, or America.",
+     "vi": "Tôi không thấy ai có quyền gì để phản đối việc gọi phần này, theo tên Americus người đã phát hiện ra nó, là Amerige, tức là Vùng đất của Americus, hay America.",
+     "quote": "Amerige, that is, the Land of Americus, or America",
+     "cite": "Cosmographiae Introductio, 1507"
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "Listen to the tone. It's almost defensive, as if they expected someone to complain.",
+     "vi": "Hãy để ý giọng văn. Nó gần như phòng thủ, như thể họ đoán trước sẽ có người phàn nàn."
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "And there's a small trick in the name. Americus is the Latin form of Amerigo. They made it feminine, America, to match Europa and Asia.",
+     "vi": "Và có một mẹo nhỏ trong cái tên. Americus là dạng Latin của Amerigo. Họ chuyển nó sang giống cái, America, cho hợp với Europa và Asia."
     }
    ]
   },
@@ -295,6 +633,23 @@
       "title": "south only",
       "sub": "where 'America' was written"
      }
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "At the top of the map, there are two small figures. On one side Ptolemy, the ancient master, with the old world. On the other, Vespucci, with the new one. The mapmakers were putting him on the same level.",
+     "vi": "Ở phía trên tấm bản đồ có hai hình người nhỏ. Một bên là Ptolemy, bậc thầy thời cổ, cùng thế giới cũ. Bên kia là Vespucci, cùng thế giới mới. Những người làm bản đồ đã đặt ông ngang hàng."
+    },
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "They also printed the map as globe gores, little pointed strips you could cut out and paste on a ball, to make your own pocket globe. A few copies of those survive too.",
+     "vi": "Họ còn in bản đồ dưới dạng các múi cầu, những dải giấy nhọn hai đầu mà bạn có thể cắt ra dán lên một quả bóng, để có quả địa cầu bỏ túi của riêng mình. Vài bản của chúng cũng còn tồn tại.",
+     "card": {
+      "icon": "globe",
+      "title": "globe gores",
+      "sub": "a globe you cut and paste"
+     }
     }
    ]
   },
@@ -364,6 +719,129 @@
    ]
   },
   {
+   "id": "S06b",
+   "kind": "mapscene",
+   "center": [
+    -75,
+    10
+   ],
+   "zoom": 1.25,
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "Let's look at where the name ended up, step by step.",
+     "vi": "Hãy xem cái tên cuối cùng đã nằm ở đâu, từng bước một."
+    },
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "On the 1507 map, America is written across the south. Roughly where Brazil is today, the coast Vespucci had sailed along.",
+     "vi": "Trên bản đồ năm 1507, chữ America được viết ngang phần phía nam. Đại khái chỗ Brazil ngày nay, đoạn bờ biển mà Vespucci đã đi dọc theo.",
+     "view": {
+      "center": [
+       -55,
+       -12
+      ],
+      "zoom": 2.0
+     },
+     "label": "1507: America, written on the southern land"
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "Waldseemüller's later big sea chart, the Carta Marina of 1516, went the other way. It labeled the northern land Terra de Cuba, and treated it as part of Asia.",
+     "vi": "Tấm hải đồ lớn sau này của Waldseemüller, Carta Marina năm 1516, lại đi theo hướng ngược lại. Nó ghi vùng đất phía bắc là Terra de Cuba, và coi đó là một phần của châu Á.",
+     "view": {
+      "center": [
+       -85,
+       30
+      ],
+      "zoom": 2.2
+     },
+     "label": "1516: the north drawn as part of Asia"
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "Then, in 1538, Gerardus Mercator, still a young man in Flanders, published a world map that named both halves. America's northern part, and America's southern part.",
+     "vi": "Rồi năm 1538, Gerardus Mercator, khi ấy còn trẻ ở xứ Flanders, cho in một bản đồ thế giới ghi tên cả hai nửa. Phần phía bắc của châu Mỹ, và phần phía nam của châu Mỹ.",
+     "view": {
+      "center": [
+       -80,
+       12
+      ],
+      "zoom": 1.2
+     },
+     "label": "1538: Mercator names North and South America"
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "That's where our North America and South America come from. Mercator is better known today for a later map, from 1569, the one many classrooms still hang on the wall.",
+     "vi": "Đó là nguồn gốc của các tên Bắc Mỹ và Nam Mỹ ngày nay. Ngày nay Mercator được biết đến nhiều hơn qua một tấm bản đồ sau này, năm 1569, chính tấm mà nhiều lớp học vẫn treo trên tường."
+    }
+   ]
+  },
+  {
+   "id": "S06c",
+   "kind": "board",
+   "music": "mystery",
+   "columns": [
+    "THE INDIES",
+    "AMERICA"
+   ],
+   "lines": [
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "But Columbus's idea didn't disappear either. It just went into smaller words.",
+     "vi": "Nhưng ý tưởng của Columbus cũng không hề biến mất. Nó chỉ chui vào những từ nhỏ hơn."
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "Spain called its lands across the ocean the Indies for centuries. Its government office for them was the Council of the Indies.",
+     "vi": "Suốt nhiều thế kỷ, Tây Ban Nha gọi những vùng đất bên kia đại dương là Las Indias. Cơ quan cai quản chúng là Hội đồng Ấn Độ, Consejo de Indias.",
+     "note": {
+      "col": 0,
+      "text": "Spain: Las Indias, for centuries"
+     }
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "The Caribbean islands are still called the West Indies. And Columbus's mistake gave Europeans the word Indians for the peoples who already lived here.",
+     "vi": "Các đảo vùng Caribe đến nay vẫn được gọi là Tây Ấn. Và sai lầm của Columbus đã cho người châu Âu từ Indians, người Ấn, để gọi các dân tộc vốn đã sống ở đây.",
+     "note": {
+      "col": 0,
+      "text": "West Indies, and the word Indians"
+     }
+    },
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "Meanwhile America spread through books and maps printed in the north of Europe, where printers didn't take orders from Spain.",
+     "vi": "Trong khi đó, cái tên America lan đi qua sách và bản đồ in ở miền bắc châu Âu, nơi các thợ in không phải nghe lệnh Tây Ban Nha.",
+     "note": {
+      "col": 1,
+      "text": "printers in Germany, Flanders, Holland"
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "And Columbus got a consolation prize, of a kind. In the seventeen hundreds, poets in the colonies used Columbia as a poetic name for America. The capital's district is still called Columbia today.",
+     "vi": "Và Columbus cũng nhận được một giải an ủi, theo một cách nào đó. Vào thế kỷ mười tám, các nhà thơ ở thuộc địa dùng Columbia làm tên gọi thơ ca cho nước Mỹ. Quận của thủ đô đến nay vẫn mang tên Columbia.",
+     "note": {
+      "col": 1,
+      "text": "Columbia: the poets' name"
+     }
+    }
+   ]
+  },
+  {
    "id": "S07",
    "kind": "timeline",
    "chapter_en": "5. Lost and Found",
@@ -386,6 +864,12 @@
      "vi": "Năm 1901, một linh mục dòng Tên kiêm thầy giáo tên Joseph Fischer đang nghiên cứu bản đồ cổ trong một tòa lâu đài ở miền nam nước Đức, thuộc dòng họ quý tộc Waldburg-Wolfegg. Bên trong một tập bản đồ đóng bìa, ông đã tìm thấy nó.",
      "year": "1901",
      "label": "found in a German castle"
+    },
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "It had survived because a sixteenth century mathematician, Johannes Schöner, had bound it into a book with other maps, which ended up in the castle library at Wolfegg.",
+     "vi": "Nó còn sót lại vì một nhà toán học thế kỷ mười sáu, Johannes Schöner, đã đóng nó vào một cuốn sách cùng với những tấm bản đồ khác, cuốn sách sau này nằm trong thư viện lâu đài Wolfegg."
     },
     {
      "id": "L032",
@@ -416,6 +900,83 @@
      "vi": "Ngày nay bạn có thể xem nó ở Tòa nhà Jefferson của Thư viện. Hoặc phóng to bản quét trên mạng, nơi chữ America vẫn bé tí.",
      "year": "today",
      "label": "Library of Congress"
+    }
+   ]
+  },
+  {
+   "id": "S07b",
+   "kind": "board",
+   "chapter_en": "6. Older Names",
+   "chapter_vi": "6. Những cái tên có từ trước",
+   "music": "reflect",
+   "columns": [
+    "NAMES FROM EUROPE",
+    "NAMES FROM HERE"
+   ],
+   "lines": [
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "There's one more side to this story. America is a name given from the outside. The land had names long before 1507.",
+     "vi": "Câu chuyện còn một mặt nữa. America là cái tên được đặt từ bên ngoài. Vùng đất này đã có tên từ rất lâu trước năm 1507.",
+     "note": {
+      "col": 0,
+      "text": "America, 1507"
+     }
+    },
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "There wasn't one single name, of course. There were hundreds of peoples and languages, and most named their own homeland, not a whole continent.",
+     "vi": "Dĩ nhiên không có một cái tên duy nhất. Có hàng trăm dân tộc và ngôn ngữ, và phần lớn họ đặt tên cho quê hương của mình, chứ không phải cho cả một châu lục."
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "In the Northeast, many Algonquian and Iroquoian speaking peoples tell of the earth being made on the back of a great turtle. In one Ojibwe version, a muskrat dives for mud, and the mud is spread on the turtle's shell.",
+     "vi": "Ở vùng Đông Bắc, nhiều dân tộc nói các ngôn ngữ Algonquian và Iroquoian kể rằng mặt đất được tạo ra trên lưng một con rùa khổng lồ. Trong một dị bản của người Ojibwe, một con chuột xạ lặn xuống lấy bùn, và bùn được trải lên mai rùa.",
+     "note": {
+      "col": 1,
+      "text": "Turtle Island: North America"
+     }
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "That's why many Indigenous people today call North America Turtle Island. You'll see it in book clubs, newspapers, and school lessons in Canada.",
+     "vi": "Đó là lý do nhiều người bản địa ngày nay gọi Bắc Mỹ là Đảo Rùa. Bạn sẽ thấy cái tên này trong các câu lạc bộ sách, báo chí, và bài học ở trường tại Canada."
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "Farther south, the Guna people, who live on the Caribbean coast of Panama, have a word, Abya Yala. It's usually translated as land in full maturity.",
+     "vi": "Xa hơn về phía nam, người Guna, sống trên bờ biển Caribe của Panama, có một từ là Abya Yala. Nó thường được dịch là vùng đất đã trưởng thành trọn vẹn.",
+     "note": {
+      "col": 1,
+      "text": "Abya Yala: Guna word, land in full maturity"
+     }
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "Indigenous movements across Latin America have taken it up as a name for the whole of the Americas. A continental summit of Indigenous peoples in Quito, in 2004, used it in its title.",
+     "vi": "Các phong trào bản địa khắp Mỹ Latin đã dùng nó làm tên gọi cho toàn bộ châu Mỹ. Một hội nghị thượng đỉnh của các dân tộc bản địa toàn châu lục ở Quito năm 2004 đã đưa nó vào tên chính thức.",
+     "note": {
+      "col": 1,
+      "text": "used by Indigenous movements, Quito 2004"
+     }
+    },
+    {
+     "id": "L088",
+     "mood": "calm",
+     "en": "Some people use these names alongside America, some instead of it. Either way, they carry a story the map in Washington doesn't tell.",
+     "vi": "Có người dùng những cái tên này song song với America, có người dùng thay cho nó. Dù thế nào, chúng mang một câu chuyện mà tấm bản đồ ở Washington không kể."
+    },
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "None of these names is a replacement on its own. But they remind us that the map in Washington named a place that was already full of people, and already full of names.",
+     "vi": "Không cái tên nào trong số đó tự nó thay thế được America. Nhưng chúng nhắc ta rằng tấm bản đồ ở Washington đã đặt tên cho một nơi vốn đầy ắp con người, và đầy ắp những cái tên."
     }
    ]
   },
@@ -462,5 +1023,6 @@
     }
    ]
   }
- ]
+ ],
+ "map_details": "water"
 }

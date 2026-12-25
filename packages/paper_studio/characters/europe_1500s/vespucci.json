@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00027",
+ "handle": "vespucci",
+ "name": "Amerigo Vespucci",
+ "role": "Florentine merchant and navigator, 1454-1512",
+ "period": "1490-1512",
+ "skin": "#E2B48E",
+ "hair": {
+  "style": "page",
+  "color": "#2A2420"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#7A2A26",
+  "waistcoat": "#3A2A26",
+  "shirt": "cream",
+  "buttons": "#7A2A26"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#3A2A26",
+  "stockings": "#3A2A26",
+  "shoes": "ink",
+  "buckle": null
+ },
+ "face": {
+  "head_shape": "long",
+  "nose": "long",
+  "eyes": "narrow",
+  "iris": "#3A2A20",
+  "brows": "normal",
+  "brow_color": "#2A2420",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "notes": "Reconstruction. Tradition (not proof) identifies Amerigo as the dark-haired young man in Ghirlandaio's Madonna della Misericordia (Vespucci chapel, Ognissanti, Florence, early 1470s); other portraits are posthumous. Shoulder-length dark hair, clean-shaven, Florentine red gown. Simplified paper version."
+}

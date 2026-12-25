@@ -257,7 +257,7 @@ class _Builder:
         # back hair (behind the head)
         d = self.layer("hair_back")
         drew_back = False
-        if style in ("queue", "wig", "loose", "bun"):
+        if style in ("queue", "wig", "loose", "bun", "page"):
             d.ellipse([890, 330, 1060, 560], fill=hair)
             drew_back = True
         if style == "queue":
@@ -272,6 +272,9 @@ class _Builder:
             d.polygon([(890, 420), (965, 420), (985, 650), (880, 640)], fill=hair)
         elif style == "bun":
             d.ellipse([862, 400, 960, 500], fill=hair)
+        elif style == "page":  # 1470s-1500s Florentine bob: full to the jaw, ends turned under
+            d.polygon([(885, 400), (975, 400), (995, 600), (880, 600)], fill=hair)
+            d.ellipse([872, 560, 1000, 625], fill=hair)
         if not drew_back:
             del self.layers["hair_back"]
 
@@ -317,6 +320,9 @@ class _Builder:
             elif style == "crop":  # 1890s short cut with a full top, parted and brushed forward
                 d.pieslice([898, 292, 1114, 520], 160, 320, fill=hair)
                 d.chord([960, 290, 1100, 350], 180, 360, fill=hair)
+            elif style == "page":  # full crown with a fringe over the brow
+                d.pieslice([896, 288, 1116, 540], 150, 330, fill=hair)
+                d.chord([985, 286, 1106, 392], 160, 360, fill=hair)
             elif style == "loose" and fa["age"] == "old":
                 d.pieslice([900, 300, 1110, 520], 175, 230, fill=hair)  # receding: hair only at the back
             else:
