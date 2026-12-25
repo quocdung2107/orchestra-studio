@@ -1,0 +1,482 @@
+{
+ "id": "EP-B04",
+ "slug": "tisquantum",
+ "status": "draft 2026-12-25, fact-checked (FACT_CHECK.md), awaiting Dung's review",
+ "title_en": "Tisquantum",
+ "subtitle_en": "The man who crossed the ocean twice",
+ "title_vi": "Tisquantum",
+ "subtitle_vi": "Người hai lần vượt đại dương",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "harbor",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "pilgrim",
+     "x": 0.72,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "March, 1621. A small English settlement on the coast of what's now Massachusetts. Half of the colonists who came over on the Mayflower are already dead.",
+     "vi": "Tháng Ba năm 1621. Một khu định cư nhỏ của người Anh trên bờ biển vùng nay là Massachusetts. Một nửa số người đi trên tàu Mayflower đã chết."
+    },
+    {
+     "id": "L002",
+     "mood": "tense",
+     "en": "Then a Native man walks into the village and speaks to them. In English.",
+     "vi": "Rồi một người đàn ông bản địa bước vào làng và nói chuyện với họ. Bằng tiếng Anh.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L003",
+     "mood": "calm",
+     "en": "That first visitor was Samoset, an Abenaki man who'd picked up some English from fishermen. A few days later he came back with someone whose English was much better.",
+     "vi": "Người khách đầu tiên ấy là Samoset, một người Abenaki học được chút tiếng Anh từ những người đánh cá. Vài ngày sau, ông quay lại cùng một người nói tiếng Anh giỏi hơn nhiều."
+    },
+    {
+     "id": "L004",
+     "mood": "wonder",
+     "en": "His name was Tisquantum. The English called him Squanto. And the question everyone should ask is the one the Pilgrims didn't think to ask right away. How on earth did he learn English?",
+     "vi": "Tên người đó là Tisquantum. Người Anh gọi ông là Squanto. Và câu hỏi mà ai cũng nên đặt ra là câu hỏi mà những người hành hương không nghĩ đến ngay. Làm thế nào mà ông lại biết tiếng Anh?"
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "PLYMOUTH · MARCH 1621",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "harbor",
+   "music": "theme",
+   "title_en": "Tisquantum",
+   "subtitle_en": "The man who crossed the ocean twice",
+   "lines": [
+    {
+     "id": "L005",
+     "mood": "bright",
+     "en": "This is the story of Tisquantum.",
+     "vi": "Đây là câu chuyện về Tisquantum."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "stage",
+   "set": "harbor",
+   "chapter_en": "1. Taken",
+   "chapter_vi": "1. Bị bắt đi",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "tisquantum",
+     "x": 0.3,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "Tisquantum was born in Patuxet, a Wampanoag village on the same bay where the Pilgrims would later build Plymouth.",
+     "vi": "Tisquantum sinh ra ở Patuxet, một ngôi làng của người Wampanoag bên chính vịnh biển mà sau này những người hành hương dựng nên Plymouth.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "We don't know his birth year. We don't have a portrait of him. Almost everything we know comes from English writers, and that matters for the rest of this story.",
+     "vi": "Ta không biết năm sinh của ông. Ta không có bức chân dung nào của ông. Gần như mọi điều ta biết đều đến từ những người viết người Anh, và điều đó quan trọng cho phần còn lại của câu chuyện."
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "By the early 1600s, European ships were already showing up along this coast, to fish, to trade, and to map it.",
+     "vi": "Đến đầu những năm 1600, tàu châu Âu đã thường xuyên xuất hiện dọc bờ biển này, để đánh cá, buôn bán và vẽ bản đồ.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L006",
+     "mood": "tense",
+     "en": "In 1614, an English captain named Thomas Hunt sailed into these waters. He lured a group of Native men on board his ship, then locked them below and sailed away.",
+     "vi": "Năm 1614, một thuyền trưởng người Anh tên Thomas Hunt đi vào vùng biển này. Ông ta dụ một nhóm đàn ông bản địa lên tàu, rồi nhốt họ dưới khoang và nhổ neo.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L010",
+     "mood": "grave",
+     "en": "About twenty-seven people were taken, from Patuxet and from Nauset on Cape Cod. Tisquantum was one of them.",
+     "vi": "Khoảng hai mươi bảy người bị bắt đi, từ Patuxet và từ Nauset trên mũi Cod. Tisquantum là một trong số đó."
+    },
+    {
+     "id": "L011",
+     "mood": "grave",
+     "en": "Hunt planned to sell them as slaves in Spain. Even other Englishmen called it a shameful act. It also made the people of this coast deeply suspicious of anyone arriving by sea.",
+     "vi": "Hunt định bán họ làm nô lệ ở Tây Ban Nha. Ngay cả những người Anh khác cũng gọi đó là một hành động đáng hổ thẹn. Nó cũng khiến người dân vùng bờ biển này hết sức nghi ngờ bất cứ ai đến bằng đường biển."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "timeline",
+   "chapter_en": "2. Across the Atlantic and Back",
+   "chapter_vi": "2. Vượt Đại Tây Dương và trở về",
+   "music": "journey",
+   "heading": "TISQUANTUM'S JOURNEY",
+   "lines": [
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "The ship reached Málaga, on the south coast of Spain. Some of the captives were sold. Later English accounts say others, Tisquantum among them, were taken in by local friars.",
+     "vi": "Con tàu cập cảng Málaga, ở bờ biển phía nam Tây Ban Nha. Một số người bị bán. Các ghi chép sau này của người Anh nói rằng những người khác, trong đó có Tisquantum, được các tu sĩ địa phương nhận về.",
+     "year": "1614",
+     "label": "Málaga, Spain"
+    },
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "Somehow he got out of Spain and reached London. Historians think he probably came on a merchant ship, since English traders worked out of Málaga.",
+     "vi": "Bằng cách nào đó ông rời được Tây Ban Nha và đến London. Các nhà sử học cho rằng có lẽ ông đi trên một tàu buôn, vì thương nhân người Anh có làm ăn ở Málaga.",
+     "year": "c. 1615",
+     "label": "London"
+    },
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "In London he lived in the house of a merchant named John Slany, on a street called Cornhill. Slany was involved in a company trying to settle Newfoundland.",
+     "vi": "Ở London, ông sống trong nhà một thương nhân tên John Slany, trên con phố tên Cornhill. Slany tham gia một công ty đang tìm cách lập thuộc địa ở Newfoundland."
+    },
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "That's where Tisquantum really learned English. And he wasn't the only Native American in London. There were a handful of others, brought over by traders and explorers.",
+     "vi": "Chính ở đó Tisquantum thực sự học được tiếng Anh. Và ông không phải người châu Mỹ bản địa duy nhất ở London. Có vài người khác nữa, do thương nhân và nhà thám hiểm đưa sang."
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "Next, he went to Newfoundland with Slany's company. There he met Thomas Dermer, a captain working for Sir Ferdinando Gorges, who wanted to set up trade in New England.",
+     "vi": "Sau đó, ông đến Newfoundland cùng công ty của Slany. Ở đó ông gặp Thomas Dermer, một thuyền trưởng làm việc cho Ngài Ferdinando Gorges, người muốn mở đường buôn bán ở New England.",
+     "year": "c. 1618",
+     "label": "Newfoundland"
+    },
+    {
+     "id": "L017",
+     "mood": "tense",
+     "en": "Dermer saw how useful an English-speaking guide could be. In 1619, he brought Tisquantum home.",
+     "vi": "Dermer thấy một người dẫn đường biết tiếng Anh có thể hữu ích đến mức nào. Năm 1619, ông đưa Tisquantum về quê.",
+     "year": "1619",
+     "label": "home to Patuxet"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "3. The Empty Village",
+   "chapter_vi": "3. Ngôi làng trống",
+   "music": "night",
+   "headline": "THE GREAT DYING, 1616–1619",
+   "lines": [
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "Picture coming home after five years away, across an ocean, through slavery and strange cities. You walk into your village.",
+     "vi": "Hãy hình dung trở về nhà sau năm năm xa cách, qua một đại dương, qua cảnh nô lệ và những thành phố xa lạ. Bạn bước vào làng mình."
+    },
+    {
+     "id": "L018",
+     "mood": "grave",
+     "en": "There was no one there. The houses stood empty. The cornfields were overgrown.",
+     "vi": "Không còn ai ở đó. Nhà cửa trống không. Ruộng ngô cỏ mọc um tùm.",
+     "quote": "Patuxet, 1619: houses empty, fields overgrown",
+     "cite": "as described by Dermer and later colonists"
+    },
+    {
+     "id": "L020",
+     "mood": "grave",
+     "en": "Between about 1616 and 1619, an epidemic swept through the coastal peoples of New England. Whole villages died. Patuxet was one of them.",
+     "vi": "Khoảng từ năm 1616 đến 1619, một trận dịch quét qua các dân tộc ven biển New England. Cả những ngôi làng chết sạch. Patuxet là một trong số đó."
+    },
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "We still don't know exactly what the disease was. Smallpox, leptospirosis and other illnesses have all been suggested. What's clear is that it almost certainly came with Europeans.",
+     "vi": "Đến nay ta vẫn chưa biết chính xác đó là bệnh gì. Đậu mùa, bệnh xoắn khuẩn và nhiều bệnh khác đều đã được đưa ra. Điều rõ ràng là gần như chắc chắn nó đến cùng người châu Âu."
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "So when the Pilgrims arrived in late 1620 and built their homes at Patuxet, they were moving into a place that had been emptied by disease. Some of them saw it as a sign that God had cleared the land for them.",
+     "vi": "Vậy nên khi những người hành hương đến vào cuối năm 1620 và dựng nhà ở Patuxet, họ đang dọn vào một nơi đã bị dịch bệnh làm trống. Một số người trong họ coi đó là dấu hiệu Chúa đã dọn đất cho họ."
+    },
+    {
+     "id": "L023",
+     "mood": "grave",
+     "en": "For Tisquantum, it was where his family used to live.",
+     "vi": "Với Tisquantum, đó là nơi gia đình ông từng sống."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "field",
+   "chapter_en": "4. Interpreter",
+   "chapter_vi": "4. Người thông ngôn",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "tisquantum",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "pilgrim",
+     "x": 0.72,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "Tisquantum ended up living with Ousamequin, the Wampanoag leader the English called Massasoit. By some accounts he was more or less a captive there, not fully trusted.",
+     "vi": "Tisquantum về sống cùng Ousamequin, thủ lĩnh người Wampanoag mà người Anh gọi là Massasoit. Theo một số ghi chép, ông gần như bị giữ ở đó, không được tin tưởng hoàn toàn."
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "When Ousamequin decided to meet the English in March 1621, Tisquantum came along as interpreter. The two sides agreed to a treaty of peace and mutual defense.",
+     "vi": "Khi Ousamequin quyết định gặp người Anh vào tháng Ba năm 1621, Tisquantum đi cùng làm thông ngôn. Hai bên đồng ý một hiệp ước hòa bình và cùng phòng thủ.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "warm",
+     "en": "Then Tisquantum stayed with the English. He showed them how to plant corn, where to catch fish, and how to trade for furs. He guided them through country they didn't know.",
+     "vi": "Sau đó Tisquantum ở lại với người Anh. Ông chỉ cho họ cách trồng ngô, chỗ nào bắt cá, và cách đổi chác lông thú. Ông dẫn họ qua những vùng đất họ chưa biết.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L027",
+     "mood": "calm",
+     "en": "The colony's governor, William Bradford, called him a special instrument sent of God for their good, beyond their expectation.",
+     "vi": "Thống đốc thuộc địa, William Bradford, gọi ông là một công cụ đặc biệt Chúa gửi đến vì lợi ích của họ, vượt ngoài mong đợi.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L028",
+     "mood": "bright",
+     "en": "The famous detail is the fish. Bradford says Tisquantum taught them to put fish in the ground with the corn seed, to feed the soil.",
+     "vi": "Chi tiết nổi tiếng là con cá. Bradford kể Tisquantum dạy họ vùi cá xuống đất cùng hạt ngô, để bón cho đất.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "Here's a twist, though. Some historians have argued that using fish as fertilizer wasn't a common Native practice in New England. Tisquantum may have picked it up from Europeans, in Newfoundland or elsewhere. Others disagree. It's still argued about.",
+     "vi": "Nhưng có một điểm bất ngờ. Một số nhà sử học lập luận rằng dùng cá làm phân bón không phải tập quán phổ biến của người bản địa New England. Có thể Tisquantum học được nó từ người châu Âu, ở Newfoundland hay nơi khác. Những người khác không đồng ý. Đến nay vẫn còn tranh luận."
+    },
+    {
+     "id": "L030",
+     "mood": "warm",
+     "en": "That fall, after the harvest, the colonists and about ninety of Ousamequin's men shared three days of food and celebration. Later Americans would call it the first Thanksgiving.",
+     "vi": "Mùa thu năm ấy, sau vụ gặt, những người khai hoang và khoảng chín mươi người của Ousamequin cùng ăn uống và vui mừng suốt ba ngày. Người Mỹ sau này gọi đó là Lễ Tạ ơn đầu tiên.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "board",
+   "chapter_en": "5. Playing His Own Game",
+   "chapter_vi": "5. Chơi ván cờ của riêng mình",
+   "music": "tension",
+   "columns": [
+    "THE HELPER",
+    "THE PLAYER"
+   ],
+   "lines": [
+    {
+     "id": "L031",
+     "mood": "calm",
+     "en": "If the story ended there, Tisquantum would be a simple helper. But the same English writers who praised him also tell a messier story.",
+     "vi": "Nếu câu chuyện dừng ở đó, Tisquantum chỉ là một người giúp đỡ đơn thuần. Nhưng chính những người viết người Anh từng ca ngợi ông cũng kể một câu chuyện rối rắm hơn."
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "He was the only person who could speak to both sides. That gave him power, and he used it.",
+     "vi": "Ông là người duy nhất nói chuyện được với cả hai bên. Điều đó cho ông quyền lực, và ông đã dùng nó.",
+     "note": {
+      "col": 0,
+      "text": "Interpreter, guide, teacher"
+     }
+    },
+    {
+     "id": "L033",
+     "mood": "tense",
+     "en": "Bradford says Tisquantum told neighboring peoples that he could get the English to start a war or keep the peace, and collected gifts for it. He even claimed the English kept the plague buried in the ground and could release it.",
+     "vi": "Bradford kể Tisquantum nói với các dân tộc lân cận rằng ông có thể khiến người Anh gây chiến hoặc giữ hòa bình, và nhận quà vì điều đó. Ông thậm chí còn nói người Anh chôn bệnh dịch dưới đất và có thể thả nó ra.",
+     "note": {
+      "col": 1,
+      "text": "Played both sides for power"
+     }
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "Bradford's verdict was that he sought his own ends and played his own game. Edward Winslow, another colonist, put it more harshly.",
+     "vi": "Bradford kết luận rằng ông theo đuổi mục đích riêng và chơi ván cờ của riêng mình. Edward Winslow, một người khai hoang khác, còn nói nặng lời hơn."
+    },
+    {
+     "id": "L035",
+     "mood": "tense",
+     "en": "When Ousamequin found out, he was furious. Under the treaty he demanded that the English hand Tisquantum over to be executed. Bradford stalled. The English needed their interpreter.",
+     "vi": "Khi Ousamequin phát hiện, ông nổi giận. Theo hiệp ước, ông đòi người Anh giao Tisquantum để xử tử. Bradford trì hoãn. Người Anh cần người thông ngôn của họ.",
+     "note": {
+      "col": 1,
+      "text": "Massasoit wanted him dead"
+     }
+    },
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "How should we judge him? Modern Wampanoag people often see him as a complicated figure, someone whose help to the colonists led, in the long run, to hard times for Native communities.",
+     "vi": "Ta nên đánh giá ông thế nào? Người Wampanoag ngày nay thường xem ông là một nhân vật phức tạp, một người mà sự giúp đỡ của ông dành cho người khai hoang, về lâu dài, đã dẫn đến những năm tháng khó khăn cho các cộng đồng bản địa.",
+     "note": {
+      "col": 0,
+      "text": "Hero? Anti-hero?"
+     }
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "Others see a survivor. A man who'd lost his home, his people and years of his life, trying to build a place for himself between two worlds, with the only tools he had.",
+     "vi": "Những người khác thấy một người sống sót. Một người đã mất nhà, mất đồng bào và nhiều năm cuộc đời, cố gắng tìm cho mình một chỗ đứng giữa hai thế giới, bằng những công cụ duy nhất mà ông có.",
+     "note": {
+      "col": 1,
+      "text": "A survivor between two worlds"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "closingcard",
+   "set": "field",
+   "music": "reflect",
+   "end_title": "TISQUANTUM",
+   "next_en": "Next: the map that named America",
+   "cast": [
+    {
+     "char": "tisquantum",
+     "x": 0.3,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "L038",
+     "mood": "grave",
+     "en": "In November 1622, Tisquantum was guiding an English trading trip around Cape Cod when he fell sick. Bradford wrote that it was an Indian fever, with bleeding from the nose. He died within a few days.",
+     "vi": "Tháng Mười Một năm 1622, Tisquantum đang dẫn một chuyến buôn của người Anh quanh mũi Cod thì ngã bệnh. Bradford viết rằng đó là một cơn sốt của người da đỏ, kèm chảy máu mũi. Ông qua đời chỉ vài ngày sau.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L039",
+     "mood": "calm",
+     "en": "Three things to remember. Tisquantum spoke English because he'd been kidnapped and enslaved, not because he was a friendly local. His village was emptied by disease before the Pilgrims ever arrived. And he was neither a saint nor a villain, but a man making hard choices in an impossible spot.",
+     "vi": "Ba điều nên nhớ. Tisquantum biết tiếng Anh vì ông từng bị bắt cóc và bán làm nô lệ, không phải vì ông là một người dân địa phương thân thiện. Làng của ông đã bị dịch bệnh xóa sổ trước khi những người hành hương đặt chân đến. Và ông không phải thánh nhân cũng chẳng phải kẻ xấu, mà là một con người đưa ra những lựa chọn khó khăn trong một hoàn cảnh không lối thoát."
+    },
+    {
+     "id": "L040",
+     "mood": "bright",
+     "en": "Thanks for watching. Next time, a mystery on paper. Why is this continent named after an Italian who never commanded an expedition here? Subscribe, and come along.",
+     "vi": "Cảm ơn bạn đã xem. Lần sau là một bí ẩn trên giấy. Vì sao lục địa này lại mang tên một người Ý chưa từng chỉ huy chuyến thám hiểm nào đến đây? Hãy đăng ký kênh và cùng đi nhé."
+    }
+   ]
+  }
+ ]
+}

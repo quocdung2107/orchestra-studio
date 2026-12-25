@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00012",
+ "handle": "pueblo-woman",
+ "name": "Ancestral Pueblo woman",
+ "role": "potter and farmer, c. 1250",
+ "period": "1190-1300",
+ "build": "slim",
+ "skin": "#B47E56",
+ "hair": {
+  "style": "bun",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "heart",
+  "nose": "small",
+  "eyes": "big",
+  "brows": "arched",
+  "mouth": "full",
+  "lashes": true,
+  "blush": true
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "cream",
+  "bodice": "cream",
+  "skirt": "teal",
+  "apron": "sea_deep",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "breeches",
+  "stockings": "wood",
+  "shoes": "bark",
+  "buckle": null
+ },
+ "notes": "Simplified woven garments; a stand-in, not a portrait of any Pueblo nation's clothing."
+}

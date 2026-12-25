@@ -1,0 +1,466 @@
+{
+ "id": "EP-B05",
+ "slug": "map-that-named-america",
+ "status": "draft 2026-12-25, fact-checked (FACT_CHECK.md), awaiting Dung's review",
+ "title_en": "The Map That Named America",
+ "subtitle_en": "Saint-Dié, 1507",
+ "title_vi": "Tấm bản đồ đặt tên châu Mỹ",
+ "subtitle_vi": "Saint-Dié, 1507",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "document",
+   "bg": "bark",
+   "music": "mystery",
+   "headline": "UNIVERSALIS COSMOGRAPHIA, 1507",
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "There's a map in the Library of Congress in Washington that cost ten million dollars. It's printed on twelve sheets of paper, and if you put them together, it's about eight feet wide.",
+     "vi": "Có một tấm bản đồ ở Thư viện Quốc hội Mỹ tại Washington trị giá mười triệu đô la. Nó được in trên mười hai tờ giấy, và nếu ghép lại, nó rộng khoảng hai mét rưỡi."
+    },
+    {
+     "id": "L002",
+     "mood": "wonder",
+     "en": "Down in the bottom left corner, on a long thin strip of land floating in the ocean, there's one small word. America.",
+     "vi": "Ở góc dưới bên trái, trên một dải đất dài và mảnh nổi giữa đại dương, có một chữ nhỏ. America.",
+     "quote": "AMERICA",
+     "cite": "first use of the name on a map"
+    },
+    {
+     "id": "L003",
+     "mood": "calm",
+     "en": "It's the first map we know of that uses that name. That's why people call it America's birth certificate.",
+     "vi": "Đây là tấm bản đồ đầu tiên mà ta biết có dùng cái tên đó. Vì thế người ta gọi nó là giấy khai sinh của châu Mỹ."
+    },
+    {
+     "id": "L004",
+     "mood": "tense",
+     "en": "But it was made by two men who never crossed the Atlantic, in a small town in France, to honor an explorer who didn't lead a single expedition of his own to the New World. So how did that happen?",
+     "vi": "Nhưng nó được làm bởi hai người chưa từng vượt Đại Tây Dương, ở một thị trấn nhỏ bên Pháp, để vinh danh một nhà thám hiểm chưa từng tự mình chỉ huy chuyến đi nào đến Tân Thế giới. Vậy chuyện đó xảy ra thế nào?"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "study",
+   "music": "theme",
+   "title_en": "The Map That Named America",
+   "subtitle_en": "Saint-Dié, 1507",
+   "lines": [
+    {
+     "id": "L005",
+     "mood": "bright",
+     "en": "This is the story of the map that named America.",
+     "vi": "Đây là câu chuyện về tấm bản đồ đã đặt tên cho châu Mỹ."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "timeline",
+   "chapter_en": "1. A World Getting Bigger",
+   "chapter_vi": "1. Một thế giới đang lớn dần",
+   "music": "journey",
+   "heading": "EUROPE LEARNS THE SHAPE OF THE WORLD",
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "calm",
+     "en": "Start in 1492. Christopher Columbus, sailing for Spain, reaches islands in the Caribbean. He's convinced he's found the edge of Asia.",
+     "vi": "Bắt đầu từ năm 1492. Christopher Columbus, đi biển cho Tây Ban Nha, đến được các hòn đảo ở vùng Caribe. Ông tin chắc mình đã tìm thấy rìa châu Á.",
+     "year": "1492",
+     "label": "Columbus reaches the Caribbean"
+    },
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "He makes four voyages in all. As far as we can tell, he never stops believing that Asia is just around the corner.",
+     "vi": "Tổng cộng ông thực hiện bốn chuyến đi. Theo những gì ta biết, ông chưa bao giờ thôi tin rằng châu Á chỉ ở ngay gần đó."
+    },
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "Meanwhile, an Italian from Florence named Amerigo Vespucci joins voyages along the coast of South America, first for Spain and later for Portugal.",
+     "vi": "Trong khi đó, một người Ý từ Florence tên Amerigo Vespucci tham gia các chuyến đi dọc bờ biển Nam Mỹ, trước cho Tây Ban Nha, sau cho Bồ Đào Nha.",
+     "year": "c. 1499–1502",
+     "label": "Vespucci's voyages"
+    },
+    {
+     "id": "L009",
+     "mood": "wonder",
+     "en": "He sails far enough south to see a coastline that just keeps going. And he comes to a different conclusion. This isn't Asia. It's a new world.",
+     "vi": "Ông đi đủ xa về phía nam để thấy một đường bờ biển cứ kéo dài mãi. Và ông đi đến một kết luận khác. Đây không phải châu Á. Đây là một thế giới mới."
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "Letters describing his voyages are printed around Europe, with a title that says it all, Mundus Novus, the New World. They become bestsellers.",
+     "vi": "Những lá thư mô tả các chuyến đi của ông được in khắp châu Âu, với cái tựa nói lên tất cả, Mundus Novus, Thế giới Mới. Chúng trở thành sách bán chạy.",
+     "year": "c. 1503",
+     "label": "Mundus Novus"
+    },
+    {
+     "id": "L011",
+     "mood": "calm",
+     "en": "Historians still argue about those letters. Some were probably edited or partly made up by printers. But the idea in them spread fast.",
+     "vi": "Các nhà sử học đến nay vẫn tranh cãi về những lá thư đó. Một số có lẽ đã bị thợ in sửa hoặc thêm thắt. Nhưng ý tưởng trong đó lan đi rất nhanh."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "study",
+   "chapter_en": "2. Two Men in Saint-Dié",
+   "chapter_vi": "2. Hai người ở Saint-Dié",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "cartographer",
+     "x": 0.35,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "In the little town of Saint-Dié, in the Vosges mountains of eastern France, a small group of scholars had a printing press and a big ambition. They wanted to make a new picture of the whole world.",
+     "vi": "Ở thị trấn nhỏ Saint-Dié, trong dãy núi Vosges miền đông nước Pháp, một nhóm học giả nhỏ có một xưởng in và một tham vọng lớn. Họ muốn vẽ lại bức tranh của cả thế giới.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "One was Martin Waldseemüller, a mapmaker. Another was Matthias Ringmann, a poet and teacher of Latin. Neither had ever been to sea.",
+     "vi": "Một người là Martin Waldseemüller, một người vẽ bản đồ. Người kia là Matthias Ringmann, một nhà thơ và thầy dạy tiếng Latin. Cả hai đều chưa từng ra biển.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "They worked from the old Greek geography of Ptolemy, from Portuguese sea charts, and from those printed letters of Vespucci.",
+     "vi": "Họ làm việc dựa trên môn địa lý Hy Lạp cổ của Ptolemy, các hải đồ của người Bồ Đào Nha, và những lá thư in của Vespucci.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L015",
+     "mood": "bright",
+     "en": "In April 1507, they published the map, along with a short book to go with it, an introduction to cosmography.",
+     "vi": "Tháng Tư năm 1507, họ xuất bản tấm bản đồ, kèm theo một cuốn sách nhỏ đi cùng, một cuốn nhập môn về vũ trụ học.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "And in that little book, they explained the new name. Europe and Asia, they said, were named after women. This fourth part of the world was found by Amerigo, so why not call it America, the land of Amerigo?",
+     "vi": "Và trong cuốn sách nhỏ ấy, họ giải thích cái tên mới. Họ nói, châu Âu và châu Á được đặt theo tên phụ nữ. Phần thứ tư của thế giới này do Amerigo tìm ra, vậy sao không gọi nó là America, vùng đất của Amerigo?",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "Many historians think the naming was Ringmann's idea. He was the one who loved word games. But we can't be sure.",
+     "vi": "Nhiều nhà sử học cho rằng việc đặt tên là ý của Ringmann. Ông là người mê chơi chữ. Nhưng ta không thể chắc chắn."
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L012",
+     "text": "SAINT-DIÉ · 1507",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "3. What the Map Shows",
+   "chapter_vi": "3. Bản đồ cho thấy gì",
+   "music": "discovery",
+   "heading": "THE 1507 MAP",
+   "lines": [
+    {
+     "id": "L018",
+     "mood": "calm",
+     "en": "Let's look at the map itself. It's a woodcut. The image was carved into twelve wooden blocks, inked, and pressed onto paper.",
+     "vi": "Hãy xem chính tấm bản đồ. Đó là một bản khắc gỗ. Hình ảnh được khắc trên mười hai bản gỗ, phết mực, rồi ép lên giấy.",
+     "card": {
+      "icon": "book",
+      "title": "12 sheets",
+      "sub": "printed from woodblocks"
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "About a thousand copies were printed, according to the mapmakers themselves.",
+     "vi": "Khoảng một nghìn bản đã được in, theo lời chính những người làm bản đồ.",
+     "card": {
+      "icon": "calendar",
+      "title": "~1,000 copies",
+      "sub": "printed in 1507"
+     }
+    },
+    {
+     "id": "L020",
+     "mood": "wonder",
+     "en": "The new land is drawn as a separate continent, with water on both sides. On the west, there's an ocean between it and Asia.",
+     "vi": "Vùng đất mới được vẽ như một lục địa riêng, với biển ở cả hai phía. Ở phía tây, có một đại dương ngăn cách nó với châu Á.",
+     "card": {
+      "icon": "globe",
+      "title": "a new continent",
+      "sub": "with ocean on both sides"
+     }
+    },
+    {
+     "id": "L021",
+     "mood": "tense",
+     "en": "Here's what's strange. In 1507, no European had seen the Pacific from the Americas yet. Balboa only got his first look in 1513.",
+     "vi": "Đây là điều kỳ lạ. Vào năm 1507, chưa người châu Âu nào nhìn thấy Thái Bình Dương từ châu Mỹ. Phải đến năm 1513 Balboa mới lần đầu thấy nó.",
+     "card": {
+      "icon": "question",
+      "title": "1513",
+      "sub": "Balboa sees the Pacific"
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "So how did the mapmakers know? Maybe they didn't. Maybe it was a guess, or just a way of showing that this land wasn't Asia. Scholars still debate it.",
+     "vi": "Vậy làm sao những người làm bản đồ biết được? Có thể họ không biết. Có thể đó chỉ là phỏng đoán, hoặc một cách để thể hiện rằng vùng đất này không phải châu Á. Giới học giả vẫn còn tranh luận."
+    },
+    {
+     "id": "L023",
+     "mood": "calm",
+     "en": "And notice where the name sits. Only on the southern part, what we'd call South America. The northern land is there, but it's smaller, and it doesn't get the name.",
+     "vi": "Và để ý xem cái tên nằm ở đâu. Chỉ trên phần phía nam, cái mà ta gọi là Nam Mỹ. Vùng đất phía bắc có mặt, nhưng nhỏ hơn, và không mang cái tên đó.",
+     "card": {
+      "icon": "mountain",
+      "title": "south only",
+      "sub": "where 'America' was written"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "board",
+   "chapter_en": "4. The Name That Wouldn't Go Away",
+   "chapter_vi": "4. Cái tên không chịu biến mất",
+   "music": "tension",
+   "columns": [
+    "WALDSEEMÜLLER LATER",
+    "EVERYONE ELSE"
+   ],
+   "lines": [
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "Here's the twist. Waldseemüller seems to have had second thoughts.",
+     "vi": "Đây là điểm bất ngờ. Waldseemüller dường như đã nghĩ lại."
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "In maps he made a few years later, the name America is gone. The new land is labeled in other ways, including Terra Incognita, the unknown land.",
+     "vi": "Trong những tấm bản đồ ông vẽ vài năm sau, cái tên America đã biến mất. Vùng đất mới được ghi bằng những tên khác, trong đó có Terra Incognita, vùng đất chưa biết.",
+     "note": {
+      "col": 0,
+      "text": "Dropped 'America'"
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "calm",
+     "en": "Nobody knows exactly why. Maybe he learned more about Columbus. Maybe he heard that Vespucci's claims were disputed. He didn't leave an explanation.",
+     "vi": "Không ai biết chính xác vì sao. Có thể ông biết thêm về Columbus. Có thể ông nghe nói những tuyên bố của Vespucci đang bị tranh cãi. Ông không để lại lời giải thích nào."
+    },
+    {
+     "id": "L027",
+     "mood": "bright",
+     "en": "But it was too late. The 1507 map and its little book had already spread. Other mapmakers copied the name.",
+     "vi": "Nhưng đã quá muộn. Tấm bản đồ năm 1507 và cuốn sách nhỏ của nó đã lan rộng. Những người vẽ bản đồ khác chép lại cái tên.",
+     "note": {
+      "col": 1,
+      "text": "Kept copying it"
+     }
+    },
+    {
+     "id": "L028",
+     "mood": "calm",
+     "en": "In 1538, the Flemish mapmaker Gerardus Mercator put the name on both continents, North and South. After that, America stuck.",
+     "vi": "Năm 1538, người vẽ bản đồ xứ Flanders Gerardus Mercator ghi cái tên lên cả hai lục địa, Bắc và Nam. Từ đó, cái tên America bám rễ.",
+     "note": {
+      "col": 1,
+      "text": "1538: Mercator, North + South"
+     }
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "In Spain, by the way, the official name stayed Las Indias, the Indies, for a long time. The name America won mostly through printed maps and books in the rest of Europe.",
+     "vi": "Nhân tiện, ở Tây Ban Nha, tên chính thức vẫn là Las Indias, tức xứ Ấn, trong một thời gian dài. Cái tên America chiến thắng chủ yếu nhờ bản đồ và sách in ở phần còn lại của châu Âu.",
+     "note": {
+      "col": 0,
+      "text": "Spain: 'the Indies'"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "timeline",
+   "chapter_en": "5. Lost and Found",
+   "chapter_vi": "5. Thất lạc và tìm thấy",
+   "music": "mystery",
+   "heading": "ONE COPY SURVIVES",
+   "lines": [
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "Wall maps get hung up, worn out, and thrown away. Of the thousand copies of the 1507 map, every one disappeared. Or so people thought.",
+     "vi": "Bản đồ treo tường thì được treo lên, mòn đi, rồi bị vứt bỏ. Trong một nghìn bản của tấm bản đồ năm 1507, tất cả đều biến mất. Hoặc người ta nghĩ vậy.",
+     "year": "1507",
+     "label": "about 1,000 printed"
+    },
+    {
+     "id": "L031",
+     "mood": "wonder",
+     "en": "In 1901, a Jesuit priest and teacher named Joseph Fischer was researching old maps in a castle in southern Germany, owned by the princely Waldburg-Wolfegg family. Inside a bound portfolio, he found it.",
+     "vi": "Năm 1901, một linh mục dòng Tên kiêm thầy giáo tên Joseph Fischer đang nghiên cứu bản đồ cổ trong một tòa lâu đài ở miền nam nước Đức, thuộc dòng họ quý tộc Waldburg-Wolfegg. Bên trong một tập bản đồ đóng bìa, ông đã tìm thấy nó.",
+     "year": "1901",
+     "label": "found in a German castle"
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "The only known surviving copy. It stayed with the family for another century.",
+     "vi": "Bản duy nhất được biết là còn sót lại. Nó ở lại với dòng họ đó thêm một thế kỷ nữa."
+    },
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "In 2003, the Library of Congress bought it for ten million dollars. Germany had to grant a special export license, because the map was on a list of national treasures.",
+     "vi": "Năm 2003, Thư viện Quốc hội Mỹ mua nó với giá mười triệu đô la. Nước Đức phải cấp giấy phép xuất khẩu đặc biệt, vì tấm bản đồ nằm trong danh sách bảo vật quốc gia.",
+     "year": "2003",
+     "label": "bought for $10 million"
+    },
+    {
+     "id": "L034",
+     "mood": "bright",
+     "en": "In 2007, five hundred years after it was printed, German Chancellor Angela Merkel formally handed it over at a ceremony in Washington.",
+     "vi": "Năm 2007, đúng năm trăm năm sau khi được in, Thủ tướng Đức Angela Merkel chính thức trao nó tại một buổi lễ ở Washington.",
+     "year": "2007",
+     "label": "handed over by Merkel"
+    },
+    {
+     "id": "L035",
+     "mood": "calm",
+     "en": "You can see it today in the Library's Jefferson Building. Or zoom in on the scan online, where the word America is still tiny.",
+     "vi": "Ngày nay bạn có thể xem nó ở Tòa nhà Jefferson của Thư viện. Hoặc phóng to bản quét trên mạng, nơi chữ America vẫn bé tí.",
+     "year": "today",
+     "label": "Library of Congress"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "closingcard",
+   "set": "study",
+   "music": "reflect",
+   "end_title": "THE MAP THAT NAMED AMERICA",
+   "next_en": "Next: a new Lives episode",
+   "cast": [
+    {
+     "char": "cartographer",
+     "x": 0.35,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "So was it unfair to Columbus? People have argued that for five hundred years. But the people who lived here already had their own names for their lands, thousands of them. America was a European name, for a European idea of a fourth part of the world.",
+     "vi": "Vậy có bất công với Columbus không? Người ta đã tranh luận điều đó suốt năm trăm năm. Nhưng những người sống ở đây vốn đã có tên riêng cho vùng đất của mình, hàng nghìn cái tên. America là một cái tên của người châu Âu, cho một ý niệm của người châu Âu về phần thứ tư của thế giới.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "Three things to remember. The name America first appeared on a map printed in 1507 in Saint-Dié, France. It honored Vespucci because he argued this was a new world, not Asia. And the mapmaker later dropped the name, but everyone else kept it.",
+     "vi": "Ba điều nên nhớ. Cái tên America xuất hiện lần đầu trên một tấm bản đồ in năm 1507 ở Saint-Dié, nước Pháp. Nó vinh danh Vespucci vì ông cho rằng đây là một thế giới mới, không phải châu Á. Và người vẽ bản đồ sau đó đã bỏ cái tên, nhưng mọi người khác vẫn giữ nó.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L038",
+     "mood": "bright",
+     "en": "Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh và cùng đón tập sau nhé."
+    }
+   ]
+  }
+ ]
+}

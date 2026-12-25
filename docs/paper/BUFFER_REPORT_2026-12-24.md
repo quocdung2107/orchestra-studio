@@ -36,3 +36,16 @@ Claude không đọc được bộ đếm token trong phiên. Dung xem tại cla
 
 - Cảnh Document nhiều chỗ trống khi trích dẫn ngắn (A2 "Cahokia, rediscovered"): cần thêm hình minh họa/bản đồ nhỏ.
 - Cảnh Stage dùng lại cùng bối cảnh lâu; tập ngắn nên ít cảnh, nhịp hình chưa dày bằng EP-001.
+
+## Đợt 2 — 25/12/2026 (06:56–07:46 giờ VN)
+
+| Tập | Track | Tên | Thời lượng | Lời |
+|---|---|---|---|---|
+| EP-A03 | A3 | Mesa Verde | 8:48 | 1276 |
+| EP-B04 | B / Lives | Tisquantum | 7:30 | 1056 |
+| EP-B05 | B / Places & Maps | The Map That Named America | 6:42 | 942 |
+
+- Tổng thời gian từ lúc Dung nhắn đến lúc có 3 video: ~50 phút. Trong đó nghiên cứu + viết + kiểm nguồn ~25 phút, render ~40 phút (chạy song song một phần).
+- Tài sản mới dùng lại được: bối cảnh `cliff` (vách đá có nhà), bãi cát trước cảnh `harbor` (nhân vật không còn đứng trên mặt nước), 5 nhân vật (CHR-00011..15).
+- Hai đợt cộng lại: 8 video, ~70 phút nội dung trong khoảng 3,5 giờ máy.
+- Vẫn ngắn hơn mục tiêu (B 7 phút so với 10–13). Kế hoạch: thêm 1 cảnh "nguồn nói gì" + 1 cảnh bản đồ cho mỗi tập ở vòng sửa.

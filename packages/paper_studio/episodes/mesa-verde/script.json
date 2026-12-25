@@ -1,0 +1,582 @@
+{
+ "id": "EP-A03",
+ "slug": "mesa-verde",
+ "status": "draft 2026-12-25, fact-checked (FACT_CHECK.md), awaiting Dung's review",
+ "title_en": "Mesa Verde",
+ "subtitle_en": "The towns in the cliffs",
+ "title_vi": "Mesa Verde",
+ "subtitle_vi": "Những thị trấn trong vách đá",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "cliff",
+   "music": "mystery",
+   "cast": [],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "December, 1888. Two cowboys are riding along the edge of a high, flat mesa in southwest Colorado, looking for stray cattle in the snow.",
+     "vi": "Tháng Mười Hai năm 1888. Hai chàng cao bồi cưỡi ngựa dọc mép một cao nguyên phẳng ở tây nam Colorado, đi tìm bò lạc trong tuyết."
+    },
+    {
+     "id": "L002",
+     "mood": "wonder",
+     "en": "They look across the canyon, and in the cliff on the other side, tucked under a huge overhang of rock, they see a town. Towers, walls, rows of windows. Not a single person.",
+     "vi": "Họ nhìn sang bên kia hẻm núi, và trong vách đá đối diện, nằm khuất dưới một mái đá nhô ra khổng lồ, họ thấy cả một thị trấn. Tháp, tường, những dãy cửa sổ. Không một bóng người."
+    },
+    {
+     "id": "L003",
+     "mood": "calm",
+     "en": "One of them, Richard Wetherill, gives it a name on the spot. Cliff Palace.",
+     "vi": "Một người trong số họ, Richard Wetherill, đặt tên cho nó ngay tại chỗ. Cliff Palace, tức Cung điện Vách đá."
+    },
+    {
+     "id": "L004",
+     "mood": "tense",
+     "en": "But it wasn't a palace, and it wasn't lost. The people who built it knew exactly where it was. Their descendants still do.",
+     "vi": "Nhưng đó không phải cung điện, và nó cũng chẳng hề bị thất lạc. Những người dựng nên nó biết rõ nó nằm ở đâu. Con cháu họ ngày nay vẫn biết."
+    },
+    {
+     "id": "L005",
+     "mood": "wonder",
+     "en": "So who built a town inside a cliff? And why did they live there for less than a hundred years, and then walk away?",
+     "vi": "Vậy ai đã xây một thị trấn bên trong vách đá? Và vì sao họ chỉ sống ở đó chưa đầy một trăm năm, rồi bỏ đi?"
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "MESA VERDE · DECEMBER 1888",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "cliff",
+   "music": "theme",
+   "title_en": "Mesa Verde",
+   "subtitle_en": "The towns in the cliffs",
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "bright",
+     "en": "This is the story of Mesa Verde.",
+     "vi": "Đây là câu chuyện về Mesa Verde."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "timeline",
+   "chapter_en": "1. Seven Hundred Years on the Mesa",
+   "chapter_vi": "1. Bảy trăm năm trên cao nguyên",
+   "music": "journey",
+   "heading": "MESA VERDE, CENTURY BY CENTURY",
+   "lines": [
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "The people who lived here are called the Ancestral Pueblo people. You'll sometimes hear an older name, Anasazi. It comes from the Navajo language, and many Pueblo people today prefer not to use it.",
+     "vi": "Những người sống ở đây được gọi là người Pueblo Tổ tiên. Đôi khi bạn sẽ nghe một tên cũ hơn là Anasazi. Từ đó đến từ tiếng Navajo, và nhiều người Pueblo ngày nay không muốn dùng nó."
+    },
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "Their story here starts around the year 550. Families settled on top of the mesa and dug pithouses, rooms sunk partly into the ground, with a roof of wood and earth over the top.",
+     "vi": "Câu chuyện của họ ở đây bắt đầu khoảng năm 550. Các gia đình định cư trên đỉnh cao nguyên và đào nhà hầm, những căn phòng lún một nửa xuống đất, phía trên lợp gỗ và đất.",
+     "year": "550",
+     "label": "pithouses on the mesa"
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "They farmed corn, beans and squash on the mesa top. Mesa Verde means green table in Spanish, and that's what it looks like, a high table of land covered in juniper and pinyon pine.",
+     "vi": "Họ trồng ngô, đậu và bí trên đỉnh cao nguyên. Mesa Verde trong tiếng Tây Ban Nha nghĩa là cái bàn xanh, và trông nó đúng như vậy, một mặt bàn đất cao phủ đầy cây bách xù và thông pinyon."
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "Over the centuries, the houses moved above ground. People built villages of stone rooms on the mesa, joined wall to wall.",
+     "vi": "Qua nhiều thế kỷ, nhà cửa dần lên khỏi mặt đất. Người ta xây những ngôi làng bằng phòng đá trên cao nguyên, tường liền tường.",
+     "year": "later",
+     "label": "stone villages on the mesa top"
+    },
+    {
+     "id": "L011",
+     "mood": "wonder",
+     "en": "Then, in the late 1190s, something new. People started building down in the alcoves, the big natural caves worn into the canyon walls.",
+     "vi": "Rồi vào cuối những năm 1190, có một điều mới. Người ta bắt đầu xây xuống các hốc đá, những hang tự nhiên lớn bị bào mòn vào vách hẻm núi.",
+     "year": "late 1190s",
+     "label": "building in the cliffs"
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "That's the moment most people picture when they hear Mesa Verde. But it was the last chapter of a story about seven hundred years long.",
+     "vi": "Đó là khoảnh khắc mà hầu hết mọi người nghĩ tới khi nghe tên Mesa Verde. Nhưng nó chỉ là chương cuối của một câu chuyện dài khoảng bảy trăm năm."
+    },
+    {
+     "id": "L013",
+     "mood": "grave",
+     "en": "By around 1300, the cliff towns were empty.",
+     "vi": "Đến khoảng năm 1300, các thị trấn trong vách đá đã trống không.",
+     "year": "about 1300",
+     "label": "the towns are empty"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "cliff",
+   "chapter_en": "2. Building in the Rock",
+   "chapter_vi": "2. Xây trong lòng đá",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "pueblo-man",
+     "x": 0.28,
+     "scale": 0.4
+    },
+    {
+     "char": "pueblo-woman",
+     "x": 0.72,
+     "scale": 0.38,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "Picture the work. The alcove is a shelf of rock halfway down a cliff. Getting there means climbing hand and toe holds cut into the stone.",
+     "vi": "Hãy hình dung công việc ấy. Hốc đá là một bậc đá nằm lưng chừng vách núi. Muốn đến đó, phải leo bằng những chỗ bám tay và chân khoét vào đá.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "Every block of stone, every beam, every jar of water, had to be carried up or lowered down.",
+     "vi": "Từng khối đá, từng cây xà, từng vò nước đều phải được mang lên hoặc thả xuống.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.6
+     }
+    },
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "The building stone was sandstone, shaped into blocks with harder stone tools. The mortar was a mix of local soil, water and ash. Small chips of stone, called chinking, filled the gaps.",
+     "vi": "Vật liệu xây là đá sa thạch, được đẽo thành khối bằng công cụ đá cứng hơn. Vữa là hỗn hợp đất tại chỗ, nước và tro. Những mảnh đá nhỏ, gọi là đá chèn, lấp vào các khe hở.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "Wooden beams held up the roofs and floors. Some of those beams are still there.",
+     "vi": "Những cây xà gỗ đỡ mái và sàn. Một vài cây xà như thế vẫn còn đến hôm nay."
+    },
+    {
+     "id": "L018",
+     "mood": "bright",
+     "en": "And that turns out to be lucky. Every tree adds a ring each year, thick in wet years and thin in dry ones. Match the pattern, and you can tell the year a tree was cut down. That's how we know when these rooms went up.",
+     "vi": "Và hóa ra đó là điều may mắn. Mỗi năm cây thêm một vòng gỗ, dày vào năm mưa nhiều và mỏng vào năm khô hạn. Đối chiếu kiểu vân đó, ta biết được năm cây bị đốn. Nhờ vậy ta biết những căn phòng này được dựng lên khi nào.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "warm",
+     "en": "The doors are small, many of them T-shaped, wide at the top and narrow at the bottom. Adults back then stood around five feet tall, about a meter and a half, so the rooms feel snug to a modern visitor.",
+     "vi": "Cửa ra vào rất nhỏ, nhiều cửa có hình chữ T, rộng ở trên và hẹp ở dưới. Người lớn thời đó cao khoảng một mét rưỡi, nên với du khách ngày nay các căn phòng khá chật.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "Most daily life didn't happen inside. The rooms were for sleeping and storage. Cooking, grinding corn, making pottery, all of that happened out on the open plazas and rooftops.",
+     "vi": "Phần lớn sinh hoạt hằng ngày không diễn ra trong nhà. Phòng dùng để ngủ và cất trữ. Nấu ăn, xay ngô, làm gốm, tất cả đều diễn ra ngoài sân và trên mái nhà.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "And the fields stayed up on the mesa top. So every day, people climbed up to farm and climbed back down to sleep.",
+     "vi": "Còn ruộng thì vẫn ở trên đỉnh cao nguyên. Thế nên ngày nào người ta cũng leo lên làm ruộng, rồi lại leo xuống để ngủ.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L014",
+     "text": "SANDSTONE · SOIL · ASH",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "3. Big Towns, Small Towns",
+   "chapter_vi": "3. Làng lớn, làng nhỏ",
+   "music": "discovery",
+   "heading": "MESA VERDE BY THE NUMBERS",
+   "lines": [
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "Mesa Verde National Park protects thousands of archaeological sites. Around six hundred of them are cliff dwellings.",
+     "vi": "Vườn quốc gia Mesa Verde bảo vệ hàng nghìn di chỉ khảo cổ. Khoảng sáu trăm trong số đó là nhà trong vách đá.",
+     "card": {
+      "icon": "mountain",
+      "title": "about 600",
+      "sub": "cliff dwellings"
+     }
+    },
+    {
+     "id": "L023",
+     "mood": "calm",
+     "en": "Most are small. The Park Service says the average is around eight to ten rooms, wedged into a crack in the rock.",
+     "vi": "Phần lớn đều nhỏ. Theo Cục Công viên Quốc gia, trung bình chỉ khoảng tám đến mười phòng, chen vào một khe đá.",
+     "card": {
+      "icon": "tent",
+      "title": "8–10 rooms",
+      "sub": "a typical cliff dwelling"
+     }
+    },
+    {
+     "id": "L024",
+     "mood": "wonder",
+     "en": "Cliff Palace is the giant. Park Service studies count about a hundred and fifty rooms and twenty-three kivas, home to around a hundred people.",
+     "vi": "Cliff Palace là gã khổng lồ. Theo các nghiên cứu của Cục Công viên Quốc gia, nơi này có khoảng một trăm năm mươi phòng và hai mươi ba kiva, là nhà của khoảng một trăm người.",
+     "card": {
+      "icon": "elder_child",
+      "title": "150 rooms",
+      "sub": "Cliff Palace, ~100 people"
+     }
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "A kiva is a round room, usually sunk into the ground, entered through a hole in the roof. Pueblo communities still use kivas today, for ceremonies and for meetings.",
+     "vi": "Kiva là một căn phòng tròn, thường lún xuống đất, vào bằng một lỗ trên mái. Các cộng đồng Pueblo ngày nay vẫn dùng kiva cho nghi lễ và hội họp.",
+     "card": {
+      "icon": "fire",
+      "title": "23 kivas",
+      "sub": "round rooms for gathering"
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "tense",
+     "en": "Cliff Palace has an unusual number of them. About one kiva for every three rooms, when most villages had about one for every six.",
+     "vi": "Cliff Palace có số kiva nhiều khác thường. Khoảng một kiva cho mỗi ba phòng, trong khi hầu hết các làng chỉ có chừng một kiva cho mỗi sáu phòng."
+    },
+    {
+     "id": "L027",
+     "mood": "calm",
+     "en": "That's why many archaeologists think it wasn't just a home. It may have been a center for ceremonies and for running the wider community. The Park Service calls this a theory, and it is one.",
+     "vi": "Vì thế nhiều nhà khảo cổ nghĩ nơi này không chỉ là chỗ ở. Có thể nó là trung tâm nghi lễ và điều hành cho cả cộng đồng rộng hơn. Cục Công viên Quốc gia gọi đây là một giả thuyết, và đúng là vậy."
+    },
+    {
+     "id": "L028",
+     "mood": "calm",
+     "en": "Across the whole region, maybe twenty thousand people lived around Mesa Verde in the 1200s. Most of them never lived in the cliffs at all, but in villages out in the open country.",
+     "vi": "Trên toàn vùng, có lẽ khoảng hai mươi nghìn người sống quanh Mesa Verde vào những năm 1200. Phần lớn họ chưa từng sống trong vách đá, mà ở các làng ngoài vùng đất trống.",
+     "card": {
+      "icon": "forest",
+      "title": "~20,000",
+      "sub": "people in the region, 1200s"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "board",
+   "chapter_en": "4. Why Move Into the Cliffs?",
+   "chapter_vi": "4. Vì sao dọn vào vách đá?",
+   "music": "mystery",
+   "columns": [
+    "THE IDEA",
+    "WHAT FITS"
+   ],
+   "lines": [
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "Here's the first puzzle. Why go to all that trouble? Why haul your whole life halfway down a cliff?",
+     "vi": "Câu đố đầu tiên đây. Vì sao phải nhọc công đến thế? Vì sao phải mang cả cuộc sống của mình xuống lưng chừng vách núi?"
+    },
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "One idea is shelter. The alcoves face south. In winter the low sun warms the stone. In summer the overhang gives shade.",
+     "vi": "Một giả thuyết là để trú ẩn. Các hốc đá quay về hướng nam. Mùa đông, mặt trời thấp sưởi ấm đá. Mùa hè, mái đá nhô ra che bóng.",
+     "note": {
+      "col": 0,
+      "text": "Shelter from weather"
+     }
+    },
+    {
+     "id": "L031",
+     "mood": "calm",
+     "en": "Another is water. Many alcoves have seeps, where water trickles out of the rock. In a dry land, that matters.",
+     "vi": "Một giả thuyết khác là nước. Nhiều hốc đá có mạch rỉ, nơi nước chảy ra từ trong đá. Ở vùng đất khô, điều đó rất quan trọng.",
+     "note": {
+      "col": 1,
+      "text": "Springs in the rock"
+     }
+    },
+    {
+     "id": "L032",
+     "mood": "tense",
+     "en": "A third idea is defense. A town you can only reach by climbing is a hard town to attack.",
+     "vi": "Giả thuyết thứ ba là phòng thủ. Một thị trấn chỉ đến được bằng cách leo trèo là một thị trấn khó tấn công.",
+     "note": {
+      "col": 0,
+      "text": "Defense"
+     }
+    },
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "There is evidence of violence in parts of the region in the late 1200s. But the cliff dwellings were going up before the worst of it, so defense probably isn't the whole answer.",
+     "vi": "Có bằng chứng về bạo lực ở một số nơi trong vùng vào cuối những năm 1200. Nhưng các nhà vách đá đã được xây trước giai đoạn tồi tệ nhất, nên phòng thủ có lẽ không phải toàn bộ câu trả lời.",
+     "note": {
+      "col": 1,
+      "text": "Violence came later, mostly"
+     }
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "Most researchers think it was a mix. Shelter, water, safety, and maybe something we can't see from the ruins at all, like how people wanted to live together.",
+     "vi": "Phần lớn các nhà nghiên cứu cho rằng đó là sự kết hợp. Chỗ trú, nguồn nước, an toàn, và có thể cả điều mà ta không thấy được từ phế tích, như cách người ta muốn sống cùng nhau."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "5. Walking Away",
+   "chapter_vi": "5. Rời đi",
+   "music": "tension",
+   "headline": "WHY DID THEY LEAVE?",
+   "lines": [
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "And here's the bigger puzzle. Within a few generations of building these towns, everyone left.",
+     "vi": "Và đây là câu đố lớn hơn. Chỉ vài thế hệ sau khi dựng nên những thị trấn này, mọi người đều bỏ đi."
+    },
+    {
+     "id": "L035",
+     "mood": "tense",
+     "en": "Tree rings tell us that from 1276 to 1299, the rains largely failed. It's called the Great Drought.",
+     "vi": "Vòng gỗ cho ta biết rằng từ năm 1276 đến 1299, mưa gần như không đến. Thời kỳ này được gọi là Đại hạn hán.",
+     "quote": "1276–1299: the Great Drought",
+     "cite": "tree-ring records"
+    },
+    {
+     "id": "L037",
+     "mood": "grave",
+     "en": "For farmers who depend on corn, a dry year hurts. Twenty dry years in a row is a disaster.",
+     "vi": "Với người nông dân sống nhờ cây ngô, một năm khô hạn đã đủ khổ. Hai mươi năm khô hạn liên tiếp là thảm họa."
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "Researchers also point to other pressures. A lot of people in one region. Soil worn out after centuries of farming. Wood and game getting harder to find. And conflict between communities.",
+     "vi": "Các nhà nghiên cứu còn chỉ ra những áp lực khác. Quá nhiều người trong một vùng. Đất bạc màu sau nhiều thế kỷ canh tác. Gỗ và thú săn ngày càng khó tìm. Và xung đột giữa các cộng đồng.",
+     "quote": "drought · crowding · tired soil · conflict",
+     "cite": "factors researchers discuss"
+    },
+    {
+     "id": "L039",
+     "mood": "calm",
+     "en": "Some scholars add a pull, not just a push. New religious ideas and new kinds of communities were growing to the south, and people may have chosen to join them.",
+     "vi": "Một số học giả thêm vào một lực kéo, không chỉ lực đẩy. Những ý niệm tôn giáo mới và những kiểu cộng đồng mới đang hình thành ở phương nam, và người ta có thể đã chọn đến với chúng."
+    },
+    {
+     "id": "L040",
+     "mood": "calm",
+     "en": "Nobody has a single answer. But the drought is the one piece almost everyone agrees on.",
+     "vi": "Không ai có một câu trả lời duy nhất. Nhưng hạn hán là mảnh ghép mà gần như ai cũng đồng ý."
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "timeline",
+   "chapter_en": "6. Found, Taken, Protected",
+   "chapter_vi": "6. Được tìm thấy, bị lấy đi, được bảo vệ",
+   "music": "reflect",
+   "heading": "MESA VERDE AFTER 1300",
+   "lines": [
+    {
+     "id": "L041",
+     "mood": "calm",
+     "en": "For almost six hundred years, the towns sat quietly in their alcoves. Ute and Navajo people lived in the region, and the Pueblo people remembered it in their own traditions.",
+     "vi": "Gần sáu trăm năm, các thị trấn nằm yên trong hốc đá. Người Ute và người Navajo sống trong vùng, còn người Pueblo vẫn nhớ đến nơi này qua truyền thống của họ."
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "Then came 1888, and the cowboys. The Wetherill family spent the next years digging through the ruins and collecting objects, often with little care for how they were found.",
+     "vi": "Rồi đến năm 1888, và những chàng cao bồi. Gia đình Wetherill dành nhiều năm sau đó đào bới các phế tích và thu gom đồ vật, thường chẳng mấy quan tâm đến việc ghi lại chúng được tìm thấy ra sao.",
+     "year": "1888",
+     "label": "Cliff Palace seen by outsiders"
+    },
+    {
+     "id": "L043",
+     "mood": "tense",
+     "en": "In 1891, a young Swedish scientist, Gustaf Nordenskiöld, excavated here and shipped hundreds of objects back to Europe. Many of them ended up in a museum in Finland.",
+     "vi": "Năm 1891, một nhà khoa học trẻ người Thụy Điển, Gustaf Nordenskiöld, khai quật ở đây và chuyển hàng trăm hiện vật về châu Âu. Nhiều món trong số đó rốt cuộc nằm trong một bảo tàng ở Phần Lan.",
+     "year": "1891",
+     "label": "objects shipped to Europe"
+    },
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "That caused an outcry, and it pushed Congress to act. In 1906, President Theodore Roosevelt signed the law creating Mesa Verde National Park. It was the first national park set aside to protect the works of people, not just scenery.",
+     "vi": "Điều đó gây ra làn sóng phản đối, và thúc Quốc hội phải hành động. Năm 1906, Tổng thống Theodore Roosevelt ký đạo luật thành lập Vườn quốc gia Mesa Verde. Đây là vườn quốc gia đầu tiên được lập ra để bảo vệ công trình của con người, không chỉ cảnh quan.",
+     "year": "1906",
+     "label": "national park"
+    },
+    {
+     "id": "L045",
+     "mood": "bright",
+     "en": "In 1978, it became one of the first places in the world named a UNESCO World Heritage Site.",
+     "vi": "Năm 1978, nơi đây trở thành một trong những địa điểm đầu tiên trên thế giới được UNESCO công nhận là Di sản Thế giới.",
+     "year": "1978",
+     "label": "World Heritage Site"
+    },
+    {
+     "id": "L046",
+     "mood": "warm",
+     "en": "And in 2020, Finland agreed to return human remains and burial objects from the Nordenskiöld collection to the tribes.",
+     "vi": "Và năm 2020, Phần Lan đồng ý trả lại hài cốt và đồ tùy táng trong bộ sưu tập Nordenskiöld cho các bộ tộc.",
+     "year": "2020",
+     "label": "remains returned"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "closingcard",
+   "set": "cliff",
+   "music": "reflect",
+   "end_title": "MESA VERDE",
+   "next_en": "Next: the Ancestral Pueblo world of Chaco Canyon",
+   "cast": [
+    {
+     "char": "pueblo-man",
+     "x": 0.28,
+     "scale": 0.4
+    },
+    {
+     "char": "pueblo-woman",
+     "x": 0.72,
+     "scale": 0.38,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L047",
+     "mood": "warm",
+     "en": "So where did everyone go? South. To the Hopi mesas in Arizona, to Zuni and Acoma, and to the villages along the Rio Grande in New Mexico.",
+     "vi": "Vậy mọi người đã đi đâu? Về phương nam. Đến các cao nguyên của người Hopi ở Arizona, đến Zuni và Acoma, và đến những ngôi làng dọc sông Rio Grande ở New Mexico.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.9
+     }
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "Today the park works with twenty-six tribes that have ties to this place. For them, these aren't ruins of a vanished people. They're the homes of their ancestors.",
+     "vi": "Ngày nay vườn quốc gia làm việc với hai mươi sáu bộ tộc có mối liên hệ với nơi này. Với họ, đây không phải phế tích của một dân tộc đã biến mất. Đây là nhà của tổ tiên họ.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "Three things to remember. People lived at Mesa Verde for about seven hundred years, and only built in the cliffs at the very end. A long drought, along with other pressures, helped push them to leave around 1300. And they didn't vanish. Their descendants are still here.",
+     "vi": "Ba điều nên nhớ. Con người sống ở Mesa Verde khoảng bảy trăm năm, và chỉ xây trong vách đá vào giai đoạn cuối cùng. Một đợt hạn hán dài, cùng những áp lực khác, góp phần đẩy họ rời đi vào khoảng năm 1300. Và họ không biến mất. Con cháu họ vẫn còn đây."
+    },
+    {
+     "id": "L050",
+     "mood": "bright",
+     "en": "Thanks for watching. Next time, we head south to Chaco Canyon, where these same ancestors built something even bigger. Subscribe, and come along.",
+     "vi": "Cảm ơn bạn đã xem. Lần sau, ta sẽ đi về phía nam đến hẻm núi Chaco, nơi chính những tổ tiên ấy đã xây nên một thứ còn lớn hơn. Hãy đăng ký kênh và cùng đi nhé."
+    }
+   ]
+  }
+ ]
+}

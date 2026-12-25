@@ -1,0 +1,39 @@
+{
+ "id": "CHR-00013",
+ "handle": "tisquantum",
+ "name": "Tisquantum (Squanto)",
+ "role": "Patuxet Wampanoag interpreter, d. 1622",
+ "period": "1600-1622",
+ "build": "average",
+ "skin": "#A06C48",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "none",
+  "facial_hair_color": "#2A2420",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "bark",
+  "trim": "mustard",
+  "shirt": "bark"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "rust"
+ },
+ "notes": "No portrait exists; deerskin mantle simplified. A stand-in, not a likeness."
+}

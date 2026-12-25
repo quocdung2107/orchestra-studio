@@ -1,0 +1,43 @@
+{
+ "id": "CHR-00015",
+ "handle": "cartographer",
+ "name": "Mapmaker in Saint-Dié",
+ "role": "cartographer, 1507",
+ "period": "1500-1520",
+ "skin": "#E6BC9A",
+ "hair": {
+  "style": "loose",
+  "color": "#CFCBC2"
+ },
+ "headwear": {
+  "type": "brim_hat",
+  "color": "rust"
+ },
+ "face": {
+  "head_shape": "long",
+  "nose": "round",
+  "eyes": "dot",
+  "brows": "worried",
+  "brow_color": "#E4E0D8",
+  "mouth": "thin",
+  "age": "old",
+  "glasses": true,
+  "facial_hair": "sideburns",
+  "facial_hair_color": "#D8D4CC"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#5A3A48",
+  "waistcoat": "ochre",
+  "shirt": "cream",
+  "buttons": "bark"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "wood",
+  "stockings": "cream",
+  "shoes": "ink",
+  "buckle": "mustard"
+ },
+ "notes": "Generic early-1500s scholar, not a likeness of Waldseemüller (no portrait survives)."
+}

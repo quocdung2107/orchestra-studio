@@ -1,0 +1,39 @@
+{
+ "id": "CHR-00014",
+ "handle": "pilgrim",
+ "name": "Plymouth colonist",
+ "role": "Mayflower passenger, 1620s",
+ "period": "1620-1630",
+ "hair": {
+  "style": "loose",
+  "color": "bark"
+ },
+ "headwear": {
+  "type": "brim_hat",
+  "color": "ink"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#4A4038",
+  "waistcoat": "wood",
+  "shirt": "cream",
+  "buttons": "bark"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "bark",
+  "stockings": "parchment",
+  "shoes": "ink",
+  "buckle": null
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "white",
+  "iris": "#405676",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "stubble",
+  "freckles": true
+ }
+}

@@ -3,7 +3,7 @@
 T01 proved the pipeline with bespoke scenes. These templates are the Style Pack's scene vocabulary for
 regular episodes (CHANNEL_PLAN §3): an episode only writes data.
 
-  stage     a set (town, shop, study, storm, hall, harbor, field) + a cast of kit characters + props;
+  stage     a set (town, shop, study, storm, hall, harbor, field, mounds, kitchen, cliff) + a cast of kit characters + props;
             per line: {"act": {"who": 0, "do": "walk|gesture|idle|point", "to": 0.7}, "show": "kite"}
   cards     paper cards with an icon, a title and a short line, one card per line that has "card"
   document  a parchment page: headline, a typed quote per line ("quote"), optional "snake" (Join, or Die)
@@ -52,9 +52,10 @@ class SetPainter:
         self.par = Parallax()
         self.rain = self.flash = None
         c = scene.c
-        if name in ("town", "harbor", "field", "storm", "mounds"):
+        if name in ("town", "harbor", "field", "storm", "mounds", "cliff"):
             sky = {"town": ("sky_light", "cream"), "harbor": ("sky_light", "parchment"), "field": ("mustard", "cream"),
-                   "storm": ("night", "sea_deep"), "mounds": ("mustard", "cream")}[name]
+                   "storm": ("night", "sea_deep"), "mounds": ("mustard", "cream"),
+                   "cliff": ("sky_light", "cream")}[name]
             self.bg = vertical_gradient((W, H), st.color(sky[0]), st.color(sky[1]), scene.bgst, seed=300)
             far = "sea_deep" if name == "storm" else "teal_grey"
             self.par.add(_hills(st, 2600, H, 700, 160, far, 301, 7), 0.15)
@@ -84,6 +85,7 @@ class SetPainter:
             for i, (y, col) in enumerate(((760, "teal_grey"), (840, "teal"), (920, "sea_deep"))):
                 self.par.add(_waves(scene, y, col, 320 + i), 0.3 + 0.3 * i)
             self.ship = _ship(scene, 330)
+            self.shore = _band(scene, "ochre", GROUND - 5, 324)  # sand in front, so the cast stands on land
         elif name == "mounds":  # Cahokia: a terraced platform mound, smaller cones, a palisade of posts
             im = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
             md = ImageDraw.Draw(im)
@@ -99,6 +101,33 @@ class SetPainter:
                 pd.rectangle([x, GROUND - 150 - (x * 7) % 25, x + 22, GROUND], fill=c("bark"))
             self.par.add(_cutimg(scene, posts, 341), 0.75)
             self.par.add(_band(scene, "wood", GROUND - 5, 342), 0.9)
+        elif name == "cliff":  # Mesa Verde: a sandstone cliff, an alcove with stone rooms, towers and T-shaped doors
+            im = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            cd = ImageDraw.Draw(im)
+            cd.rectangle([300, 150, 2300, GROUND], fill=c("ochre"))
+            for y in range(190, GROUND, 70):
+                cd.line([(300, y), (2300, y + 6)], fill=c("wood"), width=3)
+            cd.ellipse([620, 330, 1980, 980], fill=c("bark"))
+            cd.rectangle([560, 700, 2040, GROUND], fill=c("ochre"))
+            for k, (x0, w, h) in enumerate(((760, 150, 150), (900, 120, 210), (1010, 170, 130), (1170, 90, 300),
+                                            (1250, 210, 170), (1450, 130, 240), (1570, 180, 140), (1740, 120, 190))):
+                y1 = 712
+                cd.rectangle([x0, y1 - h, x0 + w, y1], fill=c("parchment" if k % 2 else "cream"))
+                for r in range(y1 - h + 20, y1, 34):
+                    cd.line([(x0, r), (x0 + w, r)], fill=c("mustard"), width=2)
+                dx = x0 + w / 2
+                cd.rectangle([dx - 22, y1 - h + 40, dx + 22, y1 - h + 64], fill=c("ink"))
+                cd.rectangle([dx - 11, y1 - h + 64, dx + 11, y1 - h + 104], fill=c("ink"))
+                for bx in range(int(x0 + 14), int(x0 + w - 8), 30):
+                    cd.line([(bx, y1 - h + 8), (bx, y1 - h - 6)], fill=c("bark"), width=5)
+            self.par.add(_cutimg(scene, im, 350), 0.4)
+            near = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            nd = ImageDraw.Draw(near)
+            for x in range(60, 2600, 310):
+                nd.rectangle([x + 34, GROUND - 90, x + 46, GROUND], fill=c("bark"))
+                nd.ellipse([x, GROUND - 190, x + 80, GROUND - 70], fill=c("teal_grey"))
+            self.par.add(_cutimg(scene, near, 351), 0.7)
+            self.par.add(_band(scene, "wood", GROUND - 5, 352), 0.9)
         elif name in ("field", "storm"):
             self.par.add(_hills(st, 2600, H, 860, 90, "wood" if name == "field" else "teal_grey", 304, 9), 0.6)
             self.par.add(_band(scene, "bark" if name == "field" else "night", GROUND - 5, 305), 0.9)
@@ -143,6 +172,8 @@ class SetPainter:
         self.par.draw(fr, cam)
         if self.name == "harbor":
             self.ship.paste(fr, (1180 - 0.4 * cam + 20 * math.sin(t * 0.4), 520 + 8 * math.sin(t * 1.1)))
+        if getattr(self, "shore", None) is not None:
+            self.shore.paste(fr, (-0.9 * cam, 0))
         if getattr(self, "fire", None) is not None:
             self.fire.draw(fr, 960, GROUND - 30, t)
         if self.rain is not None:
