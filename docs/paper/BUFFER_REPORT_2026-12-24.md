@@ -60,4 +60,5 @@ Claude không đọc được bộ đếm token trong phiên. Dung xem tại cla
 - Mức dùng Pro Dung báo: 45% hạn mức tuần sau 8 tập đệm (chưa rõ tuần bắt đầu khi nào, có thể gồm việc khác).
 - Nâng cấp dùng lại được: cảnh `map` (ghim, tuyến đường, nhãn, máy quay lướt), cảnh `portrait` (khung oval + dòng nguồn: chân dung thật hay phỏng dựng), bản đồ toàn thế giới có sông, hồ, ranh giới bang, 3 bối cảnh mới, chi tiết nhân vật theo chân dung (cổ áo ren, mũ cao, râu nhọn, khuyên tai), 5 nhân vật Virginia 1600s.
 - Thời gian: ~65 phút từ lúc Dung nhắn đến 2 video 15 phút (trong đó ~25 phút nâng cấp công cụ, chỉ tốn một lần). Render một tập 15 phút: 15–21 phút trên 4 nhân.
-- Ước lượng (giả thuyết): nếu 8 tập ngắn ≈ 45% tuần, một tập 15 phút có nghiên cứu tốn khoảng gấp 2 tập ngắn → khoảng 4–5 tập 15 phút/tuần trong hạn mức Pro, đủ cho lịch 2 tập/tuần và còn dư để kéo dài các tập đệm. Cần Dung đọc lại % sau đợt này để kiểm.
+- Ước lượng ban đầu (giả thuyết): 4–5 tập 15 phút/tuần.
+- **Đo lại (Dung, 12:30 giờ VN):** 46% sau đợt 3, tức đợt 3 (2 tập 15 phút + nâng cấp công cụ) chỉ tăng ~1 điểm. Ước lượng ban đầu quá thấp, hoặc % làm tròn/cập nhật chậm. Cần thêm 1–2 lần đọc (trước và sau mỗi đợt) mới kết luận được. Nếu đúng ~1 điểm/2 tập, hạn mức không phải nút thắt; nút thắt là thời gian render (~20 phút/tập) và thời gian Dung duyệt.

@@ -125,6 +125,87 @@
    ]
   },
   {
+   "id": "S02b",
+   "kind": "mapscene",
+   "center": [
+    -91,
+    39
+   ],
+   "zoom": 9.0,
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "First, why here? Look at the rivers.",
+     "vi": "Trước hết, vì sao lại ở đây? Hãy nhìn những con sông."
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "Just north of Cahokia, three great rivers come together. The Illinois flows in from the northeast, the Missouri from the west, and both join the Mississippi.",
+     "vi": "Ngay phía bắc Cahokia, ba con sông lớn hợp lưu. Sông Illinois chảy vào từ phía đông bắc, sông Missouri từ phía tây, và cả hai đổ vào sông Mississippi.",
+     "pin": [
+      "Cahokia",
+      -90.06,
+      38.66
+     ]
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "The flat, rich floodplain on the east bank is called the American Bottom. Its soil is renewed by floods, and its lakes and marshes are full of fish and waterbirds.",
+     "vi": "Vùng đồng bằng ngập lũ phẳng và màu mỡ ở bờ đông được gọi là American Bottom. Đất ở đây được lũ bồi lại hằng năm, còn hồ và đầm lầy thì đầy cá và chim nước.",
+     "label": "The American Bottom"
+    },
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "And the rivers were highways. By canoe, people and goods could travel north toward the Great Lakes, west up the Missouri, and south all the way to the Gulf of Mexico.",
+     "vi": "Và những con sông là đường cao tốc. Bằng xuồng, người và hàng hóa có thể đi lên phía bắc tới Ngũ Đại Hồ, ngược sông Missouri về phía tây, và xuôi về nam đến tận vịnh Mexico.",
+     "route": [
+      [
+       -90.06,
+       38.66
+      ],
+      [
+       -90.2,
+       37
+      ],
+      [
+       -90.6,
+       35
+      ],
+      [
+       -91.2,
+       33
+      ],
+      [
+       -91.0,
+       31
+      ],
+      [
+       -90.2,
+       29.2
+      ]
+     ],
+     "view": {
+      "center": [
+       -90,
+       35
+      ],
+      "zoom": 5.5
+     }
+    },
+    {
+     "id": "L082",
+     "mood": "calm",
+     "en": "Few places in North America were better placed to become a center. That's part of the answer to why a city grew here at all.",
+     "vi": "Hiếm nơi nào ở Bắc Mỹ có vị trí thuận lợi hơn để trở thành một trung tâm. Đó là một phần câu trả lời cho việc vì sao một thành phố lại mọc lên ở đây."
+    }
+   ]
+  },
+  {
    "id": "S03",
    "kind": "cards",
    "bg": "sea_deep",
@@ -199,6 +280,81 @@
      "mood": "calm",
      "en": "Other researchers put the peak closer to fifteen thousand. Either way, it was a city. In Europe at the time, London was not much bigger.",
      "vi": "Các nhà nghiên cứu khác ước tính đỉnh cao vào khoảng mười lăm nghìn. Dù thế nào, đây vẫn là một thành phố thực thụ. Ở châu Âu khi đó, London cũng không lớn hơn là mấy."
+    }
+   ]
+  },
+  {
+   "id": "S03b",
+   "kind": "mapscene",
+   "center": [
+    -89,
+    36
+   ],
+   "zoom": 5.0,
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "Cahokia was the biggest town of a much larger world. Let's zoom out.",
+     "vi": "Cahokia là thị trấn lớn nhất của một thế giới rộng lớn hơn nhiều. Hãy cùng nhìn rộng ra.",
+     "pin": [
+      "Cahokia",
+      -90.06,
+      38.66
+     ]
+    },
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "From around the year 1000, towns with platform mounds and plazas spread along the river valleys of the Midwest and the Southeast. Archaeologists group them together as the Mississippian culture.",
+     "vi": "Từ khoảng năm 1000, những thị trấn có gò nền và quảng trường lan dọc các thung lũng sông ở vùng Trung Tây và Đông Nam. Giới khảo cổ gộp chúng lại thành văn hóa Mississippi."
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "In what's now Georgia, there was Etowah, and Ocmulgee near today's city of Macon.",
+     "vi": "Ở vùng nay là Georgia có Etowah, và Ocmulgee gần thành phố Macon ngày nay.",
+     "pin": [
+      "Etowah",
+      -84.81,
+      34.13
+     ]
+    },
+    {
+     "id": "L046",
+     "mood": "calm",
+     "en": "In Alabama, Moundville, with more than two dozen mounds around a great plaza. And far to the west, in Oklahoma, Spiro, famous for its shell and copper art.",
+     "vi": "Ở Alabama có Moundville, với hơn hai chục gò đất quanh một quảng trường lớn. Và xa về phía tây, ở Oklahoma, có Spiro, nổi tiếng với đồ mỹ nghệ bằng vỏ sò và đồng.",
+     "pin": [
+      "Moundville",
+      -87.63,
+      33.0
+     ]
+    },
+    {
+     "id": "L047",
+     "mood": "calm",
+     "en": "These weren't one empire. They were many chiefdoms, each with its own leaders, sometimes allied, sometimes at war.",
+     "vi": "Đó không phải một đế chế. Đó là nhiều tù trưởng quốc, mỗi nơi có người đứng đầu riêng, khi thì liên minh, khi thì giao chiến.",
+     "pin": [
+      "Spiro",
+      -94.57,
+      35.31
+     ]
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "But they shared a lot. Corn, beans and squash in the fields. Platform mounds for temples and leaders' houses. And the same powerful images in their art, like a winged man dressed as a falcon.",
+     "vi": "Nhưng họ có nhiều điểm chung. Ngô, đậu và bí trên đồng. Gò nền cho đền thờ và nhà của người đứng đầu. Và cùng những hình tượng đầy quyền lực trong nghệ thuật, như một người có cánh hóa trang thành chim cắt.",
+     "label": "Mississippian towns, about 1000–1500s"
+    },
+    {
+     "id": "L049",
+     "mood": "tense",
+     "en": "Many of these chiefdoms were still alive when the first Spanish army marched through the Southeast in the 1540s. Within a few generations, disease and war had broken most of them apart.",
+     "vi": "Nhiều tù trưởng quốc trong số đó vẫn còn tồn tại khi đạo quân Tây Ban Nha đầu tiên hành quân qua vùng Đông Nam vào những năm 1540. Chỉ vài thế hệ sau, dịch bệnh và chiến tranh đã làm phần lớn chúng tan rã."
     }
    ]
   },
@@ -291,10 +447,326 @@
    ]
   },
   {
+   "id": "S04b",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "3. Things They Left",
+   "chapter_vi": "3. Những gì họ để lại",
+   "music": "discovery",
+   "heading": "FOUND AT CAHOKIA",
+   "lines": [
+    {
+     "id": "L050",
+     "mood": "calm",
+     "en": "What did the people of Cahokia leave behind, apart from the mounds? A few objects tell us a lot about what mattered to them.",
+     "vi": "Ngoài các gò đất, người Cahokia còn để lại những gì? Một vài đồ vật cho ta biết nhiều điều về những gì quan trọng với họ."
+    },
+    {
+     "id": "L051",
+     "mood": "wonder",
+     "en": "In 1971, on the side of Monks Mound, archaeologists found a small sandstone tablet, about four inches tall. Carved on it is a man in a bird costume, maybe an eagle or a peregrine falcon.",
+     "vi": "Năm 1971, bên sườn gò Monks, các nhà khảo cổ tìm thấy một tấm đá sa thạch nhỏ, cao khoảng mười centimét. Khắc trên đó là một người mặc trang phục chim, có thể là đại bàng hoặc chim cắt lớn.",
+     "card": {
+      "icon": "hand",
+      "title": "the Birdman",
+      "sub": "a small sandstone tablet, 1971"
+     }
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "On the back is a crosshatched pattern that may stand for snakeskin. Bird above, serpent below. Many scholars read it as a picture of the upper and lower worlds.",
+     "vi": "Mặt sau là một hoa văn kẻ ô có thể tượng trưng cho da rắn. Chim ở trên, rắn ở dưới. Nhiều học giả hiểu nó như hình ảnh của thế giới trên cao và thế giới bên dưới."
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "There are polished stone discs too, used in a game called chunkey. We'll come back to that in a moment.",
+     "vi": "Còn có những chiếc đĩa đá được mài nhẵn, dùng trong một trò chơi gọi là chunkey. Ta sẽ quay lại chuyện đó ngay sau đây.",
+     "card": {
+      "icon": "sun",
+      "title": "chunkey stones",
+      "sub": "polished discs for a game"
+     }
+    },
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "And there are things from far away. Shells from the Gulf of Mexico, copper, and fine stone, worked into beads, ornaments and tools in Cahokia's workshops.",
+     "vi": "Và có những thứ từ rất xa. Vỏ sò từ vịnh Mexico, đồng, và đá quý, được chế tác thành hạt, đồ trang sức và công cụ trong các xưởng ở Cahokia.",
+     "card": {
+      "icon": "fish",
+      "title": "Gulf shells",
+      "sub": "traded hundreds of miles"
+     }
+    },
+    {
+     "id": "L088",
+     "mood": "calm",
+     "en": "None of these came with a label. Archaeologists read them by comparing finds across many sites, and by listening to what descendant communities say about their own traditions.",
+     "vi": "Không món nào đi kèm lời chú thích. Giới khảo cổ đọc chúng bằng cách so sánh hiện vật ở nhiều di chỉ, và lắng nghe những gì cộng đồng con cháu kể về truyền thống của chính họ."
+    }
+   ]
+  },
+  {
+   "id": "S04f",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "music": "discovery",
+   "heading": "THE HEART OF THE CITY",
+   "lines": [
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "Before we watch a game, look at where it was played.",
+     "vi": "Trước khi xem một trận đấu, hãy nhìn nơi nó được chơi."
+    },
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "South of Monks Mound lies the Grand Plaza, about fifty acres of open ground. That's close to forty football fields.",
+     "vi": "Phía nam gò Monks là Quảng trường Lớn, rộng khoảng hai mươi hécta đất trống. Gần bằng bốn mươi sân bóng đá.",
+     "card": {
+      "icon": "sun",
+      "title": "Grand Plaza",
+      "sub": "about 50 acres"
+     }
+    },
+    {
+     "id": "L085",
+     "mood": "wonder",
+     "en": "And it wasn't just a clearing. The builders made it artificially level, filling low spots and shaving high ones, so the whole space was flat.",
+     "vi": "Và đó không chỉ là một khoảng đất trống. Người xây đã san nó phẳng một cách nhân tạo, lấp chỗ trũng và gọt chỗ cao, để cả khoảng không gian bằng phẳng."
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "Later, a wall of wooden posts went up around this center, about two miles long. Live Science puts it at as many as twenty thousand posts.",
+     "vi": "Về sau, một bức tường cột gỗ được dựng quanh khu trung tâm này, dài khoảng ba cây số. Trang Live Science ước tính nó dùng tới hai mươi nghìn cây cột.",
+     "card": {
+      "icon": "forest",
+      "title": "the palisade",
+      "sub": "about 2 miles, up to 20,000 posts"
+     }
+    },
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "It was rebuilt four times. We'll come back to what that tells us.",
+     "vi": "Nó được dựng lại bốn lần. Ta sẽ quay lại điều đó cho ta biết gì."
+    }
+   ]
+  },
+  {
+   "id": "S04c",
+   "kind": "stage",
+   "set": "mounds",
+   "chapter_en": "4. A Game for a City",
+   "chapter_vi": "4. Một trò chơi cho cả thành phố",
+   "music": "bright",
+   "cast": [
+    {
+     "char": "cahokia-man",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "cahokia-woman",
+     "x": 0.72,
+     "scale": 0.38,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "Chunkey was played across much of eastern North America, and European travelers were still watching it in the 1800s. So we know how it worked.",
+     "vi": "Chunkey được chơi khắp phần lớn miền đông Bắc Mỹ, và những người du hành châu Âu vẫn còn được xem nó vào những năm 1800. Nhờ đó ta biết nó được chơi ra sao.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "bright",
+     "en": "One player rolls a stone disc across a flat, smooth ground. Then players throw long poles, trying to land them closest to where the stone will stop.",
+     "vi": "Một người lăn chiếc đĩa đá trên một nền đất phẳng và nhẵn. Rồi người chơi ném những cây sào dài, cố cho sào rơi gần nhất chỗ viên đá sẽ dừng lại.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "It sounds simple. But it took skill, it drew crowds, and people bet on it. Some accounts say players gambled away everything they owned.",
+     "vi": "Nghe thì đơn giản. Nhưng nó đòi hỏi kỹ năng, thu hút đám đông, và người ta cá cược vào nó. Một số ghi chép nói người chơi đã thua sạch mọi thứ mình có.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L058",
+     "mood": "calm",
+     "en": "Some archaeologists think Cahokia helped make chunkey a big public event, played on its huge plaza in front of thousands of people, and spread it along with the city's influence.",
+     "vi": "Một số nhà khảo cổ cho rằng Cahokia đã góp phần biến chunkey thành sự kiện công cộng lớn, được chơi trên quảng trường mênh mông trước hàng nghìn người, và lan truyền nó cùng với ảnh hưởng của thành phố.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.6
+     }
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "Think of it as part sport, part festival, part politics. A way to bring people from many villages together, under the eyes of the city's leaders.",
+     "vi": "Hãy nghĩ về nó như một phần thể thao, một phần lễ hội, một phần chính trị. Một cách để quy tụ người từ nhiều làng lại với nhau, dưới con mắt của những người lãnh đạo thành phố.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04d",
+   "kind": "stage",
+   "set": "mounds",
+   "chapter_en": "5. A Day in Cahokia",
+   "chapter_vi": "5. Một ngày ở Cahokia",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "cahokia-man",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "cahokia-woman",
+     "x": 0.72,
+     "scale": 0.38,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "Let's imagine an ordinary day here, around 1100, keeping close to what archaeologists have found.",
+     "vi": "Hãy hình dung một ngày bình thường ở đây, khoảng năm 1100, bám sát những gì giới khảo cổ đã tìm thấy.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.6
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "warm",
+     "en": "Morning smoke rises from thousands of houses, built of wooden posts with walls of woven branches plastered with clay, and roofs of thatch.",
+     "vi": "Khói buổi sáng bốc lên từ hàng nghìn ngôi nhà, dựng bằng cột gỗ, vách đan cành trát đất sét, mái lợp tranh.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "A woman grinds corn and heads out to the fields with a stone hoe. Farming here was largely women's work, as it was among many later peoples of the region.",
+     "vi": "Một người phụ nữ xay ngô rồi ra đồng với chiếc cuốc đá. Việc đồng áng ở đây phần lớn do phụ nữ đảm nhận, như ở nhiều dân tộc trong vùng về sau.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.8
+     }
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "A man carries baskets of earth up a half-finished mound. Others are at work in a craft yard, drilling shell beads or chipping stone hoes for trade.",
+     "vi": "Một người đàn ông cõng giỏ đất lên một gò đang đắp dở. Những người khác làm việc ở một xưởng thủ công, khoan hạt vỏ sò hay ghè cuốc đá để trao đổi.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "Toward evening, crowds gather on the plaza for a chunkey match, and on the great mound above, the city's leaders look down on it all.",
+     "vi": "Về chiều, đám đông tụ lại trên quảng trường xem một trận chunkey, còn trên gò lớn phía trên, những người lãnh đạo thành phố nhìn xuống tất cả.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "That picture is a reconstruction. The houses, the hoes, the beads, the plaza and the game are all real finds. How people felt about their lives, we can only guess.",
+     "vi": "Bức tranh đó là phỏng dựng. Nhà cửa, cuốc, hạt vỏ sò, quảng trường và trò chơi đều là những phát hiện có thật. Còn người ta cảm thấy thế nào về cuộc sống của mình, ta chỉ có thể đoán."
+    }
+   ]
+  },
+  {
+   "id": "S04e",
+   "kind": "timeline",
+   "chapter_en": "6. A Calendar of Posts",
+   "chapter_vi": "6. Cuốn lịch bằng cột gỗ",
+   "music": "night",
+   "heading": "WOODHENGE",
+   "lines": [
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "Remember Woodhenge, the ring of tall cedar posts? It deserves a closer look.",
+     "vi": "Còn nhớ Woodhenge, vòng tròn những cây cột tuyết tùng cao chứ? Nó đáng được nhìn kỹ hơn."
+    },
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "Archaeologists found that the circle wasn't built just once. There were five circles of red cedar posts, built at different times between about 900 and 1100, from twelve posts to sixty.",
+     "vi": "Các nhà khảo cổ phát hiện vòng tròn không chỉ được dựng một lần. Có năm vòng cột tuyết tùng đỏ, dựng vào những thời điểm khác nhau trong khoảng từ năm 900 đến 1100, từ mười hai cột đến sáu mươi cột.",
+     "year": "900–1100",
+     "label": "five circles, 12 to 60 posts"
+    },
+    {
+     "id": "L074",
+     "mood": "wonder",
+     "en": "Stand at the center and watch the sunrise. On the spring and fall equinoxes, the sun comes up behind Monks Mound, lined up with one of the posts.",
+     "vi": "Hãy đứng ở tâm và ngắm mặt trời mọc. Vào ngày xuân phân và thu phân, mặt trời ló lên phía sau gò Monks, thẳng hàng với một cây cột.",
+     "year": "equinox",
+     "label": "sunrise over Monks Mound"
+    },
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "Other posts mark the sunrise on the longest and shortest days of the year. Together, they worked as a calendar, for planting, for harvest and for ceremonies.",
+     "vi": "Những cây cột khác đánh dấu mặt trời mọc vào ngày dài nhất và ngắn nhất trong năm. Gộp lại, chúng hoạt động như một cuốn lịch, cho việc gieo trồng, thu hoạch và nghi lễ.",
+     "year": "solstice",
+     "label": "the longest and shortest days"
+    },
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "A reconstructed circle of posts has stood at the site since 1985, and on equinox mornings, visitors still gather there to watch the sun come up.",
+     "vi": "Một vòng cột phục dựng đã đứng ở khu di tích từ năm 1985, và vào sáng ngày phân, du khách vẫn tụ về đó để ngắm mặt trời mọc.",
+     "year": "1985",
+     "label": "equinox sunrise gatherings"
+    }
+   ]
+  },
+  {
    "id": "S05",
    "kind": "timeline",
-   "chapter_en": "3. Rise and Fall",
-   "chapter_vi": "3. Thịnh và suy",
+   "chapter_en": "7. Rise and Fall",
+   "chapter_vi": "7. Thịnh và suy",
    "music": "tension",
    "heading": "CAHOKIA, YEAR BY YEAR",
    "lines": [
@@ -350,8 +822,8 @@
    "id": "S05b",
    "kind": "document",
    "bg": "bark",
-   "chapter_en": "4. Lost and Found",
-   "chapter_vi": "4. Bị lãng quên rồi tìm lại",
+   "chapter_en": "8. Lost and Found",
+   "chapter_vi": "8. Bị lãng quên rồi tìm lại",
    "music": "mystery",
    "headline": "CAHOKIA, REDISCOVERED",
    "lines": [
@@ -406,8 +878,8 @@
   {
    "id": "S06",
    "kind": "board",
-   "chapter_en": "5. Why Did People Leave?",
-   "chapter_vi": "5. Vì sao người ta bỏ đi?",
+   "chapter_en": "9. Why Did People Leave?",
+   "chapter_vi": "9. Vì sao người ta bỏ đi?",
    "music": "reflect",
    "columns": [
     "THE THEORY",
@@ -475,6 +947,81 @@
    ]
   },
   {
+   "id": "S06b",
+   "kind": "board",
+   "chapter_en": "10. The Descendants",
+   "chapter_vi": "10. Những người con cháu",
+   "music": "reflect",
+   "columns": [
+    "THEN",
+    "NOW"
+   ],
+   "lines": [
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "When Cahokia emptied, its people didn't disappear. So who are their descendants today?",
+     "vi": "Khi Cahokia vắng người, cư dân của nó không biến mất. Vậy ngày nay ai là con cháu của họ?"
+    },
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "Several nations trace their ancestry to the Mississippian peoples of this region. National Geographic names the Osage, the Chickasaw and the Peoria among them.",
+     "vi": "Một số dân tộc truy nguồn gốc tổ tiên của họ về các dân tộc Mississippi trong vùng này. National Geographic nêu tên người Osage, Chickasaw và Peoria trong số đó.",
+     "note": {
+      "col": 1,
+      "text": "Osage, Chickasaw, Peoria…"
+     }
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "Across the river in St. Louis, there were once dozens of mounds. The city got the nickname Mound City. Almost all of them were flattened as it grew.",
+     "vi": "Bên kia sông, ở St. Louis, từng có hàng chục gò đất. Thành phố có biệt danh là Thành phố Gò đất. Gần như tất cả đã bị san phẳng khi thành phố lớn lên.",
+     "note": {
+      "col": 0,
+      "text": "St. Louis: 'Mound City'"
+     }
+    },
+    {
+     "id": "L063",
+     "mood": "bright",
+     "en": "One that survived is Sugarloaf Mound, about forty feet high, with a house built on top. The Osage Nation bought it, removed the house, and plan to use the site for education.",
+     "vi": "Một gò còn sót lại là gò Sugarloaf, cao khoảng mười hai mét, với một ngôi nhà xây trên đỉnh. Dân tộc Osage đã mua lại nó, dỡ ngôi nhà đi, và dự định dùng nơi này cho việc giáo dục.",
+     "note": {
+      "col": 1,
+      "text": "Osage Nation buys Sugarloaf Mound"
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "Their historic preservation officer, Andrea Hunter, has said that the ancestors are buried at these places, and that visiting lets people connect to them.",
+     "vi": "Viên chức bảo tồn di sản của họ, bà Andrea Hunter, từng nói rằng tổ tiên được chôn cất ở những nơi này, và việc đến thăm giúp người ta kết nối với họ."
+    },
+    {
+     "id": "L089",
+     "mood": "calm",
+     "en": "The Osage also tried to buy Picture Cave in Missouri, full of ancient drawings they hold sacred. In 2021 they lost the auction to an anonymous buyer.",
+     "vi": "Người Osage cũng từng tìm cách mua lại Hang Picture ở Missouri, nơi đầy những hình vẽ cổ mà họ coi là thiêng liêng. Năm 2021, họ thua trong cuộc đấu giá trước một người mua giấu tên.",
+     "note": {
+      "col": 1,
+      "text": "Picture Cave: lost at auction, 2021"
+     }
+    },
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "So for some people, Cahokia isn't a lost city at all. It's a family story.",
+     "vi": "Vậy với một số người, Cahokia hoàn toàn không phải một thành phố bị lãng quên. Đó là câu chuyện của gia đình họ.",
+     "note": {
+      "col": 0,
+      "text": "Not a lost city: a family story"
+     }
+    }
+   ]
+  },
+  {
    "id": "S07",
    "kind": "closingcard",
    "set": "mounds",
@@ -507,6 +1054,12 @@
      }
     },
     {
+     "id": "L077",
+     "mood": "calm",
+     "en": "Today the site protects only part of the old city. Highways, farms and suburbs cover the rest. But the great mound still rises over the floodplain, and you can climb it.",
+     "vi": "Ngày nay khu di tích chỉ bảo vệ được một phần thành phố xưa. Xa lộ, nông trại và khu ngoại ô phủ lên phần còn lại. Nhưng gò lớn vẫn sừng sững trên đồng bằng ngập lũ, và bạn có thể leo lên đó."
+    },
+    {
      "id": "L041",
      "mood": "calm",
      "en": "Three things to remember. Cahokia was a real city, with thousands of people, around the year 1100. Its mounds were built by hand, on a scale that matches the pyramids. And why it emptied out is still being worked out, with the evidence changing the answer.",
@@ -524,5 +1077,6 @@
     }
    ]
   }
- ]
+ ],
+ "map_details": "water"
 }

@@ -83,8 +83,8 @@ def _poly(coords) -> list[tuple[float, float]]:
 
 class PaperMap:
     def __init__(self, style: StylePack, geojson: Path, seed: int = 400, details: bool = False):
-        """details: also draw lakes, big rivers and today's state/province lines (Natural Earth 1:50m files next to
-        `geojson`). Off for deep-time episodes, where modern borders would be wrong."""
+        """details: True draws lakes, big rivers and today's state/province lines (Natural Earth 1:50m files next to
+        `geojson`); "water" draws only lakes and rivers (for periods where modern borders would be wrong)."""
         self.style = style
         sea = paper.sheet((MW, MH), style.color("teal"), style, seed=seed)
         d = ImageDraw.Draw(sea)
@@ -131,7 +131,7 @@ class PaperMap:
         lgm.alpha_composite(land_cut)
         sea.alpha_composite(land_cut)
         if details:
-            self._draw_details(sea, geojson.parent)
+            self._draw_details(sea, geojson.parent, borders=details is True)
         self.base = sea.convert("RGB")
         self.base_lgm = lgm.convert("RGB")
         # Ice Age overlays (RGBA, map-sized)
@@ -163,7 +163,7 @@ class PaperMap:
                 out.append(lons)
         return [[((L - LON0) / (LON1 - LON0) * MW, project(0, la)[1]) for L, la in pts] for pts in out if len(pts) > 1]
 
-    def _draw_details(self, im: Image.Image, folder: Path) -> None:
+    def _draw_details(self, im: Image.Image, folder: Path, borders: bool = True) -> None:
         d = ImageDraw.Draw(im)
         water = rgba(self.style, "teal")
         for pts in self._lines(folder / "ne_50m_lakes.geojson"):
@@ -171,6 +171,8 @@ class PaperMap:
                 d.polygon(pts, fill=water)
         for pts in self._lines(folder / "ne_50m_rivers_lake_centerlines.geojson"):
             d.line(pts, fill=water, width=4, joint="curve")
+        if not borders:
+            return
         border = rgba(self.style, "wood", 150)
         for pts in self._lines(folder / "ne_50m_admin_1_states_provinces_lines.geojson"):
             for a, b in itertools.pairwise(pts):  # dotted: every other short segment

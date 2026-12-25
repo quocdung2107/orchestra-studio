@@ -186,7 +186,7 @@
   },
   {
    "id": "S04",
-   "kind": "map",
+   "kind": "mapscene",
    "center": [
     -77.0,
     37.8
@@ -638,7 +638,7 @@
   },
   {
    "id": "S11",
-   "kind": "map",
+   "kind": "mapscene",
    "center": [
     -76.9,
     37.8
@@ -764,7 +764,7 @@
   },
   {
    "id": "S13",
-   "kind": "map",
+   "kind": "mapscene",
    "center": [
     -40,
     45
@@ -928,7 +928,7 @@
   },
   {
    "id": "S15",
-   "kind": "map",
+   "kind": "mapscene",
    "center": [
     0.1,
     51.5

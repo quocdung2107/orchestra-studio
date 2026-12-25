@@ -1133,6 +1133,75 @@
    ]
   },
   {
+   "id": "S09b",
+   "kind": "mapscene",
+   "center": [
+    -110,
+    48
+   ],
+   "zoom": 2.8,
+   "music": "discovery",
+   "lines": [
+    {
+     "id": "L100",
+     "mood": "calm",
+     "en": "Monte Verde and Paisley aren't alone anymore. Let's put the other early sites on the map, and be clear about how solid each one is.",
+     "vi": "Monte Verde và Paisley giờ không còn đơn độc. Hãy đặt những di chỉ sớm khác lên bản đồ, và nói rõ mỗi nơi chắc chắn đến đâu."
+    },
+    {
+     "id": "L101",
+     "mood": "calm",
+     "en": "At Cooper's Ferry, in western Idaho, archaeologists found stone tools, a hearth and bits of horse teeth. In 2019 they published radiocarbon dates of about sixteen thousand years.",
+     "vi": "Ở Cooper's Ferry, miền tây Idaho, các nhà khảo cổ tìm thấy công cụ đá, một bếp lửa và mảnh răng ngựa. Năm 2019, họ công bố niên đại cacbon phóng xạ khoảng mười sáu nghìn năm.",
+     "pin": [
+      "Cooper's Ferry",
+      -116.4,
+      45.6
+     ]
+    },
+    {
+     "id": "L102",
+     "mood": "calm",
+     "en": "Underwater, in a sinkhole on the Aucilla River in Florida, divers at Page-Ladson recovered stone tools and a mastodon tusk with cut marks, about fourteen and a half thousand years old.",
+     "vi": "Dưới nước, trong một hố sụt trên sông Aucilla ở Florida, thợ lặn ở Page-Ladson vớt lên công cụ đá và một chiếc ngà voi răng mấu có vết cắt, khoảng mười bốn nghìn rưỡi năm tuổi.",
+     "pin": [
+      "Page-Ladson",
+      -83.9,
+      30.2
+     ]
+    },
+    {
+     "id": "L103",
+     "mood": "calm",
+     "en": "Meadowcroft Rockshelter in Pennsylvania has been argued about since the 1970s. Its deepest layers may be around sixteen thousand years old.",
+     "vi": "Hang đá Meadowcroft ở Pennsylvania đã bị tranh cãi từ những năm 1970. Những lớp sâu nhất của nó có thể khoảng mười sáu nghìn năm tuổi.",
+     "pin": [
+      "Meadowcroft",
+      -80.4,
+      40.3
+     ]
+    },
+    {
+     "id": "L104",
+     "mood": "tense",
+     "en": "And some claims go much further back. At the Bluefish Caves in the Yukon, animal bones with possible cut marks have been dated to about twenty-four thousand years. Many experts aren't convinced the marks were made by people.",
+     "vi": "Và có những tuyên bố còn xa hơn nhiều. Ở hang Bluefish tại Yukon, những chiếc xương thú có thể mang vết cắt được định tuổi khoảng hai mươi bốn nghìn năm. Nhiều chuyên gia chưa tin rằng những vết đó do con người tạo ra.",
+     "pin": [
+      "Bluefish Caves",
+      -140.5,
+      67.1
+     ]
+    },
+    {
+     "id": "L105",
+     "mood": "calm",
+     "en": "So here's a fair summary. Several sites agree on people being here by around sixteen thousand years ago. Older claims, like White Sands and Bluefish, are exciting, but still being tested.",
+     "vi": "Vậy đây là một bản tóm tắt công bằng. Nhiều di chỉ cùng cho thấy con người đã có mặt ở đây vào khoảng mười sáu nghìn năm trước. Những tuyên bố cũ hơn, như White Sands và Bluefish, rất hấp dẫn nhưng vẫn đang được kiểm chứng.",
+     "label": "Solid by ~16,000 years ago; older claims still tested"
+    }
+   ]
+  },
+  {
    "id": "S10",
    "kind": "spread",
    "chapter_en": "8. Two Continents",

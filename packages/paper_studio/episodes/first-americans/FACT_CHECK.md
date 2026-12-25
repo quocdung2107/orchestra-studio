@@ -23,3 +23,12 @@ Bỏ các cụm nghe như máy viết: "a story that is still being written", "L
 ## Việc còn lại trước khi đăng
 1. Mở và đọc các nguồn [tìm] cho Clovis và hành lang không băng.
 2. Dung đọc bản VI các câu L008, L009, L012, L054, L063, L067, L069, L070, L075, L077, L084, L086.
+
+## Bổ sung 25/12/2026: cảnh S09b (bản đồ các di chỉ sớm)
+
+| Mốc | Kết luận | Nguồn |
+|---|---|---|
+| Cooper's Ferry, Idaho: công cụ, bếp, răng ngựa; ~16.000 năm (2019) | Giữ | [mở] [Live Science](https://www.livescience.com/archaeology/the-oldest-archaeological-sites-in-the-americas) (16.000–15.000) · [Smithsonian](https://www.smithsonianmag.com/smart-news/idaho-site-shows-humans-were-north-america-16000-years-ago-180973024/) |
+| Page-Ladson, sông Aucilla, Florida: ngà voi có vết cắt, 14.550 năm | Giữ; Live Science lưu ý chưa rõ giết hay ăn xác | [mở] Live Science · [Science News](https://www.sciencenews.org/?p=20114) |
+| Meadowcroft ~16.000 năm, tranh cãi từ 1970s | Giữ | [mở] Live Science (16.000); tranh cãi: [kiến thức] |
+| Bluefish Caves ~24.000 năm, nhiều chuyên gia nghi ngờ | Giữ, **nói rõ còn tranh cãi** | [mở] Live Science |

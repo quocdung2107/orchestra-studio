@@ -31,3 +31,25 @@ Nguồn đã mở: NPS (chính phủ) · [National Geographic](https://www.natio
 | Người Cahokia không biến mất mà rời đi (L044) | Giữ, cần thêm nguồn về hậu duệ | [kiến thức] |
 
 Hình ảnh: hai nhân vật Cahokia là hình tượng giản lược (áo da, váy), không mô tả trang phục của một dân tộc cụ thể. Nên hỏi ý kiến người đọc có hiểu biết về văn hóa bản địa trước khi đăng.
+
+## Bổ sung 25/12/2026: kéo dài lên ~15 phút (S02b, S03b, S04b–S04f, S06b)
+
+| Khẳng định | Quyết định | Nguồn |
+|---|---|---|
+| Ba sông hợp lưu gần Cahokia (Illinois, Missouri, Mississippi); đồng bằng American Bottom (S02b) | Giữ | [kiến thức địa lý] · [mở] SAH Archipedia (vị trí di tích) |
+| Văn hóa Mississippi từ ~900–1000; Etowah, Ocmulgee, Moundville, Spiro; tù trưởng quốc, ngô/đậu/bí, gò nền (S03b) | Giữ; "không phải một đế chế" | [mở] NPS Ocmulgee "Mississippian Culture" |
+| Moundville "hơn hai chục gò"; Spiro nổi tiếng đồ vỏ sò và đồng (S03b) | Giữ, cần mở thêm một nguồn riêng | [kiến thức] |
+| Nhiều tù trưởng quốc còn tồn tại khi quân Tây Ban Nha (de Soto) đi qua những năm 1540; tan rã do dịch bệnh, chiến tranh (S03b) | Giữ, nói chung chung | [kiến thức] · cần mở nguồn NPS de Soto |
+| Tấm Birdman: 1971, sườn đông Monks Mound, sa thạch, cao ~4 inch, người hóa trang chim (đại bàng/chim cắt), mặt sau kẻ ô có thể là da rắn (S04b) | Giữ; "nhiều học giả hiểu là thế giới trên/dưới" là cách đọc | [mở] Illinois State Museum |
+| Chunkey: lăn đĩa đá, ném sào; cá cược; người châu Âu còn ghi chép những năm 1800 (S04c) | Giữ | [mở] World History Encyclopedia "Chunkey" (Ordway 1804, Catlin 1841) |
+| Cahokia biến chunkey thành sự kiện công cộng lớn (S04c) | Giữ với "some archaeologists think"; WHE nêu đĩa chunkey trong Gò 72 | [mở] WHE · [kiến thức] Pauketat |
+| Quảng trường Lớn ~50 mẫu Anh, được san phẳng nhân tạo (S04f) | Giữ | [mở] SAH Archipedia |
+| Tường gỗ dài ~2 dặm, tới 20.000 cột (S04f) | Giữ, nêu tên Live Science | [mở] Live Science |
+| Tường dựng lại bốn lần (S04f) | Giữ | [mở] SAH Archipedia |
+| Woodhenge: năm vòng cột tuyết tùng đỏ, 900–1100, 12–60 cột; phục dựng 1985 (S04e) | Giữ | [mở] Live Science |
+| Mặt trời xuân/thu phân mọc sau Monks Mound; cột đánh dấu chí (S04e) | Giữ | [mở] NPS (đã dùng ở bản trước) · [kiến thức] |
+| "Một ngày ở Cahokia" (S04d) | **Phỏng dựng**, lời đọc nói rõ; nhà cột-vách đất, cuốc đá, hạt vỏ sò là hiện vật thật | [kiến thức] · NPS Ocmulgee (cây trồng) |
+| Hậu duệ: Osage, Chickasaw, Peoria (S06b) | Giữ, nêu tên National Geographic | [mở] NatGeo "Descendants of Cahokia" |
+| Gò Sugarloaf ~40 ft, Osage mua (2009), dỡ nhà, dự định trung tâm giáo dục; lời Andrea Hunter (S06b) | Giữ | [mở] NatGeo |
+| Hang Picture: Osage thua đấu giá 2021 (S06b) | Giữ | [mở] NatGeo |
+| St. Louis "Mound City", gò bị san phẳng (S06b) | Giữ, cần mở nguồn | [kiến thức] |

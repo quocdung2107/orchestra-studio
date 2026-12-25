@@ -10,7 +10,7 @@ regular episodes (CHANNEL_PLAN §3): an episode only writes data.
   timeline  a strip of years; per line {"year": "1776", "label": "..."}, the strip slides to the current year
   board     two columns of notes; per line {"note": {"col": 0, "text": "..."}}, column titles in sc["columns"]
   titlecard a set behind the episode title and subtitle
-  map       a full-screen paper map; per line "view", "pin", "route", "label"
+  mapscene  a full-screen paper map; per line "view", "pin", "route", "label"
   portrait  a character's head and shoulders in an oval frame, with name, source line and per-line "fact"
 
 Everything that carries words registers a keep box, so the camera can push in without cropping it.
@@ -819,6 +819,6 @@ class Portrait(Scene):
 
 TEMPLATES = {"stage": Stage, "cards": Cards, "document": Document, "timeline": Timeline, "board": Board,
              "titlecard": TitleCard, "closingcard": ClosingCard,
-             "map": MapScene, "portrait": Portrait}
+             "mapscene": MapScene, "portrait": Portrait}
 
 _ = window  # re-exported helpers kept for template authors
