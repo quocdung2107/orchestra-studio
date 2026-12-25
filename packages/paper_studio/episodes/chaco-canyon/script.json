@@ -1,0 +1,1068 @@
+{
+ "id": "EP-A04",
+ "slug": "chaco-canyon",
+ "status": "draft 2026-12-25, fact-checked (FACT_CHECK.md), awaiting Dung's review",
+ "title_en": "Chaco Canyon",
+ "subtitle_en": "The great houses of the desert",
+ "title_vi": "Hẻm núi Chaco",
+ "subtitle_vi": "Những đại gia thất giữa sa mạc",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "greathouse",
+   "music": "mystery",
+   "cast": [],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "Northwest New Mexico. A dry, shallow canyon, about ten miles long. Almost no trees. Not much water. Summers are hot, winters are bitter, and the growing season is short.",
+     "vi": "Tây bắc New Mexico. Một hẻm núi khô và nông, dài chừng mười sáu cây số. Gần như không có cây. Nước rất ít. Mùa hè nóng, mùa đông buốt giá, và mùa trồng trọt ngắn ngủi."
+    },
+    {
+     "id": "L002",
+     "mood": "wonder",
+     "en": "And yet, a thousand years ago, people built here some of the biggest buildings in North America. Stone houses four stories tall, with hundreds of rooms.",
+     "vi": "Thế nhưng, một nghìn năm trước, con người đã dựng ở đây một số công trình lớn nhất Bắc Mỹ. Những ngôi nhà đá cao bốn tầng, với hàng trăm căn phòng."
+    },
+    {
+     "id": "L003",
+     "mood": "calm",
+     "en": "They hauled in hundreds of thousands of tree trunks from mountains fifty miles away. They built wide, straight roads that run out across the desert.",
+     "vi": "Họ chở về hàng trăm nghìn thân cây từ những dãy núi cách xa tám mươi cây số. Họ làm những con đường rộng và thẳng tắp chạy ra giữa sa mạc."
+    },
+    {
+     "id": "L004",
+     "mood": "tense",
+     "en": "But some of these huge buildings may have had very few people living in them.",
+     "vi": "Nhưng một số công trình khổng lồ này có thể chỉ có rất ít người sống bên trong."
+    },
+    {
+     "id": "L005",
+     "mood": "wonder",
+     "en": "So what was Chaco Canyon for? Archaeologists have been arguing about that for more than a century.",
+     "vi": "Vậy hẻm núi Chaco dùng để làm gì? Giới khảo cổ đã tranh luận về điều đó suốt hơn một thế kỷ."
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "CHACO CANYON · NEW MEXICO",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "greathouse",
+   "music": "theme",
+   "title_en": "Chaco Canyon",
+   "subtitle_en": "The great houses of the desert",
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "bright",
+     "en": "This is the story of Chaco Canyon.",
+     "vi": "Đây là câu chuyện về hẻm núi Chaco."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "map",
+   "center": [
+    -108.5,
+    36.5
+   ],
+   "zoom": 8.0,
+   "chapter_en": "1. The Center of a World",
+   "chapter_vi": "1. Trung tâm của một thế giới",
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "Last time, we visited Mesa Verde, in the corner where Colorado, Utah, Arizona and New Mexico meet. Chaco is about a hundred miles to the south.",
+     "vi": "Tập trước, ta đã đến Mesa Verde, ở góc nơi Colorado, Utah, Arizona và New Mexico gặp nhau. Chaco nằm cách đó khoảng một trăm sáu mươi cây số về phía nam.",
+     "pin": [
+      "Mesa Verde",
+      -108.46,
+      37.18
+     ]
+    },
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "It sits in a wide, high basin called the San Juan Basin.",
+     "vi": "Nó nằm trong một bồn địa rộng trên cao, gọi là bồn địa San Juan.",
+     "pin": [
+      "Chaco Canyon",
+      -107.96,
+      36.06
+     ],
+     "route": [
+      [
+       -108.46,
+       37.18
+      ],
+      [
+       -108.3,
+       36.8
+      ],
+      [
+       -107.96,
+       36.06
+      ]
+     ],
+     "label": "Mesa Verde to Chaco: ~100 miles"
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "The people who built Chaco were Ancestral Pueblo people, the same broad family of cultures as the builders of Mesa Verde. In fact, Chaco came first.",
+     "vi": "Những người dựng nên Chaco là người Pueblo Tổ tiên, cùng một đại gia đình văn hóa với những người xây Mesa Verde. Thật ra, Chaco có trước."
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "Its big period began in the mid 800s and lasted more than three hundred years.",
+     "vi": "Thời kỳ rực rỡ của nó bắt đầu từ giữa những năm 800 và kéo dài hơn ba trăm năm.",
+     "view": {
+      "center": [
+       -107.96,
+       36.06
+      ],
+      "zoom": 13.0
+     }
+    },
+    {
+     "id": "L011",
+     "mood": "calm",
+     "en": "By about 1050, the Park Service says, Chaco had become the center of the whole San Juan Basin, for ceremony, for government and for trade.",
+     "vi": "Đến khoảng năm 1050, theo Cục Công viên Quốc gia, Chaco đã trở thành trung tâm của cả bồn địa San Juan, về nghi lễ, về điều hành và về buôn bán."
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "More than a hundred and fifty great houses across the region were linked to it.",
+     "vi": "Hơn một trăm năm mươi đại gia thất trên khắp vùng có liên hệ với nó.",
+     "label": "150+ great houses linked to Chaco"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "greathouse",
+   "chapter_en": "2. Pueblo Bonito",
+   "chapter_vi": "2. Pueblo Bonito",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "pueblo-man",
+     "x": 0.25,
+     "scale": 0.36
+    },
+    {
+     "char": "pueblo-woman",
+     "x": 0.78,
+     "scale": 0.34,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "The largest great house is the one the Spanish later called Pueblo Bonito, the beautiful town.",
+     "vi": "Đại gia thất lớn nhất là nơi mà người Tây Ban Nha sau này gọi là Pueblo Bonito, thị trấn xinh đẹp.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L014",
+     "mood": "wonder",
+     "en": "It was built in stages over about three centuries, in the shape of a giant letter D. At its biggest it had somewhere between six and eight hundred rooms, stacked up to four stories high.",
+     "vi": "Nó được xây qua nhiều giai đoạn trong khoảng ba thế kỷ, có hình một chữ D khổng lồ. Lúc lớn nhất, nó có khoảng từ sáu đến tám trăm phòng, chồng lên nhau tới bốn tầng.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "The walls are a core of rubble faced with thin, carefully fitted sandstone, laid in neat patterns. Then they were plastered over. The pattern was hidden. It was built to be strong, not just to look good.",
+     "vi": "Tường có lõi bằng đá vụn, ốp bên ngoài những phiến sa thạch mỏng ghép rất khít, xếp thành hoa văn gọn gàng. Rồi chúng được trát vữa phủ lên. Hoa văn bị che đi. Nó được xây để bền chắc, không chỉ để đẹp."
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "There were also kivas, round rooms for gathering. Pueblo Bonito had three great kivas and more than thirty smaller ones. A great kiva could hold hundreds of people.",
+     "vi": "Ở đó còn có các kiva, những căn phòng tròn để tụ họp. Pueblo Bonito có ba đại kiva và hơn ba mươi kiva nhỏ hơn. Một đại kiva có thể chứa hàng trăm người.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "And it wasn't alone. More than a dozen great houses stand in and around the canyon, with names like Chetro Ketl, Una Vida, Pueblo Alto and Peñasco Blanco.",
+     "vi": "Và nó không đứng một mình. Hơn chục đại gia thất nằm trong và quanh hẻm núi, với những cái tên như Chetro Ketl, Una Vida, Pueblo Alto và Peñasco Blanco.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L018",
+     "mood": "calm",
+     "en": "The park protects around four thousand archaeological sites in all.",
+     "vi": "Vườn quốc gia bảo vệ tổng cộng khoảng bốn nghìn di chỉ khảo cổ."
+    }
+   ],
+   "inserts": []
+  },
+  {
+   "id": "S04b",
+   "kind": "stage",
+   "set": "village",
+   "chapter_en": "3. Farming a Dry Canyon",
+   "chapter_vi": "3. Làm nông trong hẻm núi khô",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "pueblo-man",
+     "x": 0.25,
+     "scale": 0.36
+    },
+    {
+     "char": "pueblo-woman",
+     "x": 0.78,
+     "scale": 0.34,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "Before we go on, how did anyone feed themselves here? Chaco gets only about eight or nine inches of rain a year, and it often comes all at once, in summer storms.",
+     "vi": "Trước khi đi tiếp, làm sao người ta kiếm đủ ăn ở đây? Chaco chỉ nhận khoảng hai trăm milimét mưa mỗi năm, và mưa thường đổ xuống một lúc, trong những cơn giông mùa hè.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "The answer was to catch every drop. Farmers built dams, ditches and canals to collect the runoff from the cliffs and spread it over their fields.",
+     "vi": "Lời giải là hứng lấy từng giọt. Người nông dân đắp đập, đào mương và kênh để gom nước chảy từ vách đá và dẫn ra ruộng.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "They grew corn, beans and squash, the same three crops grown across much of North America. They also gathered wild plants and hunted rabbits and deer.",
+     "vi": "Họ trồng ngô, đậu và bí, ba loại cây được trồng khắp phần lớn Bắc Mỹ. Họ cũng hái lượm cây dại và săn thỏ, hươu.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "Most people in the Chaco world didn't live in great houses at all. They lived in small houses of a few rooms, scattered along the canyon and across the basin.",
+     "vi": "Phần lớn người trong thế giới Chaco hoàn toàn không sống trong đại gia thất. Họ sống trong những ngôi nhà nhỏ vài phòng, rải rác dọc hẻm núi và khắp bồn địa.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L023",
+     "mood": "tense",
+     "en": "Even so, many archaeologists doubt the canyon could grow enough food for a large, permanent population. Some think corn was brought in from outside. That doubt becomes important later.",
+     "vi": "Dù vậy, nhiều nhà khảo cổ ngờ rằng hẻm núi không thể trồng đủ lương thực cho một cộng đồng lớn sống cố định. Một số người cho rằng ngô được chở từ bên ngoài vào. Mối nghi ngờ đó sẽ trở nên quan trọng ở phần sau."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "4. Wood From the Mountains",
+   "chapter_vi": "4. Gỗ từ núi cao",
+   "music": "discovery",
+   "heading": "BUILDING IN A LAND WITHOUT TREES",
+   "lines": [
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "Here's a problem. A building like this needs a lot of wood, for roof beams and floors. And there were almost no big trees in Chaco Canyon.",
+     "vi": "Đây là một vấn đề. Một công trình như thế cần rất nhiều gỗ, làm xà mái và sàn. Mà ở hẻm núi Chaco gần như không có cây lớn."
+    },
+    {
+     "id": "L025",
+     "mood": "wonder",
+     "en": "So the builders went and got them. Researchers estimate that something like two hundred and forty thousand trees went into the larger great houses.",
+     "vi": "Vậy là những người thợ xây đi lấy chúng. Các nhà nghiên cứu ước tính khoảng hai trăm bốn mươi nghìn cây đã được dùng cho những đại gia thất lớn hơn.",
+     "card": {
+      "icon": "forest",
+      "title": "~240,000 trees",
+      "sub": "an estimate for the larger great houses"
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "calm",
+     "en": "Before about 1020, most of the timber came from the Zuni Mountains, about fifty miles to the south. Later, much of it came from the Chuska Mountains, about fifty miles to the west.",
+     "vi": "Trước khoảng năm 1020, phần lớn gỗ đến từ dãy núi Zuni, cách khoảng tám mươi cây số về phía nam. Về sau, phần lớn đến từ dãy Chuska, cũng cách chừng ấy về phía tây.",
+     "card": {
+      "icon": "mountain",
+      "title": "50 miles",
+      "sub": "from the Zuni and Chuska Mountains"
+     }
+    },
+    {
+     "id": "L027",
+     "mood": "calm",
+     "en": "How do we know? The wood itself. Chemical signatures in the beams can be matched to the soil of particular mountain ranges, and tree rings tell the year each tree was cut.",
+     "vi": "Làm sao ta biết? Nhờ chính gỗ. Dấu hiệu hóa học trong các cây xà có thể đối chiếu với đất của từng dãy núi, còn vòng gỗ cho biết năm mỗi cây bị đốn.",
+     "card": {
+      "icon": "calendar",
+      "title": "tree rings",
+      "sub": "the year each beam was cut"
+     }
+    },
+    {
+     "id": "L028",
+     "mood": "tense",
+     "en": "There were no horses, no oxen and no wheels. Every log was carried, probably on people's shoulders, the whole way.",
+     "vi": "Không có ngựa, không có bò, cũng không có bánh xe. Mỗi khúc gỗ đều được khiêng, có lẽ trên vai người, suốt cả chặng đường.",
+     "card": {
+      "icon": "hand",
+      "title": "carried",
+      "sub": "no horses, oxen or wheels"
+     }
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "The biggest burst of building ran from about 1020 to 1125. That's a century of hauling, cutting, stacking and plastering.",
+     "vi": "Đợt xây dựng sôi nổi nhất kéo dài từ khoảng năm 1020 đến 1125. Đó là cả một thế kỷ khiêng vác, đẽo, xếp và trát vữa.",
+     "card": {
+      "icon": "shovel",
+      "title": "1020–1125",
+      "sub": "the peak building century"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "map",
+   "center": [
+    -107.96,
+    36.06
+   ],
+   "zoom": 12.0,
+   "chapter_en": "5. Roads to Nowhere?",
+   "chapter_vi": "5. Những con đường đi đâu?",
+   "music": "mystery",
+   "lines": [
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "Then there are the roads. Staircases cut into the cliffs lead up out of the canyon, onto a network of roads.",
+     "vi": "Rồi còn những con đường. Những bậc thang khoét vào vách đá dẫn lên khỏi hẻm núi, nối vào một mạng lưới đường sá."
+    },
+    {
+     "id": "L031",
+     "mood": "wonder",
+     "en": "They're up to about thirty feet wide, and they run in astonishingly straight lines. When they meet a cliff, they don't go around. They go up it, with steps and ramps.",
+     "vi": "Chúng rộng tới khoảng chín mét, và chạy theo những đường thẳng đến kinh ngạc. Khi gặp vách đá, chúng không đi vòng. Chúng leo thẳng lên, bằng bậc thang và dốc.",
+     "route": [
+      [
+       -107.96,
+       36.06
+      ],
+      [
+       -107.95,
+       36.25
+      ],
+      [
+       -107.93,
+       36.45
+      ],
+      [
+       -107.92,
+       36.6
+      ]
+     ],
+     "label": "The 'Great North Road'"
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "The longest, called the Great North Road, heads almost due north for dozens of miles, toward a canyon with no great town at its end.",
+     "vi": "Con đường dài nhất, gọi là Đại lộ phía Bắc, chạy gần như thẳng hướng bắc hàng chục dặm, về phía một hẻm núi chẳng có thị trấn lớn nào ở cuối."
+    },
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "Why build a road like that, if you have no carts and no horses? Some think the roads were mostly about meaning, not traffic. A line on the land, pointing north, tied to ideas about where people came from.",
+     "vi": "Tại sao lại làm một con đường như thế, khi không có xe kéo cũng chẳng có ngựa? Một số người cho rằng các con đường chủ yếu mang ý nghĩa, chứ không phải để đi lại. Một đường kẻ trên mặt đất, chỉ về phía bắc, gắn với những ý niệm về nơi con người khởi nguồn."
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "Others point out that roads did connect Chaco to outlying great houses, and helped people come and go for gatherings and trade. Both ideas might be true.",
+     "vi": "Những người khác chỉ ra rằng các con đường quả thật nối Chaco với những đại gia thất bên ngoài, giúp người ta đến và đi để tụ họp và buôn bán. Có thể cả hai ý đều đúng.",
+     "view": {
+      "center": [
+       -108.2,
+       36.5
+      ],
+      "zoom": 10.0
+     },
+     "pin": [
+      "Aztec",
+      -107.99,
+      36.84
+     ]
+    },
+    {
+     "id": "L035",
+     "mood": "calm",
+     "en": "Many of the roads are hard to see from the ground today. A lot of them were mapped from aerial photographs, starting in the 1970s.",
+     "vi": "Nhiều con đường ngày nay khó nhìn thấy từ mặt đất. Phần lớn được vẽ bản đồ nhờ ảnh chụp từ trên không, bắt đầu từ những năm 1970."
+    }
+   ]
+  },
+  {
+   "id": "S06b",
+   "kind": "map",
+   "center": [
+    -107.9,
+    36.7
+   ],
+   "zoom": 11.0,
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "Follow the roads outward and you find the outlying great houses, smaller copies of the Chaco style, scattered across tens of thousands of square miles.",
+     "vi": "Đi theo những con đường ra ngoài, bạn sẽ gặp những đại gia thất vệ tinh, phiên bản nhỏ hơn theo kiểu Chaco, rải rác trên hàng chục nghìn dặm vuông.",
+     "pin": [
+      "Chaco",
+      -107.96,
+      36.06
+     ]
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "One is at Aztec, in northern New Mexico. Despite the name, it has nothing to do with the Aztecs of Mexico. Early American settlers just guessed wrong.",
+     "vi": "Một nơi ở Aztec, miền bắc New Mexico. Dù mang tên đó, nó chẳng liên quan gì đến người Aztec ở Mexico. Những người khai hoang Mỹ thời đầu chỉ đơn giản đoán sai.",
+     "pin": [
+      "Aztec",
+      -107.99,
+      36.84
+     ]
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "Another is Salmon, on the San Juan River, named after a later homesteader, not the fish.",
+     "vi": "Một nơi khác là Salmon, bên sông San Juan, đặt theo tên một người khai hoang sau này, chứ không phải con cá hồi.",
+     "pin": [
+      "Salmon",
+      -108.04,
+      36.69
+     ]
+    },
+    {
+     "id": "L039",
+     "mood": "wonder",
+     "en": "And far to the north, in Colorado, is Chimney Rock. A great house was built high on a ridge, between two stone pillars. Every eighteen and a half years or so, the moon rises right between those pillars.",
+     "vi": "Và xa về phía bắc, ở Colorado, là Chimney Rock. Một đại gia thất được dựng trên đỉnh một sống núi, giữa hai cột đá. Cứ khoảng mười tám năm rưỡi, mặt trăng lại mọc đúng vào giữa hai cột đá ấy.",
+     "pin": [
+      "Chimney Rock",
+      -107.31,
+      37.19
+     ],
+     "view": {
+      "center": [
+       -107.6,
+       36.8
+      ],
+      "zoom": 10.0
+     }
+    },
+    {
+     "id": "L040",
+     "mood": "calm",
+     "en": "Tree rings from its beams date the building to the years when that lunar event happened. Many researchers don't think that's a coincidence.",
+     "vi": "Vòng gỗ từ các cây xà cho thấy công trình được xây đúng vào những năm hiện tượng mặt trăng đó diễn ra. Nhiều nhà nghiên cứu không nghĩ đó là sự trùng hợp.",
+     "label": "Chimney Rock: built for the moon?"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "timeline",
+   "chapter_en": "6. Watching the Sky",
+   "chapter_vi": "6. Ngắm bầu trời",
+   "music": "night",
+   "heading": "THE SKY OVER CHACO",
+   "lines": [
+    {
+     "id": "L041",
+     "mood": "calm",
+     "en": "The builders of Chaco watched the sky closely. Many great houses line up with the directions of the compass, or with the sun and moon.",
+     "vi": "Những người xây Chaco theo dõi bầu trời rất kỹ. Nhiều đại gia thất thẳng hàng với các hướng chính, hoặc với mặt trời và mặt trăng."
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "Some walls of Pueblo Bonito line up almost exactly north-south and east-west.",
+     "vi": "Một số bức tường của Pueblo Bonito gần như thẳng hàng chính xác theo hướng bắc nam và đông tây.",
+     "year": "N–S",
+     "label": "walls aligned to the compass"
+    },
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "Windows and corners in some buildings catch the light of the solstice sunrise, the shortest and longest days of the year.",
+     "vi": "Cửa sổ và góc tường ở một số công trình đón ánh sáng mặt trời mọc ngày chí, những ngày ngắn nhất và dài nhất trong năm.",
+     "year": "solstice",
+     "label": "sunrise windows"
+    },
+    {
+     "id": "L044",
+     "mood": "wonder",
+     "en": "The most famous marker is on a tall rock called Fajada Butte. In 1977, an artist named Anna Sofaer noticed a dagger of sunlight passing through slabs of rock onto a spiral carved in the cliff, right at midday on the summer solstice.",
+     "vi": "Dấu mốc nổi tiếng nhất nằm trên một khối đá cao tên Fajada Butte. Năm 1977, một nghệ sĩ tên Anna Sofaer nhận ra một tia nắng hình lưỡi dao xuyên qua các phiến đá, rọi vào một hình xoắn ốc khắc trên vách, đúng giữa trưa ngày hạ chí.",
+     "year": "1977",
+     "label": "the 'Sun Dagger' noticed"
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "Researchers later argued it also tracked the long cycle of the moon, which takes about eighteen and a half years. That claim is debated. The site has been closed to visitors since the late 1980s to protect it.",
+     "vi": "Về sau các nhà nghiên cứu lập luận rằng nó còn theo dõi chu kỳ dài của mặt trăng, kéo dài khoảng mười tám năm rưỡi. Ý kiến này còn tranh cãi. Địa điểm này đã đóng cửa với du khách từ cuối những năm 1980 để bảo vệ.",
+     "year": "18.6 yrs",
+     "label": "the lunar cycle?"
+    },
+    {
+     "id": "L046",
+     "mood": "calm",
+     "en": "None of this needed written numbers or telescopes. It needed patience, people watching the same horizon year after year, and passing what they learned down the generations.",
+     "vi": "Tất cả những điều này không cần chữ số viết ra hay kính viễn vọng. Nó cần sự kiên nhẫn, những người quan sát cùng một đường chân trời năm này qua năm khác, và truyền lại những gì họ học được qua nhiều thế hệ."
+    },
+    {
+     "id": "L047",
+     "mood": "bright",
+     "en": "Today Chaco is an International Dark Sky Park. On a clear night, the sky looks much as it did a thousand years ago.",
+     "vi": "Ngày nay Chaco là Công viên Bầu trời Tối Quốc tế. Vào một đêm quang đãng, bầu trời trông gần như một nghìn năm trước.",
+     "year": "2013",
+     "label": "Dark Sky Park"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "map",
+   "center": [
+    -100,
+    25
+   ],
+   "zoom": 3.2,
+   "chapter_en": "7. Macaws and Chocolate",
+   "chapter_vi": "7. Vẹt đỏ và sô-cô-la",
+   "music": "discovery",
+   "lines": [
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "Chaco was connected to a much bigger world. Its people traded turquoise, which they worked into beads and inlays, by the tens of thousands.",
+     "vi": "Chaco được kết nối với một thế giới rộng lớn hơn nhiều. Người dân ở đây buôn bán ngọc lam, thứ họ chế tác thành hạt và đồ khảm, với số lượng hàng chục nghìn món.",
+     "pin": [
+      "Chaco",
+      -107.96,
+      36.06
+     ]
+    },
+    {
+     "id": "L049",
+     "mood": "wonder",
+     "en": "In return came things from very far away. Archaeologists found the bones of scarlet macaws, tropical parrots, at Pueblo Bonito. They came from Mesoamerica, more than a thousand miles to the south.",
+     "vi": "Đổi lại là những thứ từ rất xa. Giới khảo cổ tìm thấy xương của vẹt đỏ, loài vẹt nhiệt đới, ở Pueblo Bonito. Chúng đến từ vùng Trung Mỹ, cách hơn một nghìn sáu trăm cây số về phía nam.",
+     "route": [
+      [
+       -107.96,
+       36.06
+      ],
+      [
+       -106,
+       31
+      ],
+      [
+       -104,
+       26
+      ],
+      [
+       -100,
+       22
+      ],
+      [
+       -97,
+       19
+      ]
+     ],
+     "pin": [
+      "macaws from the south",
+      -97,
+      19
+     ]
+    },
+    {
+     "id": "L050",
+     "mood": "calm",
+     "en": "A layer of droppings in one room suggests the birds were kept alive there, probably for their bright feathers.",
+     "vi": "Một lớp phân chim trong một căn phòng cho thấy lũ chim được nuôi sống ở đó, có lẽ để lấy bộ lông rực rỡ."
+    },
+    {
+     "id": "L051",
+     "mood": "wonder",
+     "en": "There were copper bells from Mexico too. And in 2009, chemists found traces of cacao, the source of chocolate, in pottery jars from Pueblo Bonito.",
+     "vi": "Còn có cả chuông đồng từ Mexico. Và năm 2009, các nhà hóa học tìm thấy dấu vết ca cao, nguyên liệu làm sô-cô-la, trong những chiếc vò gốm ở Pueblo Bonito.",
+     "label": "Cacao in Chaco jars: about 1,000 years ago"
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "Cacao doesn't grow anywhere near New Mexico. Someone carried it, or traded it hand to hand, across deserts and mountains, to be drunk at Chaco, probably on special occasions.",
+     "vi": "Ca cao không mọc ở bất cứ đâu gần New Mexico. Ai đó đã mang nó đến, hoặc trao tay nhau, băng qua sa mạc và núi non, để được uống ở Chaco, có lẽ vào những dịp đặc biệt."
+    }
+   ]
+  },
+  {
+   "id": "S08b",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "8. Treasures of Pueblo Bonito",
+   "chapter_vi": "8. Báu vật ở Pueblo Bonito",
+   "music": "discovery",
+   "heading": "FOUND AT PUEBLO BONITO",
+   "lines": [
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Pueblo Bonito alone has produced more than fifteen thousand artifacts. A few of them tell us a lot.",
+     "vi": "Riêng Pueblo Bonito đã cho ra hơn mười lăm nghìn hiện vật. Một vài món trong đó kể cho ta rất nhiều điều.",
+     "card": {
+      "icon": "book",
+      "title": "15,000+",
+      "sub": "artifacts from Pueblo Bonito"
+     }
+    },
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "Turquoise beads and pendants, by the thousands, some from mines more than a hundred miles away.",
+     "vi": "Hạt và mặt dây ngọc lam, hàng nghìn chiếc, một số đến từ những mỏ cách xa hơn một trăm sáu mươi cây số.",
+     "card": {
+      "icon": "hand",
+      "title": "turquoise",
+      "sub": "beads and pendants by the thousands"
+     }
+    },
+    {
+     "id": "L055",
+     "mood": "wonder",
+     "en": "Tall, narrow pottery jars, called cylinder jars. Almost all of the known examples come from one room cluster in Pueblo Bonito. These are the jars where the cacao traces were found.",
+     "vi": "Những chiếc vò gốm cao và hẹp, gọi là vò trụ. Gần như mọi chiếc được biết đến đều đến từ một cụm phòng ở Pueblo Bonito. Đây chính là những chiếc vò có dấu vết ca cao.",
+     "card": {
+      "icon": "fire",
+      "title": "cylinder jars",
+      "sub": "made for a special drink"
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "Shell trumpets made from conch shells from the sea, which may have been blown during ceremonies.",
+     "vi": "Những chiếc kèn làm từ vỏ ốc xà cừ ngoài biển, có thể được thổi trong các nghi lễ.",
+     "card": {
+      "icon": "fish",
+      "title": "shell trumpets",
+      "sub": "from the coast"
+     }
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "Put together, these finds describe a place where valuable things gathered, much more than an ordinary farming village.",
+     "vi": "Gộp lại, những phát hiện này mô tả một nơi các món quý tụ về, vượt xa một làng nông bình thường.",
+     "card": {
+      "icon": "elder_child",
+      "title": "a center",
+      "sub": "where valuables gathered"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "board",
+   "chapter_en": "9. Who Lived Here?",
+   "chapter_vi": "9. Ai đã sống ở đây?",
+   "music": "mystery",
+   "columns": [
+    "A CITY",
+    "A GATHERING PLACE"
+   ],
+   "lines": [
+    {
+     "id": "L058",
+     "mood": "calm",
+     "en": "Now the big puzzle. With six hundred rooms, Pueblo Bonito sounds like it held thousands of people. But the evidence for daily life is surprisingly thin.",
+     "vi": "Giờ là câu đố lớn. Với sáu trăm phòng, Pueblo Bonito nghe như từng chứa hàng nghìn người. Nhưng bằng chứng về sinh hoạt hằng ngày lại ít đến bất ngờ."
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "There aren't as many hearths, or as much household trash, as you'd expect for a crowded town. Many rooms seem to have been used for storage.",
+     "vi": "Không có nhiều bếp lửa, hay nhiều rác sinh hoạt như ta mong đợi ở một thị trấn đông đúc. Nhiều phòng dường như được dùng để cất trữ.",
+     "note": {
+      "col": 1,
+      "text": "Few hearths, little trash"
+     }
+    },
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "So estimates for Pueblo Bonito's population range wildly, from more than a thousand people to as few as seventy.",
+     "vi": "Vì thế các ước tính dân số của Pueblo Bonito chênh lệch rất lớn, từ hơn một nghìn người đến chỉ khoảng bảy mươi.",
+     "note": {
+      "col": 0,
+      "text": "Over 1,000 people?"
+     }
+    },
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "One idea is that the great houses were public buildings, used from time to time for ceremonies, feasts and trade. People would travel in from across the region, stay for a while, then go home.",
+     "vi": "Một giả thuyết là các đại gia thất là công trình công cộng, được dùng theo dịp cho nghi lễ, yến tiệc và buôn bán. Người ta từ khắp vùng kéo đến, ở lại một thời gian, rồi về nhà.",
+     "note": {
+      "col": 1,
+      "text": "Pilgrimage and feasts?"
+     }
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "The Park Service describes that view as one of the leading explanations, but not the only one.",
+     "vi": "Cục Công viên Quốc gia mô tả quan điểm đó là một trong những lời giải thích hàng đầu, nhưng không phải duy nhất."
+    },
+    {
+     "id": "L063",
+     "mood": "tense",
+     "en": "Inside Pueblo Bonito there's a burial crypt with richly furnished graves. A DNA study published in 2017 found that nine people buried there were related through their mothers, across roughly three centuries.",
+     "vi": "Bên trong Pueblo Bonito có một hầm mộ với những ngôi mộ được chôn theo nhiều đồ quý. Một nghiên cứu ADN công bố năm 2017 cho thấy chín người được chôn ở đó có quan hệ họ hàng qua dòng mẹ, kéo dài khoảng ba thế kỷ.",
+     "note": {
+      "col": 0,
+      "text": "An elite family line?"
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "That suggests a powerful family, passing status down through the female line, much like the matrilineal clans of many Pueblo communities today.",
+     "vi": "Điều đó gợi ý một gia đình quyền lực, truyền địa vị theo dòng mẹ, giống như các thị tộc mẫu hệ của nhiều cộng đồng Pueblo ngày nay.",
+     "note": {
+      "col": 1,
+      "text": "Matrilineal, like Pueblo clans"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "stage",
+   "set": "greathouse",
+   "chapter_en": "10. A Day of Gathering",
+   "chapter_vi": "10. Một ngày tụ hội",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "pueblo-man",
+     "x": 0.25,
+     "scale": 0.36
+    },
+    {
+     "char": "pueblo-woman",
+     "x": 0.78,
+     "scale": 0.34,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "Let's imagine one of those gatherings, keeping to what the evidence suggests.",
+     "vi": "Hãy hình dung một buổi tụ hội như thế, bám theo những gì bằng chứng gợi ý.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L066",
+     "mood": "warm",
+     "en": "Families walk in along the roads, carrying corn, pottery and turquoise. They climb down the stone stairways into the canyon.",
+     "vi": "Các gia đình đi bộ theo những con đường, mang theo ngô, đồ gốm và ngọc lam. Họ leo xuống các bậc thang đá vào hẻm núi.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.62
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "In the plaza, there's food. Pottery is broken and thrown onto huge mounds in front of the great house, maybe as part of the ceremony.",
+     "vi": "Ở quảng trường có đồ ăn. Đồ gốm bị đập vỡ và ném lên những đống lớn trước đại gia thất, có thể như một phần của nghi lễ.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "Inside a great kiva, hundreds of people sit around a central fire. Someone wears macaw feathers. A cup of cacao is passed to an honored guest.",
+     "vi": "Trong một đại kiva, hàng trăm người ngồi quanh đống lửa giữa. Có người đeo lông vẹt đỏ. Một cốc ca cao được chuyền cho vị khách danh dự.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "That scene is a reconstruction. But each piece of it, the roads, the broken pottery, the kivas, the feathers and the cacao, comes from something archaeologists have actually found.",
+     "vi": "Cảnh đó là một sự phỏng dựng. Nhưng từng mảnh của nó, những con đường, đồ gốm vỡ, kiva, lông vũ và ca cao, đều đến từ những thứ giới khảo cổ đã thực sự tìm thấy."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "11. The Slowdown",
+   "chapter_vi": "11. Chững lại",
+   "music": "tension",
+   "headline": "AFTER 1130",
+   "lines": [
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "In the 1100s, new building at Chaco slowed and then stopped. The canyon's role in the region changed.",
+     "vi": "Vào những năm 1100, việc xây mới ở Chaco chậm lại rồi dừng hẳn. Vai trò của hẻm núi trong vùng thay đổi."
+    },
+    {
+     "id": "L071",
+     "mood": "tense",
+     "en": "Tree rings show a serious drought beginning around 1130, lasting decades. For farmers in a dry canyon, that was a heavy blow.",
+     "vi": "Vòng gỗ cho thấy một đợt hạn hán nghiêm trọng bắt đầu khoảng năm 1130, kéo dài hàng chục năm. Với người nông dân trong một hẻm núi khô, đó là đòn giáng nặng nề.",
+     "quote": "c. 1130: decades of drought",
+     "cite": "tree-ring records"
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "But drought isn't the whole story. A 2014 study argued the decline had already started before the worst dry years, and pointed to social and political change too.",
+     "vi": "Nhưng hạn hán không phải toàn bộ câu chuyện. Một nghiên cứu năm 2014 lập luận rằng sự suy giảm đã bắt đầu trước những năm khô hạn tồi tệ nhất, và chỉ ra cả những thay đổi xã hội và chính trị.",
+     "quote": "drought · politics · moving north",
+     "cite": "the debate"
+    },
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "The influence of Chaco didn't vanish. It moved. New centers grew to the north, at Aztec on the Animas River, and later around Mesa Verde.",
+     "vi": "Ảnh hưởng của Chaco không biến mất. Nó di chuyển. Những trung tâm mới mọc lên ở phía bắc, tại Aztec bên sông Animas, và sau đó quanh Mesa Verde."
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "So the story we told last time, of the cliff towns and their end around 1300, is really the last chapter of the Chaco world.",
+     "vi": "Vậy câu chuyện ta kể tập trước, về những thị trấn vách đá và hồi kết của chúng vào khoảng năm 1300, thật ra là chương cuối của thế giới Chaco."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "timeline",
+   "chapter_en": "12. Chaco Today",
+   "chapter_vi": "12. Chaco ngày nay",
+   "music": "reflect",
+   "heading": "CHACO AFTER THE GREAT HOUSES",
+   "lines": [
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "Chaco was never forgotten by the people whose ancestors lived there. Pueblo communities describe it as a place where their ancestors gathered on their journeys.",
+     "vi": "Chaco chưa bao giờ bị lãng quên bởi những người có tổ tiên từng sống ở đó. Các cộng đồng Pueblo mô tả nơi đây là chốn tổ tiên họ tụ họp trên những chặng đường di cư."
+    },
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "Navajo oral tradition tells of a Great Gambler who once ruled at Chaco, winning people's property and even their freedom in games of chance, until he was defeated and cast out. Some scholars wonder whether it remembers a time of harsh rulers. Others say it should be heard as a sacred story on its own terms.",
+     "vi": "Truyền thống truyền miệng của người Navajo kể về một Đại Con bạc từng cai trị ở Chaco, thắng lấy của cải và cả tự do của người khác qua những ván cờ may rủi, cho đến khi hắn bị đánh bại và trục xuất. Một số học giả tự hỏi liệu câu chuyện có ghi nhớ một thời kỳ của những kẻ cai trị hà khắc. Những người khác cho rằng nên nghe nó như một câu chuyện thiêng theo cách riêng của nó."
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "It's also central to the origins of several Navajo clans and ceremonies. Some of the great houses have Navajo names.",
+     "vi": "Nơi này cũng gắn chặt với nguồn gốc của một số thị tộc và nghi lễ người Navajo. Một vài đại gia thất mang tên tiếng Navajo."
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "In the late 1800s, outsiders began digging. The Hyde Exploring Expedition excavated Pueblo Bonito in the 1890s and shipped thousands of objects east, to New York.",
+     "vi": "Cuối những năm 1800, người ngoài bắt đầu đào bới. Đoàn thám hiểm Hyde khai quật Pueblo Bonito vào những năm 1890 và chuyển hàng nghìn hiện vật về miền đông, tới New York.",
+     "year": "1890s",
+     "label": "excavations, objects shipped east"
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "In 1907, Chaco became a national monument, one of the first protected under the new Antiquities Act.",
+     "vi": "Năm 1907, Chaco trở thành di tích quốc gia, một trong những nơi đầu tiên được bảo vệ theo Đạo luật Cổ vật mới.",
+     "year": "1907",
+     "label": "national monument"
+    },
+    {
+     "id": "L080",
+     "mood": "bright",
+     "en": "In 1987, it was named a UNESCO World Heritage Site.",
+     "vi": "Năm 1987, nơi đây được UNESCO công nhận là Di sản Thế giới.",
+     "year": "1987",
+     "label": "World Heritage Site"
+    },
+    {
+     "id": "L081",
+     "mood": "tense",
+     "en": "Today the debate is about the land around it. Oil and gas drilling has spread across the wider Chaco region. In 2023, the federal government blocked new leasing on federal land within about ten miles of the park, for twenty years. Tribes and the energy industry are still arguing over how far protection should go.",
+     "vi": "Ngày nay cuộc tranh luận xoay quanh vùng đất bao quanh nó. Hoạt động khoan dầu khí đã lan khắp khu vực Chaco rộng lớn. Năm 2023, chính phủ liên bang cấm cho thuê mới trên đất liên bang trong bán kính khoảng mười sáu cây số quanh vườn, trong hai mươi năm. Các bộ tộc và ngành năng lượng vẫn đang tranh luận về phạm vi bảo vệ nên rộng đến đâu.",
+     "year": "2023",
+     "label": "a 10-mile buffer"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "closingcard",
+   "set": "greathouse",
+   "music": "reflect",
+   "end_title": "CHACO CANYON",
+   "next_en": "Next: the Mississippian world after Cahokia",
+   "cast": [
+    {
+     "char": "pueblo-man",
+     "x": 0.25,
+     "scale": 0.36
+    },
+    {
+     "char": "pueblo-woman",
+     "x": 0.78,
+     "scale": 0.34,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L082",
+     "mood": "calm",
+     "en": "Twenty Pueblo communities in New Mexico, and the Hopi in Arizona, count Chaco as an ancestral home. For them, it isn't a mystery. It's a place their people came from, and moved on from, as they were meant to.",
+     "vi": "Hai mươi cộng đồng Pueblo ở New Mexico, cùng người Hopi ở Arizona, coi Chaco là quê hương tổ tiên. Với họ, nơi này không phải một bí ẩn. Đó là nơi dân tộc họ từng đến, rồi đi tiếp, như lẽ phải thế.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.9
+     }
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "Three things to remember. Chaco was the center of a huge regional world for about three hundred years, from the 800s into the 1100s. Its builders hauled timber fifty miles and traded for macaws and cacao from Mexico. And whether its great houses were crowded towns or ceremonial centers is still being argued, with the evidence leaning toward gathering places.",
+     "vi": "Ba điều nên nhớ. Chaco là trung tâm của cả một thế giới rộng lớn trong khoảng ba trăm năm, từ những năm 800 đến những năm 1100. Những người xây dựng nó khiêng gỗ từ xa tám mươi cây số và đổi chác lấy vẹt đỏ, ca cao từ Mexico. Và việc các đại gia thất là thị trấn đông đúc hay trung tâm nghi lễ vẫn đang được tranh luận, với bằng chứng nghiêng về chốn tụ hội.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L084",
+     "mood": "bright",
+     "en": "Thanks for watching. Subscribe, and come along for the next chapter of The American Story.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh và cùng đón chương tiếp theo của Câu chuyện nước Mỹ nhé."
+    }
+   ]
+  }
+ ],
+ "map_details": true
+}

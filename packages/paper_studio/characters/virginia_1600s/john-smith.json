@@ -1,0 +1,44 @@
+{
+ "id": "CHR-00018",
+ "handle": "john-smith",
+ "name": "Captain John Smith",
+ "role": "Jamestown leader, writer",
+ "period": "1607-1624",
+ "hair": {
+  "style": "loose",
+  "color": "bark"
+ },
+ "headwear": {
+  "type": "none",
+  "color": "ink"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#5A6470",
+  "waistcoat": "#7A8088",
+  "shirt": "cream",
+  "buttons": "mustard"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#5A6470",
+  "stockings": "bark",
+  "shoes": "ink",
+  "buckle": null
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "long",
+  "eyes": "narrow",
+  "iris": "#405676",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "pointed",
+  "freckles": false,
+  "facial_hair_color": "bark",
+  "collar": "ruff",
+  "collar_color": "cream",
+  "blush": false
+ },
+ "notes": "Based on the engraved portrait on Smith's 1616 map of New England (Simon van de Passe): full mustache and pointed beard, ruff collar, armour simplified to a grey doublet."
+}

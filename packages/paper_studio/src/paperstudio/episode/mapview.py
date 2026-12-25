@@ -1,4 +1,4 @@
-"""Paper map of NE Asia + the Americas (Natural Earth 1:50m land, public domain) with Ice Age layers.
+"""Paper map of the world, Pacific-centred (NE Asia, the Americas, the Atlantic and Europe) (Natural Earth 1:50m land, public domain) with Ice Age layers.
 
 Layers are cut once at map resolution; a camera (centre + zoom) crops and scales them per frame.
 Ice sheet and Beringia outlines are simplified hand traces of the standard Last Glacial Maximum
@@ -19,8 +19,9 @@ from .. import paper
 from ..style import StylePack
 from .kit import H, W, font, rgba
 
-MW, MH = 3600, 2440
-LON0, LON1 = 95.0, 335.0  # 95E .. 25W, Pacific-centred (lon < 0 wraps to +360)
+SPAN0 = 240.0  # degrees of longitude across the screen at zoom 1 (the original 95E..25W map), kept so old episodes frame the same
+MW, MH = 10800, 2440
+LON0, LON1 = 95.0, 455.0  # the full circle from 95E, Pacific-centred: Americas, Atlantic, Europe (lon wraps)
 LAT0, LAT1 = -57.0, 78.0
 
 
@@ -33,6 +34,8 @@ _Y0, _Y1 = _miller(LAT1), _miller(LAT0)
 
 def project(lon: float, lat: float) -> tuple[float, float]:
     lon = lon % 360
+    if lon < LON0:
+        lon += 360
     x = (lon - LON0) / (LON1 - LON0) * MW
     y = (_miller(max(min(lat, 85), -85)) - _Y0) / (_Y1 - _Y0) * MH
     return x, y
@@ -79,7 +82,9 @@ def _poly(coords) -> list[tuple[float, float]]:
 
 
 class PaperMap:
-    def __init__(self, style: StylePack, geojson: Path, seed: int = 400):
+    def __init__(self, style: StylePack, geojson: Path, seed: int = 400, details: bool = False):
+        """details: also draw lakes, big rivers and today's state/province lines (Natural Earth 1:50m files next to
+        `geojson`). Off for deep-time episodes, where modern borders would be wrong."""
         self.style = style
         sea = paper.sheet((MW, MH), style.color("teal"), style, seed=seed)
         d = ImageDraw.Draw(sea)
@@ -87,7 +92,7 @@ class PaperMap:
         for lat in range(-50, 80, 10):
             y = project(180, lat)[1]
             d.line([(0, y), (MW, y)], fill=line, width=2)
-        for lon in range(100, 340, 20):
+        for lon in range(100, 455, 20):
             x = project(lon, 0)[0]
             d.line([(x, 0), (x, MH)], fill=line, width=2)
         land = Image.new("RGBA", (MW, MH), (0, 0, 0, 0))
@@ -125,12 +130,52 @@ class PaperMap:
         lgm.alpha_composite(shelf)
         lgm.alpha_composite(land_cut)
         sea.alpha_composite(land_cut)
+        if details:
+            self._draw_details(sea, geojson.parent)
         self.base = sea.convert("RGB")
         self.base_lgm = lgm.convert("RGB")
         # Ice Age overlays (RGBA, map-sized)
         self.ice = self._cut_layer([_smooth(_poly(LAURENTIDE)), _smooth(_poly(CORDILLERAN))], "cream", seed + 3, rough=0.8, tint="sky_light")
         self.corridor = self._cut_layer([_smooth(_poly(CORRIDOR))], "parchment", seed + 4, rough=0.6, shadow=False)
         self.label_font = font("type", 30)
+
+    def _lines(self, path: Path):
+        if not path.exists():
+            return []
+        out = []
+        for f in json.loads(path.read_text())["features"]:
+            g = f["geometry"]
+            if g is None:
+                continue
+            parts = g["coordinates"] if g["type"].startswith("Multi") else [g["coordinates"]]
+            for part in parts:
+                ring = part[0] if g["type"].endswith("Polygon") else part
+                lons, prev = [], None
+                for lo, _la in ring:
+                    L = lo % 360
+                    if L < LON0:
+                        L += 360
+                    if prev is not None and abs(L - prev) > 180:  # do not draw across the seam
+                        out.append(lons)
+                        lons = []
+                    lons.append((L, _la))
+                    prev = L
+                out.append(lons)
+        return [[((L - LON0) / (LON1 - LON0) * MW, project(0, la)[1]) for L, la in pts] for pts in out if len(pts) > 1]
+
+    def _draw_details(self, im: Image.Image, folder: Path) -> None:
+        d = ImageDraw.Draw(im)
+        water = rgba(self.style, "teal")
+        for pts in self._lines(folder / "ne_50m_lakes.geojson"):
+            if len(pts) > 2:
+                d.polygon(pts, fill=water)
+        for pts in self._lines(folder / "ne_50m_rivers_lake_centerlines.geojson"):
+            d.line(pts, fill=water, width=4, joint="curve")
+        border = rgba(self.style, "wood", 150)
+        for pts in self._lines(folder / "ne_50m_admin_1_states_provinces_lines.geojson"):
+            for a, b in itertools.pairwise(pts):  # dotted: every other short segment
+                if int(a[0] + a[1]) % 3:
+                    d.line([a, b], fill=border, width=2)
 
     def _cut_layer(self, polys, color, seed, rough=0.6, tint=None, shadow=True) -> Image.Image:
         im = Image.new("RGBA", (MW, MH), (0, 0, 0, 0))
@@ -150,8 +195,8 @@ class PaperMap:
     # ------------------------------------------------------------ camera
     @staticmethod
     def view(center: tuple[float, float], zoom: float) -> tuple[float, float, float, float]:
-        """zoom 1 = whole map width fits the screen."""
-        vw = MW / zoom
+        """zoom 1 = SPAN0 degrees of longitude across the screen (the original Pacific-to-Atlantic view)."""
+        vw = MW * SPAN0 / (LON1 - LON0) / zoom
         vh = vw * H / W
         cx = min(max(center[0], vw / 2), MW - vw / 2) if vw < MW else MW / 2
         cy = min(max(center[1], vh / 2), MH - vh / 2) if vh < MH else MH / 2

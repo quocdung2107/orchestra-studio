@@ -1,0 +1,1169 @@
+{
+ "id": "EP-B06",
+ "slug": "pocahontas",
+ "status": "draft 2026-12-25, fact-checked (FACT_CHECK.md), awaiting Dung's review",
+ "title_en": "Pocahontas",
+ "subtitle_en": "Beyond the legend",
+ "title_vi": "Pocahontas",
+ "subtitle_vi": "Phía sau huyền thoại",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "village",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "john-smith",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "powhatan",
+     "x": 0.74,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "Winter, 1607. An English captain is led, under guard, into a long house made of bent saplings and bark mats, in a town on the York River in Virginia.",
+     "vi": "Mùa đông năm 1607. Một viên đại úy người Anh bị áp giải vào một ngôi nhà dài làm từ những cây non uốn cong và chiếu vỏ cây, trong một thị trấn bên sông York ở Virginia.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L002",
+     "mood": "tense",
+     "en": "At the far end sits the most powerful man in the region. The captain's name is John Smith. What happens next became one of the most famous scenes in American history.",
+     "vi": "Ở cuối nhà là người đàn ông quyền lực nhất vùng. Viên đại úy tên là John Smith. Điều xảy ra tiếp theo trở thành một trong những cảnh nổi tiếng nhất lịch sử nước Mỹ.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L003",
+     "mood": "tense",
+     "en": "Smith is forced down, his head on a stone. Men raise their clubs. And a young girl, the chief's daughter, runs forward and covers his head with her own.",
+     "vi": "Smith bị ép nằm xuống, đầu kê trên một hòn đá. Những người đàn ông giơ chùy lên. Và một cô bé, con gái của vị thủ lĩnh, lao tới, lấy đầu mình che đầu ông."
+    },
+    {
+     "id": "L004",
+     "mood": "calm",
+     "en": "That's the story, anyway. You've probably seen it in a movie. The girl was Pocahontas.",
+     "vi": "Ít nhất thì câu chuyện là vậy. Có lẽ bạn đã xem nó trong phim. Cô bé ấy là Pocahontas."
+    },
+    {
+     "id": "L005",
+     "mood": "wonder",
+     "en": "But the only person who ever told that story was Smith himself. And he didn't tell it until seventeen years later, after she was dead.",
+     "vi": "Nhưng người duy nhất từng kể câu chuyện đó là chính Smith. Và ông chỉ kể nó mười bảy năm sau, khi cô đã qua đời."
+    },
+    {
+     "id": "L006",
+     "mood": "calm",
+     "en": "So what really happened? And who was Pocahontas, once you take away the legend?",
+     "vi": "Vậy thực ra chuyện gì đã xảy ra? Và Pocahontas là ai, khi ta gạt bỏ huyền thoại?"
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "VIRGINIA · DECEMBER 1607",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "village",
+   "music": "theme",
+   "title_en": "Pocahontas",
+   "subtitle_en": "Beyond the legend",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "bright",
+     "en": "This is the story of Pocahontas.",
+     "vi": "Đây là câu chuyện về Pocahontas."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "portrait",
+   "bg": "bark",
+   "char": "pocahontas-1616",
+   "name": "Pocahontas · Matoaka · Rebecca",
+   "source": "After the 1616 engraving by Simon van de Passe, the only portrait made in her lifetime",
+   "chapter_en": "1. Three Names",
+   "chapter_vi": "1. Ba cái tên",
+   "music": "reflect",
+   "lines": [
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "Let's start with her face. This is based on the only portrait of her made while she was alive, an engraving printed in London in 1616.",
+     "vi": "Hãy bắt đầu từ gương mặt cô. Hình này dựa trên bức chân dung duy nhất được làm khi cô còn sống, một bản khắc in ở London năm 1616.",
+     "fact": "Only portrait from life: London, 1616"
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "By then she was in her early twenties, dressed as an English lady, in a tall hat and a wide lace collar. We'll come back to why.",
+     "vi": "Khi đó cô khoảng hơn hai mươi tuổi, ăn mặc như một quý bà người Anh, đội mũ cao, cổ áo ren rộng. Ta sẽ quay lại lý do sau."
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "She had several names. As a baby she was given a private name, Matoaka. She was also called Amonute.",
+     "vi": "Cô có nhiều tên. Lúc còn bé, cô được đặt một cái tên riêng là Matoaka. Cô cũng được gọi là Amonute.",
+     "fact": "Private names: Matoaka, Amonute"
+    },
+    {
+     "id": "L011",
+     "mood": "bright",
+     "en": "Pocahontas was a nickname. It's usually translated as something like playful one, or mischievous one, though not everyone agrees on the meaning.",
+     "vi": "Pocahontas là một biệt danh. Nó thường được dịch là người hay đùa nghịch, hay tinh nghịch, dù không phải ai cũng đồng ý về nghĩa của nó.",
+     "fact": "'Pocahontas': a nickname, 'playful one'?"
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "And later, the English gave her one more name, Rebecca. Three names, three different lives. That's a good way to think about her.",
+     "vi": "Và về sau, người Anh đặt cho cô thêm một tên nữa, Rebecca. Ba cái tên, ba cuộc đời khác nhau. Đó là một cách hay để nghĩ về cô.",
+     "fact": "Baptised 'Rebecca', 1614"
+    },
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "Her birth year isn't recorded. Most historians put it around 1596. Her mother's name wasn't written down either.",
+     "vi": "Năm sinh của cô không được ghi lại. Phần lớn các nhà sử học ước đoán khoảng năm 1596. Tên mẹ cô cũng không được ai ghi lại."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "map",
+   "center": [
+    -77.0,
+    37.8
+   ],
+   "zoom": 7.0,
+   "chapter_en": "2. Tsenacomoco",
+   "chapter_vi": "2. Tsenacomoco",
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "Her world had a name. The Powhatan people called it Tsenacomoco. It covered most of the coastal plain of what's now eastern Virginia, cut by big tidal rivers flowing into Chesapeake Bay.",
+     "vi": "Thế giới của cô có một cái tên. Người Powhatan gọi nó là Tsenacomoco. Nó trải gần hết vùng đồng bằng ven biển mà nay là miền đông Virginia, bị chia cắt bởi những con sông thủy triều lớn đổ ra vịnh Chesapeake.",
+     "label": "Tsenacomoco: coastal Virginia"
+    },
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "It wasn't one tribe. It was an alliance of dozens of Algonquian-speaking communities, each with its own leader, all paying tribute to one paramount chief.",
+     "vi": "Đó không phải một bộ tộc. Đó là một liên minh của hàng chục cộng đồng nói tiếng Algonquian, mỗi nơi có thủ lĩnh riêng, tất cả cùng nộp cống cho một vị đại thủ lĩnh.",
+     "view": {
+      "center": [
+       -76.8,
+       37.5
+      ],
+      "zoom": 13.0
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "That chief was her father. His name was Wahunsenaca, but the English called him by his title, Powhatan.",
+     "vi": "Vị đại thủ lĩnh đó là cha cô. Tên ông là Wahunsenaca, nhưng người Anh gọi ông bằng tước hiệu, Powhatan."
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "His capital was a town called Werowocomoco, on the north bank of the York River.",
+     "vi": "Kinh đô của ông là một thị trấn tên Werowocomoco, trên bờ bắc sông York.",
+     "pin": [
+      "Werowocomoco",
+      -76.66,
+      37.41
+     ]
+    },
+    {
+     "id": "L018",
+     "mood": "tense",
+     "en": "Pocahontas was one of his many children. Powhatan had many wives, and dozens of sons and daughters. Being his daughter made her important, but it didn't make her an heir.",
+     "vi": "Pocahontas là một trong rất nhiều người con của ông. Powhatan có nhiều vợ và hàng chục con trai con gái. Là con gái ông khiến cô có vị thế, nhưng không biến cô thành người thừa kế."
+    },
+    {
+     "id": "L019",
+     "mood": "tense",
+     "en": "Then, in May 1607, three English ships sailed up a river the English called the James, and about a hundred men and boys came ashore.",
+     "vi": "Rồi vào tháng Năm năm 1607, ba con tàu Anh đi ngược một con sông mà người Anh gọi là sông James, và khoảng một trăm đàn ông và thiếu niên lên bờ.",
+     "pin": [
+      "Jamestown",
+      -76.78,
+      37.21
+     ],
+     "route": [
+      [
+       -75.9,
+       36.95
+      ],
+      [
+       -76.3,
+       37.0
+      ],
+      [
+       -76.6,
+       37.15
+      ],
+      [
+       -76.78,
+       37.21
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "stage",
+   "set": "fort",
+   "chapter_en": "3. Jamestown",
+   "chapter_vi": "3. Jamestown",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "john-smith",
+     "x": 0.3,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "They built a fort and named it after their king, James. It was a business venture, paid for by investors in the Virginia Company of London, who hoped for gold and a route to Asia.",
+     "vi": "Họ dựng một pháo đài và đặt tên theo vị vua của mình, James. Đây là một dự án kinh doanh, do các nhà đầu tư của Công ty Virginia ở London bỏ vốn, với hy vọng tìm vàng và đường sang châu Á.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L021",
+     "mood": "grave",
+     "en": "They picked a swampy spot with bad water. By the end of that first summer, men were dying of disease and hunger.",
+     "vi": "Họ chọn một chỗ đầm lầy, nước bẩn. Đến cuối mùa hè đầu tiên, nhiều người đã chết vì bệnh tật và đói khát.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "To the Powhatan, these strangers were a puzzle. Were they a threat, or a useful source of metal tools, copper and guns? Powhatan watched, and tested them.",
+     "vi": "Với người Powhatan, những người lạ này là một câu đố. Họ là mối đe dọa, hay là nguồn cung công cụ kim loại, đồng và súng hữu ích? Powhatan quan sát và thử thách họ."
+    },
+    {
+     "id": "L023",
+     "mood": "calm",
+     "en": "One of the colonists was a stocky soldier in his late twenties, who'd already fought in wars across Europe. That was John Smith.",
+     "vi": "Một trong những người khai hoang là một người lính chắc nịch ngoài hai mươi tuổi, từng chiến đấu khắp châu Âu. Đó là John Smith.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    }
+   ],
+   "inserts": []
+  },
+  {
+   "id": "S06",
+   "kind": "portrait",
+   "bg": "sea_deep",
+   "char": "john-smith",
+   "name": "Captain John Smith",
+   "source": "After the engraved portrait on his 1616 map of New England",
+   "music": "reflect",
+   "lines": [
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "Smith is the main reason we know anything about these years. He wrote a lot, and he made himself the hero of most of it.",
+     "vi": "Smith là lý do chính khiến ta biết được những năm này. Ông viết rất nhiều, và tự biến mình thành người hùng trong phần lớn những gì ông viết.",
+     "fact": "Our main source for 1607–1609"
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "His books describe battles in Hungary, capture by the Ottoman Turks, being sold as a slave, and escaping. Some details can be checked. Others can't.",
+     "vi": "Sách của ông kể về những trận đánh ở Hungary, bị người Thổ Ottoman bắt, bị bán làm nô lệ, rồi trốn thoát. Một số chi tiết có thể kiểm chứng. Một số khác thì không.",
+     "fact": "Also wrote of escapes in Europe"
+    },
+    {
+     "id": "L026",
+     "mood": "tense",
+     "en": "Critics have noticed that in his stories, Smith is saved by a helpful young woman more than once. That doesn't prove he made things up. But it's a pattern worth keeping in mind.",
+     "vi": "Giới phê bình nhận ra rằng trong các câu chuyện của ông, Smith được một người phụ nữ trẻ tốt bụng cứu không chỉ một lần. Điều đó không chứng minh ông bịa chuyện. Nhưng đó là một khuôn mẫu đáng để lưu ý.",
+     "fact": "Rescued by women… more than once"
+    },
+    {
+     "id": "L027",
+     "mood": "calm",
+     "en": "Historians who defend him point out that many of his descriptions of Virginia turn out to be accurate. So the honest answer is that he's useful and unreliable at the same time.",
+     "vi": "Những nhà sử học bênh vực ông chỉ ra rằng nhiều mô tả của ông về Virginia hóa ra khá chính xác. Vậy câu trả lời thành thật là ông vừa hữu ích vừa không đáng tin cùng một lúc.",
+     "fact": "Useful, and unreliable"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "stage",
+   "set": "village",
+   "chapter_en": "4. The Rescue",
+   "chapter_vi": "4. Cuộc giải cứu",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "john-smith",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "pocahontas-young",
+     "x": 0.55,
+     "scale": 0.32
+    },
+    {
+     "char": "powhatan",
+     "x": 0.74,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L028",
+     "mood": "calm",
+     "en": "In December 1607, Smith was exploring up the Chickahominy River when he was captured by warriors led by Opechancanough, Powhatan's brother.",
+     "vi": "Tháng Mười Hai năm 1607, Smith đang thám hiểm ngược sông Chickahominy thì bị các chiến binh do Opechancanough, em trai Powhatan, dẫn đầu bắt giữ."
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "He was taken from town to town, and finally to Werowocomoco, to meet Powhatan himself.",
+     "vi": "Ông bị dẫn đi từ thị trấn này sang thị trấn khác, và cuối cùng đến Werowocomoco để gặp chính Powhatan.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "In a report he wrote in 1608, Smith says he was fed, questioned, and sent back to Jamestown a few days later. There's no club, no stone, and no Pocahontas.",
+     "vi": "Trong một bản tường trình viết năm 1608, Smith kể rằng ông được cho ăn, bị hỏi han, rồi được thả về Jamestown vài ngày sau. Không có chùy, không có hòn đá, và không có Pocahontas.",
+     "act": {
+      "who": 2,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L031",
+     "mood": "tense",
+     "en": "In his big history of Virginia, published in 1624, the rescue suddenly appears, with all the drama.",
+     "vi": "Trong cuốn lịch sử Virginia đồ sộ của ông, xuất bản năm 1624, cuộc giải cứu bỗng xuất hiện, với đầy đủ kịch tính.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "Pocahontas would have been about eleven. Smith himself called her a child of ten years old. There was no romance. That part was invented much later.",
+     "vi": "Pocahontas khi đó khoảng mười một tuổi. Chính Smith gọi cô là một đứa trẻ mười tuổi. Không hề có chuyện tình cảm nào. Phần đó được thêu dệt về sau rất lâu.",
+     "act": {
+      "who": 1,
+      "do": "idle"
+     }
+    }
+   ],
+   "kinetic": []
+  },
+  {
+   "id": "S08",
+   "kind": "board",
+   "chapter_en": "5. What Do Historians Think?",
+   "chapter_vi": "5. Các nhà sử học nghĩ gì?",
+   "music": "mystery",
+   "columns": [
+    "1608 REPORT",
+    "1624 HISTORY"
+   ],
+   "lines": [
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "So we have two accounts by the same man, and they don't match.",
+     "vi": "Vậy ta có hai lời kể của cùng một người, và chúng không khớp nhau.",
+     "note": {
+      "col": 0,
+      "text": "Fed, questioned, released"
+     }
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "In the later one, he's nearly executed and saved by a child.",
+     "vi": "Trong lời kể sau, ông suýt bị xử tử và được một đứa trẻ cứu.",
+     "note": {
+      "col": 1,
+      "text": "Head on a stone, saved by a girl"
+     }
+    },
+    {
+     "id": "L035",
+     "mood": "calm",
+     "en": "Some historians think the whole rescue is a later invention, added to sell books, at a time when Pocahontas was famous in England.",
+     "vi": "Một số nhà sử học cho rằng toàn bộ cuộc giải cứu là chuyện bịa thêm về sau, để bán sách, vào lúc Pocahontas đang nổi tiếng ở Anh.",
+     "note": {
+      "col": 1,
+      "text": "Invented later?"
+     }
+    },
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "Others think something did happen, but Smith misunderstood it. Maybe it was a ceremony, a mock execution that ended with him being adopted, as a kind of subordinate chief under Powhatan.",
+     "vi": "Những người khác cho rằng có chuyện gì đó đã xảy ra thật, nhưng Smith hiểu sai. Có thể đó là một nghi lễ, một cuộc hành quyết giả kết thúc bằng việc ông được nhận làm người của Powhatan, như một thủ lĩnh cấp dưới.",
+     "note": {
+      "col": 0,
+      "text": "A ceremony he misread?"
+     }
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "The National Park Service mentions that adoption theory, and also notes that Smith didn't describe any adoption until 1624.",
+     "vi": "Cục Công viên Quốc gia có nhắc đến giả thuyết nhận làm người nhà đó, và cũng lưu ý rằng Smith không hề mô tả việc nhận nuôi nào cho đến năm 1624."
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "And Encyclopedia Virginia goes further. It says Pocahontas probably wasn't even there. Children wouldn't normally attend that kind of meeting.",
+     "vi": "Còn Bách khoa thư Virginia thì đi xa hơn. Họ cho rằng có lẽ Pocahontas thậm chí không có mặt ở đó. Trẻ em thường không dự những cuộc gặp như vậy.",
+     "note": {
+      "col": 1,
+      "text": "Was she even there?"
+     }
+    },
+    {
+     "id": "L039",
+     "mood": "calm",
+     "en": "The honest answer is that we can't know. What we can say is that the version in the movies rests on one source, written long after the fact, by a man who liked a good story.",
+     "vi": "Câu trả lời thành thật là ta không thể biết. Điều ta có thể nói là phiên bản trong phim dựa trên một nguồn duy nhất, được viết rất lâu sau sự việc, bởi một người thích kể chuyện hay."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "timeline",
+   "chapter_en": "6. Go-Between",
+   "chapter_vi": "6. Người nối hai bên",
+   "music": "warm",
+   "heading": "POCAHONTAS AND JAMESTOWN, 1608–1609",
+   "lines": [
+    {
+     "id": "L040",
+     "mood": "calm",
+     "en": "What we can say more confidently is that Pocahontas did visit Jamestown, many times.",
+     "vi": "Điều ta có thể nói chắc chắn hơn là Pocahontas quả thật đã đến Jamestown, nhiều lần."
+    },
+    {
+     "id": "L041",
+     "mood": "calm",
+     "en": "In the spring of 1608, she came with a delegation from her father to ask for the release of Powhatan prisoners. An adult adviser did the talking. Her presence was a signal of her father's goodwill.",
+     "vi": "Mùa xuân năm 1608, cô đến cùng một phái đoàn của cha để đòi thả những người Powhatan bị giữ. Một cố vấn người lớn lo việc thương lượng. Sự có mặt của cô là tín hiệu thiện chí của cha cô.",
+     "year": "1608",
+     "label": "a delegation to the fort"
+    },
+    {
+     "id": "L042",
+     "mood": "bright",
+     "en": "A colonist named William Strachey remembered her as a lively girl who got the English boys to turn cartwheels with her around the fort.",
+     "vi": "Một người khai hoang tên William Strachey nhớ cô là một cô bé hoạt bát, rủ đám con trai người Anh nhào lộn quanh pháo đài cùng mình."
+    },
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "Powhatan's people also brought food to the colony at times, when the English were starving. Smith credited Pocahontas personally with some of it.",
+     "vi": "Người của Powhatan đôi khi cũng mang thức ăn đến thuộc địa, lúc người Anh đang đói. Smith cho rằng một phần trong đó là công của chính Pocahontas."
+    },
+    {
+     "id": "L044",
+     "mood": "tense",
+     "en": "But relations were getting worse. The English kept demanding corn, and took it by force when they couldn't trade for it.",
+     "vi": "Nhưng quan hệ ngày càng xấu đi. Người Anh liên tục đòi ngô, và cướp bằng vũ lực khi không đổi chác được.",
+     "year": "1609",
+     "label": "trade turns to raids"
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "In October 1609, Smith was badly burned in a gunpowder accident and sailed home to England. He never came back to Virginia.",
+     "vi": "Tháng Mười năm 1609, Smith bị bỏng nặng trong một tai nạn thuốc súng và đi tàu về Anh. Ông không bao giờ quay lại Virginia nữa.",
+     "year": "Oct 1609",
+     "label": "Smith leaves Virginia"
+    },
+    {
+     "id": "L046",
+     "mood": "grave",
+     "en": "That winter, the colony starved. The English called it the Starving Time. Most of the colonists at Jamestown died.",
+     "vi": "Mùa đông năm đó, thuộc địa chết đói. Người Anh gọi đó là Thời kỳ Chết đói. Phần lớn người khai hoang ở Jamestown đã chết.",
+     "year": "1609–10",
+     "label": "the Starving Time"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "stage",
+   "set": "village",
+   "chapter_en": "7. War",
+   "chapter_vi": "7. Chiến tranh",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "pocahontas-young",
+     "x": 0.55,
+     "scale": 0.32
+    },
+    {
+     "char": "powhatan",
+     "x": 0.74,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L047",
+     "mood": "grave",
+     "en": "From 1609 to 1614, the English and the Powhatan were at war. Historians call it the First Anglo-Powhatan War. There were raids, ambushes and burned towns on both sides.",
+     "vi": "Từ năm 1609 đến 1614, người Anh và người Powhatan có chiến tranh. Các nhà sử học gọi đó là Chiến tranh Anh–Powhatan lần thứ nhất. Có những cuộc đột kích, phục kích và thị trấn bị đốt ở cả hai phía.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "Pocahontas, meanwhile, was growing up. Around 1610, she married a Powhatan man named Kocoum.",
+     "vi": "Trong khi đó, Pocahontas lớn lên. Khoảng năm 1610, cô kết hôn với một người đàn ông Powhatan tên Kocoum.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "We know almost nothing about him, or what happened to him later. The English sources mention him in a single line.",
+     "vi": "Ta gần như không biết gì về ông, hay chuyện gì xảy ra với ông về sau. Các nguồn của người Anh chỉ nhắc đến ông trong đúng một dòng."
+    },
+    {
+     "id": "L050",
+     "mood": "calm",
+     "en": "For a few years, she disappears from the English records. She was living her own life, away from the fort.",
+     "vi": "Trong vài năm, cô biến mất khỏi ghi chép của người Anh. Cô đang sống cuộc đời của mình, xa pháo đài.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "map",
+   "center": [
+    -76.9,
+    37.8
+   ],
+   "zoom": 11.0,
+   "chapter_en": "8. Taken",
+   "chapter_vi": "8. Bị bắt",
+   "music": "night",
+   "lines": [
+    {
+     "id": "L051",
+     "mood": "tense",
+     "en": "Then, in April 1613, an English captain named Samuel Argall learned she was staying with allies of her father on the Potomac River, in a town called Passapatanzy.",
+     "vi": "Rồi vào tháng Tư năm 1613, một thuyền trưởng người Anh tên Samuel Argall biết được cô đang ở cùng đồng minh của cha mình bên sông Potomac, tại một thị trấn tên Passapatanzy.",
+     "pin": [
+      "Passapatanzy",
+      -77.3,
+      38.35
+     ]
+    },
+    {
+     "id": "L052",
+     "mood": "grave",
+     "en": "He got a local leader to lure her aboard his ship. Then he kept her there, and sailed for Jamestown. She was taken as a hostage, to force Powhatan to return English prisoners, guns and tools.",
+     "vi": "Ông ta nhờ một thủ lĩnh địa phương dụ cô lên tàu. Rồi giữ cô lại và nhổ neo về Jamestown. Cô bị bắt làm con tin, để ép Powhatan trả lại tù binh, súng và công cụ của người Anh.",
+     "route": [
+      [
+       -77.3,
+       38.35
+      ],
+      [
+       -76.9,
+       38.1
+      ],
+      [
+       -76.3,
+       37.6
+      ],
+      [
+       -76.3,
+       37.05
+      ],
+      [
+       -76.78,
+       37.21
+      ]
+     ],
+     "label": "April 1613: held for ransom"
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Powhatan sent back some of what the English asked for, but not all of it. The talks dragged on. She stayed in English hands for months, and then for good.",
+     "vi": "Powhatan gửi trả một phần những gì người Anh đòi, nhưng không phải tất cả. Cuộc thương lượng kéo dài. Cô ở trong tay người Anh hàng tháng trời, rồi ở lại luôn.",
+     "pin": [
+      "Jamestown",
+      -76.78,
+      37.21
+     ]
+    },
+    {
+     "id": "L054",
+     "mood": "grave",
+     "en": "Her own feelings about this were never written down. The Park Service puts it plainly. We can't know what it cost her.",
+     "vi": "Cảm xúc của chính cô về chuyện này chưa bao giờ được ghi lại. Cục Công viên Quốc gia nói thẳng rằng ta không thể biết điều đó đã khiến cô phải trả giá thế nào."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "9. Rebecca",
+   "chapter_vi": "9. Rebecca",
+   "music": "reflect",
+   "headline": "APRIL 1614",
+   "lines": [
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "During her captivity, Pocahontas was taught English and the Christian religion by a minister near Jamestown. Early in 1614, she was baptized, and given the name Rebecca.",
+     "vi": "Trong thời gian bị giữ, Pocahontas được một mục sư gần Jamestown dạy tiếng Anh và đạo Cơ đốc. Đầu năm 1614, cô được rửa tội và mang tên Rebecca.",
+     "quote": "Baptized: Rebecca",
+     "cite": "early 1614"
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "She also met a colonist named John Rolfe, a widower who was experimenting with growing a sweeter kind of tobacco. That crop would soon make Virginia rich.",
+     "vi": "Cô cũng gặp một người khai hoang tên John Rolfe, một người góa vợ đang thử trồng một loại thuốc lá dịu hơn. Loại cây đó chẳng bao lâu sẽ làm Virginia giàu lên."
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "Around April 5th, 1614, they were married. Powhatan approved and sent relatives to the wedding, though he didn't come himself.",
+     "vi": "Khoảng ngày 5 tháng Tư năm 1614, họ kết hôn. Powhatan chấp thuận và cử người thân đến dự đám cưới, dù ông không tự mình đến.",
+     "quote": "Married John Rolfe",
+     "cite": "about April 5, 1614"
+    },
+    {
+     "id": "L058",
+     "mood": "bright",
+     "en": "The marriage brought the war to an end. The English called the years that followed the Peace of Pocahontas.",
+     "vi": "Cuộc hôn nhân chấm dứt chiến tranh. Người Anh gọi những năm sau đó là Nền hòa bình Pocahontas.",
+     "quote": "The 'Peace of Pocahontas'",
+     "cite": "1614–1622"
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "Did she choose this freely? Was it love, or survival, or diplomacy for her people? Historians have argued all three. Encyclopedia Virginia notes the peace wasn't something she negotiated herself.",
+     "vi": "Cô có tự do lựa chọn không? Đó là tình yêu, là để sống sót, hay là ngoại giao vì dân tộc mình? Các nhà sử học đã lập luận cả ba khả năng. Bách khoa thư Virginia lưu ý rằng nền hòa bình không phải do cô tự thương lượng."
+    },
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "A son was born, probably in 1615. They named him Thomas.",
+     "vi": "Một cậu con trai ra đời, có lẽ vào năm 1615. Họ đặt tên cậu là Thomas.",
+     "quote": "Son: Thomas Rolfe",
+     "cite": "born about 1615"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "map",
+   "center": [
+    -40,
+    45
+   ],
+   "zoom": 2.2,
+   "chapter_en": "10. To London",
+   "chapter_vi": "10. Đến London",
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "In the spring of 1616, the Virginia Company paid for the Rolfe family to sail to England.",
+     "vi": "Mùa xuân năm 1616, Công ty Virginia trả tiền cho gia đình Rolfe đi tàu sang Anh.",
+     "pin": [
+      "Jamestown",
+      -76.78,
+      37.21
+     ]
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "The company had a problem. Virginia had cost investors a fortune and returned almost nothing. They needed good publicity.",
+     "vi": "Công ty đang gặp rắc rối. Virginia đã ngốn của các nhà đầu tư cả một gia tài mà gần như chẳng sinh lời. Họ cần được quảng bá tốt."
+    },
+    {
+     "id": "L063",
+     "mood": "bright",
+     "en": "A Powhatan woman who'd become a Christian, married an Englishman and learned English manners was exactly the story they wanted to tell.",
+     "vi": "Một phụ nữ Powhatan đã theo đạo Cơ đốc, lấy chồng người Anh và học phong thái người Anh chính là câu chuyện họ muốn kể.",
+     "route": [
+      [
+       -76.78,
+       37.21
+      ],
+      [
+       -70,
+       38
+      ],
+      [
+       -50,
+       42
+      ],
+      [
+       -30,
+       46
+      ],
+      [
+       -12,
+       49
+      ],
+      [
+       -4.1,
+       50.4
+      ]
+     ]
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "She didn't travel alone. A group of Powhatan men and women came too, including a priest and adviser of her father named Uttamatomakkin, who was told to count the English, and see what kind of people they were.",
+     "vi": "Cô không đi một mình. Một nhóm đàn ông và phụ nữ Powhatan cũng đi cùng, trong đó có một thầy tế kiêm cố vấn của cha cô tên Uttamatomakkin, người được dặn phải đếm xem người Anh đông bao nhiêu, và xem họ là người thế nào.",
+     "pin": [
+      "London",
+      -0.12,
+      51.5
+     ],
+     "view": {
+      "center": [
+       -2,
+       52
+      ],
+      "zoom": 8.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "kind": "stage",
+   "set": "hall",
+   "chapter_en": "11. A Celebrity",
+   "chapter_vi": "11. Người nổi tiếng",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "pocahontas-1616",
+     "x": 0.4,
+     "scale": 0.4
+    },
+    {
+     "char": "john-rolfe",
+     "x": 0.7,
+     "scale": 0.41,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "In London, Lady Rebecca, as she was introduced, became a celebrity. She was entertained by the Bishop of London and went to court.",
+     "vi": "Ở London, Phu nhân Rebecca, như cách người ta giới thiệu cô, trở thành người nổi tiếng. Cô được Giám mục London tiếp đãi và vào triều.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.45
+     }
+    },
+    {
+     "id": "L066",
+     "mood": "bright",
+     "en": "On January 6th, 1617, she watched a royal masque, a lavish court show, with King James the First in the audience.",
+     "vi": "Ngày 6 tháng Một năm 1617, cô xem một vở kịch mặt nạ hoàng gia, một màn trình diễn xa hoa trong triều, với Vua James Đệ nhất có mặt.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "That's when the portrait was made. The engraver dressed her in English fashion, with a lace collar, a tall hat, and a fan of feathers in her hand. It was a picture designed to say, look how English she's become.",
+     "vi": "Bức chân dung được làm vào dịp đó. Người thợ khắc cho cô mặc thời trang Anh, cổ áo ren, mũ cao, tay cầm quạt lông vũ. Đó là một bức tranh được thiết kế để nói rằng, hãy xem cô đã trở nên Anh đến mức nào.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "Around the frame, it calls her Matoaka, alias Rebecca, daughter of the mighty prince Powhatan. Her royal status mattered to the English. It made the Virginia project look respectable.",
+     "vi": "Quanh khung tranh có dòng chữ gọi cô là Matoaka, tức Rebecca, con gái của vị hoàng thân hùng mạnh Powhatan. Địa vị hoàng gia của cô quan trọng với người Anh. Nó khiến dự án Virginia trông đáng trọng."
+    },
+    {
+     "id": "L069",
+     "mood": "tense",
+     "en": "Some months into her stay, she met John Smith again. She hadn't seen him in years. She'd been told he was dead.",
+     "vi": "Vài tháng sau khi đến, cô gặp lại John Smith. Đã nhiều năm cô không gặp ông. Người ta từng nói với cô rằng ông đã chết.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L070",
+     "mood": "grave",
+     "en": "According to Smith, she turned away and wouldn't speak at first. Then she reminded him of the promises he'd made to her father. And she said, your countrymen will lie much.",
+     "vi": "Theo lời Smith, lúc đầu cô quay mặt đi và không nói gì. Rồi cô nhắc ông về những lời hứa ông đã hứa với cha cô. Và cô nói: người xứ ông hay nói dối lắm."
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L070",
+     "text": "“Your countrymen will lie much”",
+     "style": "quote"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "kind": "map",
+   "center": [
+    0.1,
+    51.5
+   ],
+   "zoom": 13.0,
+   "chapter_en": "12. Gravesend",
+   "chapter_vi": "12. Gravesend",
+   "music": "night",
+   "lines": [
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "In March 1617, the family boarded a ship to go home to Virginia.",
+     "vi": "Tháng Ba năm 1617, gia đình lên tàu để trở về Virginia.",
+     "pin": [
+      "London",
+      -0.12,
+      51.5
+     ]
+    },
+    {
+     "id": "L072",
+     "mood": "grave",
+     "en": "They'd only gone a short way down the Thames when Pocahontas became seriously ill. She was taken ashore at the town of Gravesend.",
+     "vi": "Họ mới đi được một quãng ngắn xuôi sông Thames thì Pocahontas lâm bệnh nặng. Cô được đưa lên bờ ở thị trấn Gravesend.",
+     "route": [
+      [
+       -0.12,
+       51.5
+      ],
+      [
+       0.1,
+       51.48
+      ],
+      [
+       0.37,
+       51.44
+      ]
+     ],
+     "pin": [
+      "Gravesend",
+      0.37,
+      51.44
+     ]
+    },
+    {
+     "id": "L073",
+     "mood": "grave",
+     "en": "She died there, at about twenty-one. We don't know the cause. Dysentery, tuberculosis and pneumonia have all been suggested.",
+     "vi": "Cô qua đời ở đó, vào khoảng hai mươi mốt tuổi. Ta không biết nguyên nhân. Kiết lỵ, lao và viêm phổi đều đã được đưa ra.",
+     "label": "March 1617: died at Gravesend"
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "She was buried on March 21st, 1617, in the chancel of St. George's Church in Gravesend. The church later burned, and the exact location of her grave is lost.",
+     "vi": "Cô được an táng ngày 21 tháng Ba năm 1617, trong gian cung thánh của nhà thờ Thánh George ở Gravesend. Nhà thờ sau đó bị cháy, và vị trí chính xác của ngôi mộ đã thất lạc."
+    },
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "Her son Thomas stayed in England to be raised there, and as a young man he went back to Virginia. Many Virginians today trace their family to him.",
+     "vi": "Con trai cô, Thomas, ở lại Anh để được nuôi dạy, và khi đã trưởng thành, ông trở về Virginia. Nhiều người Virginia ngày nay truy dòng họ mình về ông."
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "13. How a Legend Grew",
+   "chapter_vi": "13. Huyền thoại lớn lên thế nào",
+   "music": "discovery",
+   "heading": "FROM PERSON TO LEGEND",
+   "lines": [
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "So how did a girl who lived only about twenty-one years become a national legend?",
+     "vi": "Vậy làm thế nào một cô gái chỉ sống khoảng hai mươi mốt năm lại trở thành huyền thoại quốc gia?"
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "First came Smith's 1624 book, with the rescue scene that he'd never mentioned before.",
+     "vi": "Đầu tiên là cuốn sách năm 1624 của Smith, với cảnh giải cứu mà trước đó ông chưa từng nhắc tới.",
+     "card": {
+      "icon": "book",
+      "title": "1624",
+      "sub": "Smith's history adds the rescue"
+     }
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "In the 1800s, American writers and painters turned her into a symbol, the noble Native princess who welcomes the English and chooses their way of life.",
+     "vi": "Vào những năm 1800, các nhà văn và họa sĩ Mỹ biến cô thành một biểu tượng, nàng công chúa bản địa cao quý chào đón người Anh và chọn lối sống của họ.",
+     "card": {
+      "icon": "hat",
+      "title": "1800s",
+      "sub": "plays, paintings, poems"
+     }
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "A huge painting of her baptism still hangs in the Rotunda of the US Capitol.",
+     "vi": "Một bức tranh khổng lồ về lễ rửa tội của cô đến nay vẫn treo trong sảnh Rotunda của Điện Capitol Hoa Kỳ.",
+     "card": {
+      "icon": "book",
+      "title": "the Capitol",
+      "sub": "her baptism on the wall"
+     }
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "And in 1995, an animated movie added the love story, a grown-up Pocahontas and a handsome John Smith. That's the version most people know.",
+     "vi": "Và năm 1995, một bộ phim hoạt hình thêm vào chuyện tình, một Pocahontas trưởng thành và một John Smith điển trai. Đó là phiên bản mà hầu hết mọi người biết.",
+     "card": {
+      "icon": "speech",
+      "title": "1995",
+      "sub": "a film adds a romance"
+     }
+    },
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "Notice who's telling the story every time. It's almost always the English, or later Americans, explaining why the colonists belonged in Virginia.",
+     "vi": "Hãy để ý xem ai là người kể chuyện mỗi lần. Gần như luôn là người Anh, hoặc về sau là người Mỹ, giải thích vì sao những người khai hoang có quyền ở Virginia."
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "kind": "board",
+   "chapter_en": "14. Other Voices",
+   "chapter_vi": "14. Những tiếng nói khác",
+   "music": "reflect",
+   "columns": [
+    "ENGLISH RECORDS",
+    "POWHATAN MEMORY"
+   ],
+   "lines": [
+    {
+     "id": "L082",
+     "mood": "calm",
+     "en": "There's another source, and it's important to mention. Some Powhatan descendants have their own oral history about her.",
+     "vi": "Còn một nguồn khác, và điều quan trọng là phải nhắc tới. Một số hậu duệ người Powhatan có lịch sử truyền miệng riêng về cô."
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "In 2007, two members of the Mattaponi tribe published a book based on that tradition. It tells a darker story, including claims of mistreatment during her captivity.",
+     "vi": "Năm 2007, hai thành viên của bộ tộc Mattaponi xuất bản một cuốn sách dựa trên truyền thống đó. Nó kể một câu chuyện u tối hơn, trong đó có những cáo buộc về việc cô bị ngược đãi khi bị giam giữ.",
+     "note": {
+      "col": 1,
+      "text": "Mattaponi oral history, 2007"
+     }
+    },
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "Historians treat that account carefully, because it was passed down for four centuries. But they treat Smith carefully too.",
+     "vi": "Các nhà sử học tiếp cận lời kể đó thận trọng, vì nó được truyền lại suốt bốn thế kỷ. Nhưng họ cũng thận trọng với Smith.",
+     "note": {
+      "col": 0,
+      "text": "Smith, Strachey, Rolfe, Hamor"
+     }
+    },
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "What both sides agree on is the outline. A young woman of high rank, caught between two peoples at war, who was taken, converted, married, displayed, and died far from home.",
+     "vi": "Điều cả hai phía đồng ý là phần khung câu chuyện. Một thiếu nữ thuộc tầng lớp cao quý, bị kẹt giữa hai dân tộc đang có chiến tranh, bị bắt đi, cải đạo, lấy chồng, được đem ra trưng bày, và qua đời xa quê.",
+     "note": {
+      "col": 1,
+      "text": "Taken, converted, displayed"
+     }
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "We never get her own words, except one sentence, reported by the man she was scolding.",
+     "vi": "Ta chưa bao giờ có được lời của chính cô, trừ một câu duy nhất, được kể lại bởi chính người đàn ông mà cô đang trách móc.",
+     "note": {
+      "col": 0,
+      "text": "Her own words: one sentence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "kind": "closingcard",
+   "set": "village",
+   "music": "reflect",
+   "end_title": "POCAHONTAS",
+   "next_en": "Next: the Chaco Canyon world",
+   "cast": [
+    {
+     "char": "pocahontas-1616",
+     "x": 0.4,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "Five years after she died, in 1622, her uncle Opechancanough led a coordinated attack on the English settlements. The Peace of Pocahontas was over.",
+     "vi": "Năm năm sau khi cô mất, vào năm 1622, người chú Opechancanough của cô chỉ huy một cuộc tấn công phối hợp vào các khu định cư của người Anh. Nền hòa bình Pocahontas đã chấm dứt.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L088",
+     "mood": "calm",
+     "en": "Three things to remember. The famous rescue comes from one source, written seventeen years later, and may not have happened the way Smith told it. Pocahontas was a child then, not a romantic heroine. And the woman she became was kidnapped, converted and used to sell a colony, before dying at about twenty-one.",
+     "vi": "Ba điều nên nhớ. Cuộc giải cứu nổi tiếng chỉ đến từ một nguồn, viết sau mười bảy năm, và có thể đã không xảy ra như Smith kể. Pocahontas khi đó là một đứa trẻ, không phải nữ anh hùng lãng mạn. Và người phụ nữ cô trở thành đã bị bắt cóc, cải đạo và bị dùng để quảng bá cho một thuộc địa, trước khi qua đời ở tuổi chừng hai mươi mốt.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L089",
+     "mood": "bright",
+     "en": "Thanks for watching. Next time on The American Story, we go back west, to the great houses of Chaco Canyon. Subscribe, and come along.",
+     "vi": "Cảm ơn bạn đã xem. Lần tới, ta quay về miền tây, đến những đại gia thất ở hẻm núi Chaco. Hãy đăng ký kênh và cùng đi nhé."
+    }
+   ]
+  }
+ ],
+ "map_details": true
+}

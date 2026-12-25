@@ -1,0 +1,45 @@
+{
+ "id": "CHR-00016",
+ "handle": "pocahontas-1616",
+ "name": "Pocahontas (Rebecca Rolfe), London 1616",
+ "role": "Powhatan noblewoman",
+ "period": "1616-1617",
+ "build": "slim",
+ "skin": "#B07A55",
+ "hair": {
+  "style": "bun",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "capotain",
+  "color": "ink",
+  "trim": "mustard"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "line",
+  "lashes": true,
+  "blush": false,
+  "collar": "ruff",
+  "collar_color": "cream",
+  "earrings": "cream"
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "rust",
+  "bodice": "rust",
+  "skirt": "night",
+  "apron": null,
+  "shirt": "rust"
+ },
+ "legs": {
+  "type": "breeches",
+  "stockings": "wood",
+  "shoes": "bark",
+  "buckle": null
+ },
+ "notes": "Based on the only life portrait, Simon van de Passe's 1616 engraving: tall crowned hat with a band, wide lace collar, pearl earring, embroidered English gown, serious expression. Colours are a choice (the engraving is black and white)."
+}

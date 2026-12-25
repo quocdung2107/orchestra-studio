@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00017",
+ "handle": "pocahontas-young",
+ "name": "Pocahontas (Amonute), c. 1608",
+ "role": "daughter of Powhatan",
+ "period": "1607-1612",
+ "build": "slim",
+ "skin": "#B07A55",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "heart",
+  "nose": "small",
+  "eyes": "big",
+  "brows": "arched",
+  "mouth": "full",
+  "lashes": true,
+  "blush": true
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "wood",
+  "bodice": "wood",
+  "skirt": "ochre",
+  "apron": "bark",
+  "shirt": "wood"
+ },
+ "legs": {
+  "type": "breeches",
+  "stockings": "wood",
+  "shoes": "bark",
+  "buckle": null
+ },
+ "notes": "No portrait from this age exists. Reconstruction: deerskin apron-skirt simplified, no likeness claimed."
+}

@@ -3,13 +3,15 @@
 T01 proved the pipeline with bespoke scenes. These templates are the Style Pack's scene vocabulary for
 regular episodes (CHANNEL_PLAN §3): an episode only writes data.
 
-  stage     a set (town, shop, study, storm, hall, harbor, field, mounds, kitchen, cliff) + a cast of kit characters + props;
+  stage     a set (town, shop, study, storm, hall, harbor, field, mounds, kitchen, cliff, fort, village, greathouse) + a cast of kit characters + props;
             per line: {"act": {"who": 0, "do": "walk|gesture|idle|point", "to": 0.7}, "show": "kite"}
   cards     paper cards with an icon, a title and a short line, one card per line that has "card"
   document  a parchment page: headline, a typed quote per line ("quote"), optional "snake" (Join, or Die)
   timeline  a strip of years; per line {"year": "1776", "label": "..."}, the strip slides to the current year
   board     two columns of notes; per line {"note": {"col": 0, "text": "..."}}, column titles in sc["columns"]
   titlecard a set behind the episode title and subtitle
+  map       a full-screen paper map; per line "view", "pin", "route", "label"
+  portrait  a character's head and shoulders in an oval frame, with name, source line and per-line "fact"
 
 Everything that carries words registers a keep box, so the camera can push in without cropping it.
 """
@@ -52,10 +54,11 @@ class SetPainter:
         self.par = Parallax()
         self.rain = self.flash = None
         c = scene.c
-        if name in ("town", "harbor", "field", "storm", "mounds", "cliff"):
+        if name in ("town", "harbor", "field", "storm", "mounds", "cliff", "fort", "village", "greathouse"):
             sky = {"town": ("sky_light", "cream"), "harbor": ("sky_light", "parchment"), "field": ("mustard", "cream"),
                    "storm": ("night", "sea_deep"), "mounds": ("mustard", "cream"),
-                   "cliff": ("sky_light", "cream")}[name]
+                   "cliff": ("sky_light", "cream"), "fort": ("sky_light", "parchment"),
+                   "village": ("mustard", "cream"), "greathouse": ("sky_light", "cream")}[name]
             self.bg = vertical_gradient((W, H), st.color(sky[0]), st.color(sky[1]), scene.bgst, seed=300)
             far = "sea_deep" if name == "storm" else "teal_grey"
             self.par.add(_hills(st, 2600, H, 700, 160, far, 301, 7), 0.15)
@@ -128,6 +131,80 @@ class SetPainter:
                 nd.ellipse([x, GROUND - 190, x + 80, GROUND - 70], fill=c("teal_grey"))
             self.par.add(_cutimg(scene, near, 351), 0.7)
             self.par.add(_band(scene, "wood", GROUND - 5, 352), 0.9)
+        elif name == "fort":  # Jamestown 1607-1610: a log palisade with a gate, roofs and a small church behind it
+            im = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            fd = ImageDraw.Draw(im)
+            for x0, w, h in ((420, 260, 170), (760, 300, 200), (1150, 230, 160), (1560, 280, 190), (1950, 240, 170)):
+                fd.rectangle([x0, GROUND - 160 - h, x0 + w, GROUND - 160], fill=c("wood"))
+                fd.polygon([(x0 - 20, GROUND - 160 - h), (x0 + w / 2, GROUND - 250 - h), (x0 + w + 20, GROUND - 160 - h)],
+                           fill=c("bark"))
+            fd.rectangle([1300, 330, 1400, 600], fill=c("parchment"))
+            fd.polygon([(1290, 330), (1350, 250), (1410, 330)], fill=c("bark"))
+            fd.line([(1350, 200), (1350, 250)], fill=c("ink"), width=8)
+            fd.line([(1330, 220), (1370, 220)], fill=c("ink"), width=8)
+            self.par.add(_cutimg(scene, im, 360), 0.45)
+            posts = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            pd = ImageDraw.Draw(posts)
+            for x in range(0, 2600, 30):
+                if 1180 < x < 1420:
+                    continue  # the gate
+                top = GROUND - 330 - (x * 13) % 30
+                pd.rectangle([x, top, x + 24, GROUND], fill=c("bark"))
+                pd.polygon([(x, top), (x + 12, top - 22), (x + 24, top)], fill=c("bark"))
+            self.par.add(_cutimg(scene, posts, 361), 0.75)
+            self.par.add(_band(scene, "ochre", GROUND - 5, 362), 0.9)
+        elif name == "greathouse":  # Chaco Canyon: a pale canyon wall and a terraced great house, stepped back in storeys
+            im = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            gd = ImageDraw.Draw(im)
+            gd.rectangle([0, 260, 2600, GROUND], fill=c("ochre"))
+            for y in range(300, GROUND, 64):
+                gd.line([(0, y), (2600, y + 4)], fill=c("wood"), width=3)
+            self.par.add(_cutimg(scene, im, 380), 0.25)
+            gh = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            hd = ImageDraw.Draw(gh)
+            x0, x1 = 500, 2100
+            for k in range(4):  # storeys step back toward the canyon wall
+                top = GROUND - 120 - k * 110
+                hd.rectangle([x0 + k * 120, top, x1 - k * 120, GROUND - k * 110 + 10], fill=c("parchment" if k % 2 else "cream"))
+                for r in range(top + 18, GROUND - k * 110, 22):
+                    hd.line([(x0 + k * 120, r), (x1 - k * 120, r)], fill=c("mustard"), width=2)
+                for x in range(x0 + k * 120 + 60, x1 - k * 120 - 40, 150):
+                    hd.rectangle([x, top + 34, x + 34, top + 74], fill=c("ink"))
+                for x in range(x0 + k * 120 + 20, x1 - k * 120, 46):
+                    hd.line([(x, top), (x, top - 14)], fill=c("bark"), width=6)
+            for x in (820, 1460):  # ladders
+                hd.line([(x, GROUND), (x + 40, GROUND - 260)], fill=c("bark"), width=8)
+                hd.line([(x + 50, GROUND), (x + 90, GROUND - 260)], fill=c("bark"), width=8)
+                for y in range(GROUND - 240, GROUND, 40):
+                    u = (GROUND - y) / 260
+                    hd.line([(x + 40 * u, y), (x + 50 + 40 * u, y)], fill=c("bark"), width=6)
+            hd.ellipse([1150, GROUND - 60, 1450, GROUND + 40], fill=c("wood"))  # a great kiva in the plaza
+            self.par.add(_cutimg(scene, gh, 381), 0.5)
+            self.par.add(_band(scene, "wood", GROUND - 5, 382), 0.9)
+        elif name == "village":  # a Powhatan town: arched houses covered in bark mats, cornfields, tall trees
+            im = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            vd = ImageDraw.Draw(im)
+            for x in range(80, 2600, 260):
+                vd.rectangle([x + 40, 300, x + 70, GROUND], fill=c("bark"))
+                vd.ellipse([x - 40, 150, x + 150, 420], fill=c("teal_grey"))
+            self.par.add(_cutimg(scene, im, 370), 0.3)
+            hs = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            hd = ImageDraw.Draw(hs)
+            for k, (x0, w, h) in enumerate(((300, 420, 260), (900, 620, 320), (1700, 380, 240), (2200, 300, 210))):
+                hd.chord([x0, GROUND - 2 * h, x0 + w, GROUND + 10], 180, 360, fill=c("wood" if k % 2 else "ochre"))
+                for r in range(1, 4):
+                    hd.arc([x0 + 10, GROUND - 2 * h + r * h * 0.35, x0 + w - 10, GROUND + 10], 180, 360, fill=c("bark"), width=4)
+                hd.rectangle([x0 + w / 2 - 34, GROUND - 120, x0 + w / 2 + 34, GROUND], fill=c("night"))
+            self.par.add(_cutimg(scene, hs, 371), 0.5)
+            corn = Image.new("RGBA", (2600, H), (0, 0, 0, 0))
+            cd2 = ImageDraw.Draw(corn)
+            for x in range(20, 2600, 46):
+                if any(a < x < b for a, b in ((280, 740), (880, 1540))):
+                    continue
+                cd2.line([(x, GROUND), (x + 6, GROUND - 150)], fill=c("teal"), width=7)
+                cd2.ellipse([x - 10, GROUND - 110, x + 22, GROUND - 60], fill=c("mustard"))
+            self.par.add(_cutimg(scene, corn, 372), 0.7)
+            self.par.add(_band(scene, "wood", GROUND - 5, 373), 0.9)
         elif name in ("field", "storm"):
             self.par.add(_hills(st, 2600, H, 860, 90, "wood" if name == "field" else "teal_grey", 304, 9), 0.6)
             self.par.add(_band(scene, "bark" if name == "field" else "night", GROUND - 5, 305), 0.9)
@@ -627,7 +704,121 @@ class ClosingCard(Stage):
         return fr
 
 
+
+# ------------------------------------------------------------------ map
+class MapScene(Scene):
+    """A full-screen paper map. sc: "center" [lon, lat], "zoom". Per line (all optional):
+    "view": {"center": [lon, lat], "zoom": z} glides there during the line; "pin": [label, lon, lat] stays;
+    "route": [[lon, lat], ...] draws during the line and stays; "label": text on a cream tag at the bottom."""
+
+    def setup(self):
+        self.m = self.ctx.map
+        self.max_zoom = 1.0  # the map moves itself; the frame camera stays wide so pins and labels are never cut
+        views, cur = [], (tuple(self.sc.get("center", [-75, 38])), self.sc.get("zoom", 3.0))
+        self.pins, self.routes, self.tags = [], [], []
+        for ln in self.sc["lines"]:
+            t0, t1 = self.by_id[ln["id"]]
+            if ln.get("view"):
+                nxt = (tuple(ln["view"]["center"]), ln["view"].get("zoom", cur[1]))
+                views.append((t0, min(t1, t0 + 3.0), cur, nxt))
+                cur = nxt
+            if ln.get("pin"):
+                self.pins.append((t0 + 0.4, ln["pin"]))
+            if ln.get("route"):
+                self.routes.append((t0 + 0.3, max(t0 + 1.5, t1 - 0.5), ln["route"]))
+            if ln.get("label"):
+                self.tags.append((t0, t1, ln["label"]))
+        self.views, self.first = views, (tuple(self.sc.get("center", [-75, 38])), self.sc.get("zoom", 3.0))
+
+    def _view(self, t):
+        c, z = self.first
+        for t0, t1, a, b in self.views:
+            if t < t0:
+                break
+            u = smooth(clamp((t - t0) / max(0.1, t1 - t0)))
+            c = (a[0][0] + (b[0][0] - a[0][0]) * u, a[0][1] + (b[0][1] - a[0][1]) * u)
+            z = a[1] * (b[1] / a[1]) ** u
+        return c, z
+
+    def paint(self, t):
+        from .mapview import draw_route, pin
+        (lon, lat), z = self._view(t)
+        fr, ts = self.m.render(self.m.center_of(lon, lat), z)
+        for t0, t1, pts in self.routes:
+            if t > t0:
+                draw_route(fr, [ts(a, b) for a, b in pts], clamp((t - t0) / max(0.5, t1 - t0)), self.c("rust"), width=8)
+        for t0, (label, plon, plat) in self.pins:
+            pin(fr, ts(plon, plat), t - t0, self.style, label, font("type", 32))
+        d = ImageDraw.Draw(fr)
+        for t0, t1, text in self.tags:
+            if t0 - 0.1 <= t <= t1 + 0.3:
+                a = int(255 * min(1, (t - t0 + 0.1) / 0.4) * (1 - clamp((t - t1) / 0.3)))
+                fnt = font("type", 40)
+                tw = d.textlength(text, font=fnt)
+                d.rounded_rectangle([W / 2 - tw / 2 - 30, H - 150, W / 2 + tw / 2 + 30, H - 80], 12,
+                                    fill=self.c("cream", min(a, 240)))
+                d.text((W / 2, H - 115), text, font=fnt, fill=self.c("ink", a), anchor="mm")
+        return fr
+
+
+# ------------------------------------------------------------------ portrait
+class Portrait(Scene):
+    """Head-and-shoulders of a cast character in an oval paper frame, with a name plate and a source line.
+    sc: "char", "name", "source" (e.g. "After Simon van de Passe's 1616 engraving" or "Reconstruction: no portrait
+    from life"). Lines with "fact" add a short note beside the frame (up to 4)."""
+
+    def setup(self):
+        from ..charkit import paper_pose
+        st = self.style
+        self.bg = self.sheet((W, H), self.sc.get("bg", "bark"), 640)
+        pose = paper_pose(self.ctx.chars / self.sc["char"], st, 0.9)
+        face = pose.crop((int(700 * 0.9 / 0.9), 140, 1300, 900)).resize((560, 710), Image.LANCZOS)
+        fw, fh = 640, 800
+
+        def frame(d):
+            d.ellipse([0, 0, fw, fh], fill=self.c("mustard"))
+            d.ellipse([22, 22, fw - 22, fh - 22], fill=self.c("cream"))
+        self.oval = cut((fw, fh), frame, st, seed=641, rough=0.5)
+        mask = Image.new("L", (fw, fh), 0)
+        ImageDraw.Draw(mask).ellipse([30, 30, fw - 30, fh - 30], fill=255)
+        inner = Image.new("RGBA", (fw, fh), (0, 0, 0, 0))
+        inner.alpha_composite(face, (40, 70))
+        inner.putalpha(Image.composite(inner.getchannel("A"), Image.new("L", (fw, fh), 0), mask))
+        self.face = inner
+        self.fx, self.fy = 150, 120
+        self.facts = [(self.by_id[ln["id"]][0], ln["fact"]) for ln in self.sc["lines"] if ln.get("fact")][:4]
+        self.focus = [(self.fx + fw / 2, self.fy + fh / 2)]
+        self.max_zoom = 1.12
+
+    def keep_boxes(self):
+        return [(0.0, self.dur, (self.fx - 20, self.fy - 20, W - 90, self.fy + 940))]
+
+    def paint(self, t):
+        fr = self.bg.copy()
+        u = back_out(clamp(t / 0.7))
+        y = self.fy + (1 - u) * 500
+        self.oval.paste(fr, (self.fx, y))
+        fr.alpha_composite(self.face, (int(self.fx + self.oval.pad), int(y + self.oval.pad)))
+        d = ImageDraw.Draw(fr)
+        name = self.sc.get("name", "")
+        fnt = font("title", 58)
+        d.text((self.fx + 320, y + 860), name, font=fnt, fill=self.c("cream"), anchor="mm")
+        for r, row in enumerate(_wrap(self.sc.get("source", ""), font("type", 26), 700)[:2]):
+            d.text((self.fx + 320, y + 915 + r * 34), row, font=font("type", 26), fill=self.c("parchment"), anchor="mm")
+        for k, (t0, text) in enumerate(self.facts):
+            if t < t0:
+                continue
+            a = int(255 * min(1, (t - t0) / 0.4))
+            yy = 220 + k * 170
+            rows = _wrap(text, font("hand", 46), 880)[:2]
+            d.rounded_rectangle([900, yy - 20, 1800, yy + 40 + 56 * (len(rows) - 1) + 30], 14, fill=self.c("cream", min(a, 240)))
+            for r, row in enumerate(rows):
+                d.text((930, yy + 25 + r * 56), row, font=font("hand", 46), fill=self.c("ink", a), anchor="lm")
+        return fr
+
+
 TEMPLATES = {"stage": Stage, "cards": Cards, "document": Document, "timeline": Timeline, "board": Board,
-             "titlecard": TitleCard, "closingcard": ClosingCard}
+             "titlecard": TitleCard, "closingcard": ClosingCard,
+             "map": MapScene, "portrait": Portrait}
 
 _ = window  # re-exported helpers kept for template authors

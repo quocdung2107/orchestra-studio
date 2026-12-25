@@ -39,10 +39,11 @@ DEFAULTS: dict[str, Any] = {
     "build": "average",  # slim | average | stout
     "skin": "#E9BE96",
     "hair": {"style": "queue", "color": "bark"},  # queue | loose | bun | wig | short | none
-    "headwear": {"type": "tricorn", "color": "ink", "trim": None},  # tricorn | mob_cap | knit_cap | none
+    "headwear": {"type": "tricorn", "color": "ink", "trim": None},  # tricorn | mob_cap | knit_cap | capotain | brim_hat | fur_hood | none
     "face": {"head_shape": "oval", "nose": "straight", "eyes": "oval", "iris": "bark", "brows": "normal", "brow_color": None,
              "mouth": "line", "facial_hair": "none", "facial_hair_color": None, "age": "adult", "glasses": False,
-             "blush": True, "lashes": False, "freckles": False, "double_chin": False},
+             "blush": True, "lashes": False, "freckles": False, "double_chin": False,
+             "collar": None, "collar_color": "cream", "earrings": None},  # collar: ruff | band; earrings: colour
     "outfit": {"type": "coat", "coat": "#46607A", "waistcoat": "mustard", "shirt": "cream",
                "lapels": None, "crossbelts": None, "buttons": "mustard"},
     "legs": {"type": "breeches", "breeches": "parchment", "stockings": "cream", "shoes": "ink", "buckle": "mustard"},
@@ -333,6 +334,13 @@ class _Builder:
                       fill=_shade(fh_col, 0.92))
         if fh == "sideburns":
             d.polygon([(968, 420), (998, 420), (1018, 520), (1060, 540), (1040, 556), (990, 540), (966, 480)], fill=fh_col)
+        if fh == "pointed":  # early-1600s style: mustache with a pointed chin beard (e.g. the 1616 John Smith engraving)
+            d.polygon([(1030, 505), (1102, 498), (1122, 520), (1114, 562), (1088, 622), (1062, 584), (1030, 545)],
+                      fill=fh_col)
+            d.polygon([(1056, 492), (1084, 480), (1126, 486), (1134, 504), (1094, 498), (1060, 504)], fill=_shade(fh_col, 0.92))
+        if fa["earrings"]:
+            d.ellipse([958, 468, 980, 490], fill=self.c(fa["earrings"]))
+            d.ellipse([962, 488, 976, 512], fill=self.c(fa["earrings"]))
         if fa["glasses"]:
             ink = self.c("ink")
             d.ellipse([1046, 404, 1094, 448], outline=ink, width=6)
@@ -408,6 +416,26 @@ class _Builder:
         if m in ("smile", "wide"):
             d.rectangle([mx0 + 10, 484, mx1 - 4, 492], fill=white)  # teeth
 
+    def collar(self):
+        fa = self.s["face"]
+        if not fa["collar"]:
+            return
+        col = self.c(fa["collar_color"])
+        edge = _shade(col, 0.82)
+        d = ImageDraw.Draw(self.layers["torso"])  # on the shoulders, behind the chin and beard
+        if fa["collar"] == "ruff":  # pleated lace ruff (1590s-1620s portraits)
+            d.ellipse([905, 530, 1135, 650], fill=col)
+            for a in range(0, 360, 15):
+                rx, ry = 1020 + 108 * math.cos(math.radians(a)), 590 + 54 * math.sin(math.radians(a))
+                d.ellipse([rx - 16, ry - 14, rx + 16, ry + 14], fill=col, outline=edge, width=3)
+            for x in range(930, 1115, 18):
+                d.line([(x, 555), (x + 6, 628)], fill=edge, width=3)
+        elif fa["collar"] == "band":  # flat falling band collar (1620s, plainer dress)
+            d.polygon([(960, 560), (1080, 560), (1110, 640), (1020, 660), (940, 640)], fill=col)
+            d.line([(1020, 565), (1020, 655)], fill=edge, width=4)
+        else:
+            raise ValueError(f"collar {fa['collar']!r}")
+
     def hat(self):
         hw = self.s["headwear"]
         if hw["type"] == "none":
@@ -438,6 +466,11 @@ class _Builder:
                 rx, ry = 1060 + 88 * math.cos(math.radians(a)), 445 + 120 * math.sin(math.radians(a))
                 d.ellipse([rx - 30, ry - 30, rx + 30, ry + 30], fill=ruff)
             d.ellipse([985, 335, 1140, 560], fill=(0, 0, 0, 0))  # face opening (transparent)
+        elif hw["type"] == "capotain":  # tall crowned hat of the 1600s-1620s with a band
+            d.polygon([(945, 345), (965, 175), (1080, 170), (1095, 345)], fill=col)
+            d.ellipse([960, 155, 1085, 195], fill=_shade(col, 1.12))
+            d.ellipse([845, 325, 1195, 380], fill=_shade(col, 0.88))
+            d.rectangle([948, 300, 1092, 330], fill=self.c(hw.get("trim") or "mustard"))
         elif hw["type"] == "brim_hat":  # 1920s field hat
             d.ellipse([930, 255, 1095, 365], fill=col)
             d.ellipse([850, 335, 1185, 395], fill=_shade(col, 0.88))
@@ -468,6 +501,7 @@ class _Builder:
         self.hat()
         self.arm("r")
         self.scale_head()
+        self.collar()
         mouth_eyes = ["eyes_open", "eyes_closed", "mouth_closed", "mouth_half", "mouth_open"]
         back = ["hair_back"] if "hair_back" in self.layers else []
         hat = ["hat"] if "hat" in self.layers else []

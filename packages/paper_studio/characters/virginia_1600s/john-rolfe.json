@@ -1,0 +1,44 @@
+{
+ "id": "CHR-00020",
+ "handle": "john-rolfe",
+ "name": "John Rolfe",
+ "role": "tobacco planter",
+ "period": "1610-1622",
+ "hair": {
+  "style": "short",
+  "color": "wood"
+ },
+ "headwear": {
+  "type": "capotain",
+  "color": "#3A3430",
+  "trim": "bark"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#4A4038",
+  "waistcoat": "wood",
+  "shirt": "cream",
+  "buttons": "bark"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "bark",
+  "stockings": "parchment",
+  "shoes": "ink",
+  "buckle": null
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "white",
+  "iris": "#405676",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "mustache",
+  "freckles": true,
+  "facial_hair_color": "wood",
+  "collar": "band",
+  "collar_color": "cream"
+ },
+ "notes": "No life portrait survives; generic 1610s English dress."
+}

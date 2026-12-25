@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00019",
+ "handle": "powhatan",
+ "name": "Powhatan (Wahunsenaca), paramount chief",
+ "role": "ruler of Tsenacomoco",
+ "period": "1607-1618",
+ "build": "average",
+ "skin": "#A06C48",
+ "hair": {
+  "style": "loose",
+  "color": "#CFCBC2"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "frown",
+  "facial_hair": "none",
+  "facial_hair_color": "#2A2420",
+  "blush": false,
+  "age": "old"
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "bark",
+  "trim": "cream",
+  "shirt": "bark"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "rust"
+ },
+ "notes": "No life portrait. Reconstruction: older man (colonists described him as elderly, grey), deerskin/fur mantle simplified."
+}

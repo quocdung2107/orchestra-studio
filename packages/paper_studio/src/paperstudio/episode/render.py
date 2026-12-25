@@ -27,7 +27,7 @@ _STATE: dict = {}
 def build(ep: Path, work: Path, chars: Path, geo: Path, only: set[str] | None = None):
     script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
     tl = json.loads((work / "timeline.json").read_text(encoding="utf-8"))
-    ctx = Ctx(load(), chars, geo)
+    ctx = Ctx(load(), chars, geo, map_details=bool(script.get("map_details")))
     scenes = []
     for sc, st in zip(script["scenes"], tl["scenes"], strict=True):
         if only and sc["id"] not in only:
