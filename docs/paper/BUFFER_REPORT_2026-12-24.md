@@ -73,3 +73,9 @@ Claude không đọc được bộ đếm token trong phiên. Dung xem tại cla
 - Chỉ đọc giọng cho câu mới (bộ nhớ giọng theo câu): EP-001 30 giây, Cahokia ~3 phút.
 - **Lỗi tìm thấy và đã sửa:** từ đợt 3, bản đồ thế giới bị ép dẹt 2 lần theo chiều dọc (chiều cao bản đồ không được nhân đôi khi chiều ngang tăng gấp 3). Ảnh hưởng các cảnh bản đồ của Pocahontas và Chaco đã giao. Đã sửa, thêm test tỉ lệ; chỉ render lại các đoạn 20 giây có bản đồ của hai tập này (giọng, phụ đề, thời lượng giữ nguyên). Bản đồ đúng tỉ lệ cần ~7,8 GB RAM khi dựng, nên không chạy hai tập có bản đồ cùng lúc.
 - Bản đồ của tập trước thời thuộc địa giờ chỉ vẽ sông, hồ (`"map_details": "water"`), không vẽ ranh giới bang hiện đại.
+
+## Đợt 5 — 26/12/2026 (~00:30–01:05 giờ VN): EP-B01 Franklin 10:32 → 15:41
+
+- 5 cảnh mới: chân dung (theo Duplessis 1778), xưởng phát minh (lò 1742, kính hai tròng, armonica 1761...), bản đồ 8 lần vượt Đại Tây Dương + Gulf Stream, Franklin ở Passy (mũ lông theo bản khắc 1777), bảng huyền thoại/ghi chép (gà tây, giờ mùa hè).
+- 2 nhân vật mới CHR-00021 `franklin`, CHR-00022 `franklin-paris`; charkit thêm cổ áo lông và mũ lông.
+- Render 21,5 phút (setup 6,4 phút vì bản đồ). Tổng ~35 phút từ lúc bắt đầu đến video.
