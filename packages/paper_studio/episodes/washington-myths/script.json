@@ -134,6 +134,51 @@
    ]
   },
   {
+   "id": "S02b",
+   "kind": "portrait",
+   "bg": "bark",
+   "char": "washington-1796",
+   "name": "George Washington",
+   "source": "After Gilbert Stuart's 1796 'Athenaeum' portrait, painted from life and left unfinished",
+   "music": "reflect",
+   "lines": [
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "First, let's put a face to the name. You already know this one. It's on the one-dollar bill.",
+     "vi": "Trước hết, hãy gắn một gương mặt cho cái tên. Bạn đã biết gương mặt này rồi. Nó nằm trên tờ một đô la."
+    },
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "It comes from a portrait by Gilbert Stuart, painted from life in 1796, near the end of Washington's second term. He was sixty-four.",
+     "vi": "Nó đến từ bức chân dung của Gilbert Stuart, vẽ trực tiếp năm 1796, gần cuối nhiệm kỳ thứ hai của Washington. Khi đó ông sáu mươi tư tuổi.",
+     "fact": "Painted from life, 1796"
+    },
+    {
+     "id": "L050",
+     "mood": "calm",
+     "en": "Stuart never finished it. The background is still bare canvas. He kept the painting and used it to make many copies, which he sold.",
+     "vi": "Stuart chưa bao giờ vẽ xong. Phần nền vẫn còn là vải trống. Ông giữ bức tranh lại và dùng nó để vẽ nhiều bản sao đem bán.",
+     "fact": "Unfinished: Stuart sold many copies"
+    },
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "Look at the mouth. It's set tight, almost stiff. Hold on to that detail. It's part of the strangest true story in this video.",
+     "vi": "Hãy nhìn cái miệng. Nó mím chặt, gần như cứng đờ. Hãy nhớ chi tiết đó. Nó là một phần của câu chuyện có thật kỳ lạ nhất trong video này.",
+     "fact": "That tight mouth: false teeth"
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "And notice the hair. No wig. It's his own, powdered and tied back. We'll get to that myth too.",
+     "vi": "Và hãy để ý mái tóc. Không phải tóc giả. Đó là tóc thật của ông, rắc phấn và buộc ra sau. Ta cũng sẽ nói đến huyền thoại đó.",
+     "fact": "His own hair, powdered"
+    }
+   ]
+  },
+  {
    "id": "S03",
    "kind": "document",
    "bg": "bark",
@@ -153,6 +198,12 @@
      "mood": "calm",
      "en": "Washington died in December 1799. Weems had a short biography of him out the next year, and it sold well.",
      "vi": "Washington mất vào tháng Mười Hai năm 1799. Ngay năm sau, Weems đã cho ra một cuốn tiểu sử ngắn về ông, và sách bán rất chạy."
+    },
+    {
+     "id": "L093",
+     "mood": "calm",
+     "en": "On the title page, Weems called himself the former rector of Mount Vernon parish. It made him sound like Washington's own pastor. He wasn't. Historians say he stretched a thin connection.",
+     "vi": "Trên trang bìa, Weems tự xưng là cựu mục sư quản xứ giáo xứ Mount Vernon. Nghe như thể ông từng là mục sư riêng của Washington. Thật ra không phải. Giới sử học nói ông đã thổi phồng một mối quan hệ rất mỏng."
     },
     {
      "id": "L010",
@@ -195,11 +246,148 @@
    ]
   },
   {
+   "id": "S03b",
+   "kind": "mapscene",
+   "center": [
+    -76,
+    39.3
+   ],
+   "zoom": 12.0,
+   "music": "journey",
+   "chapter_en": "2. Where It Happened",
+   "chapter_vi": "2. Nơi mọi chuyện diễn ra",
+   "lines": [
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Before we go myth hunting, here's a quick map of the real places in his life.",
+     "vi": "Trước khi đi săn huyền thoại, đây là tấm bản đồ nhanh về những nơi có thật trong cuộc đời ông."
+    },
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "He was born in 1732 at Popes Creek, in Westmoreland County, Virginia, near the Potomac River.",
+     "vi": "Ông sinh năm 1732 ở Popes Creek, quận Westmoreland, Virginia, gần sông Potomac.",
+     "pin": [
+      "Popes Creek",
+      -76.92,
+      38.19
+     ]
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "He grew up mostly at Ferry Farm, across the river from Fredericksburg. That's where the cherry tree story is set, if it happened at all.",
+     "vi": "Ông lớn lên chủ yếu ở Ferry Farm, bên kia sông đối diện Fredericksburg. Đó là nơi câu chuyện cây anh đào diễn ra, nếu nó từng xảy ra.",
+     "label": "Ferry Farm, by Fredericksburg: the cherry tree's setting"
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "As an adult, his home was Mount Vernon, on the Potomac, where he farmed, and where hundreds of enslaved people lived and worked.",
+     "vi": "Khi trưởng thành, nhà ông là Mount Vernon, bên sông Potomac, nơi ông làm nông, và cũng là nơi hàng trăm người bị bắt làm nô lệ sống và lao động.",
+     "pin": [
+      "Mount Vernon",
+      -77.09,
+      38.71
+     ]
+    },
+    {
+     "id": "L057",
+     "mood": "tense",
+     "en": "In the war, the map gets bigger. The surprise attack at Trenton, in December 1776. The hard winter at Valley Forge, in 1777 and 1778.",
+     "vi": "Trong chiến tranh, tấm bản đồ rộng ra. Trận tập kích bất ngờ ở Trenton, tháng Mười Hai năm 1776. Mùa đông khắc nghiệt ở Valley Forge, năm 1777 và 1778.",
+     "pin": [
+      "Valley Forge",
+      -75.45,
+      40.1
+     ]
+    },
+    {
+     "id": "L058",
+     "mood": "calm",
+     "en": "The victory at Yorktown in 1781. And in 1789, New York City, where he took the oath as the first president.",
+     "vi": "Chiến thắng ở Yorktown năm 1781. Và năm 1789, thành phố New York, nơi ông tuyên thệ làm tổng thống đầu tiên.",
+     "pin": [
+      "Yorktown",
+      -76.51,
+      37.24
+     ]
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "Keep two of these places in mind: Valley Forge and New York. Each one has a famous scene that may never have happened.",
+     "vi": "Hãy nhớ hai địa điểm trong số này: Valley Forge và New York. Mỗi nơi gắn với một cảnh nổi tiếng có thể chưa từng xảy ra.",
+     "pin": [
+      "New York",
+      -74.01,
+      40.71
+     ],
+     "label": "Washington's world, 1732–1799"
+    }
+   ]
+  },
+  {
+   "id": "S03c",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "music": "bright",
+   "heading": "BEFORE THE GENERAL",
+   "lines": [
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "Here's a part of his life the myths skip. Before he was a soldier, Washington measured land.",
+     "vi": "Đây là một phần đời ông mà các huyền thoại bỏ qua. Trước khi làm lính, Washington là người đo đất."
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "At sixteen, in 1748, he joined a month-long survey trip to the western edge of Virginia.",
+     "vi": "Năm 1748, lúc mười sáu tuổi, ông tham gia một chuyến đo đạc kéo dài một tháng ra vùng biên giới phía tây Virginia.",
+     "card": {
+      "icon": "mountain",
+      "title": "first survey trip",
+      "sub": "1748, age 16"
+     }
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "At seventeen, he was sworn in as the official surveyor of a brand-new county, Culpeper.",
+     "vi": "Năm mười bảy tuổi, ông tuyên thệ nhận chức người đo đạc chính thức của một quận mới thành lập, quận Culpeper.",
+     "card": {
+      "icon": "book",
+      "title": "county surveyor",
+      "sub": "Culpeper, 1749"
+     }
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "According to Mount Vernon, by 1752 he had done nearly two hundred surveys, covering more than sixty thousand acres. He learned the land, and he started buying it.",
+     "vi": "Theo Mount Vernon, đến năm 1752 ông đã thực hiện gần hai trăm lần đo, phủ hơn sáu mươi nghìn mẫu Anh. Ông hiểu đất đai, và bắt đầu mua đất.",
+     "card": {
+      "icon": "shovel",
+      "title": "nearly 200 surveys",
+      "sub": "by 1752"
+     }
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "It's not a dramatic story. But it explains a lot: why he knew the backcountry, and why he cared so much about the West.",
+     "vi": "Đó không phải một câu chuyện kịch tính. Nhưng nó giải thích nhiều điều: vì sao ông thông thạo vùng rừng núi, và vì sao ông quan tâm đến miền Tây đến vậy."
+    }
+   ]
+  },
+  {
    "id": "S04",
    "kind": "cards",
    "bg": "sea_deep",
-   "chapter_en": "2. Quick Myths",
-   "chapter_vi": "2. Huyền thoại nhanh",
+   "chapter_en": "3. Quick Myths",
+   "chapter_vi": "3. Huyền thoại nhanh",
    "music": "bright",
    "heading": "MYTH, OR NOT?",
    "lines": [
@@ -319,6 +507,24 @@
      }
     },
     {
+     "id": "L089",
+     "mood": "calm",
+     "en": "He wasn't really the first president. You'll see this online: a man named John Hanson came first.",
+     "vi": "Thật ra ông không phải tổng thống đầu tiên. Bạn sẽ thấy câu này trên mạng: một người tên John Hanson mới là người đầu tiên."
+    },
+    {
+     "id": "L090",
+     "mood": "calm",
+     "en": "Here's the catch. Before the Constitution, Congress elected a president of its own, a presiding officer with almost no power. Hanson held that job from 1781, and he wasn't even the first to hold it.",
+     "vi": "Mấu chốt là thế này. Trước khi có Hiến pháp, Quốc hội tự bầu một chủ tịch, một người chủ tọa gần như không có quyền lực. Hanson giữ chức đó từ năm 1781, và ông thậm chí không phải người đầu tiên giữ nó."
+    },
+    {
+     "id": "L091",
+     "mood": "calm",
+     "en": "The presidency as we know it, with real executive power, starts with the Constitution. Washington was the first to hold it.",
+     "vi": "Chức tổng thống như ta biết ngày nay, với quyền hành pháp thật sự, bắt đầu từ Hiến pháp. Washington là người đầu tiên nắm giữ nó."
+    },
+    {
      "id": "L027",
      "mood": "calm",
      "en": "Notice a pattern? Most of these myths make him neater than he was. Taller, cleaner, more perfect. Like a statue instead of a man.",
@@ -333,11 +539,98 @@
    ]
   },
   {
+   "id": "S04c",
+   "kind": "board",
+   "chapter_en": "4. Two Famous Scenes",
+   "chapter_vi": "4. Hai cảnh nổi tiếng",
+   "music": "mystery",
+   "columns": [
+    "THE STORY",
+    "THE EVIDENCE"
+   ],
+   "lines": [
+    {
+     "id": "L060",
+     "mood": "hushed",
+     "en": "Valley Forge, winter. Snow in the woods. A Quaker farmer named Isaac Potts hears a voice, and finds General Washington alone on his knees, praying for his army.",
+     "vi": "Valley Forge, mùa đông. Tuyết phủ rừng. Một nông dân Quaker tên Isaac Potts nghe thấy tiếng người, và bắt gặp tướng Washington một mình quỳ gối, cầu nguyện cho đạo quân của ông.",
+     "note": {
+      "col": 0,
+      "text": "Washington prays alone in the snow"
+     }
+    },
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "It has been painted many times, and printed on stamps and posters. So where does it come from?",
+     "vi": "Cảnh này đã được vẽ đi vẽ lại nhiều lần, in lên tem và áp phích. Vậy nó bắt nguồn từ đâu?"
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "The first printed version is in 1816, in the seventeenth edition of a book by, once again, Parson Weems. That's almost forty years after the winter at Valley Forge.",
+     "vi": "Bản in đầu tiên xuất hiện năm 1816, trong lần tái bản thứ mười bảy của một cuốn sách, lại là của Mục sư Weems. Tức là gần bốn mươi năm sau mùa đông ở Valley Forge.",
+     "note": {
+      "col": 1,
+      "text": "First printed 1816, by Weems again"
+     }
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "There's one more witness. A minister named Nathaniel Snowden wrote in his diary that Potts told him the story himself. But his version has the details mixed up, even Potts's first name.",
+     "vi": "Còn một nhân chứng nữa. Một mục sư tên Nathaniel Snowden ghi trong nhật ký rằng chính Potts đã kể chuyện này cho ông. Nhưng phiên bản của ông lẫn lộn chi tiết, kể cả tên của Potts."
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "In 1918, the commission that ran the park was asked to put up a marker at the spot. It said no, because the army's records gave no support for the story.",
+     "vi": "Năm 1918, ban quản lý công viên được đề nghị dựng một tấm bia tại chỗ đó. Họ từ chối, vì hồ sơ của quân đội không có gì xác nhận câu chuyện.",
+     "note": {
+      "col": 1,
+      "text": "1918: park refuses a marker"
+     }
+    },
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "Did Washington pray at Valley Forge? Quite possibly. He went to church and wrote about Providence. But this particular scene rests on later stories, not records from the time.",
+     "vi": "Washington có cầu nguyện ở Valley Forge không? Rất có thể. Ông đi lễ nhà thờ và viết về Thượng đế. Nhưng riêng cảnh này dựa trên những câu chuyện kể về sau, chứ không phải ghi chép thời đó."
+    },
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "Now New York, 1789. Washington finishes the oath of office, and adds four words of his own: so help me God.",
+     "vi": "Giờ đến New York, năm 1789. Washington đọc xong lời tuyên thệ nhậm chức, rồi thêm bốn chữ của riêng mình: xin Chúa giúp tôi.",
+     "note": {
+      "col": 0,
+      "text": "He added 'so help me God'"
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "That claim first appears around 1854, sixty-five years later, in a book by Rufus Griswold, based on what Washington Irving said he remembered as a boy of six.",
+     "vi": "Lời khẳng định đó lần đầu xuất hiện khoảng năm 1854, sáu mươi lăm năm sau, trong một cuốn sách của Rufus Griswold, dựa trên điều mà Washington Irving nói mình nhớ được hồi sáu tuổi."
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "Meanwhile, the French minister, who was there, wrote down the oath word for word in a letter home. The four words aren't in it.",
+     "vi": "Trong khi đó, công sứ Pháp, người có mặt hôm ấy, đã chép lại nguyên văn lời tuyên thệ trong một lá thư gửi về nước. Bốn chữ kia không có trong đó.",
+     "note": {
+      "col": 1,
+      "text": "Eyewitness letter: not in the oath"
+     }
+    }
+   ]
+  },
+  {
    "id": "S05",
    "kind": "stage",
    "set": "study",
-   "chapter_en": "3. The Teeth",
-   "chapter_vi": "3. Hàm răng",
+   "chapter_en": "5. The Teeth",
+   "chapter_vi": "5. Hàm răng",
    "music": "tension",
    "cast": [
     {
@@ -432,8 +725,8 @@
   {
    "id": "S06",
    "kind": "board",
-   "chapter_en": "4. Nine Teeth",
-   "chapter_vi": "4. Chín chiếc răng",
+   "chapter_en": "6. Nine Teeth",
+   "chapter_vi": "6. Chín chiếc răng",
    "music": "reflect",
    "columns": [
     "THE RECORD SAYS",
@@ -501,6 +794,172 @@
    ]
   },
   {
+   "id": "S06c",
+   "kind": "cards",
+   "bg": "bark",
+   "music": "reflect",
+   "heading": "THE WILL, 1799",
+   "lines": [
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "There's one more document we need, because it changes how the story ends.",
+     "vi": "Còn một văn bản nữa ta cần xem, vì nó thay đổi cách câu chuyện kết thúc."
+    },
+    {
+     "id": "L082",
+     "mood": "grave",
+     "en": "When Washington died in 1799, three hundred and seventeen enslaved people lived at Mount Vernon.",
+     "vi": "Khi Washington qua đời năm 1799, có ba trăm mười bảy người bị bắt làm nô lệ sống ở Mount Vernon.",
+     "card": {
+      "icon": "hand",
+      "title": "317 people",
+      "sub": "enslaved at Mount Vernon, 1799"
+     }
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "Only a hundred and twenty-three were his own. In his will, he ordered that they be freed after Martha's death.",
+     "vi": "Chỉ một trăm hai mươi ba người là của riêng ông. Trong di chúc, ông ra lệnh trả tự do cho họ sau khi Martha qua đời.",
+     "card": {
+      "icon": "book",
+      "title": "123 to be freed",
+      "sub": "after Martha's death"
+     }
+    },
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "Most of the others belonged to the estate of Martha's first husband. By law, the Washingtons couldn't free them, and they passed to her grandchildren. Families were split.",
+     "vi": "Phần lớn những người còn lại thuộc tài sản của người chồng đầu của Martha. Theo luật, vợ chồng Washington không thể trả tự do cho họ, và họ được chuyển cho các cháu của bà. Nhiều gia đình bị chia cắt.",
+     "card": {
+      "icon": "elder_child",
+      "title": "153 others",
+      "sub": "Custis estate: not freed"
+     }
+    },
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "Martha didn't wait. She signed a deed, and his people became free on January first, 1801. The will also said the elderly were to be supported for life, and children taught to read and write.",
+     "vi": "Martha đã không đợi. Bà ký một văn bản, và những người của ông được tự do vào ngày một tháng Một năm 1801. Di chúc cũng nói người già phải được nuôi dưỡng suốt đời, và trẻ em được dạy đọc, dạy viết."
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "It was more than most men of his class ever did. It also came at the very end of his life, and it left most of the community behind. Both are true.",
+     "vi": "Đó là điều mà phần lớn những người cùng tầng lớp với ông chưa từng làm. Nó cũng đến vào lúc cuối đời ông, và bỏ lại phần lớn cộng đồng phía sau. Cả hai điều đều đúng."
+    }
+   ]
+  },
+  {
+   "id": "S06b",
+   "kind": "stage",
+   "set": "study",
+   "chapter_en": "7. The Man Who Would Not Be King",
+   "chapter_vi": "7. Người không muốn làm vua",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "washington",
+     "x": 0.34,
+     "scale": 0.42
+    },
+    {
+     "char": "merchant",
+     "x": 0.74,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "After all those myths, here is a story that sounds made up, but is in the record.",
+     "vi": "Sau ngần ấy huyền thoại, đây là một câu chuyện nghe như bịa, nhưng có thật trong hồ sơ.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "In May 1782, the war was nearly won, but the officers hadn't been paid. A colonel named Lewis Nicola wrote to Washington, suggesting the country needed a stronger kind of government. Many read it as a hint at a king.",
+     "vi": "Tháng Năm năm 1782, chiến tranh gần như đã thắng, nhưng các sĩ quan chưa được trả lương. Một đại tá tên Lewis Nicola viết thư cho Washington, gợi ý rằng đất nước cần một kiểu chính quyền mạnh hơn. Nhiều người hiểu đó là ám chỉ một vị vua.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L071",
+     "mood": "tense",
+     "en": "Washington answered the same day. No event in the whole war, he wrote, had given him more painful feelings. He told Nicola to banish these thoughts from his mind.",
+     "vi": "Washington trả lời ngay trong ngày. Ông viết rằng trong suốt cuộc chiến, không sự việc nào khiến ông đau lòng hơn. Ông bảo Nicola hãy gạt bỏ những ý nghĩ đó ra khỏi đầu.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L072",
+     "mood": "tense",
+     "en": "Less than a year later, in March 1783, at the army's camp in Newburgh, New York, unpaid officers were talking about turning against Congress.",
+     "vi": "Chưa đầy một năm sau, tháng Ba năm 1783, tại doanh trại quân đội ở Newburgh, New York, các sĩ quan không được trả lương bàn chuyện quay lưng lại với Quốc hội.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.66
+     }
+    },
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "Washington came to speak to them. Partway through, he stopped, and took out a pair of reading glasses. Almost no one had seen him wear them.",
+     "vi": "Washington đến nói chuyện với họ. Đang nói dở, ông dừng lại, và lấy ra một cặp kính đọc sách. Gần như chưa ai từng thấy ông đeo kính.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "hushed",
+     "en": "According to Mount Vernon, he said: Gentlemen, you must pardon me, for I have not only grown gray but almost blind in service to my country.",
+     "vi": "Theo Mount Vernon, ông nói: Thưa các vị, xin thứ lỗi cho tôi, vì tôi không chỉ đã bạc đầu mà còn gần như mù lòa khi phục vụ đất nước.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L092",
+     "mood": "calm",
+     "en": "In December 1783, at Annapolis, he went further. He stood before Congress, handed back his commission as commander, and rode home to Mount Vernon in time for Christmas.",
+     "vi": "Tháng Mười Hai năm 1783, ở Annapolis, ông còn đi xa hơn. Ông đứng trước Quốc hội, trao trả quyền chỉ huy, rồi cưỡi ngựa về Mount Vernon kịp đón Giáng sinh.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.5
+     }
+    },
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "Witnesses said many officers wept. The plot fell apart. And that is the real reason Washington's reputation is so big. Not a cherry tree, but the power he chose to give back.",
+     "vi": "Các nhân chứng kể rằng nhiều sĩ quan đã bật khóc. Âm mưu tan rã. Và đó mới là lý do thật khiến danh tiếng Washington lớn đến vậy. Không phải cây anh đào, mà là quyền lực ông đã chọn trao trả lại.",
+     "act": {
+      "who": 1,
+      "do": "idle"
+     }
+    }
+   ]
+  },
+  {
    "id": "S07",
    "kind": "closingcard",
    "set": "town",
@@ -509,7 +968,7 @@
    "next_en": "Next: how a colonial kitchen worked",
    "cast": [
     {
-     "char": "washington",
+     "char": "washington-1796",
      "x": 0.5,
      "scale": 0.44
     }
@@ -532,6 +991,18 @@
      "vi": "Washington thật đã thua nhiều trận, chịu đau răng hàng chục năm, và sở hữu hơn một trăm nô lệ ở Mount Vernon."
     },
     {
+     "id": "L087",
+     "mood": "calm",
+     "en": "And notice where the myths came from. Almost all of them were written after he died, by people who wanted a hero for children, for churches, or for their own side in politics.",
+     "vi": "Và hãy để ý các huyền thoại đến từ đâu. Hầu hết chúng được viết sau khi ông mất, bởi những người muốn có một người hùng cho trẻ em, cho nhà thờ, hay cho phe chính trị của mình."
+    },
+    {
+     "id": "L088",
+     "mood": "calm",
+     "en": "The real man is easier to check, and harder to love simply. That's probably a good thing.",
+     "vi": "Con người thật thì dễ kiểm chứng hơn, nhưng khó để yêu một cách đơn giản. Có lẽ đó lại là điều tốt."
+    },
+    {
      "id": "L046",
      "mood": "bright",
      "en": "He also did something rare. After the war, he handed his command back to Congress and went home. Mount Vernon calls that his greatest legacy, and it is hard to argue.",
@@ -549,5 +1020,6 @@
     }
    ]
   }
- ]
+ ],
+ "map_details": true
 }

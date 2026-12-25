@@ -440,6 +440,10 @@ class _Builder:
                 d.ellipse([x - 32, y - 26, x + 32, y + 26], fill=_shade(fur, 0.9 + 0.1 * (k % 2)))
             d.polygon([(1012, 556), (1066, 556), (1078, 600), (1052, 640), (1018, 616)], fill=col)  # white stock
             d.line([(1040, 590), (1046, 630)], fill=edge, width=3)
+        elif fa["collar"] == "jabot":  # white neckcloth with a lace ruffle down the shirt front (1790s)
+            d.polygon([(1040, 556), (1100, 556), (1112, 600), (1050, 610)], fill=col)
+            for k, y in enumerate(range(600, 740, 24)):
+                d.ellipse([1092 - k * 3, y - 16, 1146 - k * 3, y + 18], fill=col, outline=edge, width=3)
         else:
             raise ValueError(f"collar {fa['collar']!r}")
 

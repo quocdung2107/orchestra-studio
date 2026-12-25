@@ -1,0 +1,43 @@
+{
+ "id": "CHR-00023",
+ "handle": "washington-1796",
+ "name": "George Washington (president, 1796)",
+ "role": "first President",
+ "period": "1789-1797",
+ "skin": "#E9BE9C",
+ "hair": {
+  "style": "queue",
+  "color": "#E6E0D4"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "hook",
+  "eyes": "narrow",
+  "brows": "angled",
+  "mouth": "line",
+  "facial_hair": null,
+  "blush": true,
+  "collar": "jabot",
+  "collar_color": "cream",
+  "double_chin": false
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#2A2A30",
+  "waistcoat": "#34343C",
+  "shirt": "cream",
+  "buttons": "#55555F"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#2A2A30",
+  "stockings": "ink",
+  "gaiters": null,
+  "shoes": "ink",
+  "buckle": "mustard"
+ },
+ "notes": "Based on Gilbert Stuart's 1796 'Athenaeum' portrait (painted from life, left unfinished; engraved on the one-dollar bill): own hair powdered and tied back, black velvet suit, white neckcloth/jabot, tight-set mouth (dentures). Simplified paper version."
+}

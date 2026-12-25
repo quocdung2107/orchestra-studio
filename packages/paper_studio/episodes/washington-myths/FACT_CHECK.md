@@ -27,3 +27,19 @@ Nhãn: **[mở]** đã mở và đọc · **[tìm]** chỉ thấy trong kết qu
 | Không biết răng đó có vào bộ răng giả của ông không; nha sĩ thời đó thử cấy răng (L041–L042) | Giữ, cần mở JSTOR Daily | [tìm] JSTOR Daily |
 | Hơn 100 người bị bắt làm nô lệ ở Mount Vernon (L045) | Giữ, cần mở (con số chính xác theo năm) | [kiến thức] |
 | Trao lại quyền chỉ huy cho Quốc hội là di sản lớn nhất (L046) | Giữ | [mở] Mount Vernon |
+
+## Bổ sung 26/12/2026: kéo dài lên ~15 phút (S02b, S03b, S03c, S04c, S06b, S06c, thêm dòng ở S03, S04b, S07)
+
+| Khẳng định | Quyết định | Nguồn |
+|---|---|---|
+| Chân dung Athenaeum của Gilbert Stuart, 1796, vẽ trực tiếp, chưa hoàn thành; Stuart bán nhiều bản sao; bản khắc trên tờ 1 đô (S02b) | Giữ; nhân vật `washington-1796` (CHR-00023) dựa theo tranh này | [mở] Mount Vernon "Gilbert Stuart" · NPG (năm 1796, sở hữu chung với MFA Boston) |
+| Weems tự xưng "cựu mục sư quản xứ Mount Vernon", thổi phồng quan hệ với Washington (S03) | Giữ; **không** nói "giáo xứ không tồn tại" (không có nguồn) | [mở] Episcopal Church glossary · Wikipedia (dẫn Furstenberg) |
+| Sinh 1732 ở Popes Creek; lớn lên ở Ferry Farm; Mount Vernon; Trenton 12/1776; Valley Forge 1777–78; Yorktown 1781; tuyên thệ ở New York 1789 (S03b) | Giữ | [kiến thức] NPS / Mount Vernon (sự kiện phổ biến) |
+| Đo đạc: chuyến 1748 lúc 16 tuổi; tuyên thệ người đo đạc quận Culpeper 1749 lúc 17; gần 200 lần đo, >60.000 mẫu Anh đến 1752 (S03c) | Giữ | [mở] Mount Vernon "Surveyor" |
+| John Hanson: chủ tịch Quốc hội theo Điều khoản Hợp bang từ 1781, không phải người đầu tiên giữ chức, không có quyền hành pháp (S04b) | Giữ | [kiến thức] cần mở trang Senate/NPS |
+| Cầu nguyện ở Valley Forge: in lần đầu 1816 (Weems, lần tái bản 17); nhật ký Snowden lẫn chi tiết; 1918 ban công viên từ chối dựng bia (S04c) | Giữ; kết luận "có thể ông có cầu nguyện, nhưng cảnh này dựa trên chuyện kể sau" | [mở] ushistory.org Historic Valley Forge |
+| "So help me God": lần đầu xuất hiện ~1854 (Griswold, dựa trên ký ức tuổi thơ của Washington Irving); thư công sứ Pháp Moustier chép lời thề không có câu này (S04c) | Giữ | [mở] History News Network |
+| Thư Lewis Nicola 5/1782 và thư trả lời của Washington ("painful sensations", "banish these thoughts") (S06b) | Giữ; "nhiều người hiểu là ám chỉ một vị vua" | [mở] Founders Online (thư trả lời 22/5/1782) |
+| Newburgh 15/3/1783: cặp kính, câu "grown gray but almost blind", sĩ quan khóc (S06b) | Giữ, nêu tên Mount Vernon | [mở] Mount Vernon blog "Exploring the Newburgh Conspiracy" |
+| Trao trả quyền chỉ huy ở Annapolis 12/1783, về kịp Giáng sinh (S06b) | Giữ | [kiến thức] Mount Vernon (cần mở) |
+| Di chúc 1799: 317 người bị nô lệ hóa; 123 của Washington, tự do sau khi Martha mất; 153 thuộc tài sản Custis; Martha ký giấy, tự do từ 1/1/1801; nuôi người già, dạy trẻ đọc viết (S06c) | Giữ | [mở] Mount Vernon "Washington's 1799 Will" |
