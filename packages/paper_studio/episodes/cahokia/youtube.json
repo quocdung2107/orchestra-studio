@@ -1,0 +1,65 @@
+{
+ "title": "Cahokia: The Forgotten City of Mounds on the Mississippi",
+ "title_vi": "Cahokia: Thành phố gò đất bị lãng quên bên sông Mississippi",
+ "hook": [
+  "Around the year 1100, just east of where St. Louis stands today, thousands of people lived in a city of plazas, houses, cornfields and earthen mounds. Its largest mound rose taller than a ten-story building, and it was built by hand, one basket of soil at a time.",
+  "This was Cahokia, the largest city north of Mexico before Europeans arrived. Two and a half centuries later it was nearly empty. We look at how it was built, how people lived there, the sun calendar of wooden posts, the game of chunkey, why the city emptied out, and the Native nations who count its builders as ancestors."
+ ],
+ "hook_vi": [
+  "Khoảng năm 1100, ngay phía đông chỗ thành phố St. Louis ngày nay, hàng nghìn người sống trong một thành phố có quảng trường, nhà ở, ruộng ngô và những gò đất. Gò lớn nhất cao hơn một tòa nhà mười tầng, và được đắp bằng tay, từng giỏ đất một.",
+  "Đó là Cahokia, thành phố lớn nhất phía bắc Mexico trước khi người châu Âu đến. Hai thế kỷ rưỡi sau, nơi này gần như bỏ trống. Video kể cách họ xây dựng, đời sống ở đó, cuốn lịch mặt trời bằng cột gỗ, trò chơi chunkey, vì sao thành phố vắng dần, và những dân tộc bản địa coi người xây Cahokia là tổ tiên."
+ ],
+ "sources": [
+  {
+   "label": "National Park Service: Cahokia Mounds State Historic Site",
+   "url": "https://www.nps.gov/articles/000/cahokia-mounds-state-historic-site-world-heritage-site.htm"
+  },
+  {
+   "label": "National Geographic: this American Indian metropolis was mysteriously abandoned",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/this-american-indian-metropolis-was-mysteriously-abandoned-archaeologists-want-to-know-why"
+  },
+  {
+   "label": "Encyclopedia.com: Cahokia Mounds",
+   "url": "https://www.encyclopedia.com/places/united-states-and-canada/miscellaneous-us-geography/cahokia-mounds"
+  }
+ ],
+ "note": "Population estimates differ between sources, so we give the range. \"A Day in Cahokia\" is a reconstruction based on objects archaeologists have found. Mound 72 is described without violent imagery, and its interpretation is presented as debated.",
+ "note_vi": "Các nguồn ước tính dân số khác nhau nên video nêu cả khoảng. \"Một ngày ở Cahokia\" là cảnh phỏng dựng dựa trên hiện vật khảo cổ. Gò 72 được kể không kèm hình ảnh bạo lực, và cách hiểu về nó được trình bày là còn tranh cãi.",
+ "tags": [
+  "Cahokia",
+  "Cahokia Mounds",
+  "Monks Mound",
+  "Mississippian culture",
+  "Woodhenge",
+  "chunkey",
+  "Native American history",
+  "ancient cities",
+  "St. Louis history",
+  "archaeology",
+  "American history",
+  "history documentary",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#AmericanHistory",
+  "#Cahokia",
+  "#Archaeology"
+ ],
+ "thumbnail": {
+  "frame_s": 870.1,
+  "char": [
+   "cahokia-woman",
+   "cahokia-man"
+  ],
+  "text": [
+   "AMERICA'S",
+   "FORGOTTEN",
+   "CITY"
+  ],
+  "tag": "AROUND 1100",
+  "accent_lines": [
+   1
+  ]
+ }
+}

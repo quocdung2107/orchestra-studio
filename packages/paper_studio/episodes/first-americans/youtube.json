@@ -1,0 +1,85 @@
+{
+ "title": "Who Were the First Americans? The Ice Age Journey to a New World",
+ "title_vi": "Ai là những người châu Mỹ đầu tiên? Hành trình thời Băng hà đến Tân Thế giới",
+ "hook": [
+  "Footprints pressed into an ancient lakeshore at White Sands, New Mexico, may be 21,000 to 23,000 years old. If that date holds, people were living deep inside North America thousands of years before most textbooks said anyone had arrived.",
+  "So who were the first people to reach the Americas, where did they come from, and how did they cross a world locked in ice? We follow the evidence from the land bridge of Beringia and the mammoth steppe, through ancient DNA, to the rise and fall of the \"Clovis First\" theory, and the sites archaeologists are still arguing about today."
+ ],
+ "hook_vi": [
+  "Những dấu chân in trên bờ hồ cổ ở White Sands, New Mexico, có thể đã 21.000 đến 23.000 năm tuổi. Nếu niên đại này đúng, con người đã sống sâu trong Bắc Mỹ sớm hơn hàng nghìn năm so với điều hầu hết sách giáo khoa từng viết.",
+  "Vậy ai là những người đầu tiên đến châu Mỹ, họ từ đâu tới, và làm sao vượt qua một thế giới bị băng phủ? Chúng ta lần theo bằng chứng từ cầu đất Beringia và thảo nguyên voi ma mút, qua ADN cổ, đến sự lên xuống của thuyết \"Clovis đầu tiên\" và những di chỉ giới khảo cổ vẫn còn tranh luận."
+ ],
+ "sources": [
+  {
+   "label": "USGS: study confirms age of oldest fossil human footprints in North America (2023)",
+   "url": "https://www.usgs.gov/news/national-news-release/study-confirms-age-oldest-fossil-human-footprints-north-america"
+  },
+  {
+   "label": "NOAA Ocean Explorer: Beringia",
+   "url": "https://oceanexplorer.noaa.gov/explorations/09newworld/background/occupation/media/beringia_late_wisconsin.html"
+  },
+  {
+   "label": "Rasmussen et al., Nature 2014: the Anzick (Clovis) genome",
+   "url": "https://www.nature.com/articles/nature13025"
+  },
+  {
+   "label": "Raghavan et al., Nature 2013: Mal'ta genome",
+   "url": "https://www.nature.com/articles/nature12736"
+  },
+  {
+   "label": "Smithsonian: Cooper's Ferry, Idaho",
+   "url": "https://www.smithsonianmag.com/smart-news/idaho-site-shows-humans-were-north-america-16000-years-ago-180973024/"
+  },
+  {
+   "label": "Live Science: the oldest archaeological sites in the Americas",
+   "url": "https://www.livescience.com/archaeology/the-oldest-archaeological-sites-in-the-americas"
+  },
+  {
+   "label": "University of Wyoming: new dating of Monte Verde (2026)",
+   "url": "https://www.uwyo.edu/news/2026/03/uw-led-research-resets-age-of-famous-south-american-archaeological-site.html"
+  },
+  {
+   "label": "Scientific American: Clovis people had company",
+   "url": "https://www.scientificamerican.com/blog/observations/clovis-people-had-company-in-early-colonization-of-the-americas/"
+  }
+ ],
+ "note": "Dates for the oldest sites are still debated; we give the range and say where scholars disagree. The people shown are illustrations, not specific individuals.",
+ "note_vi": "Niên đại của các di chỉ cổ nhất vẫn còn tranh cãi; video nêu khoảng thời gian và nói rõ chỗ các nhà khoa học chưa thống nhất. Nhân vật trong video là hình minh họa, không phải người cụ thể.",
+ "tags": [
+  "first Americans",
+  "peopling of the Americas",
+  "Ice Age",
+  "Beringia",
+  "land bridge",
+  "Clovis",
+  "White Sands footprints",
+  "Monte Verde",
+  "Native American history",
+  "ancient DNA",
+  "prehistory",
+  "American history",
+  "history documentary",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#AmericanHistory",
+  "#IceAge",
+  "#Archaeology"
+ ],
+ "thumbnail": {
+  "frame_s": 144.8,
+  "char": [
+   "hunter",
+   "child"
+  ],
+  "text": [
+   "WHO CAME",
+   "FIRST?"
+  ],
+  "tag": "23,000 YEARS AGO?",
+  "accent_lines": [
+   1
+  ]
+ }
+}

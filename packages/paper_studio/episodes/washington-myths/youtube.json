@@ -1,0 +1,84 @@
+{
+ "title": "George Washington Myths: Cherry Trees, Wooden Teeth, and the Real Man",
+ "title_vi": "Những huyền thoại về George Washington: Cây anh đào, hàm răng gỗ và con người thật",
+ "hook": [
+  "\"I cannot tell a lie. I did cut it with my hatchet.\" It is one of the most famous stories in American history, and as far as anyone can tell, it never happened.",
+  "Where did the cherry tree come from? Were his teeth really wooden? Did he pray alone in the snow at Valley Forge? We trace each myth back to where it started, often a book by Parson Weems written after Washington died, and compare it with what the records say. Along the way we meet the real man: a surveyor and planter, a general who lost many battles, a president with one tooth of his own, an enslaver at Mount Vernon, and the leader who handed power back and went home."
+ ],
+ "hook_vi": [
+  "\"Con không thể nói dối. Con đã chặt nó bằng cái rìu nhỏ của con.\" Đây là một trong những câu chuyện nổi tiếng nhất lịch sử nước Mỹ, và theo những gì ta biết, nó chưa từng xảy ra.",
+  "Chuyện cây anh đào từ đâu ra? Răng ông có thật bằng gỗ? Ông có quỳ cầu nguyện một mình trong tuyết ở Valley Forge? Video lần từng huyền thoại về nơi nó bắt đầu, thường là một cuốn sách của mục sư Weems viết sau khi Washington mất, và so với những gì hồ sơ ghi lại. Trên đường đi, ta gặp con người thật: một người đo đạc đất và chủ đồn điền, một vị tướng thua nhiều trận, một tổng thống chỉ còn một chiếc răng thật, một chủ nô ở Mount Vernon, và một nhà lãnh đạo đã trao lại quyền lực rồi về nhà."
+ ],
+ "sources": [
+  {
+   "label": "National Park Service: George Washington and the cherry tree",
+   "url": "https://www.nps.gov/articles/george-washington-and-the-cherry-tree.htm"
+  },
+  {
+   "label": "Mount Vernon: ten misconceptions about George Washington",
+   "url": "https://mountvernon.org/george-washington/facts/ten-misconceptions-about-washington"
+  },
+  {
+   "label": "Mount Vernon: a history of Washington's dental troubles",
+   "url": "https://www.mountvernon.org/george-washington/facts/a-history-of-washingtons-dental-troubles/"
+  },
+  {
+   "label": "Smithsonian: Washington's teeth were ivory, not wood",
+   "url": "https://www.smithsonianmag.com/smart-news/george-washington-didnt-have-wooden-teeth-they-were-ivory-180953273/"
+  },
+  {
+   "label": "Smithsonian: some stories about George Washington are too good to be true",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/some-stories-about-george-washington-are-too-good-be-true-180968196/"
+  },
+  {
+   "label": "JSTOR Daily: were Washington's teeth taken from enslaved people?",
+   "url": "https://daily.jstor.org/were-george-washingtons-teeth-taken-from-enslaved-people"
+  },
+  {
+   "label": "History.com: did George Washington have wooden teeth?",
+   "url": "https://www.history.com/news/did-george-washington-have-wooden-teeth"
+  }
+ ],
+ "note": "Washington's older character is based on Gilbert Stuart's 1796 portrait, simplified into paper.",
+ "note_vi": "Nhân vật Washington lúc lớn tuổi dựa trên chân dung năm 1796 của Gilbert Stuart, giản lược thành giấy cắt.",
+ "tags": [
+  "George Washington",
+  "Washington myths",
+  "cherry tree",
+  "wooden teeth",
+  "Parson Weems",
+  "Valley Forge",
+  "Mount Vernon",
+  "founding fathers",
+  "Newburgh",
+  "history myths",
+  "American Revolution",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#AmericanHistory",
+  "#GeorgeWashington",
+  "#HistoryMyths"
+ ],
+ "thumbnail": {
+  "frame_s": 195.7,
+  "char": [
+   "washington-1796"
+  ],
+  "text": [
+   "NEVER",
+   "HAPPENED?"
+  ],
+  "tag": "THE WASHINGTON MYTHS",
+  "accent_lines": [
+   1
+  ],
+  "frame_zoom": 1.3,
+  "frame_xy": [
+   0.5,
+   0.45
+  ]
+ }
+}

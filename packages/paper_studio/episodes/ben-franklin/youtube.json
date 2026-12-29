@@ -1,0 +1,85 @@
+{
+ "title": "Benjamin Franklin: How a Runaway Printer Helped Invent a Country",
+ "title_vi": "Benjamin Franklin: Cậu thợ in bỏ trốn đã góp phần lập nên một quốc gia",
+ "hook": [
+  "Philadelphia, summer 1752. A man in his forties flies a homemade silk kite into a storm, with a metal key at the bottom of the wet string. A spark jumps to his knuckle, and he is sure: lightning is electricity.",
+  "That man was Benjamin Franklin, a runaway teenager with almost no schooling who became a printer, writer, scientist, and the most famous American in the world. We follow him from his escape to Philadelphia, through the kite, the lightning rod and the \"Join, or Die\" cartoon, across the Atlantic eight times, to Paris and the alliance that helped win the Revolution. We also look at the hard part: Franklin enslaved people for much of his life, and his last public act was a petition against slavery."
+ ],
+ "hook_vi": [
+  "Philadelphia, mùa hè năm 1752. Một người đàn ông ngoài bốn mươi thả chiếc diều lụa tự làm vào cơn bão, cuối sợi dây ướt treo một chiếc chìa khóa kim loại. Tia lửa nhảy sang đốt ngón tay ông, và ông chắc chắn: sét chính là điện.",
+  "Người đó là Benjamin Franklin, một cậu thiếu niên bỏ trốn gần như không đi học, rồi trở thành thợ in, nhà văn, nhà khoa học và người Mỹ nổi tiếng nhất thế giới. Video theo ông từ lúc trốn đến Philadelphia, qua chiếc diều, cột thu lôi và tranh \"Join, or Die\", tám lần vượt Đại Tây Dương, đến Paris và liên minh giúp cách mạng thắng lợi. Video cũng nói phần khó: Franklin sở hữu nô lệ trong phần lớn cuộc đời, và việc làm công khai cuối cùng của ông là một kiến nghị chống chế độ nô lệ."
+ ],
+ "sources": [
+  {
+   "label": "National Archives, Center for Legislative Archives: Benjamin Franklin",
+   "url": "https://www.archives.gov/legislative/features/franklin"
+  },
+  {
+   "label": "Founders Online: Franklin's papers",
+   "url": "https://founders.archives.gov/volumes/Franklin/01-01"
+  },
+  {
+   "label": "The Franklin Institute: the kite and key experiment",
+   "url": "https://www.fi.edu/en/benjamin-franklin/kite-key-experiment"
+  },
+  {
+   "label": "National Constitution Center: did Franklin really fly his kite?",
+   "url": "https://constitutioncenter.org/blog/the-great-debate-about-if-benjamin-franklin-really-flew-his-kite/"
+  },
+  {
+   "label": "National Constitution Center: the story behind the Join or Die cartoon",
+   "url": "https://constitutioncenter.org/blog/the-story-behind-the-join-or-die-snake-cartoon"
+  },
+  {
+   "label": "Library of Congress: Join, or Die (1754)",
+   "url": "https://memory.loc.gov/item/2002695523/"
+  },
+  {
+   "label": "Franklin's Autobiography (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/cache/epub/148/pg148.html"
+  }
+ ],
+ "note": "Franklin's character is based on Joseph-Siffred Duplessis's 1778 portrait and Charles-Nicolas Cochin's 1777 drawing (engraved by Augustin de Saint-Aubin), simplified into paper.",
+ "note_vi": "Nhân vật Franklin dựa trên chân dung năm 1778 của Joseph-Siffred Duplessis và bản vẽ năm 1777 của Charles-Nicolas Cochin (Augustin de Saint-Aubin khắc), giản lược thành giấy cắt.",
+ "tags": [
+  "Benjamin Franklin",
+  "Ben Franklin",
+  "founding fathers",
+  "kite experiment",
+  "lightning rod",
+  "Join or Die",
+  "Poor Richard",
+  "American Revolution",
+  "Franklin in Paris",
+  "Franklin and slavery",
+  "biography",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#AmericanHistory",
+  "#BenjaminFranklin",
+  "#FoundingFathers"
+ ],
+ "thumbnail": {
+  "frame_s": 15.0,
+  "char": [
+   "franklin"
+  ],
+  "text": [
+   "RUNAWAY",
+   "TO FOUNDER"
+  ],
+  "tag": "BENJAMIN FRANKLIN",
+  "accent_lines": [
+   1
+  ],
+  "glow": "sky_light",
+  "frame_zoom": 1.8,
+  "frame_xy": [
+   0.72,
+   0.3
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "title": "The Real Story of Squanto: How Tisquantum Learned English",
+ "title_vi": "Câu chuyện thật về Squanto: Vì sao Tisquantum biết nói tiếng Anh",
+ "hook": [
+  "March 1621. Half of the Mayflower colonists are already dead when a Native man walks into Plymouth and speaks to them in English. A few days later he returns with someone whose English is even better: Tisquantum, the man the English called Squanto.",
+  "How did he learn English? The answer is a story of kidnapping and survival. In 1614 he was taken by an English captain and sold in Spain. He made his way to London and back across the Atlantic, only to find his village of Patuxet emptied by an epidemic. We follow his journey, his role as interpreter for the Wampanoag leader Ousamequin and the English, the 1621 harvest feast, the dangerous game he played between both sides, and the Wampanoag Nation that is still here today."
+ ],
+ "hook_vi": [
+  "Tháng 3 năm 1621. Một nửa số người đến trên tàu Mayflower đã chết, thì một người bản địa bước vào Plymouth và nói với họ bằng tiếng Anh. Vài ngày sau, ông quay lại cùng một người nói tiếng Anh còn giỏi hơn: Tisquantum, người mà người Anh gọi là Squanto.",
+  "Ông học tiếng Anh ở đâu? Câu trả lời là một câu chuyện về bắt cóc và sống sót. Năm 1614 ông bị một thuyền trưởng người Anh bắt đi và bán ở Tây Ban Nha. Ông tìm đường đến London rồi vượt Đại Tây Dương trở về, chỉ để thấy làng Patuxet của mình đã chết sạch vì dịch bệnh. Video theo hành trình của ông, vai trò thông ngôn giữa thủ lĩnh Wampanoag Ousamequin và người Anh, bữa tiệc mùa gặt năm 1621, ván cờ nguy hiểm ông chơi giữa hai bên, và người Wampanoag vẫn còn đến hôm nay."
+ ],
+ "sources": [
+  {
+   "label": "Plimoth Patuxet Museums: Tisquantum",
+   "url": "https://plimoth.org/yath/unit-3/tisquantum"
+  },
+  {
+   "label": "Pilgrim Hall Museum",
+   "url": "https://www.pilgrimhall.org/?p=1825"
+  },
+  {
+   "label": "University of Kent, Beyond the Spectacle: Tisquantum",
+   "url": "https://research.kent.ac.uk/beyondthespectacle/records/tisquantum-also-known-as-squanto/"
+  },
+  {
+   "label": "World History Encyclopedia: Squanto in the primary sources",
+   "url": "https://www.worldhistory.org/article/1650/squanto-in-the-primary-sources/"
+  },
+  {
+   "label": "Plimoth Patuxet Museums: eyewitness account of the 1621 harvest",
+   "url": "https://plimoth.org/yath/unit-4/eye-witness-account-of-the-1621-harvest-celebration"
+  }
+ ],
+ "note": "No portrait of Tisquantum, Ousamequin or William Bradford exists; their figures are reconstructions. Edward Winslow is drawn after his 1651 portrait, the only Pilgrim painted from life.",
+ "note_vi": "Không có chân dung nào của Tisquantum, Ousamequin hay William Bradford; hình của họ là phỏng dựng. Edward Winslow được vẽ theo chân dung năm 1651, bức duy nhất vẽ một người Pilgrim lúc còn sống.",
+ "tags": [
+  "Squanto",
+  "Tisquantum",
+  "Wampanoag",
+  "Pilgrims",
+  "Plymouth Colony",
+  "Mayflower",
+  "first Thanksgiving",
+  "Massasoit",
+  "Ousamequin",
+  "Patuxet",
+  "Native American history",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#AmericanHistory",
+  "#Squanto",
+  "#NativeHistory"
+ ],
+ "thumbnail": {
+  "frame_s": 15.0,
+  "char": [
+   "tisquantum"
+  ],
+  "text": [
+   "HOW DID HE",
+   "KNOW ENGLISH?"
+  ],
+  "tag": "THE REAL SQUANTO",
+  "accent_lines": [
+   1
+  ]
+ }
+}

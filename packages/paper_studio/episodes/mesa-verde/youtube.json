@@ -1,0 +1,71 @@
+{
+ "title": "Mesa Verde: Why Did People Build Towns Inside the Cliffs?",
+ "title_vi": "Mesa Verde: Vì sao người xưa xây làng trong vách đá?",
+ "hook": [
+  "December 1888. Two cowboys searching for stray cattle look across a canyon in southwest Colorado and see a town tucked under a giant overhang of rock: towers, walls, rows of windows, and not a single person. They called it Cliff Palace. But it wasn't a palace, and it was never lost to the people whose ancestors built it.",
+  "People lived on the Mesa Verde for about seven hundred years, and only moved into the cliffs near the very end. Why build there, and why walk away less than a century later? We look at the farmers of the mesa, how tree rings date their homes, the great drought, and what happened when outsiders arrived, from the collectors of the 1890s to the national park of 1906 and the return of ancestors' remains in 2020."
+ ],
+ "hook_vi": [
+  "Tháng 12 năm 1888. Hai chàng cao bồi đi tìm bò lạc nhìn sang bên kia hẻm núi ở tây nam Colorado và thấy một ngôi làng nép dưới mái đá khổng lồ: tháp, tường, những hàng cửa sổ, không một bóng người. Họ gọi nó là Cliff Palace. Nhưng đó không phải cung điện, và chưa bao giờ \"thất lạc\" với những người có tổ tiên đã xây nó.",
+  "Con người sống trên cao nguyên Mesa Verde khoảng bảy trăm năm, và chỉ dọn vào vách đá ở giai đoạn cuối. Vì sao xây ở đó, và vì sao rời đi chưa đầy một thế kỷ sau? Video kể về những người nông dân trên cao nguyên, cách vân gỗ cho biết tuổi nhà, đợt hạn hán lớn, và chuyện gì xảy ra khi người ngoài đến: từ những người sưu tầm những năm 1890 đến vườn quốc gia năm 1906 và việc trao trả hài cốt tổ tiên năm 2020."
+ ],
+ "sources": [
+  {
+   "label": "National Park Service: Mesa Verde cliff dwellings",
+   "url": "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm"
+  },
+  {
+   "label": "National Park Service: Cliff Palace",
+   "url": "https://www.nps.gov/meve/learn/historyculture/cliff_palace.htm"
+  },
+  {
+   "label": "National Park Service: Mesa Verde National Park",
+   "url": "https://www.nps.gov/articles/mesaverde.htm"
+  },
+  {
+   "label": "NPCA: America's first national park created to protect human history",
+   "url": "https://www.npca.org/articles/1303-america-s-first-national-park-created-to-protect-human-history"
+  },
+  {
+   "label": "U.S. Department of the Interior: return of ancestral remains from Finland",
+   "url": "https://www.doi.gov/pressreleases/trump-administration-finalizes-return-american-indian-ancestral-remains-and-funerary"
+  }
+ ],
+ "note": "The Ancestral Pueblo characters are simplified illustrations. Richard Wetherill and Gustaf Nordenskiöld are drawn after photographs. Why people left is still debated; we present drought as the most widely agreed factor among several.",
+ "note_vi": "Nhân vật người Pueblo cổ là hình minh họa giản lược. Richard Wetherill và Gustaf Nordenskiöld được vẽ theo ảnh chụp. Lý do người xưa rời đi vẫn còn tranh luận; video nêu hạn hán là yếu tố được đồng thuận nhiều nhất trong số nhiều yếu tố.",
+ "tags": [
+  "Mesa Verde",
+  "Cliff Palace",
+  "cliff dwellings",
+  "Ancestral Puebloans",
+  "Mesa Verde National Park",
+  "Richard Wetherill",
+  "Nordenskiöld",
+  "Four Corners",
+  "Colorado history",
+  "Native American history",
+  "archaeology",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#AmericanHistory",
+  "#MesaVerde",
+  "#Archaeology"
+ ],
+ "thumbnail": {
+  "frame_s": 15.0,
+  "char": [
+   "pueblo-woman"
+  ],
+  "text": [
+   "WHY LIVE",
+   "IN A CLIFF?"
+  ],
+  "tag": "MESA VERDE",
+  "accent_lines": [
+   1
+  ]
+ }
+}

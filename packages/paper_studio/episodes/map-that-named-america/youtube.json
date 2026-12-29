@@ -1,0 +1,72 @@
+{
+ "title": "The Map That Named America: How a 1507 Map Gave Two Continents Their Name",
+ "title_vi": "Tấm bản đồ đặt tên cho châu Mỹ: Bản đồ năm 1507 đã đặt tên cho hai lục địa như thế nào",
+ "hook": [
+  "In the Library of Congress there is a map that cost ten million dollars. It is printed on twelve sheets and is about eight feet wide. In one corner, on a thin strip of land floating in the ocean, is a small word: America. It is the first map we know of that uses the name.",
+  "It was made by two men who never crossed the Atlantic, in a small town in France, to honor an explorer who never led an expedition of his own to the New World. How did that happen? We follow Columbus and Vespucci, the mapmakers of Saint-Dié, the name that refused to go away even after its own mapmaker dropped it, the single copy found in a German castle in 1901, and the names the land already had."
+ ],
+ "hook_vi": [
+  "Ở Thư viện Quốc hội Mỹ có một tấm bản đồ giá mười triệu đô la. Nó được in trên mười hai tờ giấy, ghép lại rộng khoảng hai mét rưỡi. Ở một góc, trên một dải đất mỏng giữa đại dương, có một chữ nhỏ: America. Đây là tấm bản đồ đầu tiên ta biết có dùng cái tên này.",
+  "Nó do hai người chưa từng vượt Đại Tây Dương làm ra, ở một thị trấn nhỏ bên Pháp, để vinh danh một nhà thám hiểm chưa từng tự chỉ huy chuyến đi nào tới Tân Thế giới. Chuyện đó xảy ra thế nào? Video đi theo Columbus và Vespucci, những người làm bản đồ ở Saint-Dié, cái tên không chịu biến mất dù chính người vẽ đã bỏ nó, bản duy nhất còn sót được tìm thấy trong một lâu đài Đức năm 1901, và những cái tên vùng đất này đã có từ trước."
+ ],
+ "sources": [
+  {
+   "label": "Library of Congress: press release on the Waldseemüller map (2003)",
+   "url": "https://www.loc.gov/item/prn-03-110/"
+  },
+  {
+   "label": "Library of Congress Information Bulletin: the map that named America (2007)",
+   "url": "https://www.loc.gov/loc/lcib/0706/map.html"
+  },
+  {
+   "label": "VOA: how a 1507 German map became America's birth certificate",
+   "url": "https://www.voanews.com/a/how-a-1507-german-map-became-americas-birth-certificate/3400800.html"
+  },
+  {
+   "label": "History Today",
+   "url": "https://www.historytoday.com/node/55208"
+  }
+ ],
+ "note": "No reliable life portrait of Amerigo Vespucci survives; his figure is a reconstruction after Domenico Ghirlandaio's fresco.",
+ "note_vi": "Không còn chân dung đáng tin nào vẽ Amerigo Vespucci lúc sống; hình của ông là phỏng dựng theo bích họa của Domenico Ghirlandaio.",
+ "tags": [
+  "Waldseemüller map",
+  "map that named America",
+  "Amerigo Vespucci",
+  "Martin Waldseemüller",
+  "Matthias Ringmann",
+  "Saint-Dié",
+  "1507 map",
+  "Library of Congress",
+  "history of maps",
+  "cartography",
+  "Age of Exploration",
+  "Columbus",
+  "American history",
+  "animated history"
+ ],
+ "hashtags": [
+  "#AmericanHistory",
+  "#Maps",
+  "#AgeOfExploration"
+ ],
+ "thumbnail": {
+  "frame_s": 136.0,
+  "char": [
+   "vespucci"
+  ],
+  "text": [
+   "WHO NAMED",
+   "AMERICA?"
+  ],
+  "tag": "SAINT-DIÉ, 1507",
+  "accent_lines": [
+   1
+  ],
+  "frame_zoom": 1.35,
+  "frame_xy": [
+   0.45,
+   0.38
+  ]
+ }
+}

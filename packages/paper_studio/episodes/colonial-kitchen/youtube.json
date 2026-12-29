@@ -1,0 +1,63 @@
+{
+ "title": "A Day in a Colonial Kitchen: Cooking Without a Stove in 1770s Virginia",
+ "title_vi": "Một ngày trong căn bếp thời thuộc địa: Nấu ăn không có bếp lò ở Virginia thập niên 1770",
+ "hook": [
+  "Four o'clock in the morning on a Virginia plantation in the 1770s. In a small brick building behind the main house, someone rakes last night's coals forward and blows until the fire catches. By the time the family wakes, she will have been working for hours.",
+  "Spend a day inside a colonial kitchen: one big open hearth, no stove and no oven door, bread baked in a brick oven, food kept through the year with salt and smoke, sugar from the Caribbean that tied every kitchen to the slave trade, and the question of why big houses built the kitchen out back. Most of all, meet the cooks: on the big plantations they were mostly enslaved, and highly skilled."
+ ],
+ "hook_vi": [
+  "Bốn giờ sáng trên một đồn điền ở Virginia những năm 1770. Trong một gian nhà gạch nhỏ phía sau nhà chính, có người đang cời than từ đêm qua và thổi cho lửa bén. Đến khi gia chủ thức dậy, chị đã làm việc nhiều giờ.",
+  "Dành một ngày trong căn bếp thời thuộc địa: một lò sưởi mở lớn, không bếp lò, không cửa lò nướng, bánh mì nướng trong lò gạch, thức ăn giữ cả năm bằng muối và khói, đường từ vùng Caribbean gắn mọi căn bếp với buôn bán nô lệ, và câu hỏi vì sao nhà giàu đặt bếp ra phía sau. Trên hết là những người nấu bếp: ở các đồn điền lớn, phần đông là người bị bắt làm nô lệ, và họ rất giỏi nghề."
+ ],
+ "sources": [
+  {
+   "label": "U.S. National Library of Medicine: Fire and Freedom, food and enslavement in early America",
+   "url": "https://nlm.nih.gov/exhibition/fireandfreedom/exhibition3.html"
+  },
+  {
+   "label": "Colonial Williamsburg research journal: Kitchens (2007)",
+   "url": "https://research.colonialwilliamsburg.org/Foundation/journal/Summer07/kitchens.cfm"
+  },
+  {
+   "label": "NCpedia: cooking on an open fire",
+   "url": "https://ncpedia.org/node/22218"
+  }
+ ],
+ "note": "The kitchen day is a reconstruction based on historical records and living-history kitchens. Lucy and Nathan are named in Mount Vernon's records.",
+ "note_vi": "Một ngày trong bếp là cảnh phỏng dựng dựa trên tư liệu lịch sử và các bếp tái hiện ở bảo tàng. Lucy và Nathan là tên có trong hồ sơ của Mount Vernon.",
+ "tags": [
+  "colonial kitchen",
+  "colonial cooking",
+  "hearth cooking",
+  "18th century food",
+  "colonial Virginia",
+  "Mount Vernon",
+  "Colonial Williamsburg",
+  "enslaved cooks",
+  "daily life history",
+  "food history",
+  "sugar trade",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#AmericanHistory",
+  "#FoodHistory",
+  "#ColonialAmerica"
+ ],
+ "thumbnail": {
+  "frame_s": 15.0,
+  "char": [
+   "cook"
+  ],
+  "text": [
+   "NO STOVE.",
+   "NO FRIDGE."
+  ],
+  "tag": "COLONIAL VIRGINIA",
+  "accent_lines": [
+   1
+  ]
+ }
+}

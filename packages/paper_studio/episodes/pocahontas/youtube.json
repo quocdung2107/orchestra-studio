@@ -1,0 +1,71 @@
+{
+ "title": "Pocahontas: The Real Story Behind the Legend",
+ "title_vi": "Pocahontas: Câu chuyện thật phía sau huyền thoại",
+ "hook": [
+  "Winter, 1607. Captain John Smith is forced down with his head on a stone, and a young girl, the chief's daughter, throws herself over him to save his life. That's the story, anyway. The only person who ever told it was Smith himself, and he didn't tell it until seventeen years later, after she had died.",
+  "So who was Pocahontas once you take away the legend? We meet the girl called Matoaka and Amonute, her father's world of Tsenacomoco, the early years of Jamestown, the war between the English and the Powhatan, her kidnapping in 1613, her new name Rebecca and her marriage to John Rolfe, her year as a celebrity in London, her death at Gravesend at about twenty-one, and how a legend grew from there."
+ ],
+ "hook_vi": [
+  "Mùa đông năm 1607. Thuyền trưởng John Smith bị ép đầu xuống một phiến đá, và một cô bé, con gái của thủ lĩnh, lao tới che cho ông. Câu chuyện là vậy. Nhưng người duy nhất từng kể nó là chính Smith, và ông chỉ kể mười bảy năm sau, khi cô đã mất.",
+  "Vậy Pocahontas thật sự là ai khi bỏ đi lớp huyền thoại? Video kể về cô bé tên Matoaka và Amonute, thế giới Tsenacomoco của cha cô, những năm đầu của Jamestown, cuộc chiến giữa người Anh và người Powhatan, việc cô bị bắt cóc năm 1613, tên mới Rebecca và cuộc hôn nhân với John Rolfe, một năm làm người nổi tiếng ở London, cái chết ở Gravesend khi khoảng hai mươi mốt tuổi, và huyền thoại đã lớn lên từ đó thế nào."
+ ],
+ "sources": [
+  {
+   "label": "Encyclopedia Virginia (Virginia Humanities): Pocahontas (d. 1617)",
+   "url": "https://encyclopediavirginia.org/entries/pocahontas-d-1617/"
+  },
+  {
+   "label": "National Park Service: Pocahontas",
+   "url": "https://www.nps.gov/people/pocahontas.htm"
+  },
+  {
+   "label": "Smithsonian Magazine: how much do we really know about Pocahontas?",
+   "url": "https://www.smithsonianmag.com/history/how-much-do-we-really-know-about-pocahontas-4206184/"
+  },
+  {
+   "label": "USC Dornsife: a 1616 portrait of Pocahontas",
+   "url": "https://dornsife.usc.edu/news/stories/beyond-disney-a-1616-portrait-of-pocahontas-shows-how-english-colonizers-saw-indigenous-americans/"
+  },
+  {
+   "label": "National Portrait Gallery: Pocahontas, NPG.65.61",
+   "url": "https://npg.si.edu/object/npg_NPG.65.61"
+  }
+ ],
+ "note": "The adult Pocahontas is based on Simon van de Passe's 1616 engraving, the only portrait made in her lifetime. Mattaponi oral history, published in 2007, tells parts of her story differently; we present it alongside the English records.",
+ "note_vi": "Pocahontas lúc trưởng thành dựa trên bản khắc năm 1616 của Simon van de Passe, chân dung duy nhất làm khi bà còn sống. Truyền khẩu của người Mattaponi, xuất bản năm 2007, kể vài phần khác đi; video trình bày song song với hồ sơ của người Anh.",
+ "tags": [
+  "Pocahontas",
+  "Pocahontas true story",
+  "Matoaka",
+  "John Smith",
+  "John Rolfe",
+  "Jamestown",
+  "Powhatan",
+  "Tsenacomoco",
+  "Virginia history",
+  "colonial America",
+  "Native American history",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#AmericanHistory",
+  "#Pocahontas",
+  "#Jamestown"
+ ],
+ "thumbnail": {
+  "frame_s": 15.0,
+  "char": [
+   "pocahontas-1616"
+  ],
+  "text": [
+   "THE REAL",
+   "POCAHONTAS"
+  ],
+  "tag": "BEYOND THE LEGEND",
+  "accent_lines": [
+   1
+  ]
+ }
+}
