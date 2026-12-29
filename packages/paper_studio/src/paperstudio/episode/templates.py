@@ -703,6 +703,12 @@ class TitleCard(Scene):
 class ClosingCard(Stage):
     """The stage, then the end card: title, next episode, subscribe."""
 
+    def keep_boxes(self):  # the end card is painted into the frame, so the camera must not crop it (v2 cut long titles)
+        d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+        half = max(d.textlength(self.sc.get("end_title", ""), font=font("title", 96)),
+                   d.textlength(self.sc.get("next_en", ""), font=font("italic", 52)), 340) / 2 + 40
+        return [*super().keep_boxes(), (self.L(-1)[0], self.dur, (W / 2 - half, 310, W / 2 + half, 700))]
+
     def paint(self, t):
         fr = super().paint(t)
         a0 = self.L(-1)[0]

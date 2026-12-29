@@ -1127,7 +1127,7 @@
    "set": "village",
    "music": "reflect",
    "end_title": "POCAHONTAS",
-   "next_en": "Next: the Chaco Canyon world",
+   "next_en": "Next: more of The American Story",
    "cast": [
     {
      "char": "pocahontas-1616",
@@ -1159,8 +1159,8 @@
     {
      "id": "L089",
      "mood": "bright",
-     "en": "Thanks for watching. Next time on The American Story, we go back west, to the great houses of Chaco Canyon. Subscribe, and come along.",
-     "vi": "Cảm ơn bạn đã xem. Lần tới, ta quay về miền tây, đến những đại gia thất ở hẻm núi Chaco. Hãy đăng ký kênh và cùng đi nhé."
+     "en": "Thanks for watching. Subscribe, and come along for the next chapter of The American Story.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh và cùng đón chương tiếp theo của Câu chuyện nước Mỹ nhé."
     }
    ]
   }
