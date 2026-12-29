@@ -323,8 +323,6 @@ class Closing(Footprints):
             w, h = 340 * pulse, 90 * pulse
             d.rounded_rectangle([bx - w / 2, 640 - h / 2, bx + w / 2, 640 + h / 2], 20, fill=self.c("rust", int(255 * u)))
             d.text((bx, 640), "SUBSCRIBE", font=font("stamp", 64), fill=self.c("cream", int(255 * u)), anchor="mm")
-            d.text((W / 2, 1000), "Test build · narration Kokoro-82M · art made in code",
-                   font=font("type", 26), fill=self.c("parchment", int(200 * u)), anchor="mm")
         return fr
 
 
