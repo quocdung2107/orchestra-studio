@@ -35,13 +35,13 @@ git checkout claude/project-thread-whxck2
 cd packages\paper_studio
 
 # 1) Kiểm tra trước, không đăng nhập, không tải gì
-uv run --extra youtube python -m paperstudio.publish.upload D:\PaperStudio\youtube D:\PaperStudio\videos --dry-run
+uv run --extra youtube python -m paperstudio.publish.upload D:\PaperStudio\youtube D:\PaperStudio\videos --skip EP001 --dry-run
 
-# 2) Thử một tập
-uv run --extra youtube python -m paperstudio.publish.upload D:\PaperStudio\youtube D:\PaperStudio\videos --client-secret D:\PaperStudio\keys\client_secret.json --only EP001
+# 2) Thử một tập (EP001 đã được Dung tự đăng ngày 30/12, nên thử bằng Cahokia)
+uv run --extra youtube python -m paperstudio.publish.upload D:\PaperStudio\youtube D:\PaperStudio\videos --client-secret D:\PaperStudio\keys\client_secret.json --only EPA02
 
-# 3) Phần còn lại
-uv run --extra youtube python -m paperstudio.publish.upload D:\PaperStudio\youtube D:\PaperStudio\videos --client-secret D:\PaperStudio\keys\client_secret.json
+# 3) Phần còn lại, luôn bỏ qua EP001 để không tạo bản trùng
+uv run --extra youtube python -m paperstudio.publish.upload D:\PaperStudio\youtube D:\PaperStudio\videos --client-secret D:\PaperStudio\keys\client_secret.json --skip EP001
 ```
 
 Lần đầu, trình duyệt mở trang đăng nhập Google. Trang này sẽ báo *"Google hasn't verified this app"*. Đây là app của chính Dung, nên bấm **Continue** rồi cho phép quyền quản lý YouTube.

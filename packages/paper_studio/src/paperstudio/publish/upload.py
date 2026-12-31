@@ -1,7 +1,7 @@
 """Upload finished episodes to YouTube as PRIVATE drafts, with everything from the upload pack.
 
   uv run --extra youtube python -m paperstudio.publish.upload <pack_dir> <videos_dir> --client-secret <client_secret.json>
-         [--only EP001,EPA02] [--dry-run]
+         [--only EPA02] [--skip EP001] [--dry-run]
 
 <pack_dir>   the unzipped upload pack: one folder per episode (EP001_first-americans/ ...) holding metadata.json,
              thumbnail_4k.jpg / thumbnail_1280.jpg, subtitles.en.srt, subtitles.vi.srt
@@ -57,11 +57,11 @@ def video_body(meta: dict, desc_en: str, desc_vi: str) -> dict:
     }
 
 
-def plan(pack: Path, videos: Path, only: set[str] | None) -> list[dict]:
+def plan(pack: Path, videos: Path, only: set[str] | None, skip: set[str] | None = None) -> list[dict]:
     items = []
     for ep in sorted(p for p in pack.iterdir() if p.is_dir() and (p / "metadata.json").exists()):
         code = ep.name.split("_")[0]
-        if only and code not in only:
+        if (only and code not in only) or (skip and code in skip):
             continue
         meta = json.loads((ep / "metadata.json").read_text(encoding="utf-8"))
         item = {"code": code, "dir": ep, "video": pick_video(videos, code), "thumb": pick_thumb(ep),
@@ -146,9 +146,10 @@ def main() -> None:
     ap.add_argument("videos", type=Path)
     ap.add_argument("--client-secret", type=Path, default=None)
     ap.add_argument("--only", default=None, help="comma-separated episode codes, e.g. EP001,EPA02")
+    ap.add_argument("--skip", default=None, help="comma-separated codes already on the channel (uploaded by hand)")
     ap.add_argument("--dry-run", action="store_true", help="check files and print the plan; no sign-in, no upload")
     a = ap.parse_args()
-    items = plan(a.pack, a.videos, set(a.only.split(",")) if a.only else None)
+    items = plan(a.pack, a.videos, set(a.only.split(",")) if a.only else None, set(a.skip.split(",")) if a.skip else None)
     state_path = a.pack / "upload_state.json"
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
     for it in items:

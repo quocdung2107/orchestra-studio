@@ -29,3 +29,12 @@ def test_plan_reports_missing(tmp_path):
     vids.mkdir()
     (items,) = plan(tmp_path / "pack", vids, None)
     assert set(items["missing"]) == {"video", "thumb", "subtitles.vi.srt"}
+
+
+def test_plan_skip(tmp_path):
+    for code in ("EP001_a", "EPA02_b"):
+        ep = tmp_path / code
+        ep.mkdir()
+        (ep / "metadata.json").write_text(json.dumps({"title_en": "T", "title_vi": "V", "tags": "a",
+                                                      "description_en": "d", "description_vi": "v"}))
+    assert [i["code"] for i in plan(tmp_path, tmp_path, None, {"EP001"})] == ["EPA02"]
