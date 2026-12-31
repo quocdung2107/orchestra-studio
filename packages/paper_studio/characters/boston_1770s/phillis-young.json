@@ -1,0 +1,16 @@
+{
+ "id": "CHR-00029",
+ "handle": "phillis-young",
+ "name": "Phillis as a child (1761)",
+ "role": "enslaved child, Boston",
+ "period": "1761-1765",
+ "build": "slim",
+ "skin": "#5A3826",
+ "hair": {"style": "crop", "color": "ink"},
+ "headwear": {"type": "none"},
+ "face": {"head_shape": "round", "nose": "button", "eyes": "big", "iris": "#2A1C14", "brows": "arched", "brow_color": "#1A1410",
+          "mouth": "full", "lashes": true, "blush": false, "age": "child"},
+ "outfit": {"type": "dress", "coat": "#B8A98E", "bodice": "#B8A98E", "skirt": "#A89880", "apron": null, "shirt": "cream"},
+ "legs": {"type": "breeches", "stockings": "#5A3826", "shoes": "#5A3826", "buckle": null},
+ "notes": "Reconstruction: no image of her as a child exists. The Wheatleys guessed she was about seven because she was losing her front teeth. Plain shift, barefoot."
+}

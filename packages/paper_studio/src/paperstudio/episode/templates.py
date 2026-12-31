@@ -22,7 +22,7 @@ import math
 
 from PIL import Image, ImageDraw
 
-from . import props
+from . import dressing, props
 from .inserts import icon_image
 from .kit import H, Particles, W, back_out, clamp, cut, ease_out, font, smooth, vertical_gradient, window
 from .scenes import Parallax, Scene, _hills, gesture, idle, walk
@@ -54,6 +54,11 @@ class SetPainter:
         self.par = Parallax()
         self.rain = self.flash = None
         c = scene.c
+        self.extra = {}
+        if dressing.build(self, scene, name):  # v2 dressed set (denser, with ambient life)
+            self.v2 = True
+            return
+        self.v2 = False
         if name in ("town", "harbor", "field", "storm", "mounds", "cliff", "fort", "village", "greathouse"):
             sky = {"town": ("sky_light", "cream"), "harbor": ("sky_light", "parchment"), "field": ("mustard", "cream"),
                    "storm": ("night", "sea_deep"), "mounds": ("mustard", "cream"),
@@ -263,6 +268,18 @@ class SetPainter:
 
     def paint(self, t: float, cam: float, flash: float = 0.0) -> Image.Image:
         fr = self.bg.copy()
+        if self.v2:
+            k = getattr(self, "ships_after", None)
+            if k is not None:
+                self.par.draw(fr, cam, upto=k)
+                dressing.paint_ships(self, fr, t, cam)
+                self.par.draw(fr, cam, start=k)
+            else:
+                self.par.draw(fr, cam)
+            dressing.paint_extras(self, fr, t, cam)
+            if flash > 0:
+                fr.alpha_composite(Image.new("RGBA", fr.size, (235, 240, 255, int(170 * flash))))
+            return fr
         self.par.draw(fr, cam)
         if self.name == "harbor":
             self.ship.paste(fr, (1180 - 0.4 * cam + 20 * math.sin(t * 0.4), 520 + 8 * math.sin(t * 1.1)))

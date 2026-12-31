@@ -1,0 +1,16 @@
+{
+ "id": "CHR-00028",
+ "handle": "phillis-wheatley",
+ "name": "Phillis Wheatley (1773)",
+ "role": "poet, Boston",
+ "period": "1765-1784",
+ "build": "slim",
+ "skin": "#5A3826",
+ "hair": {"style": "bun", "color": "ink"},
+ "headwear": {"type": "mob_cap", "color": "cream", "trim": "ink"},
+ "face": {"head_shape": "oval", "nose": "button", "eyes": "big", "iris": "#2A1C14", "brows": "arched", "brow_color": "#1A1410",
+          "mouth": "full", "lashes": true, "blush": false, "collar": "band", "collar_color": "cream"},
+ "outfit": {"type": "dress", "coat": "#33303A", "bodice": "#33303A", "skirt": "#3A3640", "apron": null, "shirt": "cream"},
+ "legs": {"type": "breeches", "stockings": "cream", "shoes": "ink", "buckle": null},
+ "notes": "After the frontispiece of Poems on Various Subjects (London, 1773), the only portrait of her made in her lifetime: dark dress, white collar, white cap with a dark ribbon. The engraving is often attributed to Scipio Moorhead; that attribution is not certain."
+}

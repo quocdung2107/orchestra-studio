@@ -1,0 +1,15 @@
+{
+ "id": "CHR-00030",
+ "handle": "susanna-wheatley",
+ "name": "Susanna Wheatley",
+ "role": "wife of John Wheatley, Boston",
+ "period": "1761-1774",
+ "build": "average",
+ "skin": "#EBC2A2",
+ "hair": {"style": "bun", "color": "#CFC8BC"},
+ "headwear": {"type": "mob_cap", "color": "cream", "trim": "sea_deep"},
+ "face": {"head_shape": "long", "nose": "straight", "eyes": "narrow", "brows": "normal", "mouth": "thin", "age": "old", "blush": false},
+ "outfit": {"type": "dress", "coat": "sea_deep", "bodice": "sea_deep", "skirt": "#3E5260", "apron": null, "shirt": "cream"},
+ "legs": {"type": "breeches", "stockings": "cream", "shoes": "bark", "buckle": null},
+ "notes": "Reconstruction: no portrait of Susanna Wheatley is known. A prosperous Boston merchant's wife of the 1760s."
+}
