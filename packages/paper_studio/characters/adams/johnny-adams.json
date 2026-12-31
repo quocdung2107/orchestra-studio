@@ -1,0 +1,15 @@
+{
+ "id": "CHR-00077",
+ "handle": "johnny",
+ "name": "John Quincy Adams as a boy (1775)",
+ "role": "eldest son, age 7-9",
+ "period": "1775-1778",
+ "build": "slim",
+ "skin": "#EDC6A6",
+ "hair": {"style": "queue", "color": "#5A402C"},
+ "headwear": {"type": "none"},
+ "face": {"head_shape": "round", "nose": "button", "eyes": "big", "brows": "normal", "mouth": "line", "blush": true, "age": "child"},
+ "outfit": {"type": "coat", "coat": "#4A5A6A", "waistcoat": "#8C7A60", "shirt": "cream", "buttons": "mustard"},
+ "legs": {"type": "breeches", "breeches": "#4A5A6A", "stockings": "cream", "gaiters": null, "shoes": "ink", "buckle": "mustard"},
+ "notes": "Reconstruction of the boy; the earliest portrait of John Quincy Adams (pastel by Isaak Schmidt, 1783) shows him at 16."
+}

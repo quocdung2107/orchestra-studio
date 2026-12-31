@@ -1320,6 +1320,17 @@ def _riverbank(p, scene):
         d.polygon([(0, GROUND - 120), (WIDE, GROUND - 140), (WIDE, GROUND - 100), (0, GROUND - 80)], fill=(120, 140, 70, 255))
         for x in (60, 330, 2300, 2520):
             _cottonwood(d, x, GROUND - 100, 640, c("bark"), PALM, rng)
+        if scene.sc.get("wild"):  # before river towns: dugout canoes pulled up on the bank, a canebrake
+            for x, L in ((1000, 420), (1500, 360)):
+                _dugout(d, x, GROUND - 30, L, c("bark"), _shade(c("bark"), 0.6))
+            for x in range(1800, 2250, 14):
+                h = 150 + (x * 37) % 90
+                d.line([(x, GROUND - 90), (x + 10, GROUND - 90 - h)], fill=(120, 140, 70, 255), width=5)
+                d.polygon([(x + 10, GROUND - 90 - h * 0.7), (x + 50, GROUND - 100 - h * 0.75), (x + 12, GROUND - 84 - h * 0.66)],
+                          fill=(100, 124, 60, 255))
+            p.par.add(_sp(scene, im, 465, 0.3), 0.9)
+            p.ambient.append(Birds(5, 466, (60, 70, 78, 255), y=(120, 360)))
+            return
         d.rectangle([880, GROUND - 40, 1720, GROUND + 40], fill=c("wood"))  # plank landing with bales and barrels
         for x in range(900, 1720, 40):
             d.line([(x, GROUND - 40), (x, GROUND + 40)], fill=_shade(c("wood"), 0.8), width=4)
@@ -1473,11 +1484,281 @@ def _market(p, scene):
     p.ambient.append(Birds(3, 483, (60, 70, 78, 255), y=(120, 300)))
 
 
+def _saltbox(d, x, base, w, h, wall, roof, c):
+    """New England saltbox: two storeys at the front, a long roof sweeping down to one storey at the back,
+    a big central chimney, small-paned sash windows, a plain board door."""
+    d.rectangle([x, base - h, x + w, base], fill=wall)
+    for y in range(int(base - h) + 14, int(base), 16):  # clapboards
+        d.line([(x, y), (x + w, y)], fill=_shade(wall, 0.86), width=2)
+    d.polygon([(x - 14, base - h), (x + w * 0.42, base - h - h * 0.55), (x + w + 60, base - h * 0.45),
+               (x + w + 60, base - h * 0.38), (x + w, base - h * 0.38), (x + w, base - h)], fill=roof)
+    d.rectangle([x + w * 0.36, base - h - h * 0.75, x + w * 0.5, base - h - h * 0.4], fill=_shade(c("rust"), 0.8))
+    d.rectangle([x + w * 0.34, base - h - h * 0.78, x + w * 0.52, base - h - h * 0.72], fill=c("bark"))
+    for r in range(2):
+        for q in (0.12, 0.62, 0.82):
+            _window(d, x + w * q, base - h + 24 + r * h * 0.48, 40, 58, c("cream"), c("sea_deep"))
+    d.rectangle([x + w * 0.38, base - h * 0.42, x + w * 0.5, base], fill=c("bark"))
+    d.rectangle([x + w * 0.36, base - h * 0.45, x + w * 0.52, base - h * 0.42], fill=c("cream"))
+
+
+def _stonewall(d, x0, x1, base, h, col, rng):
+    """Dry-laid New England field wall: irregular grey stones, two courses."""
+    x = x0
+    while x < x1:
+        sw = rng.integers(24, 46)
+        for row in range(2):
+            y = base - (row + 1) * h / 2
+            d.ellipse([x + row * 10, y, x + sw + row * 10, y + h / 2 + 6], fill=_shade(col, rng.uniform(0.8, 1.05)))
+        x += int(sw * 0.85)
+
+
+def _apple(d, x, base, h, bark, leaf, fruit, rng):
+    d.line([(x, base), (x + 6, base - h * 0.55)], fill=bark, width=16)
+    for a in (-0.9, -0.3, 0.4, 1.0):
+        d.line([(x + 6, base - h * 0.5), (x + 6 + math.sin(a) * h * 0.32, base - h * 0.75)], fill=bark, width=7)
+    for k in range(9):
+        cx = x + rng.uniform(-h * 0.38, h * 0.42)
+        cy = base - h * rng.uniform(0.62, 0.98)
+        r = h * rng.uniform(0.16, 0.24)
+        d.ellipse([cx - r, cy - r * 0.85, cx + r, cy + r * 0.85], fill=_shade(leaf, rng.uniform(0.85, 1.05)))
+    for k in range(7):
+        cx = x + rng.uniform(-h * 0.3, h * 0.34)
+        cy = base - h * rng.uniform(0.62, 0.9)
+        d.ellipse([cx - 7, cy - 7, cx + 7, cy + 7], fill=fruit)
+
+
+def _new_england_farm(p, scene):
+    """Braintree, Massachusetts in the 1770s: Penn's Hill behind, saltbox farmhouses, stone walls, an orchard,
+    cows and sheep in the pasture. Scene flag "battle_smoke": a column of smoke far off over Charlestown (1775)."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=480)
+    im, d = _canvas()
+    pts = [(x, 560 - 120 * math.exp(-((x - 900) / 520) ** 2) - 30 * math.sin(x / 260)) for x in range(0, WIDE + 1, 20)]
+    d.polygon(pts + [(WIDE, H), (0, H)], fill=c("teal_grey"))  # Penn's Hill and the blue hills
+    if scene.sc.get("battle_smoke"):
+        for k in range(9):  # smoke rising and drifting over the far shore (Charlestown burning)
+            r = 40 + k * 22
+            d.ellipse([1250 + k * 30 - r, 520 - k * 55 - r * 0.6, 1250 + k * 30 + r, 520 - k * 55 + r * 0.6],
+                      fill=(110, 104, 100, 200 - k * 12))
+        d.rectangle([1050, 545, 1550, 580], fill=c("sea_deep"))  # the harbour glinting far off
+        for x in range(1180, 1320, 22):
+            d.polygon([(x, 548), (x + 8, 520), (x + 16, 548)], fill=(214, 110, 60, 230))
+    p.par.add(_sp(scene, im, 481), 0.12)
+    im, d = _canvas()
+    rng = np.random.default_rng(482)
+    pts = [(x, 700 - 25 * math.sin(x / 330 + 0.5)) for x in range(0, WIDE + 1, 20)]
+    d.polygon(pts + [(WIDE, H), (0, H)], fill=(150, 162, 104, 255))
+    for y in range(720, 800, 18):  # mown strips
+        d.line([(0, y), (WIDE, y - 10)], fill=(138, 150, 94, 255), width=3)
+    _saltbox(d, 420, 760, 300, 190, (152, 120, 92, 255), c("ink"), c)  # the farmhouse
+    _saltbox(d, 860, 750, 260, 170, (130, 104, 82, 255), c("ink"), c)  # the next house along the road
+    d.rectangle([1300, 620, 1560, 760], fill=_shade(c("bark"), 1.1))  # barn
+    d.polygon([(1285, 620), (1430, 540), (1575, 620)], fill=c("ink"))
+    d.rectangle([1395, 660, 1465, 760], fill=c("bark"))
+    for x in range(1700, 2500, 130):
+        _apple(d, x, 770, int(rng.integers(150, 190)), c("bark"), (96, 128, 70, 255), c("rust"), rng)
+    _stonewall(d, 0, WIDE, 790, 34, (150, 148, 140, 255), rng)
+    p.par.add(_sp(scene, im, 483), 0.4)
+    im, d = _canvas()
+    d.polygon([(0, GROUND - 90), (WIDE, GROUND - 110), (WIDE, H), (0, H)], fill=(134, 146, 88, 255))
+    for x in range(0, WIDE, 16):
+        h = 26 + (x * 37) % 34
+        d.line([(x, GROUND - 70), (x + 6, GROUND - 70 - h)], fill=(112, 128, 70, 255), width=4)
+    cream = (240, 232, 216, 255)
+    _animal(im, "cow", 260, GROUND - 52, 0.9, (122, 74, 48, 255), cream, 484)
+    _animal(im, "cow", 2330, GROUND - 60, 0.85, (70, 56, 48, 255), cream, 485, flip=True)
+    for k, x in enumerate((1700, 1880, 2010)):
+        _animal(im, "sheep", x, GROUND - 58 - (k % 2) * 8, 0.62, (200, 190, 170, 255), (236, 230, 216, 255), 486 + k, flip=k == 1)
+    d.rectangle([600, GROUND - 210, 612, GROUND - 60], fill=c("bark"))  # well sweep
+    d.line([(520, GROUND - 260), (720, GROUND - 160)], fill=c("bark"), width=9)
+    d.line([(706, GROUND - 166), (706, GROUND - 80)], fill=c("ink"), width=3)
+    d.rectangle([660, GROUND - 100, 750, GROUND - 60], fill=(150, 148, 140, 255))
+    p.par.add(_sp(scene, im, 487, 0.3), 0.9)
+    p.ambient.append(Birds(5, 488, (60, 70, 78, 255)))
+
+
+def _east_room(p, scene):
+    """The unfinished East Room of the President's House, November 1800: bare plaster and lath, tall windows,
+    one small fire, sawhorses and lumber, and lines of washing hung across the great empty room."""
+    c = scene.c
+    wall = (222, 212, 192, 255)
+    p.bg = vertical_gradient((W, H), wall, _shade(wall, 0.9), scene.bgst, seed=490)
+    d = ImageDraw.Draw(p.bg)
+    rng = np.random.default_rng(491)
+    for k in range(7):  # patches of bare lath where plaster is missing
+        x, y = rng.integers(60, W - 300), rng.integers(80, GROUND - 400)
+        w, h = rng.integers(140, 280), rng.integers(80, 160)
+        d.rectangle([x, y, x + w, y + h], fill=(176, 150, 112, 255))
+        for yy in range(y + 6, y + h, 12):
+            d.line([(x + 4, yy), (x + w - 4, yy)], fill=(140, 112, 80, 255), width=5)
+    for wx in (180, 820, 1460):  # tall windows with bare frames, grey November light
+        d.rectangle([wx, 120, wx + 280, 640], fill=(196, 206, 210, 255))
+        for k in (1, 2):
+            d.line([(wx + 93 * k, 120), (wx + 93 * k, 640)], fill=c("cream"), width=8)
+        for yy in range(200, 640, 90):
+            d.line([(wx, yy), (wx + 280, yy)], fill=c("cream"), width=8)
+        d.rectangle([wx - 14, 108, wx + 294, 652], outline=c("cream"), width=16)
+    d.rectangle([0, GROUND - 120, W, GROUND - 10], fill=_shade(wall, 0.85))  # unfinished dado: rough boards
+    for x in range(0, W, 120):
+        d.line([(x, GROUND - 120), (x, GROUND - 10)], fill=_shade(wall, 0.7), width=3)
+    d.rectangle([0, GROUND - 10, W, H], fill=c("wood"))
+    for y in range(GROUND, H, 30):
+        d.line([(0, y), (W, y)], fill=_shade(c("wood"), 0.82), width=2)
+    # a small fireplace with a low fire
+    d.rectangle([1120, GROUND - 300, 1360, GROUND - 10], fill=(200, 190, 172, 255))
+    d.rectangle([1160, GROUND - 230, 1320, GROUND - 10], fill=(40, 34, 30, 255))
+    d.rectangle([1100, GROUND - 316, 1380, GROUND - 296], fill=c("cream"))
+    p.candles = [(1240, GROUND - 60)]
+    im, d = _canvas()
+    # washing lines strung across the room: sheets, shirts, a petticoat, stockings
+    for y0, x0, x1 in ((300, 40, 1300), (380, 1000, 2550)):
+        d.line([(x0, y0), (x1, y0 + 30)], fill=(90, 80, 70, 255), width=4)
+        x = x0 + 40
+        while x < x1 - 120:
+            yy = y0 + (x - x0) / (x1 - x0) * 30
+            kind = rng.integers(0, 4)
+            col = (244, 240, 230, 255) if kind != 2 else (214, 220, 226, 255)
+            if kind <= 1:  # sheet
+                w = int(rng.integers(150, 230))
+                d.polygon([(x, yy), (x + w, yy + 3), (x + w - 6, yy + 260), (x + 6, yy + 254)], fill=col)
+                d.line([(x + w * 0.5, yy + 4), (x + w * 0.5, yy + 255)], fill=_shade(col, 0.88), width=3)
+            elif kind == 2:  # shirt
+                w = 120
+                d.polygon([(x, yy), (x + w, yy), (x + w + 30, yy + 50), (x + w, yy + 60), (x + w - 6, yy + 170),
+                           (x + 6, yy + 170), (x, yy + 60), (x - 30, yy + 50)], fill=col)
+            else:  # stockings
+                w = 70
+                for q in (0, 34):
+                    d.polygon([(x + q, yy), (x + q + 22, yy), (x + q + 22, yy + 140), (x + q + 34, yy + 160),
+                               (x + q + 6, yy + 162), (x + q, yy + 140)], fill=col)
+            for q in (x + 4, x + w - 10):
+                d.rectangle([q, yy - 8, q + 6, yy + 10], fill=c("bark"))  # pegs
+            x += w + int(rng.integers(30, 70))
+    # builders' leftovers: sawhorses, planks, a ladder, a laundry basket and a copper
+    for sx in (200, 2250):
+        d.line([(sx, GROUND - 120), (sx - 40, GROUND)], fill=c("bark"), width=10)
+        d.line([(sx, GROUND - 120), (sx + 40, GROUND)], fill=c("bark"), width=10)
+        d.line([(sx + 160, GROUND - 120), (sx + 120, GROUND)], fill=c("bark"), width=10)
+        d.line([(sx + 160, GROUND - 120), (sx + 200, GROUND)], fill=c("bark"), width=10)
+        d.rectangle([sx - 30, GROUND - 132, sx + 200, GROUND - 116], fill=c("wood"))
+    d.line([(2050, GROUND), (2160, 200)], fill=c("bark"), width=10)
+    d.line([(2110, GROUND), (2220, 200)], fill=c("bark"), width=10)
+    for k in range(12):
+        y = GROUND - 60 - k * 62
+        d.line([(2058 + (GROUND - y) * 0.14, y), (2118 + (GROUND - y) * 0.14, y)], fill=c("bark"), width=6)
+    d.ellipse([560, GROUND - 90, 760, GROUND - 10], fill=c("ochre"))  # basket
+    for x in range(570, 750, 20):
+        d.line([(x, GROUND - 80), (x + 6, GROUND - 16)], fill=_shade(c("ochre"), 0.8), width=3)
+    d.ellipse([580, GROUND - 120, 740, GROUND - 80], fill=(244, 240, 230, 255))
+    d.ellipse([1650, GROUND - 120, 1810, GROUND - 10], fill=(176, 104, 60, 255))  # copper wash kettle
+    d.ellipse([1650, GROUND - 130, 1810, GROUND - 100], fill=(140, 80, 46, 255))
+    p.par.add(_sp(scene, im, 492, 0.3), 0.6)
+    p.ambient.append(Particles(30, 493, speed=(3, 8), drift=16, size=(1, 2), color=(250, 246, 236), alpha=(40, 90)))
+
+
+def _wattle_house(d, x, base, w, h, wall, thatch, door):
+    """Mississippian house: wattle-and-daub walls on posts, a steep hipped roof of grass thatch."""
+    d.rectangle([x, base - h, x + w, base], fill=wall)
+    for px in range(int(x) + 12, int(x + w), 34):
+        d.line([(px, base - h), (px, base)], fill=_shade(wall, 0.84), width=4)
+    d.polygon([(x - 22, base - h + 6), (x + w * 0.5, base - h - w * 0.7), (x + w + 22, base - h + 6)], fill=thatch)
+    for k in range(1, 5):
+        y = base - h + 6 - k * w * 0.14
+        f = 1 - k * 0.2
+        d.line([(x + w * 0.5 - (w * 0.5 + 22) * f, y), (x + w * 0.5 + (w * 0.5 + 22) * f, y)], fill=_shade(thatch, 0.84), width=3)
+    d.rectangle([x + w * 0.4, base - h * 0.55, x + w * 0.6, base], fill=door)
+
+
+def _mississippian_town(p, scene):
+    """A Mississippian town of the 1540s: a flat-topped earthen mound with the chief's house, a plaza with a
+    chunkey pole, thatched houses, granaries on posts, cornfields. Flags: "palisade" (a log wall with
+    bastion towers, as at Mabila) and "burning" (the town on fire)."""
+    c, st = scene.c, scene.style
+    burning = scene.sc.get("burning", False)
+    top = (150, 120, 110) if burning else st.color("sky_light")
+    p.bg = vertical_gradient((W, H), top, st.color("cream"), scene.bgst, seed=500)
+    im, d = _canvas()
+    rng = np.random.default_rng(501)
+    _treeline(d, 650, c("teal_grey"), 502)
+    p.par.add(_sp(scene, im, 503), 0.12)
+    im, d = _canvas()
+    earth = (150, 120, 80, 255)
+    grass = (128, 140, 82, 255)
+    d.polygon([(0, 720), (WIDE, 712), (WIDE, H), (0, H)], fill=(168, 150, 104, 255))  # the plaza
+    # the great platform mound with log steps and the chief's house on top
+    mx = 1300
+    d.polygon([(mx - 520, 730), (mx - 300, 440), (mx + 300, 440), (mx + 520, 730)], fill=grass)
+    d.polygon([(mx - 300, 440), (mx + 300, 440), (mx + 330, 470), (mx - 330, 470)], fill=_shade(grass, 0.9))
+    d.polygon([(mx - 70, 730), (mx - 40, 440), (mx + 40, 440), (mx + 70, 730)], fill=earth)  # ramp
+    for k in range(12):
+        y = 730 - k * 24
+        hw = 70 - k * 2.6
+        d.line([(mx - hw, y), (mx + hw, y)], fill=c("bark"), width=6)
+    _wattle_house(d, mx - 150, 440, 300, 130, (196, 170, 130, 255), (176, 148, 84, 255), c("ink"))
+    for x in (mx - 230, mx + 220):  # carved posts at the house corners
+        d.rectangle([x, 330, x + 14, 440], fill=c("bark"))
+        d.ellipse([x - 8, 316, x + 22, 340], fill=c("rust"))
+    # a smaller mound with a temple
+    d.polygon([(260, 730), (380, 590), (600, 590), (720, 730)], fill=_shade(grass, 0.95))
+    _wattle_house(d, 410, 590, 160, 80, (180, 156, 120, 255), (160, 130, 76, 255), c("ink"))
+    # chunkey pole and houses round the plaza
+    d.rectangle([1980, 380, 1996, 740], fill=c("bark"))
+    d.polygon([(1968, 380), (2008, 380), (1988, 350)], fill=c("rust"))
+    for k, x in enumerate((60, 820, 1780, 2120, 2380)):
+        _wattle_house(d, x, 760, int(rng.integers(150, 190)), int(rng.integers(80, 110)), (190, 164, 124, 255),
+                      (170, 140, 80, 255), c("ink"))
+    for x in (1660, 2560):  # granary on stilts
+        for q in (0, 70):
+            d.line([(x + q, 760), (x + q, 690)], fill=c("bark"), width=8)
+        d.rectangle([x - 10, 640, x + 80, 690], fill=(184, 160, 120, 255))
+        d.polygon([(x - 22, 644), (x + 35, 590), (x + 92, 644)], fill=(170, 140, 80, 255))
+    tops = [(mx, 300), (490, 520)]
+    if burning:
+        for x in (mx, 490, 900, 1860, 2200):
+            for k in range(6):
+                r = 50 + k * 26
+                d.ellipse([x + k * 14 - r, 420 - k * 60 - r * 0.6, x + k * 14 + r, 420 - k * 60 + r * 0.6],
+                          fill=(80, 74, 72, 190 - k * 22))
+    p.par.add(_sp(scene, im, 504), 0.42)
+    im, d = _canvas()
+    if scene.sc.get("palisade"):  # log palisade plastered with clay, with bastion towers for archers
+        wall = (140, 110, 78, 255)
+        d.rectangle([0, GROUND - 330, WIDE, GROUND - 40], fill=wall)
+        for x in range(0, WIDE, 30):
+            d.polygon([(x, GROUND - 330), (x + 15, GROUND - 360), (x + 30, GROUND - 330)], fill=_shade(wall, 0.85))
+            d.line([(x, GROUND - 330), (x, GROUND - 40)], fill=_shade(wall, 0.78), width=3)
+        for x in (300, 1050, 1800, 2450):
+            d.rectangle([x - 70, GROUND - 470, x + 70, GROUND - 40], fill=_shade(wall, 0.92))
+            d.polygon([(x - 90, GROUND - 470), (x, GROUND - 560), (x + 90, GROUND - 470)], fill=(170, 140, 80, 255))
+            for q in (-30, 18):
+                d.rectangle([x + q, GROUND - 420, x + q + 16, GROUND - 380], fill=c("ink"))  # arrow slits
+        d.rectangle([1380, GROUND - 260, 1520, GROUND - 40], fill=_shade(wall, 0.5))  # the gate
+    else:
+        d.polygon([(0, GROUND - 70), (WIDE, GROUND - 90), (WIDE, H), (0, H)], fill=(150, 150, 90, 255))
+        for x in range(30, 700, 56):
+            _corn(d, x, GROUND - 40, int(rng.integers(170, 230)), (110, 130, 60, 255), (124, 150, 70, 255), c("mustard"))
+        for x in range(1950, WIDE, 56):
+            _corn(d, x, GROUND - 40, int(rng.integers(170, 230)), (110, 130, 60, 255), (124, 150, 70, 255), c("mustard"))
+        for x, r in ((900, 46), (980, 34), (1600, 40)):  # storage jars
+            d.ellipse([x - r, GROUND - 60 - r * 1.5, x + r, GROUND - 50], fill=(150, 98, 64, 255))
+            d.rectangle([x - r * 0.45, GROUND - 70 - r * 1.6, x + r * 0.45, GROUND - 50 - r * 1.3], fill=(130, 84, 54, 255))
+            d.line([(x - r * 0.8, GROUND - 60 - r * 0.8), (x + r * 0.8, GROUND - 60 - r * 0.8)], fill=c("cream"), width=4)
+    d.rectangle([0, GROUND - 40, WIDE, H], fill=(160, 142, 98, 255))
+    p.par.add(_sp(scene, im, 505, 0.3), 0.9)
+    if burning:
+        p.fires = [(x, GROUND - 330) for x in (420, 1180, 2000)] if scene.sc.get("palisade") else [(x, GROUND - 60) for x in (800, 1700)]
+        tops += [(x, y - 40) for x, y in p.fires]
+    p.ambient.append(Smoke(tops, 0.42, (210, 204, 196) if not burning else (90, 84, 80)))
+    p.ambient.append(Birds(3 if burning else 5, 506, (60, 70, 78, 255)))
+
+
 SETS = {"town": _town, "study": _study, "hall": _hall, "harbor": _harbor,
         "longhouses": _village, "lakeshore": _lakeshore, "council": _council,
         "farm": _farm, "museum": _museum,
         "norse_camp": _norse_camp, "greenland": _greenland, "voyage": _voyage,
-        "fleet": _fleet, "deck": _deck, "taino_village": _taino_village, "caribbean_beach": _caribbean_beach, "riverbank": _riverbank, "plains": _plains, "market": _market}
+        "fleet": _fleet, "deck": _deck, "taino_village": _taino_village, "caribbean_beach": _caribbean_beach, "riverbank": _riverbank, "plains": _plains, "market": _market,
+        "new_england_farm": _new_england_farm, "east_room": _east_room,
+        "mississippian_town": _mississippian_town}
 
 
 def paint_ships(p, fr, t, cam):

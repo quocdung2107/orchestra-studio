@@ -1,0 +1,39 @@
+{
+ "title": "Abigail Adams: \"Remember the Ladies\" and the Founder Who Laughed",
+ "title_vi": "Abigail Adams: \"Hãy nhớ đến các quý bà\" và người lập quốc đã bật cười",
+ "hook": [
+  "March 31, 1776. On a farm in Braintree, Massachusetts, Abigail Adams writes to her husband in the Continental Congress: \"Remember the Ladies.\" John Adams writes back: \"I cannot but laugh.\"",
+  "The story of Abigail Adams told through her own letters: a minister's daughter with no schooling, the farm and family she ran through the Revolution, Bunker Hill seen from Penn's Hill, smallpox inoculation and the Declaration read in Boston, her war-bond business, Phoebe Abdee, the boy James and the evening school, Paris and London, the Sedition Act she supported, laundry in the unfinished East Room, and why we still read her."
+ ],
+ "hook_vi": [
+  "Ngày 31 tháng Ba năm 1776. Trên một trang trại ở Braintree, Massachusetts, Abigail Adams viết cho chồng đang dự Quốc hội Lục địa: \"Hãy nhớ đến các quý bà.\" John Adams viết lại: \"Anh không thể nhịn cười.\"",
+  "Câu chuyện về Abigail Adams kể qua chính những lá thư của bà: con gái một mục sư không được đi học, trang trại và gia đình bà gánh vác suốt cuộc Cách mạng, trận Bunker Hill nhìn từ đồi Penn, chủng đậu mùa và bản Tuyên ngôn được đọc ở Boston, việc buôn trái phiếu chiến tranh, Phoebe Abdee, cậu bé James và lớp học buổi tối, Paris và London, Đạo luật Nổi loạn mà bà ủng hộ, quần áo phơi trong Phòng Phía Đông còn dang dở, và lý do ta vẫn đọc bà đến hôm nay."
+ ],
+ "sources": [
+  {"label": "Massachusetts Historical Society, Adams Family Papers: Abigail to John Adams, 31 March 1776", "url": "https://www.masshist.org/digitaladams/archive/doc?id=L17760331aa"},
+  {"label": "Founders Online (National Archives): John to Abigail Adams, 14 April 1776", "url": "https://founders.archives.gov/documents/Adams/04-01-02-0248"},
+  {"label": "Founders Online: Abigail Adams to Mercy Otis Warren, 27 April 1776", "url": "https://founders.archives.gov/documents/Adams/04-01-02-0257"},
+  {"label": "Founders Online: Abigail to John Adams, 21 July 1776 (Declaration read in Boston)", "url": "https://founders.archives.gov/documents/Adams/04-02-02-0033"},
+  {"label": "Founders Online: Abigail to John Adams, 13 February 1797 (James and the evening school)", "url": "https://founders.archives.gov/documents/Adams/04-11-02-0293"},
+  {"label": "Founders Online: Abigail Adams to Abigail Adams Smith, 21 November 1800", "url": "https://founders.archives.gov/documents/Adams/04-14-02-0205"},
+  {"label": "National Park Service, Adams National Historical Park: Abigail Adams (1744-1818)", "url": "https://www.nps.gov/adam/learn/historyculture/abigail-adams-1744-1818.htm"},
+  {"label": "White House Historical Association: Abigail Adams", "url": "https://whitehousehistory.org/bios/abigail-adams"},
+  {"label": "National Women's History Museum: Abigail Smith Adams", "url": "https://www.womenshistory.org/education-resources/biographies/abigail-Adams"}
+ ],
+ "note": "Abigail Adams is drawn after Benjamin Blyth's pastel of about 1766 and Gilbert Stuart's portrait begun in 1800; John Adams after Blyth's companion pastel. No portraits exist of Phoebe Abdee or of John Quincy Adams as a small boy; those are paper reconstructions. Quotations keep the meaning of the letters; spelling is modernised in the narration.",
+ "note_vi": "Abigail Adams được vẽ theo bức phấn màu của Benjamin Blyth khoảng năm 1766 và chân dung Gilbert Stuart bắt đầu vẽ năm 1800; John Adams theo bức phấn màu đi cặp của Blyth. Không có chân dung nào của Phoebe Abdee hay John Quincy Adams lúc nhỏ; các nhân vật ấy là phỏng dựng bằng giấy. Các trích dẫn giữ nguyên ý trong thư; chính tả được hiện đại hóa khi đọc.",
+ "tags": ["Abigail Adams", "Remember the Ladies", "John Adams", "First Lady", "American Revolution", "women's history", "Founders", "Adams family letters", "Phoebe Abdee", "White House history", "American history", "animated history", "paper cutout animation"],
+ "hashtags": ["#AbigailAdams", "#WomensHistory", "#AmericanHistory"],
+ "thumbnail": {
+  "layout": "letter",
+  "frame_s": 30.0,
+  "char": "abigail-young",
+  "char_height": 0.92,
+  "bg": "sea_deep",
+  "dateline": "Braintree, March 31, 1776",
+  "text": ["Remember", "the Ladies"],
+  "tag": "HE LAUGHED.",
+  "seal": "A",
+  "accent": "rust"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "CHR-00074",
+ "handle": "abigail-adams",
+ "name": "Abigail Adams (first lady, c. 1800)",
+ "role": "wife of President John Adams",
+ "period": "1789-1818",
+ "build": "slim",
+ "skin": "#EBC2A2",
+ "hair": {"style": "bun", "color": "#8A7F74"},
+ "headwear": {"type": "mob_cap", "color": "#F4F0E6", "trim": "ink"},
+ "face": {"head_shape": "long", "nose": "straight", "eyes": "narrow", "brows": "normal", "mouth": "thin", "age": "old", "blush": false, "collar": "fichu", "collar_color": "#F4F0E6"},
+ "outfit": {"type": "dress", "coat": "#2E2C30", "bodice": "#2E2C30", "skirt": "#38363A", "apron": null, "shirt": "cream"},
+ "legs": {"type": "breeches", "stockings": "cream", "shoes": "ink", "buckle": null},
+ "notes": "Based on Gilbert Stuart's portrait begun 1800 (finished c. 1815; National Gallery of Art; copy at MHS): an older woman in a white lace cap with a dark ribbon, white kerchief at the neck, dark gown. Simplified paper version."
+}

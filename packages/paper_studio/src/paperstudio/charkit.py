@@ -526,6 +526,17 @@ class _Builder:
             d.polygon([(1040, 556), (1100, 556), (1112, 600), (1050, 610)], fill=col)
             for k, y in enumerate(range(600, 740, 24)):
                 d.ellipse([1092 - k * 3, y - 16, 1146 - k * 3, y + 18], fill=col, outline=edge, width=3)
+        elif fa["collar"] == "pearls":  # low neckline with a choker of pearls (Blyth pastel, 1766)
+            d = ImageDraw.Draw(self.layers["head"])  # round the neck, which belongs to the head layer
+            for j in range(9):  # the visible front of the string, hanging just under the chin
+                a = math.radians(40 + j * 15)
+                px, py = 1015 + 62 * math.cos(a), 560 + 36 * math.sin(a)
+                d.ellipse([px - 15, py - 15, px + 15, py + 15], fill=col, outline=edge, width=3)
+        elif fa["collar"] == "fichu":  # white neck kerchief crossed over the bodice (1780s-1800s)
+            d.polygon([(925, 565), (1120, 565), (1095, 650), (1035, 760), (985, 700), (935, 640)], fill=col)
+            d.line([(1035, 600), (1035, 755)], fill=edge, width=4)
+            d.line([(950, 600), (1030, 690)], fill=edge, width=3)
+            d.line([(1105, 600), (1042, 690)], fill=edge, width=3)
         else:
             raise ValueError(f"collar {fa['collar']!r}")
 

@@ -1,0 +1,15 @@
+{
+ "id": "CHR-00076",
+ "handle": "phoebe",
+ "name": "Phoebe Abdee",
+ "role": "enslaved, later free, in the Smith household",
+ "period": "1760s-1810s",
+ "build": "average",
+ "skin": "#7A5038",
+ "hair": {"style": "bun", "color": "ink"},
+ "headwear": {"type": "mob_cap", "color": "cream", "trim": "rust"},
+ "face": {"head_shape": "oval", "nose": "button", "eyes": "oval", "brows": "normal", "mouth": "full", "lashes": true, "blush": false},
+ "outfit": {"type": "dress", "coat": "#8C6A4A", "bodice": "#8C6A4A", "skirt": "#7A5A3E", "apron": "cream", "shirt": "cream"},
+ "legs": {"type": "breeches", "stockings": "cream", "shoes": "bark", "buckle": null},
+ "notes": "Reconstruction: no portrait is known. Enslaved by Abigail's father, Rev. William Smith; free by 1783; with her husband William Abdee she lived rent-free in the Adams house from 1784."
+}

@@ -197,6 +197,17 @@ def draw_icon(d: ImageDraw.ImageDraw, name: str, st: StylePack, s: int = ICON) -
     elif name == "book":
         d.rectangle([25 * k, 25 * k, 125 * k, 130 * k], fill=_c(st, "sea_deep"))
         d.rectangle([35 * k, 50 * k, 115 * k, 56 * k], fill=_c(st, "mustard"))
+    elif name == "letter":  # folded letter with a red wax seal and a quill
+        P([(12, 40), (138, 40), (138, 125), (12, 125)], cream)
+        L([(12, 40), (75, 90), (138, 40)], _c(st, "wood"), 4)
+        E([62, 80, 90, 106], rust)
+        L([(100, 20), (140, 0)], _c(st, "ink"), 4)
+        P([(96, 26), (146, 2), (124, 30)], _c(st, "parchment"))
+    elif name == "baby":  # swaddled infant
+        E([45, 18, 95, 66], _c(st, "parchment"))
+        P([(38, 60), (102, 60), (112, 132), (28, 132)], cream)
+        L([(36, 84), (104, 96)], _c(st, "sea_deep"), 5)
+        L([(32, 108), (108, 118)], _c(st, "sea_deep"), 5)
     elif name == "salmon":
         E([15, 55, 115, 95], rust)
         P([(110, 75), (145, 50), (145, 100)], rust)

@@ -1,0 +1,15 @@
+{
+ "id": "CHR-00075",
+ "handle": "john-adams",
+ "name": "John Adams (1766)",
+ "role": "lawyer, delegate, later 2nd President",
+ "period": "1764-1784",
+ "build": "stout",
+ "skin": "#EBBF9C",
+ "hair": {"style": "wig", "color": "#E8E2D6"},
+ "headwear": {"type": "none"},
+ "face": {"head_shape": "round", "nose": "button", "eyes": "oval", "brows": "normal", "mouth": "line", "blush": true, "double_chin": true, "collar": "jabot", "collar_color": "cream"},
+ "outfit": {"type": "coat", "coat": "#5A4A3C", "waistcoat": "#6E5B48", "shirt": "cream", "buttons": "mustard"},
+ "legs": {"type": "breeches", "breeches": "#5A4A3C", "stockings": "cream", "gaiters": null, "shoes": "ink", "buckle": "mustard"},
+ "notes": "Based on Benjamin Blyth's companion pastel of John Adams (c. 1766, Massachusetts Historical Society): round face, powdered wig, plain brown coat. Simplified paper version."
+}

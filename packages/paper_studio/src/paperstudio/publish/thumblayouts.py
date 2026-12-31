@@ -8,6 +8,7 @@ Selected with "layout" in the youtube.json thumbnail block (default "classic", t
   evidence  a sharp still (map or object) under a pinned label card and a red circle
   plate     a paper dinner plate piled with food icons beside the hook (food and everyday-life topics)
   banner    a full-bleed sharp still crossed by a tilted torn paper banner carrying the hook (places, maps)
+  letter    a handwritten letter page with the quoted line, a wax seal and quill, the character beside it
   versus    two characters face to face across a torn diagonal between two paper colours (encounters)
 
 Shared keys: "text" (lines), "accent_lines", "tag", "bg" (palette name), "font" (stamp|title|hand|type).
@@ -401,4 +402,62 @@ def layout_plate(spec, frame, figs, style):
     return canvas
 
 
-LAYOUTS = {"cameo": layout_cameo, "document": layout_document, "split": layout_split, "evidence": layout_evidence, "versus": layout_versus, "banner": layout_banner, "plate": layout_plate}
+def layout_letter(spec, frame, figs, style):
+    """A big handwritten letter page with a wax seal and a quill; the hook is the quoted line in a hand font,
+    a short torn tag answers it, the character stands at the side (letters, diaries, speeches)."""
+    canvas = paper_bg(style, spec.get("bg", "sea_deep"), 41)
+    rays(canvas, (W * 0.38, H * 0.5), _col(style, spec.get("ray", "teal")), 20, 9, alpha=36)
+    pw, ph = round(W * 0.6), round(H * 0.86)
+    sheet = paper_bg(style, "parchment", 42, grain=7).resize((pw, ph))
+    d = ImageDraw.Draw(sheet)
+    ink = style.color("bark")
+    rng = random.Random(43)
+    d.text((110, 70), spec.get("dateline", ""), font=font("hand", 120), fill=ink + (220,))
+    y = 260
+    for _ in range(3):  # scribbled lines above the quote
+        x = 110
+        while x < pw - 160:
+            seg = rng.randint(80, 240)
+            d.line([(x + i * 7, y + 16 * math.sin(i * 0.8 + rng.random())) for i in range(seg // 7)], fill=ink + (150,), width=7)
+            x += seg + rng.randint(30, 60)
+        y += 100
+    qy = y + 30
+    for line, f, size in fit_lines(d, spec["text"], "hand", pw - 260, spec.get("size", 420), 200):
+        d.text((130, qy), line, font=f, fill=style.color("ink"))
+        qy += round(size * 1.0)
+    d.line([(130, qy + 10), (pw - 300, qy + 24)], fill=_col(style, spec.get("accent", "rust")) + (255,), width=22)
+    for _ in range(2):
+        x, y = 110, qy + 120
+        while x < pw - 160 and y < ph - 80:
+            seg = rng.randint(80, 240)
+            d.line([(x + i * 7, y + 16 * math.sin(i * 0.8 + rng.random())) for i in range(seg // 7)], fill=ink + (150,), width=7)
+            x += seg + rng.randint(30, 60)
+        qy += 100
+    seal = Image.new("RGBA", (360, 360), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(seal)
+    rc = _col(style, "rust")
+    sd.ellipse([20, 20, 340, 340], fill=rc + (255,))
+    sd.ellipse([70, 70, 290, 290], outline=tuple(max(0, v - 50) for v in rc) + (255,), width=16)
+    sd.text((180, 180), spec.get("seal", "A"), font=font("title", 170), fill=tuple(max(0, v - 60) for v in rc) + (255,), anchor="mm")
+    sheet.alpha_composite(seal, (pw - 420, 60))
+    sheet, _ = paper.paperize(sheet, style, seed=44, shadow=True, roughness=0.6)
+    sheet = sheet.rotate(spec.get("angle", 3), expand=True, resample=Image.BICUBIC)
+    canvas.alpha_composite(sheet, (90, round(H * 0.5 - sheet.height / 2)))
+    qd = ImageDraw.Draw(canvas)  # a quill lying across the corner of the page
+    qx, qy0 = round(W * 0.53), round(H * 0.3)
+    qd.line([(qx, qy0 + 700), (qx + 330, qy0)], fill=style.color("ink") + (255,), width=12)
+    qd.polygon([(qx + 120, qy0 + 420), (qx + 330, qy0 - 20), (qx + 380, qy0 + 60), (qx + 200, qy0 + 450)], fill=style.color("cream") + (255,))
+    if figs:
+        fig = figs[0]
+        k = H * spec.get("char_height", 0.98) / fig.height
+        fig = fig.resize((round(fig.width * k), round(fig.height * k)), Image.LANCZOS)
+        if spec.get("flip", True):
+            fig = fig.transpose(Image.FLIP_LEFT_RIGHT)
+        canvas.alpha_composite(fig, (round(W * spec.get("char_x", 0.82) - fig.width / 2), H - fig.height + 50))
+    if spec.get("tag"):
+        tag_strip(canvas, spec["tag"], style, round(W * spec.get("tag_x", 0.46)), round(H * spec.get("tag_y", 0.8)),
+                  spec.get("tag_color", "rust"), size=spec.get("tag_size", 190))
+    return canvas
+
+
+LAYOUTS = {"cameo": layout_cameo, "document": layout_document, "split": layout_split, "evidence": layout_evidence, "versus": layout_versus, "banner": layout_banner, "plate": layout_plate, "letter": layout_letter}

@@ -1,0 +1,6 @@
+{"id":"CHR-00080","handle":"lady-cofitachequi","name":"The Lady of Cofitachequi","role":"ruler of a chiefdom in South Carolina","period":"1540","build":"slim","skin":"#B47E58",
+ "hair":{"style":"loose","color":"ink"},"headwear":{"type":"none"},
+ "face":{"head_shape":"oval","nose":"straight","eyes":"big","brows":"arched","mouth":"full","lashes":true,"blush":false,"collar":"pearls","collar_color":"#F2EDE2"},
+ "outfit":{"type":"taino","coat":"cream","trim":"mustard","beads":"cream","nagua":true},
+ "legs":{"type":"hide","trousers":"#A87450","shoes":"#A87450","boot_trim":"#A87450","buckle":null},
+ "notes":"Reconstruction: the chronicles say she came by canoe and gave de Soto a string of freshwater pearls from her own neck. Her name is not recorded."}

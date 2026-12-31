@@ -1,0 +1,15 @@
+{
+ "id": "CHR-00073",
+ "handle": "abigail-young",
+ "name": "Abigail Adams (1766)",
+ "role": "wife of John Adams, Braintree",
+ "period": "1764-1784",
+ "build": "slim",
+ "skin": "#EDC6A6",
+ "hair": {"style": "bun", "color": "#3A2A20"},
+ "headwear": {"type": "none"},
+ "face": {"head_shape": "oval", "nose": "straight", "eyes": "big", "brows": "arched", "mouth": "thin", "lashes": true, "blush": true, "collar": "pearls", "collar_color": "#F2EDE2"},
+ "outfit": {"type": "dress", "coat": "#7E93A6", "bodice": "#7E93A6", "skirt": "#6A8094", "apron": null, "shirt": "cream"},
+ "legs": {"type": "breeches", "stockings": "cream", "shoes": "bark", "buckle": null},
+ "notes": "Based on Benjamin Blyth's pastel of c. 1766 (Massachusetts Historical Society), made two years after her marriage: dark hair drawn up without a cap, a string of pearls at the throat, a soft-coloured gown. Dress colour simplified for the paper version."
+}

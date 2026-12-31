@@ -136,6 +136,10 @@ SPECS = {
               "legs": [(95, 160, 128, 24, True), (262, 165, 124, 22, True), (115, 163, 126, 26, False), (282, 168, 122, 24, False)]},
     "caribou": {"box": (420, 400), "ground": 382, "leg": "hoof", "oy": 70,
                 "legs": [(95, 240, 138, 20, True), (262, 242, 136, 19, True), (115, 243, 136, 21, False), (282, 245, 134, 20, False)]},
+    "cow": {"box": (420, 320), "ground": 292, "leg": "hoof",
+            "legs": [(90, 170, 118, 30, True), (270, 172, 116, 28, True), (112, 174, 116, 32, False), (292, 176, 114, 30, False)]},
+    "sheep": {"box": (340, 260), "ground": 240, "leg": "hoof",
+              "legs": [(90, 150, 88, 16, True), (225, 150, 88, 16, True), (108, 152, 88, 17, False), (243, 152, 88, 17, False)]},
 }
 
 
@@ -147,6 +151,8 @@ def leg_image(kind: str, ln: float, wd: float, col, far: bool) -> tuple[Image.Im
     im = Image.new("RGBA", (size * SS, size * SS), (0, 0, 0, 0))
     p = Pen(im)
     base = shade(col, 0.66 if far else 0.86)
+    if kind == "sheep":  # thin dark legs under the fleece
+        base = (70, 60, 54, 255) if far else (92, 80, 70, 255)
     if spec["leg"] == "pillar":  # elephant column: slight taper, round foot, toenails
         p.blob([(c - wd * 0.52, c - wd * 0.3), (c + wd * 0.5, c - wd * 0.3), (c + wd * 0.46, c + ln * 0.55),
                 (c + wd * 0.5, c + ln), (c - wd * 0.54, c + ln), (c - wd * 0.46, c + ln * 0.55)], base, 6)
@@ -433,9 +439,64 @@ def _bear(p, im, col, dark, deep, light, cream, rng):
     p.ell([386, 104, 394, 112], EYE)
 
 
+def _cow(p, im, col, dark, deep, light, cream, rng):
+    """18th-c. New England milk cow: long straight back, bony hips, deep belly, udder, short curved horns."""
+    body = [(48, 112), (70, 86), (120, 84), (200, 88), (262, 84), (300, 76), (320, 70), (352, 74), (384, 96),
+            (398, 132), (392, 150), (372, 154), (350, 132), (330, 150), (310, 186), (250, 196), (150, 194),
+            (88, 186), (58, 160)]
+    p.blob(body, col)
+    m = _mask(im)
+    patches = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    pp = Pen(patches)
+    for cx, cy, rx, ry in ((120, 120, 46, 34), (215, 110, 40, 26), (190, 170, 34, 20), (300, 120, 22, 30)):
+        pp.blob([(cx - rx, cy), (cx - rx * 0.4, cy - ry), (cx + rx * 0.6, cy - ry * 0.8), (cx + rx, cy + ry * 0.1),
+                 (cx + rx * 0.3, cy + ry), (cx - rx * 0.6, cy + ry * 0.8)], cream, 5)
+    patches.putalpha(ImageChops.multiply(patches.getchannel("A"), m))
+    im.alpha_composite(patches)
+    _fur(im, m, shade(col, 0.9), rng, 90, 7, (60, 90, 320, 190), angle=100, spread=20, w=1.4)
+    p.line(spline([(70, 88), (150, 86), (230, 90), (300, 78)], 6), deep, 3)  # backbone line
+    p.ell([66, 92, 98, 116], shade(col, 0.85))  # hip bone
+    # udder with teats
+    p.blob([(150, 186), (196, 186), (204, 210), (176, 220), (148, 208)], (232, 176, 168, 255), 5)
+    for x in (160, 176, 192):
+        p.line([(x, 214), (x, 228)], (214, 150, 144, 255), 4)
+    # head: broad pale muzzle, ears out sideways, short curved horns
+    p.blob([(352, 120), (390, 124), (404, 150), (396, 160), (370, 158), (354, 140)], (236, 196, 180, 255), 5)
+    p.ell([392, 142, 400, 150], EYE)  # nostril
+    p.blob([(322, 84), (300, 74), (296, 88), (318, 96)], shade(col, 0.8), 4)  # ear
+    p.taper([(338, 76), (330, 58), (342, 44)], 9, 4, cream)
+    p.taper([(352, 76), (360, 58), (374, 52)], 9, 4, shade(cream, 0.92))
+    p.eye(356, 100, 5.2, lid=deep)
+    # thin tail with a dark switch
+    p.taper([(52, 108), (40, 140), (38, 176)], 6, 4, dark)
+    p.blob([(30, 172), (46, 172), (46, 200), (34, 202)], deep, 4)
+
+
+def _sheep(p, im, col, dark, deep, light, cream, rng):
+    """Woolly sheep: a round cloud of fleece built from overlapping curls, a dark face and ears."""
+    wool = cream
+    for k in range(46):
+        a = rng.uniform(0, 2 * math.pi)
+        r = rng.uniform(0, 1)
+        cx, cy = 165 + 110 * r * math.cos(a), 105 + 55 * r * math.sin(a)
+        s = rng.uniform(22, 34)
+        p.ell([cx - s, cy - s * 0.9, cx + s, cy + s * 0.9], shade(wool, rng.uniform(0.9, 1.0)))
+    for k in range(60):  # curl marks
+        x, y = rng.uniform(70, 270), rng.uniform(65, 150)
+        p.d.arc([(x - 7) * SS, (y - 6) * SS, (x + 7) * SS, (y + 6) * SS], 200, 340, fill=shade(wool, 0.78),
+                width=int(1.6 * SS))
+    face = (64, 56, 52, 255)
+    p.blob([(268, 70), (300, 62), (326, 84), (330, 118), (314, 130), (290, 120), (272, 98)], face, 6)
+    p.blob([(276, 74), (256, 70), (250, 84), (270, 88)], shade(face, 1.2), 4)  # ear
+    p.ell([280, 52, 318, 82], shade(wool, 0.95))  # topknot of wool
+    p.eye(304, 90, 4.2)
+    p.ell([322, 112, 327, 117], (30, 26, 24, 255))
+    p.taper([(64, 100), (52, 118), (50, 134)], 14, 8, shade(wool, 0.9))  # short tail
+
+
 DRAW = {"mammoth": _mammoth, "mastodon": _mastodon, "bison": _bison, "horse": _horse, "caribou": _caribou,
         "sloth": _sloth, "camel": _camel, "wolf": _wolf, "salmon": _salmon,
-        "lion": _lion, "bear": _bear}
+        "lion": _lion, "bear": _bear, "cow": _cow, "sheep": _sheep}
 
 
 def box(kind: str) -> tuple[int, int]:

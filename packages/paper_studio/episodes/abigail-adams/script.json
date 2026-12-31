@@ -1,0 +1,1478 @@
+{
+ "id": "EP-B11",
+ "slug": "abigail-adams",
+ "status": "draft 2027-01-01, fact-checked (FACT_CHECK.md)",
+ "title_en": "Abigail Adams",
+ "subtitle_en": "Remember the Ladies",
+ "title_vi": "Abigail Adams",
+ "subtitle_vi": "Hãy nhớ đến các quý bà",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "reflect": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "map_details": "water",
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "document",
+   "bg": "parchment",
+   "music": "mystery",
+   "headline": "BRAINTREE · MARCH 31, 1776",
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "In the spring of 1776, a woman on a farm south of Boston sat down to write a letter to her husband.",
+     "vi": "Mùa xuân năm 1776, một người phụ nữ trên một trang trại phía nam Boston ngồi xuống viết thư cho chồng."
+    },
+    {
+     "id": "L002",
+     "mood": "hushed",
+     "en": "He was three hundred miles away in Philadelphia, helping to plan a new country. She had a request about the laws they were going to write.",
+     "vi": "Ông đang ở Philadelphia, cách đó gần năm trăm cây số, cùng mọi người trù tính cho một đất nước mới. Bà có một lời đề nghị về những đạo luật họ sắp viết ra."
+    },
+    {
+     "id": "L003",
+     "mood": "hushed",
+     "en": "Remember the Ladies, she wrote, and be more generous and favourable to them than your ancestors.",
+     "vi": "Hãy nhớ đến các quý bà, bà viết, và hãy rộng lượng, tử tế với họ hơn tổ tiên các ông.",
+     "quote": "Remember the Ladies, and be more generous and favourable to them than your ancestors.",
+     "cite": "Abigail Adams to John Adams, 31 March 1776"
+    },
+    {
+     "id": "L004",
+     "mood": "hushed",
+     "en": "Then she added a warning. If women got no say, they were ready to foment a rebellion of their own.",
+     "vi": "Rồi bà thêm một lời cảnh báo. Nếu phụ nữ không có tiếng nói, họ sẵn sàng nhóm lên một cuộc nổi dậy của riêng mình.",
+     "quote": "...we are determined to foment a Rebelion...",
+     "cite": "the same letter"
+    },
+    {
+     "id": "L005",
+     "mood": "hushed",
+     "en": "Her husband laughed. Literally. His answer began, I cannot but laugh.",
+     "vi": "Chồng bà đã bật cười. Đúng nghĩa đen. Thư trả lời của ông mở đầu bằng câu: tôi không thể nhịn cười.",
+     "quote": "As to your extraordinary Code of Laws, I cannot but laugh.",
+     "cite": "John Adams, 14 April 1776"
+    },
+    {
+     "id": "L006",
+     "mood": "hushed",
+     "en": "Her name was Abigail Adams. And she was much harder to laugh off than he thought.",
+     "vi": "Tên bà là Abigail Adams. Và bà khó bị gạt đi bằng một tràng cười hơn nhiều so với ông tưởng."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "new_england_farm",
+   "music": "theme",
+   "title_en": "Abigail Adams",
+   "subtitle_en": "Remember the Ladies",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "bright",
+     "en": "This is the story of Abigail Adams.",
+     "vi": "Đây là câu chuyện về Abigail Adams."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "mapscene",
+   "center": [
+    -71.0,
+    42.25
+   ],
+   "zoom": 9.0,
+   "music": "reflect",
+   "chapter_en": "1. The Minister's Daughter",
+   "chapter_vi": "1. Con gái ông mục sư",
+   "lines": [
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "She was born Abigail Smith on November 11, 1744, in Weymouth, a small town on the coast of Massachusetts.",
+     "vi": "Bà tên khai sinh là Abigail Smith, chào đời ngày 11 tháng Mười Một năm 1744 ở Weymouth, một thị trấn nhỏ ven biển Massachusetts.",
+     "pin": [
+      "Weymouth",
+      -70.94,
+      42.22
+     ]
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "Her father, William Smith, was the minister of the local church. Her mother, Elizabeth, came from the Quincys, one of the best-known families in the colony.",
+     "vi": "Cha bà, William Smith, là mục sư của nhà thờ địa phương. Mẹ bà, Elizabeth, thuộc dòng họ Quincy, một trong những gia đình danh tiếng nhất thuộc địa."
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "A few miles up the road was Braintree, where she would spend most of her life. And beyond that, Boston.",
+     "vi": "Cách đó vài dặm đường là Braintree, nơi bà sẽ sống gần trọn đời. Và xa hơn nữa là Boston.",
+     "pin": [
+      "Braintree",
+      -71.0,
+      42.25
+     ],
+     "label": "Weymouth to Braintree: about 5 miles"
+    },
+    {
+     "id": "L011",
+     "mood": "calm",
+     "en": "Boston was about ten miles north. Keep this little map in mind. A war is about to land right on top of it.",
+     "vi": "Boston cách khoảng mười sáu cây số về phía bắc. Hãy nhớ tấm bản đồ nhỏ này. Một cuộc chiến sắp ập xuống ngay trên đó.",
+     "pin": [
+      "Boston",
+      -71.06,
+      42.36
+     ],
+     "view": {
+      "center": [
+       -71.0,
+       42.3
+      ],
+      "zoom": 9.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "study",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "abigail-young",
+     "x": 0.42,
+     "scale": 0.4
+    }
+   ],
+   "props": [
+    {
+     "kind": "books",
+     "x": 0.24,
+     "y": 0.7,
+     "line": "L012"
+    },
+    {
+     "kind": "candle",
+     "x": 0.12,
+     "y": 0.62
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L013",
+     "text": "NO SCHOOL FOR GIRLS",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "Abigail never went to school. Hardly any girls did. Boys might go on to college at Harvard. Girls were taught at home, mostly how to run a house.",
+     "vi": "Abigail chưa từng đến trường. Gần như chẳng cô gái nào được đi học. Con trai có thể vào đại học ở Harvard. Con gái thì học ở nhà, chủ yếu là học cách quán xuyến gia đình.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.46
+     }
+    },
+    {
+     "id": "L013",
+     "mood": "bright",
+     "en": "But her father had a library. And Abigail read it. Poetry, history, sermons, plays, essays.",
+     "vi": "Nhưng cha bà có một tủ sách. Và Abigail đã đọc hết. Thơ, sử, bài giảng, kịch, tiểu luận.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "Her spelling stayed wobbly all her life, and she knew it. She later said she regretted not having the education that was kept for men.",
+     "vi": "Chính tả của bà suốt đời vẫn lộn xộn, và bà biết điều đó. Về sau bà nói bà tiếc vì không được hưởng nền giáo dục vốn chỉ dành cho đàn ông."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "portrait",
+   "bg": "sea_deep",
+   "char": "abigail-young",
+   "name": "Abigail Adams",
+   "source": "After the pastel by Benjamin Blyth, about 1766 (Massachusetts Historical Society)",
+   "music": "reflect",
+   "lines": [
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "Here's what she looked like at about twenty-one, two years after her wedding.",
+     "vi": "Đây là dáng vẻ của bà vào khoảng hai mươi mốt tuổi, hai năm sau ngày cưới."
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "A young artist from Salem named Benjamin Blyth drew her in pastel, a kind of soft coloured chalk, around 1766. He drew her husband too, as a matching pair.",
+     "vi": "Một họa sĩ trẻ ở Salem tên Benjamin Blyth vẽ bà bằng phấn màu, khoảng năm 1766. Ông cũng vẽ chồng bà, thành một cặp tranh đôi.",
+     "fact": "Pastel by Benjamin Blyth, c. 1766"
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "Dark hair pulled up, no cap, a string of pearls at her throat, and a very steady gaze. Our paper version follows that picture.",
+     "vi": "Tóc sẫm búi cao, không đội mũ, một chuỗi ngọc trai ở cổ, và ánh nhìn rất vững vàng. Phiên bản giấy của chúng tôi làm theo bức tranh ấy.",
+     "fact": "Dark hair, pearls, no cap"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "new_england_farm",
+   "chapter_en": "2. A Farm in Braintree",
+   "chapter_vi": "2. Trang trại ở Braintree",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "abigail-young",
+     "x": 0.38,
+     "scale": 0.4
+    },
+    {
+     "char": "john-adams",
+     "x": 0.64,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L018",
+     "text": "OCTOBER 25, 1764",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L018",
+     "mood": "warm",
+     "en": "On October 25, 1764, she married a young lawyer from Braintree named John Adams. She was nineteen. He was twenty-eight.",
+     "vi": "Ngày 25 tháng Mười năm 1764, bà kết hôn với một luật sư trẻ ở Braintree tên John Adams. Bà mười chín tuổi. Ông hai mươi tám.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.58
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "warm",
+     "en": "They had already been writing letters to each other for a couple of years. In them she signed herself Diana, and he was Lysander, names out of old poems. Courting by mail, eighteenth-century style.",
+     "vi": "Hai người đã viết thư cho nhau được vài năm. Trong thư bà ký tên Diana, còn ông là Lysander, những cái tên lấy từ thơ cổ. Tán tỉnh qua thư, theo kiểu thế kỷ mười tám.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "They set up house on a small farm in Braintree, in a plain wooden farmhouse right next to the one where John was born. Both houses are still standing.",
+     "vi": "Họ lập gia đình trên một trang trại nhỏ ở Braintree, trong một ngôi nhà gỗ giản dị ngay sát ngôi nhà nơi John chào đời. Cả hai ngôi nhà đến nay vẫn còn."
+    },
+    {
+     "id": "L021",
+     "mood": "warm",
+     "en": "And very soon, there were children.",
+     "vi": "Và chẳng bao lâu sau, những đứa con ra đời."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "cards",
+   "bg": "teal",
+   "music": "warm",
+   "heading": "THE ADAMS CHILDREN",
+   "lines": [
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "Abigail had six pregnancies in about twelve years. Here are the children.",
+     "vi": "Abigail mang thai sáu lần trong khoảng mười hai năm. Đây là những người con của bà."
+    },
+    {
+     "id": "L023",
+     "mood": "warm",
+     "en": "Abigail, called Nabby, born in 1765.",
+     "vi": "Abigail, gọi thân mật là Nabby, sinh năm 1765.",
+     "card": {
+      "icon": "baby",
+      "title": "Nabby",
+      "sub": "born 1765"
+     }
+    },
+    {
+     "id": "L024",
+     "mood": "warm",
+     "en": "John Quincy, born in 1767. One day he would be president himself.",
+     "vi": "John Quincy, sinh năm 1767. Một ngày kia chính cậu sẽ trở thành tổng thống.",
+     "card": {
+      "icon": "baby",
+      "title": "John Quincy",
+      "sub": "born 1767"
+     }
+    },
+    {
+     "id": "L025",
+     "mood": "grave",
+     "en": "Susanna, born in 1768, who died just after her first birthday. Losing a baby was painfully common then, but it was never easy.",
+     "vi": "Susanna, sinh năm 1768, mất ngay sau sinh nhật đầu tiên. Mất con khi đó là chuyện thường gặp đến đau lòng, nhưng chưa bao giờ dễ dàng.",
+     "card": {
+      "icon": "baby",
+      "title": "Susanna",
+      "sub": "1768, died as a baby"
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "calm",
+     "en": "Then Charles in 1770, and Thomas in 1772.",
+     "vi": "Rồi Charles năm 1770, và Thomas năm 1772.",
+     "card": {
+      "icon": "baby",
+      "title": "Charles, Thomas",
+      "sub": "1770 and 1772"
+     }
+    },
+    {
+     "id": "L027",
+     "mood": "grave",
+     "en": "And in the summer of 1777, with John away, a daughter who was stillborn. Abigail went through that labour while writing to a husband who couldn't come home.",
+     "vi": "Và mùa hè năm 1777, khi John vắng nhà, một bé gái chết lưu khi chào đời. Abigail trải qua cơn sinh nở ấy trong khi viết thư cho người chồng không thể về nhà.",
+     "card": {
+      "icon": "letter",
+      "title": "1777",
+      "sub": "a stillborn daughter"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "timeline",
+   "chapter_en": "3. A Marriage by Mail",
+   "chapter_vi": "3. Cuộc hôn nhân qua thư",
+   "music": "reflect",
+   "heading": "JOHN IS AWAY",
+   "lines": [
+    {
+     "id": "L028",
+     "mood": "calm",
+     "en": "John Adams was not home much. As a lawyer he rode from court to court around New England for weeks at a time.",
+     "vi": "John Adams không mấy khi ở nhà. Là luật sư, ông cưỡi ngựa từ tòa án này sang tòa án khác khắp vùng New England, mỗi chuyến kéo dài hàng tuần."
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "Then, in 1774, Massachusetts sent him to Philadelphia, to a meeting of delegates from all the colonies called the Continental Congress.",
+     "vi": "Rồi năm 1774, Massachusetts cử ông đến Philadelphia, dự một cuộc họp của đại biểu tất cả các thuộc địa gọi là Quốc hội Lục địa.",
+     "year": "1774",
+     "label": "John goes to the Continental Congress"
+    },
+    {
+     "id": "L030",
+     "mood": "grave",
+     "en": "From then on, for about ten years, the two of them were apart far more than they were together.",
+     "vi": "Từ đó trở đi, suốt khoảng mười năm, hai người xa nhau nhiều hơn rất nhiều so với lúc ở bên nhau.",
+     "year": "1784",
+     "label": "ten years mostly apart"
+    },
+    {
+     "id": "L031",
+     "mood": "warm",
+     "en": "So they wrote. Long letters, full of news, worries, politics, gossip, and love. Across their whole marriage they wrote more than eleven hundred letters to each other.",
+     "vi": "Vì thế họ viết. Những lá thư dài, đầy tin tức, lo âu, chính trị, chuyện phiếm và tình yêu. Suốt cuộc hôn nhân, họ viết cho nhau hơn một nghìn một trăm lá thư.",
+     "year": "1,100+",
+     "label": "letters between John and Abigail"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "stage",
+   "set": "new_england_farm",
+   "battle_smoke": true,
+   "chapter_en": "4. The View from Penn's Hill",
+   "chapter_vi": "4. Nhìn từ đồi Penn",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "abigail-young",
+     "x": 0.36,
+     "scale": 0.4
+    },
+    {
+     "char": "johnny",
+     "x": 0.5,
+     "scale": 0.27
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L033",
+     "text": "JUNE 17, 1775",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L032",
+     "mood": "tense",
+     "en": "In April 1775, fighting broke out between colonists and British soldiers at Lexington and Concord. The war had come to Massachusetts.",
+     "vi": "Tháng Tư năm 1775, giao tranh nổ ra giữa người dân thuộc địa và lính Anh ở Lexington và Concord. Chiến tranh đã đến Massachusetts."
+    },
+    {
+     "id": "L033",
+     "mood": "tense",
+     "en": "On June 17, the guns started up again, across the water from Boston. That was the battle we call Bunker Hill.",
+     "vi": "Ngày 17 tháng Sáu, tiếng súng lại nổ, bên kia mặt nước đối diện Boston. Đó là trận đánh mà ta gọi là trận Bunker Hill."
+    },
+    {
+     "id": "L034",
+     "mood": "tense",
+     "en": "Abigail took her seven-year-old son, John Quincy, by the hand and climbed Penn's Hill near the farm to watch.",
+     "vi": "Abigail nắm tay cậu con trai bảy tuổi, John Quincy, leo lên đồi Penn gần trang trại để nhìn.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L035",
+     "mood": "grave",
+     "en": "From up there you could see the smoke. The town of Charlestown was on fire.",
+     "vi": "Từ trên đó có thể thấy khói. Thị trấn Charlestown đang bốc cháy.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L036",
+     "mood": "grave",
+     "en": "Among the dead that day was Joseph Warren, a doctor and family friend who had treated the boy's broken finger.",
+     "vi": "Trong số những người chết hôm ấy có Joseph Warren, một bác sĩ và là bạn của gia đình, người từng chữa ngón tay gãy cho cậu bé."
+    },
+    {
+     "id": "L037",
+     "mood": "grave",
+     "en": "John Quincy remembered that day for the rest of his long life. And at home, things were about to get worse.",
+     "vi": "John Quincy nhớ ngày hôm ấy suốt cuộc đời dài của mình. Còn ở nhà, mọi chuyện sắp tệ hơn nữa."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "cards",
+   "bg": "bark",
+   "music": "tension",
+   "heading": "BRAINTREE · 1775",
+   "lines": [
+    {
+     "id": "L038",
+     "mood": "tense",
+     "en": "That summer and autumn, Abigail's world filled up with trouble.",
+     "vi": "Mùa hè và mùa thu năm ấy, thế giới của Abigail ngập trong rắc rối."
+    },
+    {
+     "id": "L039",
+     "mood": "tense",
+     "en": "Soldiers and refugees streamed through Braintree. Some of them slept in her house and ate from her kitchen.",
+     "vi": "Binh lính và người tị nạn đổ qua Braintree. Một số ngủ trong nhà bà và ăn từ gian bếp của bà.",
+     "card": {
+      "icon": "hat",
+      "title": "soldiers",
+      "sub": "and refugees"
+     }
+    },
+    {
+     "id": "L040",
+     "mood": "grave",
+     "en": "Then dysentery swept the town. Abigail nursed her household through it, but her own mother caught it and died in October 1775.",
+     "vi": "Rồi bệnh lỵ quét qua thị trấn. Abigail chăm sóc cả nhà vượt qua nó, nhưng chính mẹ bà mắc bệnh và qua đời vào tháng Mười năm 1775.",
+     "card": {
+      "icon": "cross",
+      "title": "her mother",
+      "sub": "died Oct. 1775"
+     }
+    },
+    {
+     "id": "L041",
+     "mood": "tense",
+     "en": "Prices soared, money lost its value, and goods vanished from the shops. And through all of it, the farm still had to be run.",
+     "vi": "Giá cả tăng vọt, tiền mất giá, hàng hóa biến mất khỏi cửa hiệu. Và giữa tất cả những điều đó, trang trại vẫn phải chạy.",
+     "card": {
+      "icon": "gold",
+      "title": "prices",
+      "sub": "up and up"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "stage",
+   "set": "study",
+   "chapter_en": "5. Remember the Ladies",
+   "chapter_vi": "5. Hãy nhớ đến các quý bà",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "abigail-young",
+     "x": 0.26,
+     "scale": 0.4
+    }
+   ],
+   "props": [
+    {
+     "kind": "candle",
+     "x": 0.08,
+     "y": 0.62
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L045",
+     "kind": "icons",
+     "title": "MARCH 31, 1776",
+     "items": [
+      {
+       "icon": "letter",
+       "label": "Boston is free"
+      },
+      {
+       "icon": "sick",
+       "label": "smallpox"
+      },
+      {
+       "icon": "speech",
+       "label": "the new laws"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "Which brings us back to that letter, in March 1776.",
+     "vi": "Điều đó đưa chúng ta trở lại lá thư kia, tháng Ba năm 1776.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.32
+     }
+    },
+    {
+     "id": "L043",
+     "mood": "bright",
+     "en": "The British army had just sailed out of Boston. Abigail was thrilled, but she still didn't dare go into town, because of smallpox.",
+     "vi": "Quân đội Anh vừa rút khỏi Boston bằng đường biển. Abigail mừng rỡ, nhưng bà vẫn chưa dám vào thị trấn, vì bệnh đậu mùa."
+    },
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "Instead she sent a friend to check on their house there. He found it dirty, but not badly damaged.",
+     "vi": "Thay vào đó bà nhờ một người quen đến xem ngôi nhà của họ ở đó. Ông thấy nhà bẩn thỉu, nhưng không hư hại nặng."
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "The letter is mostly news like that. The famous part is only a few lines, tucked in among everything else.",
+     "vi": "Lá thư phần lớn là những tin như thế. Phần nổi tiếng chỉ là vài dòng, nằm lẫn giữa mọi chuyện khác."
+    },
+    {
+     "id": "L046",
+     "mood": "warm",
+     "en": "She wrote, I long to hear that you have declared an independency. And in the new code of laws, I desire you would remember the ladies.",
+     "vi": "Bà viết: em mong được nghe tin các anh đã tuyên bố độc lập. Và trong bộ luật mới, em mong anh hãy nhớ đến các quý bà.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L047",
+     "mood": "tense",
+     "en": "Do not put such unlimited power into the hands of the husbands, she went on. Remember, all men would be tyrants if they could.",
+     "vi": "Đừng trao quyền lực vô hạn như thế vào tay những người chồng, bà viết tiếp. Hãy nhớ rằng, mọi người đàn ông đều sẽ thành bạo chúa nếu họ có thể."
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "At that time, a married woman in Massachusetts couldn't own property in her own name, sign a contract, or vote. In the eyes of the law, she was folded into her husband.",
+     "vi": "Thời ấy, một người phụ nữ có chồng ở Massachusetts không thể đứng tên tài sản, ký hợp đồng, hay bỏ phiếu. Trước pháp luật, bà bị gộp làm một với chồng."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "board",
+   "music": "mystery",
+   "columns": [
+    "WHAT SHE ASKED",
+    "WHAT SHE DIDN'T"
+   ],
+   "lines": [
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "It's easy to turn this letter into a slogan, so let's be careful about what it actually says.",
+     "vi": "Lá thư này rất dễ bị biến thành một khẩu hiệu, nên hãy cẩn thận xem nó thật sự nói gì."
+    },
+    {
+     "id": "L050",
+     "mood": "calm",
+     "en": "She asked for protection. Laws that would stop husbands from treating wives with cruelty and getting away with it.",
+     "vi": "Bà xin sự bảo vệ. Những đạo luật ngăn người chồng đối xử tàn nhẫn với vợ mà không bị trừng phạt.",
+     "note": {
+      "col": 0,
+      "text": "Protection from cruel husbands"
+     }
+    },
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "She asked that women have some voice, or representation, in laws that bound them.",
+     "vi": "Bà xin cho phụ nữ có chút tiếng nói, hay sự đại diện, trong những đạo luật ràng buộc họ.",
+     "note": {
+      "col": 0,
+      "text": "Some voice in the laws"
+     }
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "She did not ask, in this letter, for women to vote, or to hold office. Most historians are careful not to read that into it.",
+     "vi": "Trong lá thư này, bà không đòi cho phụ nữ được bỏ phiếu hay làm quan. Phần lớn các nhà sử học cẩn thận không suy diễn điều đó từ lá thư.",
+     "note": {
+      "col": 1,
+      "text": "Not a demand for the vote"
+     }
+    },
+    {
+     "id": "L053",
+     "mood": "grave",
+     "en": "And in the same letter she turned the idea of liberty on slavery. She doubted that people who were used to depriving their fellow creatures of their liberty could love liberty as much as they claimed.",
+     "vi": "Và trong cùng lá thư, bà soi ý niệm tự do vào chế độ nô lệ. Bà nghi ngờ rằng những người quen tước đoạt tự do của đồng loại lại có thể yêu tự do nhiều như họ vẫn nói.",
+     "note": {
+      "col": 0,
+      "text": "Liberty and slavery don't fit"
+     }
+    },
+    {
+     "id": "L054",
+     "mood": "grave",
+     "en": "Two years earlier she had written something blunter. I wish most sincerely there was not a slave in the province.",
+     "vi": "Hai năm trước đó, bà đã viết một câu thẳng thừng hơn. Em thật lòng mong trong tỉnh này không còn một người nô lệ nào.",
+     "quote": "I wish most sincerely there was not a slave in the province."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "document",
+   "bg": "night",
+   "music": "tension",
+   "headline": "PHILADELPHIA · APRIL 14, 1776",
+   "lines": [
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "Now, John's answer.",
+     "vi": "Giờ là thư trả lời của John."
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "As to your extraordinary code of laws, I cannot but laugh, he wrote. He teased her that men only had the name of masters.",
+     "vi": "Về bộ luật lạ lùng của em, anh không thể nhịn cười, ông viết. Ông trêu bà rằng đàn ông chỉ có cái danh làm chủ mà thôi.",
+     "quote": "As to your extraordinary Code of Laws, I cannot but laugh.",
+     "cite": "John Adams, 14 April 1776"
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "If they gave that up, he joked, they'd be under the despotism of the petticoat.",
+     "vi": "Ông đùa rằng, nếu buông cả cái danh ấy, đàn ông sẽ phải sống dưới ách chuyên chế của chiếc váy lót.",
+     "quote": "...completely subject us to the Despotism of the Peticoat...",
+     "cite": "the same letter"
+    },
+    {
+     "id": "L058",
+     "mood": "grave",
+     "en": "It was a joke, and a loving one in its way. But it was also a no.",
+     "vi": "Đó là một câu đùa, theo cách của nó cũng đầy yêu thương. Nhưng nó cũng là một lời từ chối."
+    },
+    {
+     "id": "L059",
+     "mood": "tense",
+     "en": "Abigail didn't drop it. To her friend Mercy Otis Warren she complained that John was very saucy to me, in return for a list of female grievances.",
+     "vi": "Abigail không bỏ qua. Bà than với người bạn Mercy Otis Warren rằng John rất hỗn với bà, để đáp lại một danh sách những điều bất bình của phụ nữ."
+    },
+    {
+     "id": "L060",
+     "mood": "tense",
+     "en": "Then she wrote back to John herself. While you are proclaiming peace and goodwill to men, she said, you insist on keeping absolute power over wives.",
+     "vi": "Rồi bà tự viết lại cho John. Trong khi các anh tuyên bố hòa bình và thiện chí cho nhân loại, bà nói, các anh vẫn khăng khăng giữ quyền lực tuyệt đối với người vợ."
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "kind": "stage",
+   "set": "town",
+   "chapter_en": "6. Smallpox and Independence",
+   "chapter_vi": "6. Đậu mùa và Độc lập",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "abigail-young",
+     "x": 0.34,
+     "scale": 0.4
+    },
+    {
+     "char": "johnny",
+     "x": 0.46,
+     "scale": 0.27
+    },
+    {
+     "char": "colonist-worker",
+     "x": 0.7,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L061",
+     "text": "BOSTON · JULY 1776",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L061",
+     "mood": "tense",
+     "en": "That summer, Abigail made a hard decision. She took all four children into Boston to be inoculated against smallpox.",
+     "vi": "Mùa hè năm ấy, Abigail đưa ra một quyết định khó khăn. Bà đưa cả bốn đứa con vào Boston để chủng ngừa bệnh đậu mùa.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "Inoculation meant putting a little real smallpox into a cut in the skin on purpose. You usually got a milder case, and then you were safe for life. But some people died of it.",
+     "vi": "Chủng ngừa khi đó nghĩa là cố ý đưa một chút mầm đậu mùa thật vào một vết rạch trên da. Người ta thường chỉ bị nhẹ hơn, rồi được an toàn suốt đời. Nhưng cũng có người chết vì nó."
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "The whole town seemed to have the same idea. Such a spirit of inoculation never before took place, she wrote.",
+     "vi": "Cả thị trấn dường như cùng chung ý nghĩ ấy. Chưa bao giờ có một cơn sốt chủng ngừa như thế, bà viết.",
+     "act": {
+      "who": 2,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "grave",
+     "en": "Her son Charles had to be inoculated three times before it took. When it finally did, he was badly sick and delirious for days.",
+     "vi": "Cậu con trai Charles phải chủng ba lần mới có tác dụng. Khi cuối cùng bệnh phát ra, cậu ốm nặng và mê sảng nhiều ngày."
+    },
+    {
+     "id": "L065",
+     "mood": "warm",
+     "en": "All four children survived.",
+     "vi": "Cả bốn đứa trẻ đều sống sót."
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "kind": "stage",
+   "set": "town",
+   "music": "bright",
+   "cast": [
+    {
+     "char": "abigail-young",
+     "x": 0.3,
+     "scale": 0.4
+    },
+    {
+     "char": "colonist-worker",
+     "x": 0.55,
+     "scale": 0.4
+    },
+    {
+     "char": "colonial-woman",
+     "x": 0.74,
+     "scale": 0.39,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L067",
+     "text": "JULY 18, 1776",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "And while she was in town with the sick children, she saw something she would never forget.",
+     "vi": "Và trong lúc ở thị trấn với lũ trẻ đang ốm, bà chứng kiến một điều bà không bao giờ quên."
+    },
+    {
+     "id": "L067",
+     "mood": "bright",
+     "en": "On July 18, 1776, Colonel Thomas Crafts stepped out onto the balcony of the State House to read a document that had just arrived from Philadelphia. The Declaration of Independence.",
+     "vi": "Ngày 18 tháng Bảy năm 1776, Đại tá Thomas Crafts bước ra ban công Tòa nhà Nghị viện để đọc một văn kiện vừa từ Philadelphia gửi đến. Bản Tuyên ngôn Độc lập."
+    },
+    {
+     "id": "L068",
+     "mood": "bright",
+     "en": "Great attention was given to every word, she wrote. When he finished, the cry from the balcony was, God save our American States. Then three cheers.",
+     "vi": "Mọi người chăm chú nghe từng chữ, bà viết. Khi ông đọc xong, tiếng hô từ ban công vang lên: Chúa phù hộ các Bang Hoa Kỳ của chúng ta. Rồi ba tràng hoan hô.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "kind": "stage",
+   "set": "new_england_farm",
+   "chapter_en": "7. Abigail the Businesswoman",
+   "chapter_vi": "7. Abigail, người phụ nữ làm kinh tế",
+   "music": "discovery",
+   "cast": [
+    {
+     "char": "abigail-young",
+     "x": 0.42,
+     "scale": 0.4
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L071",
+     "kind": "icons",
+     "title": "HOW SHE KEPT THE FAMILY AFLOAT",
+     "items": [
+      {
+       "icon": "cow",
+       "label": "the farm"
+      },
+      {
+       "icon": "boat",
+       "label": "goods from Europe"
+      },
+      {
+       "icon": "gold",
+       "label": "war bonds"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "For most of the war, Abigail wasn't just minding the farm while her husband was out. She was the one running the family's money.",
+     "vi": "Suốt phần lớn cuộc chiến, Abigail không chỉ trông trang trại khi chồng đi vắng. Bà chính là người lo liệu tiền bạc của cả nhà.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.46
+     }
+    },
+    {
+     "id": "L070",
+     "mood": "bright",
+     "en": "She hired and fired workers, bought land, rented out fields, and paid the taxes. In one letter she joked that she was becoming quite a farmeress.",
+     "vi": "Bà thuê và cho nghỉ việc người làm, mua đất, cho thuê ruộng, và nộp thuế. Trong một lá thư bà đùa rằng mình đang trở thành một bà chủ trại thực thụ."
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "She also ran a small business. John sent her goods from Europe, handkerchiefs, ribbons, cloth, and she sold them at home where they were scarce.",
+     "vi": "Bà còn có một việc buôn bán nhỏ. John gửi cho bà hàng hóa từ châu Âu, khăn tay, ruy băng, vải, và bà bán chúng ở quê nhà, nơi những thứ ấy đang khan hiếm."
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "And she invested in war bonds, the government's IOUs, buying them cheap. The historian Woody Holton has shown that she made the family real money this way, sometimes against John's advice.",
+     "vi": "Và bà đầu tư vào trái phiếu chiến tranh, những giấy nợ của chính quyền, mua với giá rẻ. Nhà sử học Woody Holton đã chỉ ra rằng bà kiếm được tiền thật cho gia đình theo cách này, có khi trái với lời khuyên của John."
+    },
+    {
+     "id": "L073",
+     "mood": "grave",
+     "en": "Legally, though, none of it was hers. Everything a married woman earned belonged to her husband.",
+     "vi": "Tuy nhiên, về mặt pháp lý, chẳng thứ gì trong đó là của bà. Mọi thứ một người phụ nữ có chồng làm ra đều thuộc về chồng."
+    },
+    {
+     "id": "L074",
+     "mood": "warm",
+     "en": "Near the end of her life she wrote a will anyway, leaving her own savings mostly to women in the family. John let it stand.",
+     "vi": "Gần cuối đời, bà vẫn viết một bản di chúc, để lại phần lớn tiền tiết kiệm của mình cho những người phụ nữ trong gia đình. John để bản di chúc ấy có hiệu lực."
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "kind": "stage",
+   "set": "new_england_farm",
+   "chapter_en": "8. Phoebe",
+   "chapter_vi": "8. Phoebe",
+   "music": "reflect",
+   "cast": [
+    {
+     "char": "phoebe",
+     "x": 0.4,
+     "scale": 0.4
+    },
+    {
+     "char": "abigail-young",
+     "x": 0.64,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "There's another woman in this story who's easy to miss. Her name was Phoebe.",
+     "vi": "Có một người phụ nữ khác trong câu chuyện này rất dễ bị bỏ sót. Tên bà là Phoebe."
+    },
+    {
+     "id": "L076",
+     "mood": "grave",
+     "en": "Phoebe had been enslaved by Abigail's own father, the Reverend William Smith. She helped raise Abigail and her sisters.",
+     "vi": "Phoebe từng là nô lệ của chính cha Abigail, mục sư William Smith. Bà góp tay nuôi nấng Abigail và các chị em.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "In 1783, the courts of Massachusetts ruled that slavery couldn't stand under the new state constitution. When William Smith died that year, his will confirmed Phoebe's freedom.",
+     "vi": "Năm 1783, tòa án Massachusetts phán quyết rằng chế độ nô lệ không thể tồn tại theo hiến pháp mới của bang. Khi William Smith qua đời năm ấy, di chúc của ông xác nhận tự do của Phoebe."
+    },
+    {
+     "id": "L078",
+     "mood": "warm",
+     "en": "So when Abigail finally left for Europe the next year, she asked Phoebe and her husband, William Abdee, to live in the Adams house rent-free and look after it.",
+     "vi": "Vì thế, khi Abigail cuối cùng lên đường sang châu Âu năm sau, bà nhờ Phoebe và chồng là William Abdee sống trong nhà Adams mà không phải trả tiền thuê, để trông nom ngôi nhà.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "Abigail's relatives reported that they kept it in good order. Phoebe took in washing and sold vegetables from the garden to support herself.",
+     "vi": "Người thân của Abigail kể lại rằng họ giữ ngôi nhà rất ngăn nắp. Phoebe nhận giặt thuê và bán rau trong vườn để tự nuôi sống mình."
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "We have no picture of Phoebe, so our paper version is a reconstruction. But without her, the Adams farm would have been empty for years.",
+     "vi": "Chúng ta không có bức chân dung nào của Phoebe, nên phiên bản giấy này là một sự tái dựng. Nhưng không có bà, trang trại nhà Adams đã bỏ trống suốt nhiều năm."
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "kind": "stage",
+   "set": "harbor",
+   "chapter_en": "9. Europe",
+   "chapter_vi": "9. Châu Âu",
+   "music": "discovery",
+   "cast": [
+    {
+     "char": "abigail-young",
+     "x": 0.42,
+     "scale": 0.4
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L081",
+     "text": "1784 · ACROSS THE ATLANTIC",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L081",
+     "mood": "tense",
+     "en": "In June 1784, Abigail did something she had dreaded for years. She got on a ship, with Nabby, and crossed the Atlantic to join John.",
+     "vi": "Tháng Sáu năm 1784, Abigail làm một việc bà đã sợ suốt nhiều năm. Bà lên tàu cùng Nabby, vượt Đại Tây Dương để đoàn tụ với John.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.48
+     }
+    },
+    {
+     "id": "L082",
+     "mood": "bright",
+     "en": "She was seasick, the cabin stank, and she promptly started organising the ship's cook.",
+     "vi": "Bà say sóng, khoang tàu hôi hám, và ngay lập tức bà bắt tay vào chấn chỉnh anh đầu bếp trên tàu."
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "They spent about a year in France, near Paris, where she met Benjamin Franklin and Thomas Jefferson, who became a close friend.",
+     "vi": "Họ sống khoảng một năm ở Pháp, gần Paris, nơi bà gặp Benjamin Franklin và Thomas Jefferson, người về sau trở thành một người bạn thân."
+    },
+    {
+     "id": "L084",
+     "mood": "bright",
+     "en": "Then John was named the first American minister to Great Britain. So in 1785 the daughter of a country parson was presented at court to King George the Third, the king her country had just fought. In 1788, after four years abroad, they came home.",
+     "vi": "Rồi John được bổ nhiệm làm công sứ Mỹ đầu tiên tại Anh. Thế là năm 1785, con gái một mục sư vùng quê được đưa vào triều kiến Vua George Đệ Tam, chính vị vua mà đất nước bà vừa đánh bại. Năm 1788, sau bốn năm ở nước ngoài, họ trở về nhà."
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "kind": "stage",
+   "set": "new_england_farm",
+   "chapter_en": "10. The Boy Called James",
+   "chapter_vi": "10. Cậu bé tên James",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "abigail-adams",
+     "x": 0.6,
+     "scale": 0.4,
+     "facing": -1
+    },
+    {
+     "char": "colonist-worker",
+     "x": 0.34,
+     "scale": 0.4
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L085",
+     "text": "QUINCY · FEBRUARY 1797",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "Jump ahead to February 1797. John has just been elected the second president. Abigail is at home in Massachusetts, and a neighbour comes to see her.",
+     "vi": "Hãy nhảy tới tháng Hai năm 1797. John vừa đắc cử tổng thống thứ hai. Abigail đang ở nhà tại Massachusetts, và một người hàng xóm đến gặp bà.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "There was a young free Black man named James who worked for the family. Abigail had sent him to the local evening school to learn to write.",
+     "vi": "Có một chàng trai da đen tự do tên James làm việc cho gia đình. Abigail đã cho cậu đến lớp học buổi tối ở địa phương để học viết."
+    },
+    {
+     "id": "L087",
+     "mood": "tense",
+     "en": "The neighbour, Mr. Faxon, said the other boys wouldn't come if James did. They did not choose to go to school with a Black boy.",
+     "vi": "Người hàng xóm, ông Faxon, nói rằng những cậu trai khác sẽ không đến lớp nếu James đến. Chúng không muốn đi học cùng một cậu bé da đen.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L088",
+     "mood": "tense",
+     "en": "Abigail asked him whether that was the Christian principle of doing to others as we would have others do to us.",
+     "vi": "Abigail hỏi ông rằng phải chăng đó là nguyên tắc Kitô giáo, hãy làm cho người khác điều ta muốn người khác làm cho mình.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L089",
+     "mood": "tense",
+     "en": "The boy is a freeman as much as any of the young men, she said. Would they deny him a chance to earn a living?",
+     "vi": "Cậu bé ấy là người tự do chẳng kém gì bất cứ chàng trai nào, bà nói. Lẽ nào họ lại tước của cậu cơ hội kiếm sống?"
+    },
+    {
+     "id": "L090",
+     "mood": "warm",
+     "en": "And she added that she had not thought it any disgrace to take him into her own parlour and teach him to read and write herself. James went back to school.",
+     "vi": "Và bà nói thêm rằng bà chẳng thấy có gì hổ thẹn khi đưa cậu vào phòng khách nhà mình và tự tay dạy cậu đọc và viết. James trở lại trường học."
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "kind": "timeline",
+   "chapter_en": "11. Mrs. President",
+   "chapter_vi": "11. Phu nhân Tổng thống",
+   "music": "tension",
+   "heading": "THE ADAMS YEARS",
+   "lines": [
+    {
+     "id": "L091",
+     "mood": "calm",
+     "en": "As the president's wife, Abigail was not a quiet hostess. She read the newspapers closely, talked politics with anyone, and her husband leaned on her advice.",
+     "vi": "Là vợ tổng thống, Abigail không phải một bà chủ nhà lặng lẽ. Bà đọc báo rất kỹ, bàn chính trị với bất kỳ ai, và chồng bà dựa vào lời khuyên của bà.",
+     "year": "1797",
+     "label": "John Adams becomes president"
+    },
+    {
+     "id": "L092",
+     "mood": "warm",
+     "en": "Right after he was sworn in, John wrote to her, I never wanted your advice and assistance more in my life.",
+     "vi": "Ngay sau khi tuyên thệ nhậm chức, John viết cho bà: anh chưa bao giờ cần lời khuyên và sự giúp đỡ của em hơn lúc này.",
+     "quote": "I never wanted your Advice and assistance more in my Life."
+    },
+    {
+     "id": "L093",
+     "mood": "tense",
+     "en": "Her opponents didn't like that. Some complained that she had far too much influence over the president.",
+     "vi": "Phe đối lập không thích điều đó. Một số người phàn nàn rằng bà có quá nhiều ảnh hưởng đối với tổng thống."
+    },
+    {
+     "id": "L094",
+     "mood": "grave",
+     "en": "And here's a part of her story that's less comfortable. She strongly supported the Alien and Sedition Acts of 1798, which made it a crime to publish false or scandalous attacks on the government.",
+     "vi": "Và đây là một phần ít dễ chịu hơn trong câu chuyện của bà. Bà ủng hộ mạnh mẽ Đạo luật Ngoại kiều và Nổi loạn năm 1798, đạo luật biến việc đăng những lời công kích sai sự thật hoặc bôi nhọ chính phủ thành một tội.",
+     "year": "1798",
+     "label": "Alien and Sedition Acts"
+    },
+    {
+     "id": "L095",
+     "mood": "grave",
+     "en": "Newspaper editors went to jail under that law. Many historians see it as one of the worst mistakes of John's presidency. Abigail had urged him to crack down on those papers.",
+     "vi": "Nhiều chủ bút đã vào tù theo đạo luật ấy. Nhiều nhà sử học coi đó là một trong những sai lầm tệ nhất trong nhiệm kỳ của John. Còn Abigail từng thúc giục ông mạnh tay với những tờ báo ấy."
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "kind": "stage",
+   "set": "east_room",
+   "chapter_en": "12. Laundry in the East Room",
+   "chapter_vi": "12. Phơi đồ trong Phòng Phía Đông",
+   "music": "bright",
+   "cast": [
+    {
+     "char": "abigail-adams",
+     "x": 0.44,
+     "scale": 0.4
+    },
+    {
+     "char": "phoebe",
+     "x": 0.7,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L096",
+     "text": "WASHINGTON · NOVEMBER 1800",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L096",
+     "mood": "calm",
+     "en": "In November 1800, the government moved to its new capital on the Potomac River, a city that was still mostly mud and tree stumps.",
+     "vi": "Tháng Mười Một năm 1800, chính phủ dời về thủ đô mới bên sông Potomac, một thành phố khi ấy phần lớn vẫn là bùn lầy và gốc cây.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L097",
+     "mood": "bright",
+     "en": "On the way down, Abigail's carriage got lost in the woods after leaving Baltimore.",
+     "vi": "Trên đường xuống đó, cỗ xe ngựa của Abigail bị lạc trong rừng sau khi rời Baltimore."
+    },
+    {
+     "id": "L098",
+     "mood": "calm",
+     "en": "The Adamses were the first family to live in the President's House, what we now call the White House. It wasn't finished.",
+     "vi": "Gia đình Adams là gia đình đầu tiên sống trong Dinh Tổng thống, nơi ngày nay ta gọi là Nhà Trắng. Nó chưa xây xong."
+    },
+    {
+     "id": "L099",
+     "mood": "bright",
+     "en": "She wrote to her daughter that the house needed about thirty servants just to keep it in order. Not one single bell had been hung to call them.",
+     "vi": "Bà viết cho con gái rằng ngôi nhà cần khoảng ba mươi người hầu chỉ để giữ cho nó ngăn nắp. Mà chưa có lấy một chiếc chuông nào được treo để gọi họ."
+    },
+    {
+     "id": "L100",
+     "mood": "calm",
+     "en": "They kept fires burning against the damp, and firewood was hard to find, because nobody could be found to cut and cart it.",
+     "vi": "Họ phải đốt lửa liên tục để chống ẩm, mà củi thì khó kiếm, vì chẳng tìm được ai đốn và chở về."
+    },
+    {
+     "id": "L101",
+     "mood": "bright",
+     "en": "And with no yard to dry the washing in, she hung it up in the great unfinished audience room. Today that's the East Room, where presidents hold their grandest receptions.",
+     "vi": "Và vì không có sân để phơi đồ, bà treo quần áo lên trong căn phòng tiếp kiến lớn còn dang dở. Ngày nay đó là Phòng Phía Đông, nơi các tổng thống tổ chức những buổi tiếp đón long trọng nhất.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L102",
+     "mood": "grave",
+     "en": "Who did the work in that house is a harder question. In Washington, she wrote, the effects of slavery are visible everywhere. Many of the workers she saw building the city were enslaved.",
+     "vi": "Ai làm những công việc trong ngôi nhà ấy là một câu hỏi khó hơn. Ở Washington, bà viết, hậu quả của chế độ nô lệ hiện ra ở khắp nơi. Nhiều người thợ bà thấy đang xây dựng thành phố là nô lệ."
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "kind": "timeline",
+   "chapter_en": "13. The Last Years",
+   "chapter_vi": "13. Những năm cuối",
+   "music": "reflect",
+   "heading": "HOME TO QUINCY",
+   "lines": [
+    {
+     "id": "L103",
+     "mood": "calm",
+     "en": "They only lived there for a few months. In the election of 1800, John lost to Thomas Jefferson, Abigail's old friend from Paris.",
+     "vi": "Họ chỉ sống ở đó vài tháng. Trong cuộc bầu cử năm 1800, John thua Thomas Jefferson, người bạn cũ của Abigail từ thời ở Paris.",
+     "year": "1800",
+     "label": "John loses to Jefferson"
+    },
+    {
+     "id": "L104",
+     "mood": "grave",
+     "en": "That same winter brought worse news. Their son Charles, who had struggled with drinking for years, died in New York at thirty.",
+     "vi": "Cũng mùa đông ấy, tin dữ hơn ập đến. Con trai họ, Charles, người nhiều năm vật lộn với rượu chè, qua đời ở New York khi mới ba mươi tuổi."
+    },
+    {
+     "id": "L105",
+     "mood": "calm",
+     "en": "The Adamses went home to the farm in Quincy, the part of Braintree that had been renamed, and stayed there.",
+     "vi": "Vợ chồng Adams trở về trang trại ở Quincy, phần đất của Braintree đã được đổi tên, và sống ở đó."
+    },
+    {
+     "id": "L106",
+     "mood": "grave",
+     "en": "Nabby died of breast cancer in 1813, after an operation done without anaesthetic.",
+     "vi": "Nabby qua đời vì ung thư vú năm 1813, sau một cuộc phẫu thuật không có thuốc gây mê.",
+     "year": "1813",
+     "label": "Nabby dies"
+    },
+    {
+     "id": "L107",
+     "mood": "grave",
+     "en": "In October 1818 she caught typhoid fever. She died on October 28, at seventy-three.",
+     "vi": "Tháng Mười năm 1818, bà mắc bệnh thương hàn. Bà mất ngày 28 tháng Mười, hưởng thọ bảy mươi ba tuổi.",
+     "year": "1818",
+     "label": "Abigail dies, aged 73"
+    },
+    {
+     "id": "L108",
+     "mood": "calm",
+     "en": "She did not live to see her son John Quincy become president in 1825.",
+     "vi": "Bà không sống được đến ngày con trai mình, John Quincy, trở thành tổng thống năm 1825.",
+     "year": "1825",
+     "label": "John Quincy Adams, 6th president"
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "kind": "board",
+   "chapter_en": "14. Why We Know Her",
+   "chapter_vi": "14. Vì sao ta biết về bà",
+   "music": "discovery",
+   "columns": [
+    "SHE WAS",
+    "SHE WAS ALSO"
+   ],
+   "lines": [
+    {
+     "id": "L109",
+     "mood": "calm",
+     "en": "So how should we remember Abigail Adams? Historians don't all tell her story the same way.",
+     "vi": "Vậy chúng ta nên nhớ về Abigail Adams như thế nào? Các nhà sử học không phải ai cũng kể câu chuyện về bà theo cùng một cách."
+    },
+    {
+     "id": "L110",
+     "mood": "calm",
+     "en": "For some, she's an early voice for women's rights. Remember the Ladies is quoted in classrooms and on posters to this day.",
+     "vi": "Với một số người, bà là tiếng nói sớm cho quyền của phụ nữ. Câu Hãy nhớ đến các quý bà đến nay vẫn được trích dẫn trong lớp học và trên áp phích.",
+     "note": {
+      "col": 0,
+      "text": "An early voice for women"
+     }
+    },
+    {
+     "id": "L111",
+     "mood": "calm",
+     "en": "Others point out that she never campaigned in public, and accepted most of the rules of her world.",
+     "vi": "Những người khác chỉ ra rằng bà chưa bao giờ vận động công khai, và chấp nhận phần lớn luật lệ của thế giới mình.",
+     "note": {
+      "col": 1,
+      "text": "Never campaigned in public"
+     }
+    },
+    {
+     "id": "L112",
+     "mood": "calm",
+     "en": "She opposed slavery and stood up for James. She also backed a law that jailed newspaper editors.",
+     "vi": "Bà phản đối chế độ nô lệ và bênh vực James. Bà cũng ủng hộ một đạo luật bỏ tù các chủ bút.",
+     "note": {
+      "col": 0,
+      "text": "Against slavery; stood up for James"
+     }
+    },
+    {
+     "id": "L113",
+     "mood": "calm",
+     "en": "And she was a sharp businesswoman at a time when the law said she couldn't own a thing.",
+     "vi": "Và bà là một người làm kinh tế sắc sảo, vào thời mà pháp luật nói rằng bà không được sở hữu thứ gì.",
+     "note": {
+      "col": 1,
+      "text": "Backed the Sedition Act"
+     }
+    },
+    {
+     "id": "L114",
+     "mood": "warm",
+     "en": "Her grandson Charles Francis Adams published a book of her letters in 1840. Since then the Massachusetts Historical Society has spent decades publishing all of them. That's why she can still argue with us today.",
+     "vi": "Cháu nội bà, Charles Francis Adams, cho in một tập thư của bà năm 1840. Từ đó đến nay, Hội Lịch sử Massachusetts đã dành hàng chục năm để xuất bản toàn bộ số thư ấy. Vì thế bà vẫn có thể tranh luận với chúng ta đến hôm nay.",
+     "note": {
+      "col": 0,
+      "text": "A businesswoman the law ignored"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "kind": "closingcard",
+   "set": "new_england_farm",
+   "music": "reflect",
+   "end_title": "ABIGAIL ADAMS",
+   "next_en": "New stories every Tuesday and Friday",
+   "cast": [
+    {
+     "char": "abigail-adams",
+     "x": 0.5,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L115",
+     "mood": "warm",
+     "en": "In Boston today, Abigail Adams stands in bronze on Commonwealth Avenue, in the Boston Women's Memorial, next to Phillis Wheatley and Lucy Stone.",
+     "vi": "Ở Boston ngày nay, Abigail Adams đứng bằng đồng trên đại lộ Commonwealth, trong Đài tưởng niệm Phụ nữ Boston, bên cạnh Phillis Wheatley và Lucy Stone.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L116",
+     "mood": "calm",
+     "en": "Three things to remember. She ran a farm, a family and its money through a war, mostly alone.",
+     "vi": "Ba điều cần nhớ. Bà gánh vác trang trại, gia đình và tiền bạc trong suốt một cuộc chiến, phần lớn là một mình."
+    },
+    {
+     "id": "L117",
+     "mood": "calm",
+     "en": "She asked the founders to remember the ladies, and was laughed at, and kept saying it anyway.",
+     "vi": "Bà xin những người lập quốc hãy nhớ đến các quý bà, bị cười vào mặt, và vẫn tiếp tục nói điều đó."
+    },
+    {
+     "id": "L118",
+     "mood": "bright",
+     "en": "And she wrote it all down, in more than eleven hundred letters to the man she was arguing with. Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Và bà ghi lại tất cả, trong hơn một nghìn một trăm lá thư gửi chính người đàn ông bà đang tranh luận. Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."
+    }
+   ]
+  }
+ ]
+}
