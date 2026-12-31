@@ -369,6 +369,18 @@ def make_prop(scene: Scene, kind: str, seed: int):
                 d.line([(x, 72), (x + 14, 108)], fill=c("teal_grey"), width=4)
             d.line([(30, 74), (430, 74)], fill=c("teal_grey"), width=3)
         return cut((470, 120), draw, scene.style, seed=seed, rough=0.5)
+    if kind == "sandglass":  # the half-hour ampolleta
+        def draw(d):
+            d.rectangle([0, 0, 160, 22], fill=c("wood"))
+            d.rectangle([0, 278, 160, 300], fill=c("wood"))
+            for x in (10, 140):
+                d.rectangle([x, 20, x + 10, 280], fill=c("bark"))
+            d.polygon([(30, 24), (130, 24), (88, 150), (72, 150)], fill=(220, 236, 240, 255))
+            d.polygon([(72, 150), (88, 150), (130, 276), (30, 276)], fill=(220, 236, 240, 255))
+            d.polygon([(50, 70), (110, 70), (86, 146), (74, 146)], fill=c("mustard"))
+            d.polygon([(48, 276), (112, 276), (80, 220)], fill=c("mustard"))
+            d.line([(80, 150), (80, 220)], fill=c("mustard"), width=3)
+        return cut((160, 300), draw, scene.style, seed=seed, rough=0.4)
     if kind == "runestone":  # grey greywacke slab with rows of runes (the Kensington stone, simplified)
         def draw(d):
             d.polygon([(10, 400), (0, 40), (40, 0), (200, 6), (215, 60), (220, 400)], fill=c("teal_grey"))

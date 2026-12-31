@@ -838,7 +838,7 @@ def _norse_camp(p, scene):
     pts = [(x, 720 - 18 * math.sin(x / 260)) for x in range(0, WIDE + 1, 20)]
     d.polygon(pts + [(WIDE, H), (0, H)], fill=_shade(c("teal"), 0.95))  # grassy terrace
     for x, w, h in ((150, 520, 230), (900, 620, 250), (1800, 420, 200)):
-        _sodhouse(d, x, 800, w, h, (112, 132, 70, 255), _shade(c("wood"), 0.95), c("ink"))
+        _sodhouse(d, x, 800, w, h, (112, 132, 70, 255), (118, 100, 74, 255), c("ink"))
     d.polygon([(1480, 800), (1500, 720), (1640, 720), (1660, 800)], fill=_shade(c("wood"), 0.9))  # small smithy hut
     p.par.add(_sp(scene, im, 393), 0.45)
     p.ambient.append(Smoke([(1570, 716), (1290, 560), (465, 580)], 0.45, (236, 232, 224)))
@@ -882,7 +882,7 @@ def _greenland(p, scene):
     im, d = _canvas()
     pts = [(x, 800 - 20 * math.sin(x / 300)) for x in range(0, WIDE + 1, 20)]
     d.polygon(pts + [(WIDE, H), (0, H)], fill=(112, 132, 70, 255))
-    _sodhouse(d, 1500, 830, 560, 220, (124, 142, 76, 255), _shade(c("wood"), 0.95), c("ink"))
+    _sodhouse(d, 1500, 830, 560, 220, (124, 142, 76, 255), (118, 100, 74, 255), c("ink"))
     d.rectangle([1100, 760, 1400, 830], outline=_shade(c("wood"), 0.8), width=10)  # stone-walled pen
     p.par.add(_sp(scene, im, 403), 0.45)
     p.ambient.append(Smoke([(1850, 610)], 0.45, (236, 232, 224)))
@@ -917,10 +917,149 @@ def _voyage(p, scene):
     p.ambient.append(Birds(3, 415, (240, 240, 236, 255), y=(150, 380), speed=(40, 90), size=(12, 20)))
 
 
+# ------------------------------------------------------------------ 1492 (B09, A07)
+def _caravel(scene, seed, s, nao=False):
+    """A 1490s ship: a caravela redonda (square sails on fore and main, lateen on the mizzen) or a heavier nao
+    with castles fore and aft. Red crosses on the sails, as replicas and period pictures show."""
+    c = scene.c
+    w, h = int(900 * s), int(860 * s)
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+
+    def P(pts, col):
+        d.polygon([(x * s, y * s) for x, y in pts], fill=col)
+
+    hull = c("bark")
+    P([(40, 600), (130, 740), (760, 740), (860, 590), (880, 560), (20, 560)], hull)
+    if nao:
+        P([(20, 560), (20, 470), (230, 470), (240, 560)], hull)  # sterncastle
+        P([(700, 560), (720, 500), (880, 500), (880, 560)], hull)  # forecastle
+        d.rectangle([30 * s, 480 * s, 220 * s, 496 * s], fill=c("mustard"))
+    else:
+        P([(20, 560), (20, 500), (200, 500), (210, 560)], hull)
+    d.rectangle([60 * s, 590 * s, 840 * s, 606 * s], fill=c("mustard"))
+    for k in range(3):
+        d.line([(110 * s, (640 + k * 30) * s), (800 * s, (640 + k * 30) * s)], fill=_shade(hull, 0.75), width=max(2, int(5 * s)))
+    masts = ((640, 120), (440, 40), (190, 160))
+    for i, (x, top) in enumerate(masts):
+        d.rectangle([(x - 8) * s, top * s, (x + 8) * s, 560 * s], fill=c("ink"))
+        if i < 2:  # square sails with a red cross on the main course
+            for k, (y0, y1, ww) in enumerate(((top + 30, top + 150, 160 if i else 140), (top + 165, top + 400, 300 if i else 230))):
+                P([(x - ww / 2, y0), (x + ww / 2, y0), (x + ww / 2 + 14, y1), (x - ww / 2 - 14, y1)], c("cream"))
+                if k == 1:
+                    cy = (y0 + y1) / 2
+                    d.rectangle([(x - 14) * s, (cy - 70) * s, (x + 14) * s, (cy + 70) * s], fill=c("rust"))
+                    d.rectangle([(x - 60) * s, (cy - 14) * s, (x + 60) * s, (cy + 14) * s], fill=c("rust"))
+        else:  # lateen mizzen
+            P([(x - 140, 480), (x + 40, top), (x + 70, 500)], c("cream"))
+            d.line([((x - 150) * s, 500 * s), ((x + 50) * s, (top - 10) * s)], fill=c("ink"), width=max(2, int(6 * s)))
+    d.line([(860 * s, 560 * s), (900 * s, 470 * s)], fill=c("ink"), width=max(2, int(8 * s)))  # bowsprit
+    for x, top in masts[:2]:
+        d.line([(x * s, top * s), (870 * s, 540 * s)], fill=c("ink"), width=max(1, int(2 * s)))
+        d.line([(x * s, top * s), (30 * s, 470 * s)], fill=c("ink"), width=max(1, int(2 * s)))
+    d.rectangle([435 * s, 0, 460 * s, 34 * s], fill=c("rust"))
+    return _sp(scene, im, seed, 0.35)
+
+
+def _fleet(p, scene):
+    """Open Atlantic with the three ships of 1492 under sail; sargassum weed patches; flying birds."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=420)
+    d = ImageDraw.Draw(p.bg)
+    for cx, cy, r in ((300, 150, 110), (900, 110, 150), (1600, 180, 120)):
+        d.ellipse([cx - r * 1.7, cy - r * 0.5, cx + r * 1.7, cy + r * 0.5], fill=c("cream"))
+    im, d = _canvas()
+    pts = [(x, 640 + 10 * math.sin(x / 140)) for x in range(0, WIDE + 1, 20)]
+    d.polygon(pts + [(WIDE, H), (0, H)], fill=c("teal"))
+    p.par.add(_sp(scene, im, 421), 0.2)
+    p.ships, p.ships_after = [(_caravel(scene, 422, 0.34), 250, 400, 0.22), (_caravel(scene, 423, 0.52, nao=True), 900, 280, 0.3),
+                              (_caravel(scene, 424, 0.38), 1700, 380, 0.25)], 1
+    for i, (y, col) in enumerate(((800, "sea_deep"), (900, "sea_deep"))):
+        im, d = _canvas()
+        pts = [(x, y + 24 * math.sin(x / 150 + i * 2)) for x in range(0, WIDE + 1, 20)] + [(WIDE, H), (0, H)]
+        d.polygon(pts, fill=_shade(c(col), 1.0 - 0.15 * i))
+        for x in range(60, WIDE, 330):  # floating sargassum weed
+            yy = y + 40 + 20 * math.sin(x)
+            for k in range(7):
+                d.ellipse([x + k * 14, yy + (k % 3) * 6, x + k * 14 + 18, yy + (k % 3) * 6 + 10], fill=c("mustard"))
+        p.par.add(_sp(scene, im, 425 + i), 0.5 + 0.3 * i)
+    p.ambient.append(Birds(4, 427, (240, 240, 236, 255), y=(120, 360), speed=(40, 90), size=(12, 20)))
+
+
+def _deck(p, scene):
+    """On deck of a nao: planks, the mainmast and rigging, a hatch, barrels, the cook's firebox, the sea beyond."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=430)
+    d = ImageDraw.Draw(p.bg)
+    d.rectangle([0, 520, W, 560], fill=c("sea_deep"))  # horizon over the rail
+    im, d = _canvas()
+    d.rectangle([0, 560, WIDE, 640], fill=c("bark"))  # bulwark rail
+    for x in range(0, WIDE, 140):
+        d.rectangle([x, 560, x + 20, 640], fill=_shade(c("bark"), 0.8))
+    wall = _shade(c("wood"), 0.78)  # inner face of the bulwark: planks, frames, scuppers
+    d.rectangle([0, 640, WIDE, GROUND - 40], fill=wall)
+    for y in range(668, GROUND - 40, 34):
+        d.line([(0, y), (WIDE, y)], fill=_shade(wall, 0.85), width=3)
+    for x in range(60, WIDE, 210):
+        d.rectangle([x, 640, x + 26, GROUND - 40], fill=_shade(c("bark"), 0.9))
+        d.ellipse([x + 9, 700, x + 17, 708], fill=c("ink"))
+    for x in range(160, WIDE, 420):
+        d.rectangle([x, GROUND - 70, x + 46, GROUND - 52], fill=_shade(wall, 0.55))
+    for x in (720, 1950):  # a small lombard gun lashed at a gunport
+        d.rectangle([x - 50, 650, x + 50, 720], fill=_shade(c("bark"), 0.7))
+        d.rounded_rectangle([x - 60, 664, x + 70, 702], 16, fill=c("ink"))
+        d.ellipse([x + 52, 668, x + 82, 698], fill=_shade(c("ink"), 1.4))
+        d.rectangle([x - 70, 700, x - 20, 730], fill=c("bark"))
+    for x in (380, 1720, 2480):  # buckets and coiled rope hung on pins
+        d.line([(x, 650), (x, 690)], fill=c("ink"), width=4)
+        d.ellipse([x - 36, 686, x + 36, 760], outline=c("cream"), width=9)
+        d.ellipse([x - 20, 704, x + 20, 742], outline=_shade(c("cream"), 0.85), width=6)
+    for x in (500, 1500, 2300):  # shrouds: ratlines up to the masts
+        for k in range(5):
+            d.line([(x + k * 30, 560), (x + 150, 0)], fill=c("ink"), width=4)
+        for y in range(80, 560, 60):
+            f = (560 - y) / 560
+            d.line([(x + 150 * f, y), (x + 120 + 150 * f * 0.2, y)], fill=c("ink"), width=3)
+    d.rectangle([1130, 0, 1170, GROUND], fill=c("wood"))  # mainmast
+    for y in (200, 420):
+        d.rectangle([1110, y, 1190, y + 20], fill=c("bark"))
+    d.polygon([(900, 0), (1400, 0), (1380, 230), (920, 230)], fill=c("cream"))  # bottom of the main course
+    d.rectangle([1135, 40, 1165, 230], fill=c("rust"))
+    d.rectangle([1020, 110, 1280, 140], fill=c("rust"))
+    p.par.add(_sp(scene, im, 431), 0.5)
+    im, d = _canvas()
+    d.polygon([(0, GROUND - 60), (WIDE, GROUND - 60), (WIDE, H), (0, H)], fill=c("wood"))
+    for y in range(GROUND - 50, H, 26):
+        d.line([(0, y), (WIDE, y)], fill=_shade(c("wood"), 0.82), width=3)
+    for x in range(0, WIDE, 210):
+        for y in range(GROUND - 50, H, 52):
+            d.ellipse([x + (y // 52 % 2) * 100, y + 8, x + (y // 52 % 2) * 100 + 6, y + 14], fill=c("bark"))
+    for bx in (80, 150, 115, 2420, 2490):
+        _barrel(d, bx, GROUND - 40 - (28 if bx == 115 else 0), 34, c("bark"), c("ink"))
+    for x in (560, 1820):  # deck hatch gratings
+        d.polygon([(x, GROUND - 4), (x + 200, GROUND - 4), (x + 230, GROUND + 50), (x - 30, GROUND + 50)], fill=_shade(c("wood"), 0.62))
+        for k in range(1, 8):
+            d.line([(x - 4 * k + 29 * k * 0 + k * 29, GROUND - 4), (x - 30 + k * 36, GROUND + 50)], fill=_shade(c("wood"), 0.9), width=5)
+        d.line([(x - 15, GROUND + 22), (x + 215, GROUND + 22)], fill=_shade(c("wood"), 0.9), width=5)
+    _crate(d, 1990, GROUND - 40, 80, _shade(c("wood"), 0.9))
+    _crate(d, 2070, GROUND - 40, 64, _shade(c("ochre"), 0.85))
+    d.rectangle([1500, GROUND - 210, 1530, GROUND - 40], fill=c("bark"))  # bilge pump: tube and handle
+    d.line([(1515, GROUND - 200), (1600, GROUND - 240)], fill=c("ink"), width=10)
+    d.ellipse([1490, GROUND - 60, 1540, GROUND - 30], fill=c("sea_deep"))
+    d.rectangle([2200, GROUND - 140, 2340, GROUND - 40], fill=c("rust"))  # firebox: an iron tray of sand for the cook fire
+    d.rectangle([2190, GROUND - 150, 2350, GROUND - 136], fill=c("ink"))
+    d.ellipse([280, GROUND - 60, 380, GROUND - 30], fill=c("cream"))  # coil of rope
+    d.ellipse([300, GROUND - 54, 360, GROUND - 36], fill=c("wood"))
+    p.par.add(_sp(scene, im, 432, 0.3), 0.9)
+    p.fires = [(2270 - 0 * 1, GROUND - 150)]
+    p.ambient.append(Birds(3, 433, (240, 240, 236, 255), y=(120, 380), speed=(40, 90), size=(12, 20)))
+
+
 SETS = {"town": _town, "study": _study, "hall": _hall, "harbor": _harbor,
         "longhouses": _village, "lakeshore": _lakeshore, "council": _council,
         "farm": _farm, "museum": _museum,
-        "norse_camp": _norse_camp, "greenland": _greenland, "voyage": _voyage}
+        "norse_camp": _norse_camp, "greenland": _greenland, "voyage": _voyage,
+        "fleet": _fleet, "deck": _deck}
 
 
 def paint_ships(p, fr, t, cam):

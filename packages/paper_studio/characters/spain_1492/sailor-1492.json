@@ -1,0 +1,39 @@
+{
+ "id": "CHR-00054",
+ "handle": "sailor-1492",
+ "name": "Sailor (1492)",
+ "role": "seaman of the fleet",
+ "build": "average",
+ "notes": "Reconstruction of a 1490s Spanish seaman: loose shirt, cap. Not a specific person.",
+ "skin": "#D8A880",
+ "hair": {
+  "style": "loose",
+  "color": "#5A402C"
+ },
+ "headwear": {
+  "type": "knit_cap",
+  "color": "rust"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "round",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "mustache",
+  "facial_hair_color": "#5A402C",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#3E5A6E",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#6A5A44",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

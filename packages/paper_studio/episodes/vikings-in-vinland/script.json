@@ -386,11 +386,17 @@
    "chapter_en": "3. Land That Wasn't Greenland",
    "chapter_vi": "3. Vùng đất không phải Greenland",
    "music": "wonder",
-   "cast": [
+   "cast": [],
+   "kinetic": [
     {
-     "char": "norse-explorer",
-     "x": 0.5,
-     "scale": 0.3
+     "line": "L026",
+     "text": "ABOUT 986: BJARNI OFF COURSE",
+     "style": "label"
+    },
+    {
+     "line": "L028",
+     "text": "HE DIDN'T GO ASHORE",
+     "style": "stamp"
     }
    ],
    "lines": [
@@ -1031,11 +1037,17 @@
    "chapter_en": "12. Why They Left",
    "chapter_vi": "12. Vì sao họ bỏ đi",
    "music": "reflect",
-   "cast": [
+   "cast": [],
+   "kinetic": [
     {
-     "char": "leif-erikson",
-     "x": 0.5,
-     "scale": 0.3
+     "line": "L083",
+     "text": "TOO FAR, TOO FEW",
+     "style": "stamp"
+    },
+    {
+     "line": "L085",
+     "text": "1347: A SHIP FROM MARKLAND",
+     "style": "label"
     }
    ],
    "lines": [

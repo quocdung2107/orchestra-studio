@@ -1,0 +1,1108 @@
+{
+ "id": "EP-B09",
+ "slug": "ship-of-1492",
+ "status": "draft 2027-01-01, fact-checked (FACT_CHECK.md)",
+ "title_en": "Crossing the Atlantic in 1492",
+ "subtitle_en": "How a ship really worked",
+ "title_vi": "Vượt Đại Tây Dương năm 1492",
+ "subtitle_vi": "Một con tàu thực sự vận hành ra sao",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "map_details": "water",
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "deck",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "grumete",
+     "x": 0.42,
+     "scale": 0.32
+    }
+   ],
+   "props": [
+    {
+     "kind": "sandglass",
+     "x": 0.56,
+     "y": 0.62,
+     "line": "L001"
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "THE ATLANTIC · SEPTEMBER 1492",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "In the middle of the Atlantic Ocean, in September 1492, a boy stands on the deck of a wooden ship, watching sand run through a glass.",
+     "vi": "Giữa Đại Tây Dương, tháng Chín năm 1492, một cậu bé đứng trên boong một con tàu gỗ, nhìn cát chảy qua một chiếc bình thủy tinh.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L002",
+     "mood": "hushed",
+     "en": "When the last grain falls, half an hour has passed. He turns the glass over, calls out a short prayer so everyone knows, and the next half hour begins.",
+     "vi": "Khi hạt cát cuối cùng rơi xuống, nửa giờ đã trôi qua. Cậu lật bình lại, xướng một câu kinh ngắn để mọi người đều biết, và nửa giờ tiếp theo bắt đầu.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L003",
+     "mood": "hushed",
+     "en": "He'll do that day and night, for more than a month. Because on this ship, that glass is the only clock there is.",
+     "vi": "Cậu sẽ làm như vậy ngày lẫn đêm, suốt hơn một tháng. Vì trên con tàu này, chiếc bình ấy là chiếc đồng hồ duy nhất."
+    },
+    {
+     "id": "L004",
+     "mood": "calm",
+     "en": "Today we're not going to argue about Columbus. That's for another episode. Today we're going to climb aboard and ask a simple question. How did you actually cross an ocean in 1492?",
+     "vi": "Hôm nay chúng ta sẽ không tranh luận về Columbus. Việc đó để dành cho một tập khác. Hôm nay chúng ta sẽ leo lên tàu và hỏi một câu đơn giản. Năm 1492, người ta vượt đại dương thực sự bằng cách nào?"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "fleet",
+   "music": "theme",
+   "title_en": "Crossing the Atlantic in 1492",
+   "subtitle_en": "How a ship really worked",
+   "lines": [
+    {
+     "id": "L005",
+     "mood": "bright",
+     "en": "Crossing the Atlantic in 1492.",
+     "vi": "Vượt Đại Tây Dương năm 1492."
+    }
+   ]
+  },
+  {
+   "id": "S02b",
+   "kind": "stage",
+   "set": "harbor",
+   "music": "calm",
+   "cast": [
+    {
+     "char": "columbus",
+     "x": 0.36,
+     "scale": 0.42
+    },
+    {
+     "char": "pinzon",
+     "x": 0.64,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L006",
+     "text": "PALOS, SPAIN · AUGUST 1492",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "calm",
+     "en": "First, a quick bit of background. Columbus wanted to reach Asia, with its spices and silk, by sailing west instead of around Africa.",
+     "vi": "Trước hết là một chút bối cảnh. Columbus muốn đến châu Á, xứ của gia vị và tơ lụa, bằng cách đi về phía tây thay vì vòng quanh châu Phi.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "For years, nobody would pay for it. The king of Portugal turned him down. Experts in Spain said his numbers were wrong.",
+     "vi": "Suốt nhiều năm, chẳng ai chịu chi tiền. Vua Bồ Đào Nha từ chối ông. Các chuyên gia ở Tây Ban Nha nói những con số của ông sai.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L008",
+     "mood": "bright",
+     "en": "Finally, in 1492, Queen Isabella and King Ferdinand of Spain agreed to back him.",
+     "vi": "Cuối cùng, năm 1492, Nữ hoàng Isabella và Vua Ferdinand của Tây Ban Nha đồng ý hậu thuẫn ông."
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "The town of Palos was ordered to provide two ships, as a penalty it owed the crown. And the Pinzón family, respected local sailors, helped find the crews.",
+     "vi": "Thị trấn Palos được lệnh cung cấp hai con tàu, như một khoản phạt mà nó còn nợ triều đình. Và gia đình Pinzón, những thủy thủ địa phương có uy tín, giúp tìm thủy thủ đoàn.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "Without the Pinzóns, many historians think, Columbus might never have found enough men willing to go.",
+     "vi": "Nhiều nhà sử học cho rằng nếu không có nhà Pinzón, có lẽ Columbus đã không bao giờ tìm đủ người chịu đi."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "1. Three Small Ships",
+   "chapter_vi": "1. Ba con tàu nhỏ",
+   "music": "discovery",
+   "heading": "THE FLEET OF 1492",
+   "lines": [
+    {
+     "id": "L011",
+     "mood": "calm",
+     "en": "Three ships left the port of Palos, in southern Spain, on the third of August, 1492.",
+     "vi": "Ba con tàu rời cảng Palos, miền nam Tây Ban Nha, ngày mùng ba tháng Tám năm 1492."
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "The biggest was the Santa María, a nao, a heavy cargo ship. Columbus sailed on her, and later complained she was very heavy and not suited to exploring.",
+     "vi": "Con tàu lớn nhất là Santa María, một chiếc nao, loại tàu chở hàng nặng nề. Columbus đi trên con tàu này, và về sau phàn nàn rằng nó quá nặng, không hợp cho việc thám hiểm.",
+     "card": {
+      "icon": "boat",
+      "title": "Santa María",
+      "sub": "a heavy nao"
+     }
+    },
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "The sailors had their own name for her too, La Gallega, the Galician, probably because she was built in Galicia in northern Spain.",
+     "vi": "Thủy thủ còn có tên riêng cho nó, La Gallega, cô gái xứ Galicia, có lẽ vì nó được đóng ở Galicia, miền bắc Tây Ban Nha."
+    },
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "The other two were caravels, smaller, faster and easier to steer. The Pinta, commanded by Martín Alonso Pinzón. And the Niña, whose real name was the Santa Clara.",
+     "vi": "Hai chiếc còn lại là caravel, nhỏ hơn, nhanh hơn và dễ lái hơn. Pinta, do Martín Alonso Pinzón chỉ huy. Và Niña, tên thật là Santa Clara.",
+     "card": {
+      "icon": "boat",
+      "title": "Pinta and Niña",
+      "sub": "fast caravels"
+     }
+    },
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "Niña was a nickname, probably from her owner, Juan Niño. Ships, like people, often went by nicknames.",
+     "vi": "Niña là một biệt danh, có lẽ lấy từ tên chủ tàu, Juan Niño. Tàu thuyền, cũng như con người, thường được gọi bằng biệt danh."
+    },
+    {
+     "id": "L016",
+     "mood": "wonder",
+     "en": "How small? A caravel was roughly fifty to seventy feet long. That's about the length of two city buses. And it would carry a crew of twenty-something men across an ocean.",
+     "vi": "Nhỏ cỡ nào? Một chiếc caravel dài khoảng mười lăm đến hai mươi mốt mét. Gần bằng chiều dài hai chiếc xe buýt. Và nó chở chừng hai mươi mấy người vượt đại dương.",
+     "card": {
+      "icon": "hand",
+      "title": "50–70 feet",
+      "sub": "two city buses"
+     }
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "In all, about ninety men. Sources disagree slightly on the exact count, but somewhere around eighty-six to ninety.",
+     "vi": "Tổng cộng khoảng chín mươi người. Các nguồn hơi khác nhau về con số chính xác, nhưng vào khoảng tám mươi sáu đến chín mươi.",
+     "card": {
+      "icon": "elder_child",
+      "title": "about 90 men",
+      "sub": "86 to 90, by different counts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "fleet",
+   "chapter_en": "2. Sails and Wind",
+   "chapter_vi": "2. Buồm và gió",
+   "music": "journey",
+   "cast": [],
+   "lines": [
+    {
+     "id": "L018",
+     "mood": "calm",
+     "en": "Look at the sails. On Columbus's caravels, the front masts carried big square sails, and the back mast a triangular one, called a lateen sail.",
+     "vi": "Hãy nhìn những cánh buồm. Trên các caravel của Columbus, những cột buồm phía trước mang buồm vuông lớn, còn cột sau mang một cánh buồm tam giác, gọi là buồm latin."
+    },
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "Square sails are great when the wind is behind you. Triangular sails help you turn, and sail closer into the wind.",
+     "vi": "Buồm vuông rất tốt khi gió thổi từ phía sau. Buồm tam giác giúp ta đổi hướng, và đi ngược gió được nhiều hơn."
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "In fact, the Niña started the voyage with triangular sails, and was re-rigged with square sails in the Canary Islands, to run better before the wind.",
+     "vi": "Thật ra, Niña khởi hành với buồm tam giác, và được thay buồm vuông ở quần đảo Canary, để chạy xuôi gió tốt hơn."
+    },
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "And the wind was the whole secret of the route. Columbus sailed south first, to the Canary Islands, off the coast of Africa.",
+     "vi": "Và gió chính là toàn bộ bí quyết của tuyến đường. Columbus đi về phía nam trước, đến quần đảo Canary, ngoài khơi châu Phi."
+    },
+    {
+     "id": "L022",
+     "mood": "wonder",
+     "en": "From there, steady winds blow from the east, toward the west, for much of the year. Sailors later called them the trade winds.",
+     "vi": "Từ đó, những luồng gió đều đặn thổi từ đông sang tây trong phần lớn thời gian của năm. Về sau người đi biển gọi chúng là gió mậu dịch."
+    },
+    {
+     "id": "L023",
+     "mood": "bright",
+     "en": "Ride those winds, and they push you across the ocean like a conveyor belt. Getting home would need a different route, further north. But that's a problem for later.",
+     "vi": "Cưỡi những luồng gió đó, chúng sẽ đẩy ta qua đại dương như một băng chuyền. Muốn về nhà thì phải đi đường khác, xa hơn về phía bắc. Nhưng đó là chuyện để sau."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "mapscene",
+   "center": [
+    -40,
+    27
+   ],
+   "zoom": 1.55,
+   "music": "journey",
+   "chapter_en": "3. The Route",
+   "chapter_vi": "3. Tuyến đường",
+   "lines": [
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "Here's the route on the map.",
+     "vi": "Đây là tuyến đường trên bản đồ.",
+     "pin": [
+      "Palos",
+      -6.89,
+      37.23
+     ]
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "Palos, August 3rd. Then south to the Canary Islands, where they spent about a month fixing the Pinta's rudder, changing sails, and loading water, wood and food.",
+     "vi": "Palos, ngày mùng ba tháng Tám. Rồi xuống phía nam đến quần đảo Canary, nơi họ mất khoảng một tháng sửa bánh lái của Pinta, thay buồm, và chất nước, củi và thực phẩm.",
+     "pin": [
+      "Canary Islands",
+      -17.2,
+      28.1
+     ],
+     "route": [
+      [
+       -6.89,
+       37.23
+      ],
+      [
+       -10,
+       33
+      ],
+      [
+       -17.2,
+       28.1
+      ]
+     ]
+    },
+    {
+     "id": "L026",
+     "mood": "tense",
+     "en": "On September 6th they left the island of La Gomera, heading due west into the unknown.",
+     "vi": "Ngày 6 tháng Chín, họ rời đảo La Gomera, đi thẳng về phía tây vào nơi chưa ai biết."
+    },
+    {
+     "id": "L027",
+     "mood": "grave",
+     "en": "A few days later, the last peaks of the Canaries dropped below the horizon. Later accounts say some of the men wept.",
+     "vi": "Vài ngày sau, những đỉnh núi cuối cùng của quần đảo Canary chìm xuống dưới đường chân trời. Các tài liệu về sau kể rằng một số người đã khóc."
+    },
+    {
+     "id": "L028",
+     "mood": "hushed",
+     "en": "They would not touch land again for about five weeks. Not until October 12th, in the islands we now call the Bahamas.",
+     "vi": "Họ sẽ không chạm đất liền trong khoảng năm tuần. Mãi đến ngày 12 tháng Mười, ở quần đảo mà nay ta gọi là Bahamas.",
+     "route": [
+      [
+       -17.2,
+       28.1
+      ],
+      [
+       -30,
+       27.5
+      ],
+      [
+       -45,
+       26.5
+      ],
+      [
+       -60,
+       25.5
+      ],
+      [
+       -74.5,
+       24.1
+      ]
+     ],
+     "pin": [
+      "Bahamas",
+      -74.5,
+      24.1
+     ],
+     "label": "about five weeks without land"
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "Columbus believed he'd reach Asia. He thought the world was much smaller than it is, and had no idea two whole continents and another ocean were in the way.",
+     "vi": "Columbus tin rằng ông sẽ đến châu Á. Ông nghĩ thế giới nhỏ hơn nhiều so với thực tế, và không hề biết có cả hai lục địa và một đại dương khác chắn ngang."
+    },
+    {
+     "id": "L030",
+     "mood": "bright",
+     "en": "By the way, educated Europeans already knew the world was round. The argument was about how big it was. And on that, Columbus's critics were right.",
+     "vi": "Nhân tiện, người châu Âu có học khi đó đã biết Trái Đất tròn. Tranh cãi là về kích thước của nó. Và về điểm đó, những người phản bác Columbus đã đúng."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "deck",
+   "chapter_en": "4. Who Was Aboard",
+   "chapter_vi": "4. Ai có mặt trên tàu",
+   "music": "calm",
+   "cast": [
+    {
+     "char": "columbus",
+     "x": 0.24,
+     "scale": 0.42
+    },
+    {
+     "char": "sailor-1492",
+     "x": 0.5,
+     "scale": 0.42
+    },
+    {
+     "char": "grumete",
+     "x": 0.7,
+     "scale": 0.32,
+     "facing": -1
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L032",
+     "kind": "icons",
+     "title": "A SHIP'S COMPANY",
+     "items": [
+      {
+       "icon": "hat",
+       "label": "captain, pilot"
+      },
+      {
+       "icon": "hand",
+       "label": "seamen"
+      },
+      {
+       "icon": "elder_child",
+       "label": "ship's boys"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L031",
+     "mood": "calm",
+     "en": "So who were these ninety men? Mostly ordinary sailors from the ports of southern Spain, many from Palos and nearby towns.",
+     "vi": "Vậy chín mươi người này là ai? Phần lớn là những thủy thủ bình thường từ các cảng miền nam Tây Ban Nha, nhiều người đến từ Palos và các thị trấn lân cận.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.46
+     }
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "At the top were the captains and the pilots, who handled navigation. Then experienced seamen, then ordinary seamen, and at the bottom, the ship's boys, some only in their early teens.",
+     "vi": "Đứng đầu là các thuyền trưởng và hoa tiêu, những người lo việc định hướng. Rồi đến thủy thủ lành nghề, thủy thủ thường, và dưới cùng là các cậu bé học việc, có cậu mới chừng mười hai, mười ba tuổi."
+    },
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "There were also specialists. A carpenter, a caulker to keep the seams watertight, a cooper to look after the barrels, a doctor of sorts, and an interpreter who spoke Arabic and Hebrew, in case they met the rulers of Asia.",
+     "vi": "Còn có những người chuyên môn. Một thợ mộc, một thợ trét kín các khe ván, một thợ đóng thùng trông nom thùng chứa, một người làm nghề thầy thuốc, và một thông ngôn biết tiếng Ả Rập và Do Thái, phòng khi gặp các vị vua châu Á.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "Columbus himself was a foreigner. He came from Genoa in Italy. Many of the Spanish crew trusted the Pinzón brothers, local captains, far more than him.",
+     "vi": "Bản thân Columbus là người nước ngoài. Ông đến từ Genoa, nước Ý. Nhiều thủy thủ Tây Ban Nha tin anh em nhà Pinzón, những thuyền trưởng địa phương, hơn ông rất nhiều."
+    },
+    {
+     "id": "L035",
+     "mood": "calm",
+     "en": "A quick note about our paper Columbus. No portrait of him from life survives. Ours follows descriptions written by people who knew him, a tall man whose hair turned white early.",
+     "vi": "Một lưu ý nhanh về nhân vật Columbus bằng giấy của chúng tôi. Không còn bức chân dung nào vẽ ông khi còn sống. Nhân vật của chúng tôi dựa theo mô tả của những người từng biết ông, một người đàn ông cao lớn, tóc bạc trắng từ sớm.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "stage",
+   "set": "deck",
+   "chapter_en": "5. A Day at Sea",
+   "chapter_vi": "5. Một ngày trên biển",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "grumete",
+     "x": 0.3,
+     "scale": 0.32
+    },
+    {
+     "char": "sailor-1492",
+     "x": 0.62,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "sandglass",
+     "x": 0.42,
+     "y": 0.62,
+     "line": "L037"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "Now, a day on board. Time was kept by that half-hour sandglass, which the Spanish called the ampolleta.",
+     "vi": "Giờ là một ngày trên tàu. Thời gian được tính bằng chiếc bình cát nửa giờ, người Tây Ban Nha gọi là ampolleta.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.36
+     }
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "Eight glasses made a watch, four hours. The crew was split into teams that took turns, four hours on duty and four hours off, around the clock.",
+     "vi": "Tám lần lật bình là một ca trực, bốn tiếng. Thủy thủ đoàn được chia thành các nhóm thay phiên nhau, bốn tiếng làm việc và bốn tiếng nghỉ, suốt ngày đêm.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "Four hours of sleep, at most, at a time. And sleep where? Ordinary sailors didn't have beds. Hammocks came later, copied from the people of the Caribbean.",
+     "vi": "Mỗi lần ngủ được nhiều nhất bốn tiếng. Mà ngủ ở đâu? Thủy thủ thường không có giường. Võng chỉ xuất hiện về sau, học theo người dân vùng Caribe."
+    },
+    {
+     "id": "L039",
+     "mood": "bright",
+     "en": "In 1492, you found a spot on the deck, or on top of the cargo, wrapped yourself in a cloak, and tried not to roll into anyone.",
+     "vi": "Năm 1492, bạn tìm một chỗ trên boong, hoặc trên đống hàng, quấn mình trong tấm áo choàng, và cố đừng lăn vào ai.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L040",
+     "mood": "bright",
+     "en": "And the toilet? On ships of this time, it was usually a plank or a seat hanging out over the water near the bow. In a storm, that was an adventure all by itself.",
+     "vi": "Còn nhà vệ sinh? Trên tàu thời đó, thường chỉ là một tấm ván hay chiếc ghế chìa ra ngoài mặt nước gần mũi tàu. Gặp bão, riêng chuyện đó đã là một cuộc phiêu lưu.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L041",
+     "mood": "calm",
+     "en": "Only the captain had a small cabin. Columbus slept in one at the stern of the Santa María.",
+     "vi": "Chỉ thuyền trưởng mới có một khoang nhỏ. Columbus ngủ trong một khoang như thế ở đuôi tàu Santa María."
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "Work never stopped. Adjusting sails, pumping out water that leaked in, mending ropes, scrubbing the deck, and keeping lookout from the top of the mast.",
+     "vi": "Công việc không bao giờ ngừng. Chỉnh buồm, bơm nước rò vào tàu, vá dây thừng, cọ rửa boong, và canh gác từ đỉnh cột buồm.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.52
+     }
+    },
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "The ships leaked all the time. Wooden hulls always do. Pumping out the bilge, the foul water at the bottom, was a job nobody wanted, and somebody always had to do.",
+     "vi": "Các con tàu lúc nào cũng rò nước. Thân tàu gỗ luôn như vậy. Bơm nước đáy tàu, thứ nước hôi thối dưới cùng, là việc chẳng ai muốn làm, nhưng lúc nào cũng phải có người làm."
+    },
+    {
+     "id": "L044",
+     "mood": "warm",
+     "en": "And there were prayers. Sailors sang a hymn to the Virgin Mary in the evening. Life at sea was dangerous, and faith was part of the daily routine.",
+     "vi": "Và còn có những lời cầu nguyện. Thủy thủ hát thánh ca dâng Đức Mẹ vào buổi tối. Đời sống trên biển nguy hiểm, và đức tin là một phần của nếp sinh hoạt hằng ngày."
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "cards",
+   "bg": "bark",
+   "chapter_en": "6. What They Ate",
+   "chapter_vi": "6. Họ ăn gì",
+   "music": "warm",
+   "heading": "THE SHIP'S PANTRY",
+   "lines": [
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "Then, food. There was usually one hot meal a day, cooked on deck over a fire in an iron box lined with sand, so the ship wouldn't burn.",
+     "vi": "Rồi đến chuyện ăn. Mỗi ngày thường có một bữa nóng, nấu trên boong bằng lửa trong một hộp sắt lót cát, để tàu không bị cháy.",
+     "card": {
+      "icon": "fire",
+      "title": "one hot meal",
+      "sub": "a firebox lined with sand"
+     }
+    },
+    {
+     "id": "L046",
+     "mood": "calm",
+     "en": "The basics were ship's biscuit, a hard, twice-baked bread that wouldn't spoil for months, if it stayed dry. It often didn't.",
+     "vi": "Món cơ bản là bánh quy đi biển, một loại bánh mì nướng hai lần, cứng, không hỏng trong nhiều tháng, nếu được giữ khô. Mà thường thì không.",
+     "card": {
+      "icon": "meat",
+      "title": "ship's biscuit",
+      "sub": "hard, twice-baked"
+     }
+    },
+    {
+     "id": "L047",
+     "mood": "calm",
+     "en": "Salted meat and salted fish. Cheese, beans and chickpeas. Olive oil, vinegar, garlic and onions.",
+     "vi": "Thịt muối và cá muối. Pho mát, đậu và đậu gà. Dầu ô liu, giấm, tỏi và hành.",
+     "card": {
+      "icon": "fish",
+      "title": "salted meat and fish",
+      "sub": "cheese, beans, garlic"
+     }
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "Fresh fruit was loaded too, but it spoiled quickly. Columbus's log notes it wouldn't last a voyage of three weeks.",
+     "vi": "Trái cây tươi cũng được chất lên, nhưng hỏng rất nhanh. Nhật ký của Columbus ghi rằng nó không chịu nổi một chuyến đi ba tuần."
+    },
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "And to drink, water and wine, in wooden barrels. After a few weeks, the water went green and slimy. Wine kept better, so it was part of everyone's ration.",
+     "vi": "Còn để uống thì có nước và rượu vang, đựng trong thùng gỗ. Sau vài tuần, nước chuyển xanh và nhớt. Rượu giữ được lâu hơn, nên là một phần khẩu phần của mọi người.",
+     "card": {
+      "icon": "plant",
+      "title": "water and wine",
+      "sub": "in wooden barrels"
+     }
+    },
+    {
+     "id": "L050",
+     "mood": "bright",
+     "en": "When they could, the men fished, and caught birds that landed on the rigging. Anything fresh was a treat.",
+     "vi": "Khi có thể, các thủy thủ câu cá, và bắt những con chim đậu trên dây buồm. Bất cứ thứ gì tươi đều là món quý."
+    },
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "They also shared their food with rats, mice and insects that lived in the hold. Every old ship had them, and there was nothing to do about it.",
+     "vi": "Họ còn phải chia thức ăn với chuột và côn trùng sống trong khoang hàng. Con tàu cũ nào cũng có, và chẳng làm gì được."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "stage",
+   "set": "deck",
+   "chapter_en": "7. Finding the Way",
+   "chapter_vi": "7. Tìm đường",
+   "music": "discovery",
+   "cast": [
+    {
+     "char": "columbus",
+     "x": 0.4,
+     "scale": 0.42
+    },
+    {
+     "char": "sailor-1492",
+     "x": 0.66,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L053",
+     "kind": "icons",
+     "title": "DEAD RECKONING",
+     "items": [
+      {
+       "icon": "arrow",
+       "label": "direction: compass"
+      },
+      {
+       "icon": "calendar",
+       "label": "time: sandglass"
+      },
+      {
+       "icon": "boat",
+       "label": "speed: by eye"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "Now the hardest question. In the middle of the ocean, with no land in sight, how did they know where they were?",
+     "vi": "Giờ là câu hỏi khó nhất. Giữa đại dương, không thấy đất liền, làm sao họ biết mình đang ở đâu?",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.44
+     }
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Columbus mainly used a method called dead reckoning. You need three things. Which direction you're going. How fast. And for how long.",
+     "vi": "Columbus chủ yếu dùng một phương pháp gọi là ước tính vị trí. Bạn cần ba thứ. Đang đi theo hướng nào. Đi nhanh cỡ nào. Và đi trong bao lâu.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "Direction came from the magnetic compass. Time came from the sandglass. And speed? Speed was a guess, made by an experienced eye, watching bubbles and weed slide past the hull.",
+     "vi": "Hướng đi có được từ la bàn từ tính. Thời gian có được từ bình cát. Còn tốc độ? Tốc độ là ước đoán, bằng con mắt lão luyện, nhìn bọt nước và rong trôi qua mạn tàu."
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "Near land, there was one more tool. A lead weight on a long rope, dropped over the side to measure the depth. A lump of tallow, a kind of grease, on its bottom brought up a sample of sand or mud, so the pilot could tell what kind of seabed lay below.",
+     "vi": "Gần bờ còn một dụng cụ nữa. Một quả chì buộc vào sợi dây dài, thả qua mạn tàu để đo độ sâu. Một cục mỡ bò dính dưới đáy quả chì kéo lên mẫu cát hoặc bùn, để hoa tiêu biết bên dưới là loại đáy biển nào.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "Multiply speed by time, draw a line in the compass direction on the chart, and that's where you probably are. Errors add up, every hour, every day.",
+     "vi": "Nhân tốc độ với thời gian, vẽ một đường theo hướng la bàn trên hải đồ, và đó là chỗ có lẽ bạn đang ở. Sai số cộng dồn, mỗi giờ, mỗi ngày."
+    },
+    {
+     "id": "L057",
+     "mood": "bright",
+     "en": "Columbus was very good at it. Modern sailors who have retraced his route have been impressed by how well his estimates held up.",
+     "vi": "Columbus rất giỏi việc này. Những thủy thủ hiện đại đi lại tuyến đường của ông đã phải nể phục độ chính xác của các ước tính ấy.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L058",
+     "mood": "tense",
+     "en": "He also noticed something strange. Far out in the ocean, the compass needle didn't point exactly where the North Star was. The difference changed as they sailed west, and it worried the pilots.",
+     "vi": "Ông còn nhận ra một điều lạ. Ra xa giữa đại dương, kim la bàn không chỉ đúng hướng sao Bắc Cực. Độ lệch thay đổi khi họ đi về phía tây, và điều đó khiến các hoa tiêu lo lắng."
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "He tried to measure latitude with a simple instrument called a quadrant, sighting the North Star. On a rolling deck, it was very hard, and his readings were often badly off.",
+     "vi": "Ông thử đo vĩ độ bằng một dụng cụ đơn giản gọi là cung phần tư, ngắm sao Bắc Cực. Trên boong tàu chòng chành, việc đó rất khó, và các số đo của ông thường sai lệch nhiều."
+    },
+    {
+     "id": "L060",
+     "mood": "wonder",
+     "en": "At night, pilots also told time by the stars. They watched two bright stars of the Little Dipper circling the North Star, like the hand of a clock in the sky.",
+     "vi": "Ban đêm, các hoa tiêu còn xem giờ bằng sao. Họ quan sát hai ngôi sao sáng của chòm Gấu Nhỏ quay quanh sao Bắc Cực, như kim đồng hồ trên bầu trời."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "board",
+   "chapter_en": "8. Two Logs",
+   "chapter_vi": "8. Hai cuốn nhật ký",
+   "music": "mystery",
+   "columns": [
+    "THE CREW'S NUMBER",
+    "COLUMBUS'S OWN"
+   ],
+   "lines": [
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "And here's one of the most famous details of the voyage.",
+     "vi": "Và đây là một trong những chi tiết nổi tiếng nhất của chuyến đi."
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "Distance at sea was counted in leagues. Columbus's league was roughly three nautical miles, a little over five kilometres, though historians still argue about the exact value.",
+     "vi": "Quãng đường trên biển được tính bằng league. Một league của Columbus vào khoảng ba hải lý, hơn năm cây số một chút, dù các nhà sử học vẫn tranh luận về giá trị chính xác."
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "According to his log, Columbus decided to tell the crew they had sailed fewer leagues than they really had, so they wouldn't feel so far from home.",
+     "vi": "Theo nhật ký của ông, Columbus quyết định nói với thủy thủ đoàn rằng họ đã đi ít dặm hơn thực tế, để họ không cảm thấy quá xa nhà.",
+     "note": {
+      "col": 0,
+      "text": "A smaller distance, told to the crew"
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "He kept the larger number, which he thought was the true one, to himself.",
+     "vi": "Con số lớn hơn, con số ông cho là đúng, thì ông giữ cho riêng mình.",
+     "note": {
+      "col": 1,
+      "text": "The 'true' reckoning, kept secret"
+     }
+    },
+    {
+     "id": "L065",
+     "mood": "bright",
+     "en": "The funny part? Columbus tended to overestimate his speed. So the false, shorter figure he gave the crew was often closer to the truth.",
+     "vi": "Phần buồn cười là gì? Columbus có xu hướng ước tính tốc độ quá cao. Nên con số giả, ngắn hơn mà ông đưa cho thủy thủ đoàn lại thường gần với sự thật hơn.",
+     "note": {
+      "col": 0,
+      "text": "Ironically, often closer to the truth"
+     }
+    },
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "One warning about sources. Columbus's original log is lost. What we have is a summary, partly copied word for word and partly paraphrased, by the friar Bartolomé de las Casas, decades later.",
+     "vi": "Một lưu ý về nguồn. Bản nhật ký gốc của Columbus đã thất lạc. Thứ ta có là một bản tóm lược, phần thì chép nguyên văn, phần thì diễn giải, do tu sĩ Bartolomé de las Casas làm, nhiều thập kỷ sau.",
+     "note": {
+      "col": 1,
+      "text": "Original lost; Las Casas's summary survives"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "stage",
+   "set": "fleet",
+   "chapter_en": "9. Signs of Land",
+   "chapter_vi": "9. Dấu hiệu đất liền",
+   "music": "tension",
+   "cast": [],
+   "lines": [
+    {
+     "id": "L067",
+     "mood": "tense",
+     "en": "As the weeks went by, the men kept watching for signs of land, and kept being disappointed.",
+     "vi": "Tuần này qua tuần khác, các thủy thủ cứ dõi tìm dấu hiệu đất liền, và cứ thất vọng."
+    },
+    {
+     "id": "L068",
+     "mood": "tense",
+     "en": "They sailed into great fields of floating seaweed, the Sargasso Sea. Some feared the ships would get stuck. They didn't. The weed was only floating on top.",
+     "vi": "Họ đi vào những cánh đồng rong biển trôi nổi mênh mông, biển Sargasso. Một số người sợ tàu sẽ bị mắc kẹt. Nhưng không. Rong chỉ nổi trên mặt nước."
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "They saw birds and took them as signs. Several times, someone shouted land, and it turned out to be clouds on the horizon.",
+     "vi": "Họ thấy chim và coi đó là dấu hiệu. Nhiều lần có người hét lên đất liền, rồi hóa ra chỉ là mây ở chân trời."
+    },
+    {
+     "id": "L070",
+     "mood": "tense",
+     "en": "And the crew grew frightened. The steady wind that carried them west, they asked, how would it ever let them sail home?",
+     "vi": "Và thủy thủ đoàn bắt đầu sợ hãi. Họ hỏi, cơn gió đều đặn đẩy họ về phía tây, làm sao nó cho phép họ quay về?"
+    },
+    {
+     "id": "L071",
+     "mood": "grave",
+     "en": "According to the log, by late September some men were muttering that it was madness to follow a foreigner to their deaths. A few even talked of throwing him overboard.",
+     "vi": "Theo nhật ký, đến cuối tháng Chín, vài người đã lầm bầm rằng đi theo một kẻ ngoại quốc đến chỗ chết là điên rồ. Vài kẻ còn bàn đến chuyện ném ông xuống biển."
+    },
+    {
+     "id": "L072",
+     "mood": "tense",
+     "en": "Around October 10th, things came to a head. Columbus promised that if they didn't find land in a few days, they would turn back. Or so later accounts say. The details are disputed.",
+     "vi": "Khoảng ngày 10 tháng Mười, căng thẳng lên đến đỉnh điểm. Columbus hứa nếu vài ngày nữa không thấy đất, họ sẽ quay về. Hoặc ít ra các tài liệu về sau kể như vậy. Chi tiết vẫn còn tranh cãi."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "stage",
+   "set": "deck",
+   "chapter_en": "10. Tierra!",
+   "chapter_vi": "10. Đất liền!",
+   "music": "wonder",
+   "cast": [
+    {
+     "char": "sailor-1492",
+     "x": 0.4,
+     "scale": 0.42
+    },
+    {
+     "char": "columbus",
+     "x": 0.68,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L075",
+     "text": "TIERRA! TIERRA!",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L073",
+     "mood": "wonder",
+     "en": "Then the signs became real. On October 11th they fished out a carved stick and a green branch with flowers. Things that only come from land.",
+     "vi": "Rồi các dấu hiệu trở thành thật. Ngày 11 tháng Mười, họ vớt được một cây gậy có chạm khắc và một cành cây xanh còn hoa. Những thứ chỉ có thể đến từ đất liền.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "hushed",
+     "en": "That night, around ten o'clock, Columbus said he saw a light, like a little wax candle rising and falling, far ahead. Not everyone else could see it.",
+     "vi": "Đêm đó, khoảng mười giờ, Columbus nói ông thấy một đốm sáng, như một ngọn nến sáp nhỏ lên xuống, ở xa phía trước. Không phải ai khác cũng thấy nó.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L075",
+     "mood": "bright",
+     "en": "At about two in the morning on October 12th, a lookout on the Pinta, a sailor usually called Rodrigo de Triana, saw land shining in the moonlight and shouted. Land! Land!",
+     "vi": "Khoảng hai giờ sáng ngày 12 tháng Mười, một người canh gác trên tàu Pinta, một thủy thủ thường được gọi là Rodrigo de Triana, thấy đất liền ánh lên dưới trăng và hét lên. Đất liền! Đất liền!",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L076",
+     "mood": "bright",
+     "en": "The Pinta fired a cannon, the agreed signal.",
+     "vi": "Tàu Pinta bắn một phát đại bác, tín hiệu đã thỏa thuận trước."
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "The king and queen had promised a reward to the first man to see land. Columbus claimed it for himself, because of the light he said he saw hours earlier. Rodrigo got nothing.",
+     "vi": "Nhà vua và hoàng hậu đã hứa thưởng cho người đầu tiên nhìn thấy đất. Columbus nhận phần thưởng về mình, vì đốm sáng ông nói đã thấy mấy giờ trước đó. Rodrigo chẳng được gì.",
+     "act": {
+      "who": 1,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "They waited for daylight. Then they went ashore on an island the local people called Guanahani. Which island that was, exactly, is still debated today.",
+     "vi": "Họ chờ trời sáng. Rồi họ lên bờ một hòn đảo mà người dân địa phương gọi là Guanahani. Chính xác đó là đảo nào thì đến nay vẫn còn tranh luận."
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "And the people who walked down to the beach to see these strange ships were the Lucayans, a Taíno people, whose ancestors had lived on those islands for centuries. Their side of the story is the subject of our next Tuesday episode.",
+     "vi": "Và những người bước xuống bãi biển để nhìn những con tàu lạ ấy là người Lucayan, một dân tộc Taíno, tổ tiên họ đã sống trên những hòn đảo này hàng thế kỷ. Câu chuyện từ phía họ là chủ đề của tập thứ Ba tới."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "timeline",
+   "chapter_en": "11. The Way Home",
+   "chapter_vi": "11. Đường về",
+   "music": "reflect",
+   "heading": "AFTER LANDFALL",
+   "lines": [
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "The ships themselves had very different fates.",
+     "vi": "Bản thân những con tàu có số phận rất khác nhau."
+    },
+    {
+     "id": "L081",
+     "mood": "tense",
+     "en": "First, the fleet split up. In November, Martín Alonso Pinzón sailed off in the Pinta on his own, without permission, probably hunting for gold. Columbus was furious. They met up again only in January.",
+     "vi": "Trước hết, hạm đội bị tách ra. Tháng Mười Một, Martín Alonso Pinzón tự ý lái tàu Pinta đi riêng, không xin phép, có lẽ để tìm vàng. Columbus vô cùng tức giận. Mãi đến tháng Giêng họ mới gặp lại nhau."
+    },
+    {
+     "id": "L082",
+     "mood": "grave",
+     "en": "On Christmas Eve, 1492, off the coast of Hispaniola, the Santa María ran onto a reef. A ship's boy had been left at the helm while others slept. She couldn't be saved.",
+     "vi": "Đêm Giáng sinh năm 1492, ngoài khơi đảo Hispaniola, Santa María đâm vào một rạn san hô. Một cậu bé học việc bị để lại cầm lái trong khi những người khác ngủ. Con tàu không thể cứu được.",
+     "year": "1492",
+     "label": "Santa María wrecked, Christmas Eve"
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "With help from the local Taíno leader Guacanagarí, timber from the wreck was used to build a small fort called La Navidad. Thirty-nine men stayed behind there.",
+     "vi": "Với sự giúp đỡ của thủ lĩnh Taíno địa phương Guacanagarí, gỗ từ xác tàu được dùng để dựng một pháo đài nhỏ gọi là La Navidad. Ba mươi chín người ở lại đó."
+    },
+    {
+     "id": "L084",
+     "mood": "tense",
+     "en": "Columbus sailed home on the little Niña. To catch westerly winds, he went north first, just as he'd have to. On the way, terrible storms nearly sank them.",
+     "vi": "Columbus đi về trên chiếc Niña nhỏ bé. Để bắt được gió tây, ông đi lên phía bắc trước, đúng như phải làm. Trên đường, những cơn bão khủng khiếp suýt nhấn chìm họ.",
+     "year": "1493",
+     "label": "home on the Niña, through storms"
+    },
+    {
+     "id": "L085",
+     "mood": "grave",
+     "en": "Pinzón raced the Pinta back to Spain separately, hoping to bring the news first. He reached home, fell ill, and died within weeks.",
+     "vi": "Pinzón cho tàu Pinta chạy đua về Tây Ban Nha riêng, mong là người báo tin đầu tiên. Ông về đến nhà, đổ bệnh, và qua đời chỉ trong vài tuần."
+    },
+    {
+     "id": "L086",
+     "mood": "grave",
+     "en": "When Columbus returned to Hispaniola in late 1493, the fort had been burned and every one of the thirty-nine men was dead.",
+     "vi": "Khi Columbus trở lại Hispaniola vào cuối năm 1493, pháo đài đã bị đốt và cả ba mươi chín người đều đã chết."
+    },
+    {
+     "id": "L087",
+     "mood": "warm",
+     "en": "The Niña, meanwhile, had a long career. She sailed on later voyages too. Small, quick and tough, she may have been the real hero of the story.",
+     "vi": "Còn Niña thì có một sự nghiệp dài. Nó còn tham gia những chuyến đi về sau. Nhỏ, nhanh và bền, có lẽ nó mới là người hùng thật sự của câu chuyện."
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "kind": "closingcard",
+   "set": "fleet",
+   "music": "reflect",
+   "end_title": "CROSSING THE ATLANTIC, 1492",
+   "next_en": "New stories every Tuesday and Friday",
+   "cast": [],
+   "lines": [
+    {
+     "id": "L088",
+     "mood": "calm",
+     "en": "Three things to remember. Three small wooden ships and about ninety men crossed the Atlantic in 1492, riding the trade winds west from the Canary Islands.",
+     "vi": "Ba điều cần nhớ. Ba con tàu gỗ nhỏ và khoảng chín mươi người đã vượt Đại Tây Dương năm 1492, cưỡi gió mậu dịch về phía tây từ quần đảo Canary."
+    },
+    {
+     "id": "L089",
+     "mood": "calm",
+     "en": "They found their way with a compass, a sandglass and an educated guess, and they lived on biscuit, salted fish and wine, four hours on, four hours off.",
+     "vi": "Họ tìm đường bằng la bàn, bình cát và sự ước đoán dày dạn, và sống bằng bánh quy, cá muối và rượu vang, bốn tiếng làm, bốn tiếng nghỉ."
+    },
+    {
+     "id": "L090",
+     "mood": "warm",
+     "en": "And on October 12th, they reached islands where people had already lived for thousands of years. What happened next changed both worlds. That's the story of our next American Story episode.",
+     "vi": "Và ngày 12 tháng Mười, họ đến những hòn đảo nơi con người đã sống hàng nghìn năm. Những gì xảy ra sau đó đã thay đổi cả hai thế giới. Đó là câu chuyện trong tập tiếp theo của loạt American Story."
+    },
+    {
+     "id": "L091",
+     "mood": "bright",
+     "en": "Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."
+    }
+   ]
+  }
+ ]
+}

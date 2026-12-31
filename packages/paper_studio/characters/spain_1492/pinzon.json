@@ -1,0 +1,39 @@
+{
+ "id": "CHR-00052",
+ "handle": "pinzon",
+ "name": "Mart\u00edn Alonso Pinz\u00f3n",
+ "role": "captain of the Pinta",
+ "build": "average",
+ "notes": "No portrait from life; reconstruction of a 1490s Andalusian ship captain. Not a likeness.",
+ "skin": "#D8A880",
+ "hair": {
+  "style": "short",
+  "color": "#3A2A20"
+ },
+ "headwear": {
+  "type": "knit_cap",
+  "color": "#7A3A2A"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "hook",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "beard",
+  "facial_hair_color": "#3A2A20",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#5A4A3A",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#6A5A44",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

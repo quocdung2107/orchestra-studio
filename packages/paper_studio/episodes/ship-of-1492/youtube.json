@@ -1,0 +1,71 @@
+{
+ "title": "Life Aboard Columbus's Ships: Crossing the Atlantic in 1492",
+ "title_vi": "Đời sống trên tàu Columbus: Vượt Đại Tây Dương năm 1492",
+ "hook": [
+  "Somewhere in the middle of the Atlantic, September 1492, a ship's boy turns over a sandglass. When the last grain falls, half an hour has passed. On this ship, that glass is the only clock there is.",
+  "We climb aboard the Niña, the Pinta and the Santa María to find out what it was actually like: who the ninety men were, where they slept, what they ate, how they guessed where they were with a compass and a sandglass, why Columbus kept two different logs of the distance, and how the ships ended up: one on a reef, one in a race home, one sailing on for years."
+ ],
+ "hook_vi": [
+  "Giữa Đại Tây Dương, tháng 9 năm 1492, một thủy thủ nhỏ lật chiếc đồng hồ cát. Khi hạt cát cuối cùng rơi xuống, nửa giờ đã trôi qua. Trên con tàu này, chiếc đồng hồ ấy là chiếc đồng hồ duy nhất.",
+  "Video đưa bạn lên tàu Niña, Pinta và Santa María để xem đời sống thật trên đó ra sao: chín mươi người đàn ông là ai, họ ngủ ở đâu, ăn gì, làm sao đoán được mình đang ở đâu chỉ với la bàn và đồng hồ cát, vì sao Columbus ghi hai con số quãng đường khác nhau, và số phận ba con tàu: một chiếc mắc cạn, một chiếc đua về nước, một chiếc còn đi biển nhiều năm."
+ ],
+ "sources": [
+  {
+   "label": "History.com: Columbus's ships, the Niña, Pinta and Santa María",
+   "url": "https://www.history.com/articles/columbus-ships-nina-pinta-santa-maria"
+  },
+  {
+   "label": "Florida Museum of Natural History: Columbus and the Taíno",
+   "url": "https://www.floridamuseum.ufl.edu/caribarch/columbus/"
+  },
+  {
+   "label": "Christian Science Monitor (1992): excerpts from Columbus's log",
+   "url": "https://www.csmonitor.com/1992/1009/09121.html"
+  },
+  {
+   "label": "Marine sandglass (overview)",
+   "url": "https://en.wikipedia.org/wiki/Marine_sandglass"
+  }
+ ],
+ "note": "No portrait of Columbus painted from life survives. Our paper Columbus follows written descriptions by people who knew him. Martín Alonso Pinzón and the crew are reconstructions. Columbus's original log is lost; quotes come from Bartolomé de las Casas's summary.",
+ "note_vi": "Không có chân dung Columbus nào vẽ khi ông còn sống. Columbus bằng giấy trong video dựa theo mô tả của những người từng biết ông. Martín Alonso Pinzón và thủy thủ đoàn là phỏng dựng. Nhật ký gốc của Columbus đã mất; các trích dẫn lấy từ bản tóm tắt của Bartolomé de las Casas.",
+ "tags": [
+  "Columbus",
+  "1492",
+  "Santa Maria",
+  "Nina",
+  "Pinta",
+  "life at sea",
+  "Age of Exploration",
+  "caravel",
+  "navigation",
+  "dead reckoning",
+  "sandglass",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#Columbus",
+  "#1492",
+  "#AmericanHistory"
+ ],
+ "thumbnail": {
+  "layout": "split", "photo_side": "left",
+  "frame_s": 420.0,
+  "char": "grumete",
+  "bg": "night",
+  "tag": "NO CLOCKS. NO MAPS.",
+  "text": [
+   "5 WEEKS",
+   "ON THIS",
+   "BOAT"
+  ],
+  "accent_lines": [
+   0
+  ],
+  "accent": "mustard",
+  "char_x": 0.78,
+  "size": 430
+ }
+}

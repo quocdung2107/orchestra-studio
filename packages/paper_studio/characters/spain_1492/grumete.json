@@ -1,0 +1,38 @@
+{
+ "id": "CHR-00053",
+ "handle": "grumete",
+ "name": "Ship's boy (grumete)",
+ "role": "youngest crewman, turned the sandglass",
+ "build": "slim",
+ "notes": "Reconstruction of a 1490s ship's boy. Not a specific person.",
+ "skin": "#D8A880",
+ "hair": {
+  "style": "crop",
+  "color": "#3A2A20"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "button",
+  "eyes": "round",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "age": "child",
+  "freckles": true
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#8A7A5A",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#8A7A5A",
+  "shoes": "wood",
+  "boot_trim": "wood",
+  "buckle": null
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00051",
+ "handle": "columbus",
+ "name": "Christopher Columbus (1492)",
+ "role": "captain-general of the 1492 fleet",
+ "build": "average",
+ "notes": "No portrait from life survives; all known portraits are posthumous. Reconstruction following written descriptions by his son Ferdinand and Las Casas: tall, long face, light eyes, hair turned white early. Late-1400s page-cut hair and a long dark gown. Not a likeness.",
+ "skin": "#EBC4A4",
+ "hair": {
+  "style": "page",
+  "color": "#E2DED6"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "long",
+  "eyes": "oval",
+  "iris": "#6A8AA0",
+  "brows": "normal",
+  "brow_color": "#B8B0A6",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": true
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#2E3A48",
+  "waistcoat": "#7A3A2A",
+  "shirt": "cream",
+  "buttons": null
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#2E3A48",
+  "stockings": "#2E3A48",
+  "shoes": "ink",
+  "buckle": null
+ }
+}

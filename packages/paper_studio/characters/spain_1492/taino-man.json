@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00055",
+ "handle": "taino-man",
+ "name": "Ta\u00edno man (1492)",
+ "role": "Lucayan Ta\u00edno of the Bahamas",
+ "build": "average",
+ "notes": "Reconstruction: no portraits exist. Simplified; body paint and cotton cloth kept minimal. Not a likeness.",
+ "skin": "#A06C48",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "headband",
+  "color": "cream",
+  "trim": "rust"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "mantle",
+  "coat": "cream",
+  "shirt": "#A06C48",
+  "trim": "rust"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#A06C48",
+  "shoes": "#A06C48",
+  "boot_trim": "#A06C48",
+  "buckle": null
+ }
+}
