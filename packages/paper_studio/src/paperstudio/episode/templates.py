@@ -23,7 +23,7 @@ import math
 from PIL import Image, ImageDraw
 
 from . import props
-from .inserts import draw_icon
+from .inserts import icon_image
 from .kit import H, Particles, W, back_out, clamp, cut, ease_out, font, smooth, vertical_gradient, window
 from .scenes import Parallax, Scene, _hills, gesture, idle, walk
 
@@ -461,8 +461,7 @@ class Cards(Scene):
 
             def draw(d, cd=cd, ft=ft, fs=fs):
                 d.rectangle([0, 0, cw, ch], fill=self.c("cream"))
-                ic = Image.new("RGBA", (150, 150), (0, 0, 0, 0))
-                draw_icon(ImageDraw.Draw(ic), cd.get("icon", "book"), st, 150)
+                ic = icon_image(cd.get("icon", "book"), st, 150)
                 d._image.paste(ic, (cw // 2 - 75, 24), ic)
                 d.text((cw / 2, 215), cd["title"], font=ft, fill=self.c("ink"), anchor="mm")
                 for r, row in enumerate(_wrap(cd.get("sub", ""), fs, cw - 60)[:3]):

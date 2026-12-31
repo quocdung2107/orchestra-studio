@@ -24,6 +24,44 @@ def _c(st, n, a=255):
     return rgba(st, n, a)
 
 
+ANIMAL_ICONS = {"mammoth": "wood", "mastodon": "bark", "bison": "bark", "horse": "ochre", "caribou": "wood",
+                "sloth": "wood", "camel": "ochre", "wolf": "teal_grey", "salmon": "rust", "lion": "mustard", "bear": "bark", "fish": "teal"}
+
+
+def icon_image(name: str, st: StylePack, s: int = ICON) -> Image.Image:
+    """An s x s icon. Animals use the detailed paper art (v1's blob icons were hard to recognise)."""
+    im = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    if name in ANIMAL_ICONS or name == "herd":
+        from . import animals
+
+        def one(kind, size):
+            col = rgba(st, ANIMAL_ICONS[kind])
+            kind = "salmon" if kind == "fish" else kind
+            a = animals.art(kind, col, rgba(st, "cream"), 3)
+            if kind in animals.SPECS:
+                full = Image.new("RGBA", a.size, (0, 0, 0, 0))
+                for far in (True, False):
+                    for hx, hy, ln, wd, f in animals.SPECS[kind]["legs"]:
+                        if f == far:
+                            leg, c = animals.leg_image(kind, ln, wd, col, f)
+                            paste_clipped(full, leg, round(hx - c), round(hy - c))
+                full.alpha_composite(a)
+                a = full
+            a = a.crop(a.getbbox())
+            r = size / max(a.size)
+            return a.resize((max(1, int(a.width * r)), max(1, int(a.height * r))), Image.LANCZOS)
+        if name == "herd":
+            for ox, oy, sz in ((0.0, 0.18, 0.62), (0.36, 0.05, 0.62), (0.2, 0.36, 0.62)):
+                a = one("bison", int(s * sz))
+                im.alpha_composite(a, (int(s * ox), int(s * oy)))
+        else:
+            a = one(name, int(s * 0.96))
+            im.alpha_composite(a, ((s - a.width) // 2, (s - a.height) // 2))
+        return im
+    draw_icon(ImageDraw.Draw(im), name, st, s)
+    return im
+
+
 def draw_icon(d: ImageDraw.ImageDraw, name: str, st: StylePack, s: int = ICON) -> None:
     """Simple bold silhouettes, drawn in an s x s box."""
     k = s / 150
@@ -226,8 +264,7 @@ class Inserts:
                    rough=0.8)
         icons = []
         for i, it in enumerate(items):
-            im = Image.new("RGBA", (ICON, ICON), (0, 0, 0, 0))
-            draw_icon(ImageDraw.Draw(im), it["icon"], st)
+            im = icon_image(it["icon"], st)
             icons.append((Sprite(im), it.get("label", ""), 30 + i * 250 + 50, (60 if title else 0) + 40))
         return {"card": card, "icons": icons, "w": cw, "h": ch, "title": title}
 

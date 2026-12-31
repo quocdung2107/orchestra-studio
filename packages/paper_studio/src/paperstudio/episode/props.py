@@ -12,6 +12,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 from ..style import StylePack
+from . import animals
 from .kit import Sprite, cut, cut_image, paste_clipped, rgba
 
 
@@ -45,99 +46,34 @@ def _spline(pts, n=24):
     return out
 
 
-# ------------------------------------------------------------------ animals
-ANIMALS = {
-    # body art (facing right) in a 480x360 box; legs: (hip x, hip y, length, width, far)
-    "mammoth": {"box": (480, 360), "legs": [(125, 190, 135, 56, True), (300, 190, 135, 56, True),
-                                             (155, 200, 128, 58, False), (330, 200, 128, 58, False)], "ground": 330},
-    "bison": {"box": (420, 320), "legs": [(110, 185, 105, 32, True), (290, 185, 105, 32, True),
-                                           (135, 190, 102, 34, False), (310, 190, 102, 34, False)], "ground": 292},
-    "horse": {"box": (420, 320), "legs": [(100, 175, 115, 22, True), (265, 175, 115, 22, True),
-                                           (120, 178, 112, 24, False), (285, 178, 112, 24, False)], "ground": 290},
-}
-
-
-def _draw_body(kind: str, d: ImageDraw.ImageDraw, col, dark, cream) -> None:
-    if kind in ("mammoth", "mastodon"):
-        hump = (150, 10, 330, 160) if kind == "mammoth" else (130, 40, 330, 170)
-        d.ellipse([60, 50, 360, 240], fill=col)
-        d.ellipse(hump, fill=col)
-        for k in range(14):  # shaggy fringe under the belly
-            x = 70 + k * 21
-            d.polygon([(x, 200), (x + 22, 200), (x + 10, 250 + (k % 3) * 8)], fill=dark)
-        d.ellipse([300, 30, 425, 160], fill=col)  # head
-        d.ellipse([300, 65, 345, 140], fill=dark)  # ear
-        _thick(d, _spline([(405, 110), (430, 170), (425, 240), (398, 290), (380, 300)], 10), 40, 18, col)
-        tusk = [(385, 150), (430, 215), (470, 225), (488, 200)] if kind == "mammoth" else [(385, 150), (430, 185), (455, 180)]
-        _thick(d, _spline(tusk, 8), 18, 8, cream)
-        d.ellipse([370, 82, 384, 96], fill=(29, 40, 48, 255))  # eye
-        _thick(d, [(70, 110), (45, 160), (40, 190)], 10, 6, dark)
-    elif kind == "bison":
-        d.ellipse([40, 80, 330, 215], fill=col)
-        d.ellipse([170, 20, 335, 180], fill=dark)  # shaggy hump
-        d.ellipse([290, 110, 395, 210], fill=dark)  # head, carried low
-        d.polygon([(300, 200), (350, 200), (325, 250)], fill=dark)  # beard
-        _thick(d, _spline([(330, 120), (350, 95), (372, 100)], 6), 12, 6, cream)  # horn
-        d.ellipse([355, 140, 367, 152], fill=(29, 40, 48, 255))
-        _thick(d, [(45, 120), (25, 170), (28, 200)], 8, 5, dark)
-    elif kind == "horse":
-        d.ellipse([60, 90, 310, 195], fill=col)
-        d.polygon([(250, 120), (300, 40), (335, 40), (315, 150)], fill=col)  # neck
-        d.polygon([(300, 30), (345, 22), (395, 62), (385, 85), (330, 75)], fill=col)  # head
-        d.polygon([(255, 120), (298, 35), (312, 40), (275, 130)], fill=dark)  # mane
-        d.ellipse([340, 38, 350, 48], fill=(29, 40, 48, 255))
-        _thick(d, _spline([(65, 115), (30, 160), (35, 230)], 6), 18, 8, dark)
-    elif kind == "sloth":  # giant ground sloth, standing up
-        d.ellipse([110, 60, 330, 330], fill=col)
-        d.ellipse([200, 10, 300, 100], fill=col)
-        d.ellipse([268, 40, 278, 50], fill=(29, 40, 48, 255))
-        _thick(d, [(150, 280), (60, 340), (30, 350)], 50, 20, dark)  # tail
-        _thick(d, [(260, 150), (330, 200), (345, 250)], 34, 26, dark)  # arm with claws
-        for k in range(3):
-            d.line([(340 + k * 6, 250), (352 + k * 6, 285)], fill=cream, width=5)
-    elif kind == "camel":
-        d.ellipse([60, 100, 300, 200], fill=col)
-        d.ellipse([140, 50, 240, 150], fill=col)  # hump
-        d.polygon([(270, 130), (330, 30), (355, 35), (300, 160)], fill=col)
-        d.polygon([(325, 25), (365, 20), (395, 45), (360, 60)], fill=col)
-        d.ellipse([355, 30, 363, 38], fill=(29, 40, 48, 255))
-
-
 class Quadruped:
-    """Walking paper animal: far legs, body, near legs. Leg sprites are pre-rotated, so a frame is 5 pastes."""
+    """Walking paper animal (detailed v2 art from `animals`): legs, then the body over their tops.
+
+    Leg sprites are pre-rotated, so a frame is 5 pastes. All four legs sit behind the body, so the hair and
+    belly cover the hip joints (v1 drew the near legs on top and their square tops showed)."""
 
     ANGLES = tuple(range(-27, 28, 3))
 
     def __init__(self, kind: str, style: StylePack, scale: float, seed: int, color: str = "wood", flip: bool = False):
-        spec = ANIMALS[kind]
+        spec = animals.SPECS[kind]
         self.kind, self.scale, self.flip = kind, scale, flip
         bw, bh = spec["box"]
         col = rgba(style, color)
-        dark = _shade(col, 0.72)
-        cream = rgba(style, "cream")
-        body = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
-        _draw_body(kind, ImageDraw.Draw(body), col, dark, cream)
+        body = animals.art(kind, col, rgba(style, "cream"), seed)
         body = body.resize((int(bw * scale), int(bh * scale)), Image.LANCZOS)
         if flip:
             body = body.transpose(Image.FLIP_LEFT_RIGHT)
-        self.body = cut_image(body, style, seed=seed, rough=0.5)
+        self.body = cut_image(body, style, seed=seed, rough=0.3)
         self.ground = spec["ground"] * scale
         self.w = bw * scale
         self.legs = []
         for i, (hx, hy, ln, wd, far) in enumerate(spec["legs"]):
-            c = _shade(col, 0.68 if far else 0.86)
-            L, R = ln * scale, wd * scale
-            size = int(2 * L + 2 * R + 8)
-            frames = {}
-            base = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-            dd = ImageDraw.Draw(base)
-            cx = cy = size / 2
-            dd.rounded_rectangle([cx - R / 2, cy - R / 2, cx + R / 2, cy + L], radius=R / 2, fill=c)
-            dd.ellipse([cx - R * 0.62, cy + L - R * 0.5, cx + R * 0.62, cy + L + R * 0.15], fill=_shade(c, 0.7))  # hoof/foot
-            sp = cut_image(base, style, seed=seed * 10 + i, rough=0.35)
-            for a in self.ANGLES:
-                rot = sp.img.rotate(a if not flip else -a, resample=Image.BICUBIC, center=(sp.pad + cx, sp.pad + cy))
-                frames[a] = rot
+            im, c = animals.leg_image(kind, ln, wd, col, far)
+            im = im.resize((max(1, int(im.width * scale)), max(1, int(im.height * scale))), Image.LANCZOS)
+            sp = cut_image(im, style, seed=seed * 10 + i, rough=0.25)
+            cx = c * scale
+            frames = {a: sp.img.rotate(a if not flip else -a, resample=Image.BICUBIC, center=(sp.pad + cx, sp.pad + cx))
+                      for a in self.ANGLES}
             x = (bw - hx) * scale if flip else hx * scale
             self.legs.append({"frames": frames, "hip": (x, hy * scale), "far": far, "pad": sp.pad, "c": cx,
                               "phase": [0.0, math.pi, math.pi * 0.5, math.pi * 1.5][i]})
@@ -149,8 +85,6 @@ class Quadruped:
         p = 2 * math.pi * stride_hz * t
         bob = abs(math.sin(p)) * 3 * self.scale * walk
         for far_pass in (True, False):
-            if not far_pass:
-                self.body.paste(frame, (x, top - bob))
             for leg in self.legs:
                 if leg["far"] != far_pass:
                     continue
@@ -159,33 +93,23 @@ class Quadruped:
                 im = leg["frames"][q]
                 hx, hy = leg["hip"]
                 paste_clipped(frame, im, round(x + hx - leg["pad"] - leg["c"]), round(top - bob + hy - leg["pad"] - leg["c"]))
+        self.body.paste(frame, (x, top - bob))
 
 
 def silhouette(kind: str, style: StylePack, scale: float, seed: int, color: str = "bark") -> Sprite:
-    """Static whole-animal cut-out (for line-ups)."""
-    if kind in ANIMALS or kind == "mastodon":
-        spec = ANIMALS.get(kind, ANIMALS["mammoth"])
-        bw, bh = spec["box"]
-        im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
-        d = ImageDraw.Draw(im)
-        col = rgba(style, color)
-        for hx, hy, ln, wd, _far in spec["legs"]:
-            d.rounded_rectangle([hx - wd / 2, hy - wd / 2, hx + wd / 2, hy + ln], radius=wd / 2, fill=_shade(col, 0.8))
-        _draw_body(kind, d, col, _shade(col, 0.72), rgba(style, "cream"))
-    else:
-        bw, bh = 420, 360
-        im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
-        d = ImageDraw.Draw(im)
-        col = rgba(style, color)
-        if kind == "camel":
-            for hx in (110, 140, 250, 275):
-                d.rounded_rectangle([hx - 12, 170, hx + 12, 330], radius=12, fill=_shade(col, 0.8))
-        if kind == "sloth":
-            for hx in (170, 250):
-                d.rounded_rectangle([hx - 26, 280, hx + 26, 352], radius=20, fill=_shade(col, 0.8))
-        _draw_body(kind, d, col, _shade(col, 0.72), rgba(style, "cream"))
+    """Static whole-animal cut-out (line-ups, cards): detailed v2 art with its legs standing."""
+    col = rgba(style, color)
+    body = animals.art(kind, col, rgba(style, "cream"), seed)
+    im = Image.new("RGBA", body.size, (0, 0, 0, 0))
+    if kind in animals.SPECS:
+        for far in (True, False):
+            for hx, hy, ln, wd, f in animals.SPECS[kind]["legs"]:
+                if f == far:
+                    leg, c = animals.leg_image(kind, ln, wd, col, f)
+                    paste_clipped(im, leg, round(hx - c), round(hy - c))
+    im.alpha_composite(body)
     im = im.resize((int(im.width * scale), int(im.height * scale)), Image.LANCZOS)
-    return cut_image(im, style, seed=seed, rough=0.5)
+    return cut_image(im, style, seed=seed, rough=0.3)
 
 
 # ------------------------------------------------------------------ people at a distance / in boats
