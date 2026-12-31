@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00044",
+ "handle": "karlsefni",
+ "name": "Thorfinn Karlsefni",
+ "role": "Icelandic merchant, leader of a Vinland voyage",
+ "build": "average",
+ "notes": "No portrait exists; reconstruction of Norse dress around 1000 CE (wool tunic or apron dress, cloak). Not a likeness. No horned helmets.",
+ "skin": "#E4B896",
+ "hair": {
+  "style": "loose",
+  "color": "#5A4030"
+ },
+ "headwear": {
+  "type": "knit_cap",
+  "color": "#5A6A4A"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "long",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "beard",
+  "facial_hair_color": "#5A4030",
+  "blush": true
+ },
+ "outfit": {
+  "type": "parka",
+  "coat": "#7A6040",
+  "trim": "cream",
+  "pattern": "rust"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#6A5A44",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

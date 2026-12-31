@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00041",
+ "handle": "norse-explorer",
+ "name": "Norse explorer (1300s)",
+ "role": "imagined member of the stone's party",
+ "build": "average",
+ "notes": "Reconstruction of 14th-century Scandinavian dress: wool tunic, hood. No horned helmets (Vikings never wore them).",
+ "skin": "#EBC4A4",
+ "hair": {
+  "style": "loose",
+  "color": "#B88A50"
+ },
+ "headwear": {
+  "type": "knit_cap",
+  "color": "#7A3A2A"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "beard",
+  "facial_hair_color": "#B88A50",
+  "blush": true
+ },
+ "outfit": {
+  "type": "parka",
+  "coat": "#6A7A5A",
+  "trim": "wood",
+  "pattern": "mustard"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#5A5040",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "title": "Vikings in America: The Real Evidence at L'Anse aux Meadows",
+ "title_vi": "Người Viking ở châu Mỹ: Bằng chứng thật ở L'Anse aux Meadows",
+ "hook": [
+  "Newfoundland, 1960. A Norwegian explorer asks a local fisherman if there are any old ruins nearby. The fisherman walks him to a row of grassy bumps by the shore. Under them are the walls of a Norse camp, built about 500 years before Columbus.",
+  "We follow the Norse from Norway to Iceland and Greenland, through the two Vinland sagas: Bjarni who saw land and turned back, Leif who named Helluland, Markland and Vinland, Gudrid whose son Snorri was born there, and Freydis, hero in one saga and murderer in the other. Then we check the stories against the ground: iron rivets, a bronze pin, a spindle whorl, three butternuts, and the tree rings that prove the Norse were cutting wood in Newfoundland in the year 1021."
+ ],
+ "hook_vi": [
+  "Newfoundland, năm 1960. Một nhà thám hiểm Na Uy hỏi một ngư dân địa phương quanh đây có tàn tích cũ nào không. Người ngư dân dẫn ông ra một dãy gò cỏ cạnh bờ biển. Dưới đó là tường của một khu trại Bắc Âu, dựng khoảng 500 năm trước Columbus.",
+  "Video theo chân người Bắc Âu từ Na Uy đến Iceland và Greenland, qua hai bộ saga Vinland: Bjarni nhìn thấy đất rồi quay về, Leif đặt tên Helluland, Markland và Vinland, Gudrid sinh con trai Snorri ở đó, và Freydis, anh hùng trong bộ saga này nhưng là kẻ sát nhân trong bộ kia. Rồi video đối chiếu câu chuyện với lòng đất: đinh tán sắt, ghim đồng, quả kéo sợi, ba hạt óc chó trắng, và những vòng gỗ chứng minh người Bắc Âu đã đốn cây ở Newfoundland vào năm 1021."
+ ],
+ "sources": [
+  {
+   "label": "Parks Canada: L'Anse aux Meadows National Historic Site, culture and history",
+   "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/culture"
+  },
+  {
+   "label": "The Canadian Encyclopedia: L'Anse aux Meadows",
+   "url": "https://thecanadianencyclopedia.ca/en/article/lanse-aux-meadows"
+  },
+  {
+   "label": "NPR: Researchers pinpoint when the Vikings came to Canada (Nature, 2021)",
+   "url": "https://www.npr.org/2021/10/21/1047797376/researchers-discovered-the-date-vikings-arrived-in-canada"
+  },
+  {
+   "label": "Canadian Mysteries: The Saga of the Greenlanders",
+   "url": "https://canadianmysteries.ca/sites/vinland/whereisvinland/sagaofgreenlanders/indexen.html"
+  }
+ ],
+ "note": "No portraits exist of Leif, Gudrid, Karlsefni or Freydis; all characters are paper reconstructions. The Norse are shown without horned helmets, which they never wore.",
+ "note_vi": "Không có chân dung nào của Leif, Gudrid, Karlsefni hay Freydis; mọi nhân vật là phỏng dựng bằng giấy. Người Bắc Âu được vẽ không có mũ sừng, loại mũ họ chưa bao giờ đội.",
+ "tags": [
+  "Vikings",
+  "Vinland",
+  "L'Anse aux Meadows",
+  "Leif Erikson",
+  "Norse",
+  "Newfoundland",
+  "Vinland sagas",
+  "Gudrid",
+  "Freydis",
+  "1021",
+  "archaeology",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#Vikings",
+  "#Archaeology",
+  "#AmericanHistory"
+ ],
+ "thumbnail": {
+  "layout": "document",
+  "frame_s": 60.0,
+  "char": "leif-erikson",
+  "bg": "sea_deep",
+  "doc_title": "VINLAND",
+  "signatures": 0,
+  "angle": -6,
+  "tag": "NEWFOUNDLAND",
+  "text": [
+   "VIKINGS",
+   "WERE HERE",
+   "IN 1021"
+  ],
+  "accent_lines": [
+   2
+  ],
+  "accent": "rust",
+  "stamp": "PROVEN",
+  "char_x": 0.8,
+  "size": 420
+ }
+}

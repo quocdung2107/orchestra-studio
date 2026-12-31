@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00042",
+ "handle": "leif-erikson",
+ "name": "Leif Erikson",
+ "role": "Norse explorer, Vinland c. 1000",
+ "build": "average",
+ "notes": "No portrait exists; reconstruction of Norse dress around 1000 CE (wool tunic or apron dress, cloak). Not a likeness. No horned helmets.",
+ "skin": "#EBC4A4",
+ "hair": {
+  "style": "loose",
+  "color": "#B0622E"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "oval",
+  "iris": "#4A6A8A",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "beard",
+  "facial_hair_color": "#B0622E",
+  "blush": true
+ },
+ "outfit": {
+  "type": "parka",
+  "coat": "#3E5A6E",
+  "trim": "wood",
+  "pattern": "mustard"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#6A5A44",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

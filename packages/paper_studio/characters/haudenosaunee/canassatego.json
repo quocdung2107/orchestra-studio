@@ -1,0 +1,43 @@
+{
+ "id": "CHR-00036",
+ "handle": "canassatego",
+ "name": "Canassatego",
+ "role": "Onondaga speaker at Lancaster, 1744",
+ "build": "average",
+ "skin": "#9A6644",
+ "hair": {
+  "style": "loose",
+  "color": "#5A5450"
+ },
+ "headwear": {
+  "type": "headband",
+  "color": "sea_deep",
+  "trim": "cream",
+  "feather": "ink"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false,
+  "age": "old"
+ },
+ "outfit": {
+  "type": "mantle",
+  "coat": "sea_deep",
+  "shirt": "cream",
+  "trim": "rust",
+  "wampum": "#5B3E78"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "rust",
+  "buckle": null
+ },
+ "notes": "No life portrait known. Reconstruction: older Onondaga speaker in a trade-cloth mantle; not a likeness."
+}

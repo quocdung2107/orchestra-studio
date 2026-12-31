@@ -1,0 +1,42 @@
+{
+ "id": "CHR-00031",
+ "handle": "peacemaker",
+ "name": "The Peacemaker (Deganawida)",
+ "role": "Wendat-born messenger of the Great Peace",
+ "build": "average",
+ "skin": "#9A6644",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "headband",
+  "color": "bark",
+  "trim": "cream",
+  "feather": "cream"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "mantle",
+  "coat": "parchment",
+  "shirt": "wood",
+  "trim": "teal",
+  "wampum": "#5B3E78"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "rust",
+  "buckle": null
+ },
+ "notes": "No portrait exists. Reconstruction for a story told in Haudenosaunee oral tradition; clothing simplified, not a likeness."
+}

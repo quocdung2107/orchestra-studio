@@ -242,8 +242,27 @@ class _Builder:
                 xs = list(range(int(X(850)) + 20, int(X(1165)) - 20, 36))
                 pts = [(x, 1190 if i % 2 else 1225) for i, x in enumerate(xs)]
                 d.line(pts, fill=pc, width=14)
+        elif t == "mantle":  # deerskin robe worn over one shoulder, fringed hem, optional wampum strings
+            hide = self.c(o["coat"])
+            d.polygon([(X(905), 575), (X(1105), 575), (X(1135), 1000), (X(1140), 1180), (X(865), 1180), (X(870), 1000)],
+                      fill=self.c(o["shirt"]))
+            d.polygon([(X(900), 575), (X(1010), 580), (X(1150), 1000), (X(1160), 1230), (X(1000), 1240),
+                       (X(860), 1200), (X(865), 980)], fill=hide)
+            for x0 in range(int(X(865)), int(X(1160)), 22):  # fringe
+                d.line([(x0, 1205), (x0 + 4, 1262)], fill=_shade(hide, 0.78), width=7)
+            d.line([(X(905), 600), (X(1150), 1010)], fill=_shade(hide, 0.8), width=8)  # robe edge
+            if o.get("trim"):  # quill/paint band along the edge
+                d.line([(X(915), 640), (X(1140), 1040)], fill=self.c(o["trim"]), width=12)
+            if o.get("wampum"):  # strings of white and purple shell beads
+                for k in range(3):
+                    x = X(1010 + k * 26)
+                    for j, y in enumerate(range(610, 900, 26)):
+                        d.ellipse([x - 9, y, x + 9, y + 20],
+                                  fill=self.c("cream") if (j + k) % 3 else self.c(o["wampum"]))
         else:
             raise ValueError(f"outfit type {t!r}")
+        if t == "mantle":
+            return
         if t == "parka":
             return
         if t != "dress" and o.get("neckerchief") is None and t != "jacket":
@@ -501,6 +520,29 @@ class _Builder:
             d.ellipse([930, 255, 1095, 365], fill=col)
             d.ellipse([850, 335, 1185, 395], fill=_shade(col, 0.88))
             d.rectangle([935, 330, 1092, 352], fill=self.c(hw.get("trim") or "bark"))
+        elif hw["type"] in ("headband", "antlers"):  # woven band; chiefs: deer antlers (Haudenosaunee)
+            d.rounded_rectangle([905, 318, 1105, 352], 12, fill=col)
+            if hw.get("trim"):
+                for x in range(915, 1100, 30):
+                    d.rectangle([x, 326, x + 14, 344], fill=self.c(hw["trim"]))
+            if hw["type"] == "antlers":
+                ant = self.c(hw.get("antler") or "parchment")
+                for sd, bx in ((-1, 955), (1, 1055)):
+                    pts = [(bx, 322), (bx + sd * 30, 260), (bx + sd * 70, 200), (bx + sd * 90, 150)]
+                    d.line(pts, fill=ant, width=16, joint="curve")
+                    for k, (tx, ty) in enumerate(pts[1:3]):
+                        d.line([(tx, ty), (tx - sd * 20, ty - 60 - k * 10)], fill=ant, width=12)
+            elif hw.get("feather"):
+                fc = self.c(hw["feather"])
+                d.polygon([(1080, 330), (1120, 210), (1140, 140), (1150, 215), (1100, 335)], fill=fc)
+                d.line([(1090, 330), (1140, 150)], fill=_shade(fc, 0.6), width=4)
+        elif hw["type"] == "snakes":  # Tadodaho in the oral tradition: snakes twisting in his hair
+            for k, (x0, a0) in enumerate(((900, 0.0), (950, 1.3), (1010, 2.2), (1070, 0.7), (1110, 1.9))):
+                pts = [(x0 + 40 * math.sin(a0 + j * 0.7), 360 - j * 22) for j in range(9)]
+                d.line(pts, fill=col if k % 2 else _shade(col, 1.25), width=18, joint="curve")
+                hx, hy = pts[-1]
+                d.ellipse([hx - 16, hy - 12, hx + 16, hy + 12], fill=col)
+                d.ellipse([hx + 2, hy - 6, hx + 8, hy], fill=self.c("mustard"))
         else:
             raise ValueError(f"headwear {hw['type']!r}")
 

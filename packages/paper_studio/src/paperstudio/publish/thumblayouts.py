@@ -1,0 +1,310 @@
+"""Topic-specific thumbnail layouts, so episodes don't all share one look.
+
+Selected with "layout" in the youtube.json thumbnail block (default "classic", the original look):
+
+  cameo     coloured paper with torn rays, the character in an oval frame (portrait episodes)
+  document  a tilted parchment sheet with handwriting and signatures, a red stamp, the character cut out
+  split     a sharp episode still on one side behind a torn edge, a solid paper slab with the hook
+  evidence  a sharp still (map or object) under a pinned label card and a red circle
+
+Shared keys: "text" (lines), "accent_lines", "tag", "bg" (palette name), "font" (stamp|title|hand|type).
+"""
+
+from __future__ import annotations
+
+import math
+import random
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+
+from .. import paper
+from ..episode.kit import font
+
+W, H = 3840, 2160
+
+
+def _col(style, v):
+    return tuple(v) if isinstance(v, (list, tuple)) else style.color(v)
+
+
+def paper_bg(style, base, seed: int, grain: float = 10.0) -> Image.Image:
+    rng = np.random.default_rng(seed)
+    c = np.array(_col(style, base), np.float32)
+    yy, xx = np.mgrid[0:H // 4, 0:W // 4].astype(np.float32)
+    r = np.hypot(xx / (W / 4) - 0.5, yy / (H / 4) - 0.5)
+    shade = 1.08 - 0.45 * r ** 1.4
+    a = c[None, None, :] * shade[..., None] + rng.normal(0, grain, (H // 4, W // 4, 1))
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGB").resize((W, H), Image.BICUBIC)
+    fib = Image.fromarray((rng.random((H, W)) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
+    im = Image.blend(im, Image.merge("RGB", (fib, fib, fib)), 0.05)
+    return im.convert("RGBA")
+
+
+def torn(size, color, style, seed, rough=1.0) -> Image.Image:
+    img, _ = paper.paperize(Image.new("RGBA", size, tuple(color) + (255,)), style, seed=seed, shadow=True,
+                            roughness=rough)
+    return img
+
+
+def rays(canvas, centre, color, n, seed, alpha=90):
+    rng = random.Random(seed)
+    lay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    cx, cy = centre
+    R = W * 1.2
+    for i in range(n):
+        a0 = (i / n) * 2 * math.pi + rng.uniform(-0.03, 0.03)
+        w = (math.pi / n) * rng.uniform(0.55, 0.8)
+        pts = [(cx, cy), (cx + R * math.cos(a0), cy + R * math.sin(a0)),
+               (cx + R * math.cos(a0 + w), cy + R * math.sin(a0 + w))]
+        d.polygon(pts, fill=tuple(color) + (alpha,))
+    canvas.alpha_composite(lay)
+
+
+def fit_lines(d, lines, role, max_w, size0, min_size=150):
+    out = []
+    for line in lines:
+        size = size0
+        f = font(role, size)
+        while d.textlength(line, font=f) > max_w and size > min_size:
+            size -= 8
+            f = font(role, size)
+        out.append((line, f, size))
+    return out
+
+
+def hook(canvas, spec, style, x, y, max_w, size0=430, align="left", role=None, dark=False):
+    d = ImageDraw.Draw(canvas)
+    role = role or spec.get("font", "stamp")
+    ink, cream = style.color("ink"), style.color("cream")
+    accent = _col(style, spec.get("accent", "rust"))
+    fill_main = ink if dark else cream
+    lead = 0.93 if role == "stamp" else 1.08
+    for i, (line, f, size) in enumerate(fit_lines(d, spec["text"], role, max_w, size0)):
+        tw = d.textlength(line, font=f)
+        tx = x if align == "left" else x + (max_w - tw) / 2
+        col = accent if i in spec.get("accent_lines", []) else fill_main
+        if not dark:
+            d.text((tx + 16, y + 20), line, font=f, fill=(20, 26, 30), stroke_width=20, stroke_fill=(20, 26, 30))
+            d.text((tx, y), line, font=f, fill=col, stroke_width=20, stroke_fill=ink)
+        else:
+            d.text((tx + 8, y + 10), line, font=f, fill=(0, 0, 0, 90))
+            d.text((tx, y), line, font=f, fill=col)
+        y += round(size * lead)
+    return y
+
+
+def tag_strip(canvas, text, style, x, y, color, seed=7, size=140):
+    d = ImageDraw.Draw(canvas)
+    tf = font("stamp", size)
+    tw = d.textlength(text, font=tf)
+    strip = torn((round(tw + 110), round(size * 1.38)), _col(style, color), style, seed)
+    canvas.alpha_composite(strip, (x - 40, y - 30))
+    ImageDraw.Draw(canvas).text((x + 15, y - 2), text, font=tf, fill=style.color("cream"))
+    return y + round(size * 1.7)
+
+
+def oval_mask(w, h, ss=2):
+    m = Image.new("L", (w * ss, h * ss), 0)
+    ImageDraw.Draw(m).ellipse((0, 0, w * ss - 1, h * ss - 1), fill=255)
+    return m.resize((w, h), Image.LANCZOS)
+
+
+def cameo(canvas, fig, style, box, ring="ochre", inner="parchment", seed=3, zoom=2.1, flip=False):
+    """Oval portrait frame: torn ring, inner paper, the figure's upper body clipped to the oval."""
+    x0, y0, w, h = box
+    sh = Image.new("RGBA", (w + 160, h + 160), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).ellipse((80, 100, w + 80, h + 100), fill=(10, 14, 18, 150))
+    canvas.alpha_composite(sh.filter(ImageFilter.GaussianBlur(30)), (x0 - 80, y0 - 60))
+    for pad, col in ((70, ring), (44, "ink"), (30, "cream")):
+        m = oval_mask(w + 2 * pad, h + 2 * pad)
+        lay = Image.new("RGBA", m.size, _col(style, col) + (255,))
+        lay.putalpha(m)
+        canvas.alpha_composite(lay, (x0 - pad, y0 - pad))
+    inside = paper_bg(style, inner, seed, grain=6).resize((w, h))
+    # soft stipple ring like an engraving's oval
+    iw = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    di = ImageDraw.Draw(iw)
+    rng = random.Random(seed)
+    for _ in range(2200):
+        a = rng.uniform(0, 2 * math.pi)
+        rr = rng.uniform(0.78, 1.0)
+        px, py = w / 2 + math.cos(a) * w / 2 * rr, h / 2 + math.sin(a) * h / 2 * rr
+        di.ellipse((px - 3, py - 3, px + 3, py + 3), fill=_col(style, "bark") + (110,))
+    inside.alpha_composite(iw)
+    k = (h * zoom) / fig.height
+    f = fig.resize((round(fig.width * k), round(fig.height * k)), Image.LANCZOS)
+    if flip:
+        f = f.transpose(Image.FLIP_LEFT_RIGHT)
+    inside.alpha_composite(f, (round(w / 2 - f.width / 2), round(h * 0.12)))
+    inside.putalpha(oval_mask(w, h))
+    canvas.alpha_composite(inside, (x0, y0))
+
+
+def parchment_sheet(style, size, seed, lines=9, signatures=0, title=None):
+    w, h = size
+    sheet = paper_bg(style, "parchment", seed, grain=7).resize((w, h))
+    d = ImageDraw.Draw(sheet)
+    rng = random.Random(seed)
+    ink = style.color("bark")
+    y = 120
+    if title:
+        tf = font("title", 120)
+        d.text(((w - d.textlength(title, font=tf)) / 2, y), title, font=tf, fill=style.color("ink"))
+        y += 220
+    for _ in range(lines):  # scribbled handwriting rows
+        x = 110
+        while x < w - 160:
+            seg = rng.randint(60, 210)
+            pts = [(x + i * 6, y + 18 * math.sin(i * 0.9 + rng.random()) + rng.uniform(-4, 4))
+                   for i in range(seg // 6)]
+            d.line(pts, fill=ink + (200,), width=7)
+            x += seg + rng.randint(30, 60)
+        y += 92
+    for i in range(signatures):  # loopy signatures in two columns
+        cx = 140 + (i % 2) * (w // 2)
+        cy = y + 40 + (i // 2) * 105
+        if cy > h - 90:
+            break
+        pts = []
+        for t in range(70):
+            u = t / 69
+            pts.append((cx + u * (w * 0.36), cy + 30 * math.sin(u * rng.uniform(9, 15)) * (1 - u * 0.4)))
+        d.line(pts, fill=style.color("ink") + (230,), width=8)
+    img, _ = paper.paperize(sheet, style, seed=seed, shadow=True, roughness=0.8)
+    return img
+
+
+def stamp(text, style, size=260, color="rust", angle=-12):
+    f = font("stamp", size)
+    tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    tw = tmp.textlength(text, font=f)
+    w, h = round(tw + size * 0.9), round(size * 1.45)
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    c = _col(style, color)
+    d.rounded_rectangle((12, 12, w - 12, h - 12), radius=30, outline=c + (235,), width=22)
+    d.text(((w - tw) / 2, size * 0.18), text, font=f, fill=c + (235,))
+    rng = np.random.default_rng(5)
+    a = np.asarray(im).copy()
+    holes = rng.random(a.shape[:2]) < 0.12
+    a[..., 3] = np.where(holes, a[..., 3] * 0.25, a[..., 3]).astype(np.uint8)
+    return Image.fromarray(a, "RGBA").rotate(angle, expand=True, resample=Image.BICUBIC)
+
+
+def sharp_frame(frame, zoom, centre, size):
+    fw, fh = frame.size
+    tw, th = size
+    ar = tw / th
+    ch = fh / zoom
+    cw = ch * ar
+    if cw > fw:
+        cw = fw
+        ch = cw / ar
+    x0 = min(max(0, centre[0] * fw - cw / 2), fw - cw)
+    y0 = min(max(0, centre[1] * fh - ch / 2), fh - ch)
+    return frame.crop((round(x0), round(y0), round(x0 + cw), round(y0 + ch))).resize(size, Image.LANCZOS)
+
+
+# ---------------------------------------------------------------------------- layouts
+def layout_cameo(spec, frame, figs, style):
+    canvas = paper_bg(style, spec.get("bg", "sea_deep"), 11)
+    side = spec.get("char_side", "right")
+    cw, chh = round(W * 0.36), round(H * 0.82)
+    cx0 = W - cw - 230 if side == "right" else 230
+    rays(canvas, (cx0 + cw / 2, H * 0.5), _col(style, spec.get("ray", "mustard")), 22, 4, alpha=46)
+    for i, pr in enumerate(spec.get("sheets", [])):  # loose papers behind the cameo
+        sh = parchment_sheet(style, (900, 1150), 20 + i, lines=7, signatures=pr.get("signatures", 0))
+        sh = sh.rotate(pr.get("angle", 8), expand=True, resample=Image.BICUBIC)
+        canvas.alpha_composite(sh, (round(W * pr["x"]), round(H * pr["y"])))
+    cameo(canvas, figs[0], style, (cx0, round(H * 0.09), cw, chh), ring=spec.get("ring", "ochre"),
+          zoom=spec.get("cameo_zoom", 2.1), flip=spec.get("flip", side == "right"))
+    tx = 170 if side == "right" else cx0 + cw + 200
+    max_w = (cx0 - 330) if side == "right" else W - tx - 150
+    y = round(H * 0.12)
+    if spec.get("tag"):
+        y = tag_strip(canvas, spec["tag"], style, tx, y, spec.get("accent", "rust"))
+    hook(canvas, spec, style, tx, y, max_w, size0=spec.get("size", 380), role=spec.get("font", "title"))
+    if spec.get("stamp"):
+        st = stamp(spec["stamp"], style, 210, spec.get("stamp_color", "rust"), -9)
+        canvas.alpha_composite(st, (round(cx0 + cw * 0.45), round(H * 0.72)))
+    return canvas
+
+
+def layout_document(spec, frame, figs, style):
+    canvas = paper_bg(style, spec.get("bg", "bark"), 12)
+    sheet = parchment_sheet(style, (2500, 2500), 31, lines=6, signatures=spec.get("signatures", 18),
+                            title=spec.get("doc_title"))
+    sheet = sheet.rotate(spec.get("angle", -5), expand=True, resample=Image.BICUBIC)
+    canvas.alpha_composite(sheet, (round(W * 0.2), -260))
+    fig = figs[0]
+    k = H * spec.get("char_height", 0.95) / fig.height
+    fig = fig.resize((round(fig.width * k), round(fig.height * k)), Image.LANCZOS)
+    canvas.alpha_composite(fig, (round(W * spec.get("char_x", 0.78) - fig.width / 2), H - fig.height + 60))
+    y = 150
+    if spec.get("tag"):
+        y = tag_strip(canvas, spec["tag"], style, 150, y, spec.get("accent", "rust"))
+    hook(canvas, spec, style, 150, y, W * 0.55, size0=spec.get("size", 420))
+    if spec.get("stamp"):
+        canvas.alpha_composite(stamp(spec["stamp"], style, 300), (round(W * 0.42), round(H * 0.6)))
+    return canvas
+
+
+def layout_split(spec, frame, figs, style):
+    canvas = paper_bg(style, spec.get("bg", "teal"), 13)
+    side = spec.get("photo_side", "right")
+    pw = round(W * 0.56)
+    ph = sharp_frame(frame, spec.get("frame_zoom", 1.25), tuple(spec.get("frame_xy", [0.5, 0.5])), (pw, H))
+    ph = ph.convert("RGBA")
+    edge = torn((pw + 80, H + 200), (255, 255, 255), style, 9, rough=1.6).getchannel("A")
+    edge = edge.crop((40, 100, pw + 40, H + 100))
+    ph.putalpha(edge)
+    px = W - pw if side == "right" else 0
+    canvas.alpha_composite(ph, (px, 0))
+    if figs:
+        fig = figs[0]
+        k = H * spec.get("char_height", 0.9) / fig.height
+        fig = fig.resize((round(fig.width * k), round(fig.height * k)), Image.LANCZOS)
+        if side == "right":
+            fig = fig.transpose(Image.FLIP_LEFT_RIGHT)
+        fx = px - fig.width * 0.45 if side == "right" else pw - fig.width * 0.55
+        canvas.alpha_composite(fig, (round(fx), H - fig.height + 40))
+    tx = 150 if side == "right" else pw + 150
+    y = 200
+    if spec.get("tag"):
+        y = tag_strip(canvas, spec["tag"], style, tx, y, spec.get("accent", "rust"))
+    hook(canvas, spec, style, tx, y, W - pw - 330, size0=spec.get("size", 400), role=spec.get("font", "stamp"))
+    return canvas
+
+
+def layout_evidence(spec, frame, figs, style):
+    ph = sharp_frame(frame, spec.get("frame_zoom", 1.15), tuple(spec.get("frame_xy", [0.5, 0.5])), (W, H))
+    canvas = ph.convert("RGBA")
+    a = np.asarray(canvas, np.float32)
+    x = np.linspace(0, 1, W, dtype=np.float32)
+    a[..., :3] *= (0.55 + 0.45 * np.clip(x * 1.6, 0, 1))[None, :, None]
+    canvas = Image.fromarray(a.astype(np.uint8), "RGBA")
+    if spec.get("circle"):
+        cx, cy, r = spec["circle"]
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        for k in range(3):
+            o = k * 14
+            d.ellipse((W * cx - r - o, H * cy - r * 0.8 + o, W * cx + r + o, H * cy + r * 0.8 - o),
+                      outline=_col(style, "rust") + (230,), width=26)
+        canvas.alpha_composite(lay)
+    card = torn((round(W * 0.47), round(H * 0.74)), style.color("cream"), style, 21)
+    card = card.rotate(2.5, expand=True, resample=Image.BICUBIC)
+    canvas.alpha_composite(card, (90, 120))
+    pin = Image.new("RGBA", (120, 120), (0, 0, 0, 0))
+    ImageDraw.Draw(pin).ellipse((10, 10, 110, 110), fill=_col(style, "rust") + (255,))
+    canvas.alpha_composite(pin, (round(W * 0.24), 120))
+    y = 380
+    if spec.get("tag"):
+        y = tag_strip(canvas, spec["tag"], style, 260, y, spec.get("accent", "teal"))
+    hook(canvas, spec, style, 260, y, W * 0.4, size0=spec.get("size", 360), dark=True)
+    return canvas
+
+
+LAYOUTS = {"cameo": layout_cameo, "document": layout_document, "split": layout_split, "evidence": layout_evidence}

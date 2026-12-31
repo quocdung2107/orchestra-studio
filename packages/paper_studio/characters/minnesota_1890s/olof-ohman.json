@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00037",
+ "handle": "olof-ohman",
+ "name": "Olof Ohman",
+ "role": "Swedish immigrant farmer, Kensington MN, 1898",
+ "build": "average",
+ "notes": "Reconstruction: photographs of Ohman exist but were not checked for this figure; drawn as a bearded farmer in work clothes. Not a likeness.",
+ "skin": "#E4B896",
+ "hair": {
+  "style": "short",
+  "color": "#6A5038"
+ },
+ "headwear": {
+  "type": "brim_hat",
+  "color": "#4A4A40",
+  "trim": "bark"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "beard",
+  "facial_hair_color": "#6A5038",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#4A4A40",
+  "shirt": "#7A8A9A",
+  "trim": null
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#5A5040",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

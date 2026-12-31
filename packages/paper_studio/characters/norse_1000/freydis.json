@@ -1,0 +1,42 @@
+{
+ "id": "CHR-00045",
+ "handle": "freydis",
+ "name": "Freydis Eiriksdottir",
+ "role": "Leif's half-sister in the sagas",
+ "build": "average",
+ "notes": "No portrait exists; reconstruction of Norse dress around 1000 CE (wool tunic or apron dress, cloak). Not a likeness. No horned helmets.",
+ "skin": "#EFCBAE",
+ "hair": {
+  "style": "loose",
+  "color": "#B0622E"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "narrow",
+  "iris": "#4A6A8A",
+  "brows": "heavy",
+  "mouth": "frown",
+  "facial_hair": "none",
+  "blush": true,
+  "earrings": "mustard"
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "#3E5A6E",
+  "bodice": "#3E5A6E",
+  "shirt": "parchment",
+  "skirt": "#2E3A48",
+  "apron": null
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#2E3A48",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "title": "The Great Law of Peace: How Five Warring Nations Made One",
+ "title_vi": "Đại Luật Hòa Bình: Năm dân tộc đang chiến tranh đã hợp thành một như thế nào",
+ "hook": [
+  "Lancaster, Pennsylvania, 1744. An Onondaga speaker named Canassatego tells colonial officials that his forefathers united five nations and made them strong, and that the quarreling British colonies should do the same.",
+  "The union he meant was the Haudenosaunee Confederacy, founded under the Great Law of Peace. We follow the founding story as the Haudenosaunee tell it: the Peacemaker's stone canoe, Hiawatha's grief and the first condolence, Tadodaho with snakes in his hair, the clan mothers who choose and remove chiefs, and the Tree of Peace where weapons were buried. Then we look at the hard questions: when the league began (1142 or the 1400s?), and whether it really shaped the U.S. Constitution, with historians on both sides."
+ ],
+ "hook_vi": [
+  "Lancaster, Pennsylvania, năm 1744. Một diễn giả người Onondaga tên Canassatego nói với các quan chức thuộc địa rằng tổ tiên ông đã hợp nhất năm dân tộc và làm họ mạnh mẽ, và các thuộc địa Anh đang cãi nhau cũng nên làm như vậy.",
+  "Liên minh mà ông nói đến là Liên minh Haudenosaunee, lập nên theo Đại Luật Hòa Bình. Video kể lại câu chuyện lập quốc theo lời người Haudenosaunee: chiếc xuồng đá của Người Kiến tạo Hòa bình, nỗi đau của Hiawatha và lễ chia buồn đầu tiên, Tadodaho với tóc đầy rắn, các bà mẹ dòng tộc chọn và phế truất tù trưởng, và Cây Hòa bình nơi vũ khí được chôn. Rồi video xem xét những câu hỏi khó: liên minh bắt đầu khi nào (1142 hay thế kỷ 15?), và nó có thật sự định hình Hiến pháp Hoa Kỳ không, với ý kiến của các nhà sử học ở cả hai phía."
+ ],
+ "sources": [
+  {
+   "label": "Haudenosaunee Confederacy: the Confederacy's creation",
+   "url": "https://haudenosauneeconfederacy.com/confederacys-creation"
+  },
+  {
+   "label": "Oneida Indian Nation: Great Law of Peace",
+   "url": "https://oneida-nsn.gov/our-ways/great-law-of-peace/"
+  },
+  {
+   "label": "World History Encyclopedia: Origins of the Haudenosaunee Confederacy",
+   "url": "https://www.worldhistory.org/article/1656/origins-of-the-haudenosaunee-iroquois-confederacy/"
+  },
+  {
+   "label": "The Canadian Encyclopedia: Hiawatha",
+   "url": "https://thecanadianencyclopedia.ca/en/article/hiawatha"
+  },
+  {
+   "label": "TeachingHistory.org: Did the Iroquois influence the Constitution?",
+   "url": "https://teachinghistory.org/history-content/ask-a-historian/24099"
+  },
+  {
+   "label": "H. Con. Res. 331 (1988), U.S. Statutes at Large",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg4932-2.pdf"
+  }
+ ],
+ "note": "No portraits exist of the Peacemaker, Hiawatha, Tadodaho or Canassatego. All characters here are paper reconstructions with simplified clothing, not likenesses. The founding story follows Haudenosaunee oral tradition, which is told in several versions.",
+ "note_vi": "Không có chân dung nào của Người Kiến tạo Hòa bình, Hiawatha, Tadodaho hay Canassatego. Mọi nhân vật trong video là phỏng dựng bằng giấy với trang phục giản lược, không phải chân dung. Câu chuyện lập quốc theo truyền khẩu Haudenosaunee, vốn có nhiều phiên bản.",
+ "tags": [
+  "Great Law of Peace",
+  "Haudenosaunee",
+  "Iroquois Confederacy",
+  "Six Nations",
+  "Hiawatha",
+  "Peacemaker",
+  "Tadodaho",
+  "clan mothers",
+  "Native American history",
+  "Constitution",
+  "Benjamin Franklin",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#NativeHistory",
+  "#Haudenosaunee",
+  "#AmericanHistory"
+ ],
+ "thumbnail": {
+  "layout": "split",
+  "frame_s": 75.0,
+  "photo_side": "right",
+  "frame_zoom": 1.3,
+  "frame_xy": [
+   0.5,
+   0.45
+  ],
+  "char": "peacemaker",
+  "bg": "teal",
+  "tag": "BEFORE 1492",
+  "text": [
+   "5 NATIONS",
+   "AT WAR.",
+   "1 LAW."
+  ],
+  "accent_lines": [
+   2
+  ],
+  "accent": "mustard",
+  "size": 440
+ }
+}

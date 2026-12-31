@@ -1,0 +1,74 @@
+{
+ "title": "The Kensington Runestone: A Viking Message from 1362, or a Hoax from 1898?",
+ "title_vi": "Phiến đá rune Kensington: Thông điệp Viking năm 1362, hay trò lừa năm 1898?",
+ "hook": [
+  "Minnesota, 1898. A Swedish farmer pulls a small tree out of the ground and finds a grey stone in its roots, covered in runes. The message claims that Scandinavian explorers camped right there in 1362, 130 years before Columbus.",
+  "We read what the stone actually says, follow its journey from a farmyard to the Smithsonian, and weigh the evidence on both sides: the words and runes that point to the 1800s, the rune sheets found in Sweden, the saga it seems to copy, the tape recording that claims a confession, and the geologist who argues the carving is older. Then we ask why so many people wanted it to be real."
+ ],
+ "hook_vi": [
+  "Minnesota, năm 1898. Một nông dân Thụy Điển nhổ một cái cây nhỏ và tìm thấy trong đám rễ một phiến đá xám phủ đầy chữ rune. Dòng chữ khẳng định các nhà thám hiểm Scandinavia đã cắm trại ngay tại đó vào năm 1362, 130 năm trước Columbus.",
+  "Video đọc chính xác những gì phiến đá ghi, theo hành trình của nó từ sân trang trại đến Viện Smithsonian, và cân nhắc bằng chứng của cả hai phía: từ ngữ và chữ rune chỉ về thế kỷ 19, những tờ chép rune tìm thấy ở Thụy Điển, bộ saga mà nó có vẻ sao chép, cuộn băng nói về một lời thú nhận, và nhà địa chất cho rằng nét khắc cổ hơn. Rồi video hỏi vì sao có nhiều người muốn nó là thật đến vậy."
+ ],
+ "sources": [
+  {
+   "label": "MNopedia (Minnesota Historical Society): Kensington Runestone",
+   "url": "https://www.mnhs.org/mnopedia/search/index/thing/kensington-runestone"
+  },
+  {
+   "label": "Penn Museum, Expedition magazine: A New North American Fantasy",
+   "url": "https://www.penn.museum/sites/expedition/a-new-north-american-fantasy/"
+  },
+  {
+   "label": "Uppsala Runic Forum (Henrik Williams): Kensington and the Greenland saga",
+   "url": "https://www.uu.se/en/department/scandinavian-languages/research/uppsala-runic-forum/rune-blog/archive/2018-02-02-kensington-and-the-greenland-saga"
+  }
+ ],
+ "note": "All characters in this episode are paper reconstructions, not likenesses. The stone is shown in simplified form; its rune rows are decorative, not a copy of the real inscription.",
+ "note_vi": "Mọi nhân vật trong tập này là phỏng dựng bằng giấy, không phải chân dung. Phiến đá được vẽ giản lược; các hàng chữ rune chỉ để trang trí, không phải bản sao dòng chữ thật.",
+ "tags": [
+  "Kensington Runestone",
+  "Vikings in America",
+  "Norse",
+  "runes",
+  "historical hoax",
+  "Minnesota history",
+  "Olof Ohman",
+  "Hjalmar Holand",
+  "Vinland",
+  "mystery",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#HistoryMystery",
+  "#Vikings",
+  "#AmericanHistory"
+ ],
+ "thumbnail": {
+  "layout": "evidence",
+  "frame_s": 200.0,
+  "frame_zoom": 1.25,
+  "frame_xy": [
+   0.62,
+   0.5
+  ],
+  "char": "",
+  "tag": "MINNESOTA, 1898",
+  "accent": "teal",
+  "text": [
+   "VIKINGS",
+   "IN 1362?",
+   "OR A HOAX?"
+  ],
+  "accent_lines": [
+   2
+  ],
+  "circle": [
+   0.72,
+   0.5,
+   330
+  ],
+  "size": 360
+ }
+}

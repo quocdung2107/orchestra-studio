@@ -1,0 +1,38 @@
+{
+ "id": "CHR-00050",
+ "handle": "john-gran",
+ "name": "John Gran",
+ "role": "Ohman's neighbor",
+ "build": "average",
+ "notes": "Reconstruction; no portrait checked. Not a likeness.",
+ "skin": "#E4B896",
+ "hair": {
+  "style": "short",
+  "color": "#C8A060"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "mustache",
+  "facial_hair_color": "#C8A060",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#5A4A3A",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#5A5040",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "CHR-00040",
+ "handle": "newton-winchell",
+ "name": "Newton H. Winchell",
+ "role": "Minnesota state geologist",
+ "build": "average",
+ "notes": "Reconstruction: older geologist with a white beard; photographs not checked. Not a likeness.",
+ "skin": "#EBC4A4",
+ "hair": {
+  "style": "short",
+  "color": "#D8D4CC"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "long",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "beard",
+  "facial_hair_color": "#E0DCD4",
+  "age": "old",
+  "glasses": true,
+  "blush": false,
+  "collar": "band"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#4A4038",
+  "waistcoat": "#6A6050",
+  "shirt": "cream",
+  "buttons": "bark"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#4A4038",
+  "stockings": "#4A4038",
+  "shoes": "ink",
+  "buckle": null
+ }
+}

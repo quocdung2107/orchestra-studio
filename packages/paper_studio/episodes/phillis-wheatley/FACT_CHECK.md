@@ -44,6 +44,11 @@ Nguồn đã mở: [Poetry Foundation](https://www.poetryfoundation.org/poets/ph
 | Jupiter Hammon 1778 "An Address to Miss Phillis Wheatley" (S17) | Giữ | [mở] Wikipedia |
 | Người bãi nô in lại thơ; câu lạc bộ phụ nữ da đen mang tên cô (S17) | Giữ | [kiến thức] → cần mở |
 | Đài tưởng niệm Phụ nữ Boston 2003, đại lộ Commonwealth, cùng Abigail Adams và Lucy Stone (S18) | Giữ | [mở] Wikipedia |
+| Viết thơ điếu cho hàng xóm, bạn bè (S08) | Giữ | [mở] Poetry Foundation (nhiều bài điếu trong sách 1773) |
+| "A Farewell to America. To Mrs. S. W.", đăng báo Boston tháng 5/1773 (S10) | Giữ | [kiến thức] → cần mở |
+| Đầu sách: chân dung, thư của John Wheatley, bản xác nhận (S12) | Giữ | [mở] EADA (bản xác nhận trong sách) · [kiến thức] thư John Wheatley |
+| Tự bán sách ở Boston 1774 (S14) | Giữ | [kiến thức] thư gửi Obour Tanner 1774 → cần mở |
+| "Liberty and Peace", 1784 (S16) | Giữ | [kiến thức] → cần mở |
 
 Nhân vật: CHR-00028 `phillis-wheatley` theo tranh khắc đầu sách 1773; CHR-00029 `phillis-young` và CHR-00030 `susanna-wheatley` là phỏng dựng (không có chân dung). Mary Wheatley dùng nhân vật chung `colonial-woman`.
 

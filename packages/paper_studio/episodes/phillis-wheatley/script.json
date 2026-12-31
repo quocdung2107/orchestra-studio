@@ -526,6 +526,12 @@
     },
     {
      "id": "L041",
+     "mood": "warm",
+     "en": "She wrote for her neighbors too. When a family lost a child, or a friend sailed away, people asked Phillis for a poem, a little like sending a card today.",
+     "vi": "Cô còn viết cho hàng xóm. Khi một gia đình mất con, hay một người bạn đi xa, người ta nhờ Phillis viết một bài thơ, gần giống như gửi một tấm thiệp ngày nay."
+    },
+    {
+     "id": "L042",
      "mood": "calm",
      "en": "So the next step seemed obvious. A whole book. In 1772, the Wheatleys tried to sell it in advance, asking readers in Boston to sign up and pay for copies.",
      "vi": "Vậy bước tiếp theo có vẻ hiển nhiên. Cả một cuốn sách. Năm 1772, nhà Wheatley thử bán trước, mời độc giả Boston đăng ký và trả tiền đặt sách.",
@@ -533,7 +539,7 @@
      "label": "a book is offered in Boston"
     },
     {
-     "id": "L042",
+     "id": "L043",
      "mood": "grave",
      "en": "Not enough people signed up. And many of the ones who might have simply didn't believe an enslaved African girl could write like that.",
      "vi": "Không đủ người đăng ký. Và nhiều người lẽ ra có thể mua thì đơn giản là không tin một cô gái châu Phi bị bắt làm nô lệ lại có thể viết như thế."
@@ -552,13 +558,13 @@
    ],
    "lines": [
     {
-     "id": "L043",
+     "id": "L044",
      "mood": "calm",
      "en": "That's where the sheet of paper from the beginning comes in. And here the story gets a little blurry, so let's be careful.",
      "vi": "Đó là lúc tờ giấy ở đầu câu chuyện xuất hiện. Và ở đây câu chuyện hơi mờ, nên ta hãy cẩn thận."
     },
     {
-     "id": "L044",
+     "id": "L045",
      "mood": "calm",
      "en": "The version you'll often hear goes like this. Phillis was brought before a panel of Boston's leading men and grilled, like an exam, until they were satisfied.",
      "vi": "Phiên bản bạn hay nghe là thế này. Phillis bị đưa ra trước một hội đồng những người đàn ông hàng đầu Boston và bị tra hỏi như một kỳ thi, cho đến khi họ hài lòng.",
@@ -568,7 +574,7 @@
      }
     },
     {
-     "id": "L045",
+     "id": "L046",
      "mood": "calm",
      "en": "The scholar Henry Louis Gates Jr. made that scene famous. But he also says himself that we have no record of what was asked, or even whether they all met in one room.",
      "vi": "Học giả Henry Louis Gates Jr. đã làm cảnh này trở nên nổi tiếng. Nhưng chính ông cũng nói chúng ta không có ghi chép nào về những câu hỏi, thậm chí không biết họ có cùng gặp nhau trong một căn phòng hay không.",
@@ -578,7 +584,7 @@
      }
     },
     {
-     "id": "L046",
+     "id": "L047",
      "mood": "calm",
      "en": "What we do have is the statement itself. It was printed in London newspapers in October 1772, and then at the front of her book.",
      "vi": "Thứ chúng ta thật sự có là chính bản xác nhận. Nó được in trên báo ở London vào tháng Mười năm 1772, rồi ở trang đầu cuốn sách của cô.",
@@ -588,7 +594,7 @@
      }
     },
     {
-     "id": "L047",
+     "id": "L048",
      "mood": "calm",
      "en": "Eighteen names. The governor, Thomas Hutchinson, and his deputy. John Hancock. Seven ministers. And at the bottom, John Wheatley, her Master.",
      "vi": "Mười tám cái tên. Thống đốc Thomas Hutchinson và phó thống đốc. John Hancock. Bảy mục sư. Và cuối cùng là John Wheatley, người chủ của cô.",
@@ -598,13 +604,13 @@
      }
     },
     {
-     "id": "L048",
+     "id": "L049",
      "mood": "calm",
      "en": "One of the ministers was John Moorhead. The man thought to have drawn her portrait, Scipio, was enslaved in his household.",
      "vi": "Một trong các mục sư là John Moorhead. Người được cho là đã vẽ chân dung cô, Scipio, là nô lệ trong nhà ông."
     },
     {
-     "id": "L049",
+     "id": "L050",
      "mood": "grave",
      "en": "Think about what the paper had to do. White readers would not trust her own word that she wrote her poems. They needed white men to vouch for her.",
      "vi": "Hãy nghĩ xem tờ giấy ấy phải làm gì. Độc giả da trắng không tin lời chính cô rằng cô đã viết những bài thơ. Họ cần những người đàn ông da trắng đứng ra bảo đảm cho cô.",
@@ -628,13 +634,13 @@
    "chapter_vi": "5. London, năm 1773",
    "lines": [
     {
-     "id": "L050",
+     "id": "L051",
      "mood": "calm",
      "en": "With Boston unwilling, the book went looking for a publisher in London.",
      "vi": "Khi Boston không mặn mà, cuốn sách tìm nhà xuất bản ở London."
     },
     {
-     "id": "L051",
+     "id": "L052",
      "mood": "calm",
      "en": "In May 1773, Phillis sailed across the Atlantic again. This time in the other direction, with the Wheatleys' son Nathaniel. Her doctor had recommended sea air for her weak health.",
      "vi": "Tháng Năm năm 1773, Phillis lại vượt Đại Tây Dương. Lần này theo chiều ngược lại, cùng Nathaniel, con trai nhà Wheatley. Bác sĩ khuyên cô hít thở gió biển vì sức khỏe yếu.",
@@ -663,7 +669,13 @@
      ]
     },
     {
-     "id": "L052",
+     "id": "L053",
+     "mood": "warm",
+     "en": "Before she left, she wrote a goodbye poem, A Farewell to America, addressed to Susanna. Boston newspapers printed it as her ship sailed.",
+     "vi": "Trước khi đi, cô viết một bài thơ từ biệt, Từ biệt châu Mỹ, gửi Susanna. Các tờ báo Boston đăng nó đúng lúc con tàu của cô rời bến."
+    },
+    {
+     "id": "L054",
      "mood": "warm",
      "en": "It was a very different crossing. She was going as a guest, to a city where people already knew her name.",
      "vi": "Đó là một chuyến vượt biển rất khác. Cô đi với tư cách khách mời, đến một thành phố nơi người ta đã biết tên cô.",
@@ -682,7 +694,7 @@
      "label": "London, summer 1773"
     },
     {
-     "id": "L053",
+     "id": "L055",
      "mood": "calm",
      "en": "Her book was being paid for by a rich, religious English noblewoman, Selina Hastings, the Countess of Huntingdon. Whitefield had been her chaplain.",
      "vi": "Cuốn sách của cô được một nữ quý tộc người Anh giàu có, sùng đạo tài trợ, Selina Hastings, nữ bá tước Huntingdon. Whitefield từng là mục sư riêng của bà."
@@ -716,7 +728,7 @@
    ],
    "inserts": [
     {
-     "line": "L055",
+     "line": "L057",
      "kind": "icons",
      "title": "WHO CAME TO SEE HER",
      "items": [
@@ -737,7 +749,7 @@
    ],
    "lines": [
     {
-     "id": "L054",
+     "id": "L056",
      "mood": "bright",
      "en": "London treated her like a celebrity. For six weeks she was taken to see the sights, the Tower of London, the British Museum, the gardens.",
      "vi": "London đối xử với cô như một người nổi tiếng. Suốt sáu tuần, cô được đưa đi thăm thú, Tháp London, Bảo tàng Anh, những khu vườn.",
@@ -748,13 +760,13 @@
      }
     },
     {
-     "id": "L055",
+     "id": "L057",
      "mood": "calm",
      "en": "Important people came to meet her. Among them was the Earl of Dartmouth, the British official in charge of the American colonies.",
      "vi": "Nhiều nhân vật quan trọng đến gặp cô. Trong số đó có Bá tước Dartmouth, quan chức Anh phụ trách các thuộc địa ở châu Mỹ."
     },
     {
-     "id": "L056",
+     "id": "L058",
      "mood": "warm",
      "en": "And one visitor from home. Benjamin Franklin, who was living in London, came to see her too.",
      "vi": "Và một vị khách từ quê nhà. Benjamin Franklin, khi đó đang sống ở London, cũng đến thăm cô.",
@@ -765,7 +777,7 @@
      }
     },
     {
-     "id": "L057",
+     "id": "L059",
      "mood": "calm",
      "en": "Franklin owned enslaved people himself at the time. Later in life he would become an abolitionist. History is full of moments like this one.",
      "vi": "Chính Franklin khi ấy cũng sở hữu nô lệ. Về cuối đời, ông mới trở thành người chủ trương bãi nô. Lịch sử đầy những khoảnh khắc như thế này.",
@@ -775,7 +787,7 @@
      }
     },
     {
-     "id": "L058",
+     "id": "L060",
      "mood": "tense",
      "en": "There was talk of meeting the king. But in July, news came that Susanna Wheatley was seriously ill. Phillis sailed home before the book even came out.",
      "vi": "Đã có chuyện bàn về việc yết kiến nhà vua. Nhưng đến tháng Bảy, tin báo đến rằng Susanna Wheatley ốm nặng. Phillis lên tàu về nhà trước cả khi cuốn sách ra đời.",
@@ -792,10 +804,10 @@
    "kind": "document",
    "bg": "bark",
    "music": "discovery",
-   "headline": "POEMS ON VARIOUS SUBJECTS, RELIGIOUS AND MORAL",
+   "headline": "POEMS ON VARIOUS SUBJECTS · 1773",
    "lines": [
     {
-     "id": "L059",
+     "id": "L061",
      "mood": "bright",
      "en": "The book was published in London in September 1773. Poems on Various Subjects, Religious and Moral. Thirty-nine poems.",
      "vi": "Cuốn sách được xuất bản ở London vào tháng Chín năm 1773. Thơ về nhiều đề tài, tôn giáo và đạo đức. Ba mươi chín bài thơ.",
@@ -803,21 +815,27 @@
      "cite": "London, 1773"
     },
     {
-     "id": "L060",
+     "id": "L062",
      "mood": "bright",
      "en": "It was the first book of poems published by an African American, and only the second by any woman from the American colonies.",
      "vi": "Đó là tập thơ đầu tiên được xuất bản bởi một người Mỹ gốc Phi, và mới chỉ là tập thứ hai của một phụ nữ đến từ các thuộc địa ở châu Mỹ.",
-     "quote": "the first book of poetry by an African American",
-     "cite": "Library of Congress"
+     "quote": "the first book of poems by an African American",
+     "cite": "Poetry Foundation · NPS"
     },
     {
-     "id": "L061",
+     "id": "L063",
+     "mood": "calm",
+     "en": "Open it, and before you reach a single poem, there are three pages of proof. Her portrait. A letter from John Wheatley explaining how she learned. And the statement with the eighteen names.",
+     "vi": "Mở sách ra, trước khi gặp bài thơ đầu tiên, bạn phải qua ba trang bằng chứng. Chân dung của cô. Một lá thư của John Wheatley giải thích cô đã học như thế nào. Và bản xác nhận với mười tám cái tên."
+    },
+    {
+     "id": "L064",
      "mood": "calm",
      "en": "Copies crossed the ocean and were sold in Boston, the same town that wouldn't pay for it a year before.",
      "vi": "Những bản in vượt đại dương và được bán ở Boston, chính thị trấn đã không chịu trả tiền cho nó một năm trước đó."
     },
     {
-     "id": "L062",
+     "id": "L065",
      "mood": "warm",
      "en": "There are poems to friends who lost children, poems about the stars, a poem to the king, and a poem to the students of Harvard telling them to behave.",
      "vi": "Có những bài viết cho bạn bè mất con, những bài về các vì sao, một bài gửi nhà vua, và một bài gửi sinh viên Harvard nhắc họ phải biết cư xử."
@@ -834,13 +852,13 @@
    "headline": "ON BEING BROUGHT FROM AFRICA TO AMERICA",
    "lines": [
     {
-     "id": "L063",
+     "id": "L066",
      "mood": "calm",
      "en": "One short poem in the book is still argued about today. It's only eight lines long. It's called On Being Brought from Africa to America.",
      "vi": "Có một bài thơ ngắn trong cuốn sách mà đến nay người ta vẫn tranh luận. Nó chỉ dài tám dòng. Tên là Về việc được đưa từ châu Phi sang châu Mỹ."
     },
     {
-     "id": "L064",
+     "id": "L067",
      "mood": "calm",
      "en": "It begins: 'Twas mercy brought me from my Pagan land.",
      "vi": "Bài thơ mở đầu: Chính lòng thương xót đã đưa tôi khỏi vùng đất ngoại đạo.",
@@ -848,13 +866,13 @@
      "cite": "Phillis Wheatley, 1773"
     },
     {
-     "id": "L065",
+     "id": "L068",
      "mood": "calm",
      "en": "For a long time, many readers saw that as a poet thanking her enslavers. Some later critics were hard on her for it.",
      "vi": "Suốt một thời gian dài, nhiều độc giả coi đó là một nhà thơ đang cảm ơn những kẻ bắt mình làm nô lệ. Một số nhà phê bình về sau đã chỉ trích cô gay gắt vì điều đó."
     },
     {
-     "id": "L066",
+     "id": "L069",
      "mood": "calm",
      "en": "But read to the end. Remember, Christians, Negros, black as Cain, may be refin'd, and join th' angelic train.",
      "vi": "Nhưng hãy đọc đến cuối. Hãy nhớ, hỡi những người Kitô hữu, người da đen, đen như Cain, cũng có thể được tinh luyện, và gia nhập đoàn thiên thần.",
@@ -862,13 +880,13 @@
      "cite": "Phillis Wheatley, 1773"
     },
     {
-     "id": "L067",
+     "id": "L070",
      "mood": "calm",
      "en": "Many scholars now read the last lines as a warning aimed straight at her white Christian readers. You claim to be Christians. Then remember we are equal before God.",
      "vi": "Nhiều học giả ngày nay đọc những dòng cuối như một lời cảnh tỉnh nhắm thẳng vào độc giả Kitô hữu da trắng. Các người tự nhận là Kitô hữu. Vậy hãy nhớ chúng tôi bình đẳng trước Chúa."
     },
     {
-     "id": "L068",
+     "id": "L071",
      "mood": "calm",
      "en": "Both readings have defenders. What's clear is that she was writing for an audience that held power over her, and she chose her words with care.",
      "vi": "Cả hai cách đọc đều có người bênh vực. Điều rõ ràng là cô đang viết cho một lớp độc giả nắm quyền đối với cô, và cô đã chọn chữ rất cẩn trọng."
@@ -898,14 +916,14 @@
    ],
    "kinetic": [
     {
-     "line": "L069",
+     "line": "L072",
      "text": "FREE · LATE 1773",
      "style": "stamp"
     }
    ],
    "lines": [
     {
-     "id": "L069",
+     "id": "L072",
      "mood": "warm",
      "en": "Back in Boston, sometime in the autumn of 1773, John Wheatley set Phillis free.",
      "vi": "Trở lại Boston, vào khoảng mùa thu năm 1773, John Wheatley trả tự do cho Phillis.",
@@ -915,19 +933,25 @@
      }
     },
     {
-     "id": "L070",
+     "id": "L073",
      "mood": "calm",
      "en": "We don't know exactly why or when. In a letter she wrote that it was at the desire of her friends in England. Public pressure from London may have played a part.",
      "vi": "Chúng ta không biết chính xác vì sao hay vào lúc nào. Trong một lá thư, cô viết rằng đó là theo mong muốn của những người bạn ở Anh. Sức ép dư luận từ London có thể đã góp phần."
     },
     {
-     "id": "L071",
+     "id": "L074",
      "mood": "grave",
      "en": "Susanna Wheatley died in March 1774. Phillis stayed on with the family for a time and kept writing.",
      "vi": "Susanna Wheatley mất vào tháng Ba năm 1774. Phillis ở lại với gia đình một thời gian và tiếp tục viết."
     },
     {
-     "id": "L072",
+     "id": "L075",
+     "mood": "calm",
+     "en": "She also became her own bookseller. She had copies shipped from London and sold them in Boston herself, to earn a little money of her own.",
+     "vi": "Cô còn tự làm người bán sách của chính mình. Cô cho chở sách từ London về và tự bán ở Boston, để có chút tiền của riêng mình."
+    },
+    {
+     "id": "L076",
      "mood": "calm",
      "en": "That same year she wrote a letter to Samson Occom, a Mohegan minister and an old friend of the family. Newspapers in New England printed it.",
      "vi": "Cũng năm đó, cô viết thư cho Samson Occom, một mục sư người Mohegan và là bạn cũ của gia đình. Các tờ báo ở New England đã đăng bức thư.",
@@ -937,13 +961,13 @@
      }
     },
     {
-     "id": "L073",
+     "id": "L077",
      "mood": "warm",
      "en": "In every human breast, she wrote, God has implanted a principle, which we call love of freedom.",
      "vi": "Cô viết rằng trong lồng ngực mỗi con người, Chúa đã gieo một nguyên lý mà ta gọi là lòng yêu tự do."
     },
     {
-     "id": "L074",
+     "id": "L078",
      "mood": "tense",
      "en": "And she pointed at the colonists shouting about their own liberty, while they kept other people enslaved. It was one of the sharpest things she ever put in print.",
      "vi": "Và cô chỉ thẳng vào những người dân thuộc địa đang hô hào về tự do của chính họ, trong khi vẫn giữ người khác làm nô lệ. Đó là một trong những điều sắc bén nhất cô từng cho in."
@@ -972,14 +996,14 @@
    ],
    "kinetic": [
     {
-     "line": "L075",
+     "line": "L079",
      "text": "CAMBRIDGE · 1775–76",
      "style": "label"
     }
    ],
    "lines": [
     {
-     "id": "L075",
+     "id": "L079",
      "mood": "tense",
      "en": "In 1775 the war came. George Washington took command of the new Continental Army at Cambridge, just outside Boston.",
      "vi": "Năm 1775, chiến tranh nổ ra. George Washington nhận quyền chỉ huy Lục quân Lục địa vừa thành lập ở Cambridge, ngay ngoài Boston.",
@@ -990,7 +1014,7 @@
      }
     },
     {
-     "id": "L076",
+     "id": "L080",
      "mood": "calm",
      "en": "That October, Phillis sent him a poem with a short letter. To His Excellency General Washington.",
      "vi": "Tháng Mười năm đó, Phillis gửi ông một bài thơ kèm một lá thư ngắn. Gửi Ngài Tướng quân Washington.",
@@ -1000,7 +1024,7 @@
      }
     },
     {
-     "id": "L077",
+     "id": "L081",
      "mood": "warm",
      "en": "Washington wrote back in February 1776. He thanked her and praised what he called her great poetical talents.",
      "vi": "Washington viết thư trả lời vào tháng Hai năm 1776. Ông cảm ơn cô và khen ngợi điều ông gọi là tài thơ lớn của cô.",
@@ -1010,19 +1034,19 @@
      }
     },
     {
-     "id": "L078",
+     "id": "L082",
      "mood": "calm",
      "en": "He said he'd have printed the poem himself, but worried people would think he was vain. And he invited her to visit if she ever came near headquarters.",
      "vi": "Ông nói lẽ ra ông đã cho in bài thơ, nhưng ngại người ta nghĩ ông tự phụ. Và ông mời cô ghé thăm nếu có dịp đến gần sở chỉ huy."
     },
     {
-     "id": "L079",
+     "id": "L083",
      "mood": "calm",
      "en": "His letter survives. Did she actually go? Some accounts say she visited him in March 1776, but no diary or letter from that day has been found to confirm it.",
      "vi": "Lá thư của ông vẫn còn. Cô có thật sự đến không? Vài tài liệu nói cô đã đến thăm ông vào tháng Ba năm 1776, nhưng chưa tìm thấy nhật ký hay lá thư nào từ hôm đó để xác nhận."
     },
     {
-     "id": "L080",
+     "id": "L084",
      "mood": "calm",
      "en": "Remember, Washington was a Virginia planter who owned more than a hundred people. And he was writing, with respect, to a free Black poet.",
      "vi": "Hãy nhớ, Washington là một chủ đồn điền Virginia sở hữu hơn một trăm người. Và ông đang viết thư, với sự tôn trọng, cho một nữ thi sĩ da đen tự do."
@@ -1038,13 +1062,13 @@
    "heading": "AFTER THE BOOK",
    "lines": [
     {
-     "id": "L081",
+     "id": "L085",
      "mood": "grave",
      "en": "The war years were hard on everyone in Boston, and harder on a free Black woman with no family money behind her.",
      "vi": "Những năm chiến tranh khắc nghiệt với mọi người ở Boston, và còn khắc nghiệt hơn với một phụ nữ da đen tự do không có tiền của gia đình chống lưng."
     },
     {
-     "id": "L082",
+     "id": "L086",
      "mood": "calm",
      "en": "John Wheatley died in 1778. That spring Phillis married John Peters, a free Black man who ran a grocery and other small businesses.",
      "vi": "John Wheatley mất năm 1778. Mùa xuân năm đó Phillis kết hôn với John Peters, một người đàn ông da đen tự do làm nghề bán tạp hóa và vài việc buôn bán nhỏ.",
@@ -1052,13 +1076,13 @@
      "label": "marries John Peters"
     },
     {
-     "id": "L083",
+     "id": "L087",
      "mood": "grave",
      "en": "Their businesses failed. They moved more than once and fell into debt. Historians think she had three children, and that none of them lived long.",
      "vi": "Việc làm ăn của họ thất bại. Họ phải dọn nhà hơn một lần và rơi vào nợ nần. Các nhà sử học cho rằng cô có ba người con, và không đứa nào sống được lâu."
     },
     {
-     "id": "L084",
+     "id": "L088",
      "mood": "calm",
      "en": "In 1779 she advertised a second book, three hundred pages of new poems and letters, dedicated to Benjamin Franklin. She needed people to sign up for copies.",
      "vi": "Năm 1779, cô đăng quảng cáo cho cuốn sách thứ hai, ba trăm trang thơ và thư mới, đề tặng Benjamin Franklin. Cô cần người đăng ký mua trước.",
@@ -1066,18 +1090,26 @@
      "label": "a second book is offered"
     },
     {
-     "id": "L085",
+     "id": "L089",
      "mood": "grave",
      "en": "Once again, not enough people did. The book was never printed, and most of the manuscript is lost.",
      "vi": "Một lần nữa, không đủ người đăng ký. Cuốn sách không bao giờ được in, và phần lớn bản thảo đã thất lạc."
     },
     {
-     "id": "L086",
+     "id": "L090",
+     "mood": "warm",
+     "en": "She kept writing anyway. In 1784, as the war finally ended, she published a poem to celebrate the peace. She called it Liberty and Peace.",
+     "vi": "Dù vậy cô vẫn viết. Năm 1784, khi chiến tranh cuối cùng cũng kết thúc, cô cho in một bài thơ mừng hòa bình. Cô đặt tên là Tự do và Hòa bình.",
+     "year": "1784",
+     "label": "publishes Liberty and Peace"
+    },
+    {
+     "id": "L091",
      "mood": "grave",
      "en": "She worked as a maid in a boarding house to get by. On December 5, 1784, she died in Boston, about thirty-one years old, soon after giving birth. Her baby died with her.",
      "vi": "Cô làm hầu phòng trong một nhà trọ để sống qua ngày. Ngày 5 tháng Mười Hai năm 1784, cô qua đời ở Boston, khoảng ba mươi mốt tuổi, ngay sau khi sinh con. Đứa bé cũng mất theo cô.",
      "year": "1784",
-     "label": "dies in Boston, about 31"
+     "label": "dies, about 31"
     }
    ]
   },
@@ -1093,13 +1125,13 @@
    ],
    "lines": [
     {
-     "id": "L087",
+     "id": "L092",
      "mood": "calm",
      "en": "Even after her death, people kept arguing about whether her poems proved anything.",
      "vi": "Ngay cả khi cô đã mất, người ta vẫn tiếp tục tranh cãi xem thơ của cô có chứng minh được điều gì không."
     },
     {
-     "id": "L088",
+     "id": "L093",
      "mood": "tense",
      "en": "The harshest words came from Thomas Jefferson. In his book Notes on the State of Virginia, he wrote: Religion indeed has produced a Phyllis Whately, but it could not produce a poet.",
      "vi": "Những lời gay gắt nhất đến từ Thomas Jefferson. Trong cuốn Ghi chép về bang Virginia, ông viết: Tôn giáo quả thật đã tạo ra một Phyllis Whately, nhưng không thể tạo ra một nhà thơ.",
@@ -1109,7 +1141,7 @@
      }
     },
     {
-     "id": "L089",
+     "id": "L094",
      "mood": "tense",
      "en": "He even misspelled her name. And he said her poems were below the dignity of criticism.",
      "vi": "Ông còn viết sai tên cô. Và ông nói thơ của cô không đáng để phê bình.",
@@ -1119,13 +1151,13 @@
      }
     },
     {
-     "id": "L090",
+     "id": "L095",
      "mood": "calm",
      "en": "Jefferson was using her to argue that Black people were less capable than white people. Her book stood in the way of that argument, so he waved it off.",
      "vi": "Jefferson đang dùng cô để lập luận rằng người da đen kém năng lực hơn người da trắng. Cuốn sách của cô cản đường lập luận ấy, nên ông gạt nó đi."
     },
     {
-     "id": "L091",
+     "id": "L096",
      "mood": "bright",
      "en": "Others answered him. Abolitionists in Britain and America reprinted her poems as proof of exactly the opposite.",
      "vi": "Nhiều người đã đáp lại ông. Những người chủ trương bãi nô ở Anh và Mỹ in lại thơ của cô như bằng chứng cho điều ngược lại.",
@@ -1135,7 +1167,7 @@
      }
     },
     {
-     "id": "L092",
+     "id": "L097",
      "mood": "calm",
      "en": "And another Black poet wrote to her while she was alive. In 1778, Jupiter Hammon, an enslaved man on Long Island, published a long poem addressed to Miss Phillis Wheatley.",
      "vi": "Và một nhà thơ da đen khác đã viết cho cô khi cô còn sống. Năm 1778, Jupiter Hammon, một người nô lệ ở Long Island, cho in một bài thơ dài gửi cô Phillis Wheatley.",
@@ -1145,7 +1177,7 @@
      }
     },
     {
-     "id": "L093",
+     "id": "L098",
      "mood": "warm",
      "en": "In the nineteenth century, Black women across the country named clubs and schools after her. That kind of answer lasted longer than Jefferson's.",
      "vi": "Đến thế kỷ mười chín, phụ nữ da đen khắp nước Mỹ đặt tên cô cho các câu lạc bộ và trường học. Câu trả lời ấy tồn tại lâu hơn lời của Jefferson.",
@@ -1172,7 +1204,7 @@
    ],
    "lines": [
     {
-     "id": "L094",
+     "id": "L099",
      "mood": "warm",
      "en": "Today there's a bronze statue of Phillis Wheatley on Commonwealth Avenue in Boston. She's part of the Boston Women's Memorial, unveiled in 2003, beside Abigail Adams and Lucy Stone.",
      "vi": "Ngày nay có một bức tượng đồng Phillis Wheatley trên đại lộ Commonwealth ở Boston. Cô là một phần của Đài tưởng niệm Phụ nữ Boston, khánh thành năm 2003, bên cạnh Abigail Adams và Lucy Stone.",
@@ -1182,19 +1214,19 @@
      }
     },
     {
-     "id": "L095",
+     "id": "L100",
      "mood": "warm",
      "en": "She's shown thinking, pen in hand. Just like the picture in her book.",
      "vi": "Cô được tạc trong dáng suy tư, tay cầm bút. Giống hệt bức chân dung trong cuốn sách của cô."
     },
     {
-     "id": "L096",
+     "id": "L101",
      "mood": "calm",
      "en": "Three things to remember. She was taken from Africa as a child and named after a slave ship. In 1773 she became the first African American to publish a book of poems. And she had to fight, with eighteen signatures and her own words, just to be believed.",
      "vi": "Ba điều cần nhớ. Cô bị đưa khỏi châu Phi từ khi còn nhỏ và được đặt tên theo một con tàu buôn nô lệ. Năm 1773, cô trở thành người Mỹ gốc Phi đầu tiên xuất bản một tập thơ. Và cô phải đấu tranh, bằng mười tám chữ ký và chính lời thơ của mình, chỉ để được người khác tin."
     },
     {
-     "id": "L097",
+     "id": "L102",
      "mood": "bright",
      "en": "Thanks for watching. Subscribe, and come along for the next one.",
      "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."

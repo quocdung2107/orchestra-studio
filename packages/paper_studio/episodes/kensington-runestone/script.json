@@ -1,0 +1,1137 @@
+{
+ "id": "EP-B08",
+ "slug": "kensington-runestone",
+ "status": "draft 2027-01-01, fact-checked (FACT_CHECK.md)",
+ "title_en": "The Kensington Runestone",
+ "subtitle_en": "A message from 1362, or 1898?",
+ "title_vi": "Phiến đá rune Kensington",
+ "subtitle_vi": "Thông điệp năm 1362, hay năm 1898?",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "map_details": "water",
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "farm",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "olof-ohman",
+     "x": 0.42,
+     "scale": 0.42
+    },
+    {
+     "char": "edward-ohman",
+     "x": 0.62,
+     "scale": 0.32,
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "runestone",
+     "x": 0.52,
+     "y": 0.8,
+     "line": "L004"
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "NEAR KENSINGTON, MINNESOTA · 1898",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "Late in 1898, on a small farm in western Minnesota, a Swedish immigrant named Olof Ohman was clearing land.",
+     "vi": "Cuối năm 1898, trên một trang trại nhỏ ở miền tây Minnesota, một người nhập cư Thụy Điển tên là Olof Ohman đang khai hoang.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.46
+     }
+    },
+    {
+     "id": "L002",
+     "mood": "calm",
+     "en": "Kensington was a tiny farming community in Douglas County, settled in the decades after the Civil War, mostly by Swedes and Norwegians.",
+     "vi": "Kensington là một cộng đồng nông nghiệp nhỏ bé ở hạt Douglas, được khai phá trong những thập niên sau Nội chiến, chủ yếu bởi người Thụy Điển và Na Uy."
+    },
+    {
+     "id": "L003",
+     "mood": "hushed",
+     "en": "He was pulling out a small poplar tree, roots and all. Tangled in the roots was a flat, heavy slab of grey stone.",
+     "vi": "Ông đang nhổ một cây dương nhỏ, cả rễ lẫn gốc. Mắc trong đám rễ là một phiến đá xám, phẳng và nặng.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L004",
+     "mood": "hushed",
+     "en": "According to the family, his ten-year-old son Edward was the one who noticed the marks on it.",
+     "vi": "Theo lời gia đình, chính cậu con trai mười tuổi Edward là người nhận ra những vết khắc trên đó.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L005",
+     "mood": "wonder",
+     "en": "Rows of strange, sharp letters. Not English. Not Swedish, exactly. Runes.",
+     "vi": "Những hàng chữ lạ, sắc cạnh. Không phải tiếng Anh. Cũng không hẳn là tiếng Thụy Điển. Đó là chữ rune."
+    },
+    {
+     "id": "L006",
+     "mood": "hushed",
+     "en": "If what they said was true, that stone would change the history of America. It claimed that Scandinavian explorers had stood in Minnesota more than a hundred years before Columbus.",
+     "vi": "Nếu những dòng chữ ấy là thật, phiến đá sẽ thay đổi lịch sử châu Mỹ. Nó khẳng định rằng các nhà thám hiểm Scandinavia đã đặt chân đến Minnesota hơn một trăm năm trước Columbus."
+    },
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "More than a century later, people are still arguing about it.",
+     "vi": "Hơn một thế kỷ sau, người ta vẫn còn tranh cãi về nó."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "farm",
+   "music": "theme",
+   "title_en": "The Kensington Runestone",
+   "subtitle_en": "A message from 1362, or 1898?",
+   "lines": [
+    {
+     "id": "L008",
+     "mood": "bright",
+     "en": "The Kensington Runestone.",
+     "vi": "Phiến đá rune Kensington."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "1. What the Stone Says",
+   "chapter_vi": "1. Phiến đá nói gì",
+   "music": "mystery",
+   "headline": "THE KENSINGTON INSCRIPTION",
+   "lines": [
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "First, the stone itself. It's a slab of hard grey rock called greywacke, about thirty inches tall, sixteen wide and six thick. It weighs around two hundred pounds.",
+     "vi": "Trước hết là chính phiến đá. Đó là một phiến đá xám cứng gọi là greywacke, cao khoảng bảy mươi sáu phân, rộng bốn mươi mốt và dày mười lăm phân. Nó nặng chừng chín mươi ký.",
+     "quote": "about 30 × 16 × 6 inches · about 200 pounds",
+     "cite": "Minnesota Historical Society"
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "Runes cover the front and one edge. Here's how the text is usually translated.",
+     "vi": "Chữ rune phủ kín mặt trước và một cạnh. Đây là cách văn bản thường được dịch."
+    },
+    {
+     "id": "L011",
+     "mood": "hushed",
+     "en": "Eight Goths and twenty-two Norwegians, on a journey of exploration from Vinland to the west.",
+     "vi": "Tám người Goth và hai mươi hai người Na Uy, trong một chuyến thám hiểm từ Vinland về phía tây.",
+     "quote": "8 Goths and 22 Norwegians on an exploration journey from Vinland to the west",
+     "cite": "the stone, front"
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "Goths here means Swedes, or people from Götaland in Sweden.",
+     "vi": "Goth ở đây nghĩa là người Thụy Điển, hay người vùng Götaland của Thụy Điển."
+    },
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "The text goes on. They camped by two rocky islands, a day's journey north of this stone. They went out fishing for a day.",
+     "vi": "Văn bản kể tiếp. Họ cắm trại cạnh hai hòn đảo đá, cách phiến đá này một ngày đường về phía bắc. Họ ra ngoài đánh cá một ngày."
+    },
+    {
+     "id": "L014",
+     "mood": "grave",
+     "en": "When they came back, they found ten of their men red with blood and dead. Hail, Virgin Mary, save us from evil.",
+     "vi": "Khi trở về, họ thấy mười người của mình đẫm máu và đã chết. Kính mừng Đức Trinh nữ Maria, xin cứu chúng con khỏi sự dữ.",
+     "quote": "found 10 men red with blood and dead. AVM [Ave Maria] save us from evil",
+     "cite": "the stone, front"
+    },
+    {
+     "id": "L015",
+     "mood": "hushed",
+     "en": "On the edge, it says ten men were left by the sea to watch their ships, fourteen days' journey from here. And then a date. Year 1362.",
+     "vi": "Trên cạnh đá ghi rằng có mười người ở lại bên bờ biển để trông các con thuyền, cách đây mười bốn ngày đường. Và rồi một mốc năm. Năm 1362.",
+     "quote": "10 men by the sea to look after our ships, 14 days' journey from this island. Year 1362",
+     "cite": "the stone, edge"
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "Notice how specific it is. Numbers of men, days of travel, an island, a killing, a prayer. It reads like a report. That's part of what made people take it seriously.",
+     "vi": "Hãy để ý nó cụ thể đến mức nào. Số người, số ngày đường, một hòn đảo, một vụ giết chóc, một lời cầu nguyện. Nó đọc lên như một bản báo cáo. Đó là một phần lý do khiến người ta coi trọng nó."
+    }
+   ]
+  },
+  {
+   "id": "S03b",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "music": "discovery",
+   "heading": "WHAT ARE RUNES?",
+   "lines": [
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "Quick pause. What exactly are runes?",
+     "vi": "Dừng lại một chút. Chữ rune chính xác là gì?"
+    },
+    {
+     "id": "L018",
+     "mood": "calm",
+     "en": "Runes are an alphabet. Germanic peoples in northern Europe used them for more than a thousand years, starting around the second century.",
+     "vi": "Chữ rune là một bảng chữ cái. Các dân tộc German ở Bắc Âu đã dùng chúng hơn một nghìn năm, bắt đầu từ khoảng thế kỷ thứ hai.",
+     "card": {
+      "icon": "book",
+      "title": "an alphabet",
+      "sub": "from about the 2nd century"
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "They were made of straight lines, because they were meant to be cut into wood, bone or stone. Curves are hard to carve.",
+     "vi": "Chúng được tạo từ những nét thẳng, vì vốn được dùng để khắc lên gỗ, xương hay đá. Nét cong thì khó khắc.",
+     "card": {
+      "icon": "hand",
+      "title": "straight lines",
+      "sub": "easy to carve"
+     }
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "Scandinavia is covered with rune stones, thousands of them, many raised in the Viking Age to remember the dead.",
+     "vi": "Khắp Scandinavia có hàng nghìn phiến đá rune, nhiều phiến được dựng vào thời Viking để tưởng nhớ người đã khuất.",
+     "card": {
+      "icon": "mountain",
+      "title": "thousands of stones",
+      "sub": "mostly memorials"
+     }
+    },
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "By the 1300s, Latin letters were taking over. But runes never vanished completely. In the Swedish region of Dalarna, country people were still writing a form of runes into the 1800s.",
+     "vi": "Đến thế kỷ mười bốn, chữ Latin dần thay thế. Nhưng chữ rune không bao giờ biến mất hẳn. Ở vùng Dalarna của Thụy Điển, người dân quê vẫn còn viết một dạng chữ rune cho đến thế kỷ mười chín.",
+     "card": {
+      "icon": "calendar",
+      "title": "Dalarna, Sweden",
+      "sub": "runes into the 1800s"
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "Keep that last fact in mind. It turns out to matter.",
+     "vi": "Hãy nhớ điều cuối cùng ấy. Hóa ra nó rất quan trọng."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "mapscene",
+   "center": [
+    -78,
+    50
+   ],
+   "zoom": 2.1,
+   "music": "journey",
+   "chapter_en": "2. Why It Would Matter",
+   "chapter_vi": "2. Vì sao nó quan trọng",
+   "lines": [
+    {
+     "id": "L023",
+     "mood": "calm",
+     "en": "To see why this mattered so much, look at the map.",
+     "vi": "Để hiểu vì sao điều này quan trọng đến vậy, hãy nhìn bản đồ."
+    },
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "We know for certain that Norse people reached North America. Around the year one thousand, they built a small camp at a place now called L'Anse aux Meadows, on the northern tip of Newfoundland.",
+     "vi": "Chúng ta biết chắc rằng người Bắc Âu đã đến Bắc Mỹ. Khoảng năm một nghìn, họ dựng một khu trại nhỏ ở nơi nay gọi là L'Anse aux Meadows, trên mũi phía bắc đảo Newfoundland.",
+     "pin": [
+      "L'Anse aux Meadows",
+      -55.53,
+      51.6
+     ]
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "That site was found in 1960, and it's the only Norse site in the Americas that archaeologists agree on.",
+     "vi": "Địa điểm đó được tìm thấy năm 1960, và là địa điểm Bắc Âu duy nhất ở châu Mỹ mà các nhà khảo cổ đều thống nhất.",
+     "label": "the only confirmed Norse site, about 1000 CE"
+    },
+    {
+     "id": "L026",
+     "mood": "calm",
+     "en": "The Norse sagas, written down in Iceland in the 1200s, call this land Vinland. They tell how Leif Erikson and others sailed there from Greenland.",
+     "vi": "Các bộ saga Bắc Âu, được chép lại ở Iceland vào thế kỷ mười ba, gọi vùng đất này là Vinland. Chúng kể Leif Erikson và những người khác đã đi thuyền đến đó từ Greenland.",
+     "label": "Vinland in the sagas"
+    },
+    {
+     "id": "L027",
+     "mood": "calm",
+     "en": "Now find Kensington, Minnesota. It's in the middle of the continent, far from any ocean, roughly two thousand miles away.",
+     "vi": "Giờ hãy tìm Kensington, Minnesota. Nó nằm giữa lục địa, xa mọi đại dương, cách đó khoảng ba nghìn hai trăm cây số.",
+     "pin": [
+      "Kensington",
+      -95.7,
+      45.78
+     ],
+     "view": {
+      "center": [
+       -78,
+       50
+      ],
+      "zoom": 2.1
+     }
+    },
+    {
+     "id": "L028",
+     "mood": "calm",
+     "en": "And the stone's date, 1362, is more than three hundred and fifty years after the Newfoundland camp.",
+     "vi": "Còn mốc năm trên phiến đá, 1362, là hơn ba trăm năm mươi năm sau khu trại ở Newfoundland."
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "How could a ship crew get here? The stone's later champion argued they came in through Hudson Bay, and then up rivers and lakes into Minnesota.",
+     "vi": "Làm sao một đoàn thủy thủ có thể đến đây? Người bênh vực phiến đá về sau lập luận rằng họ đi vào qua vịnh Hudson, rồi ngược các sông hồ vào Minnesota.",
+     "route": [
+      [
+       -62,
+       60
+      ],
+      [
+       -80,
+       59
+      ],
+      [
+       -92,
+       57
+      ],
+      [
+       -95,
+       52
+      ],
+      [
+       -96.5,
+       49
+      ],
+      [
+       -95.7,
+       45.78
+      ]
+     ],
+     "label": "the proposed route via Hudson Bay"
+    },
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "Holand even had a candidate for the crew. In 1354, the king of Norway and Sweden ordered a man named Paul Knutson to lead an expedition to Greenland. Nobody knows what became of it.",
+     "vi": "Holand thậm chí còn có một ứng viên cho đoàn thủy thủ. Năm 1354, nhà vua Na Uy và Thụy Điển ra lệnh cho một người tên Paul Knutson dẫn đầu một chuyến đi đến Greenland. Không ai biết chuyến đi ấy rồi ra sao."
+    },
+    {
+     "id": "L031",
+     "mood": "calm",
+     "en": "Holand argued that the stone's party was part of it. It's an appealing idea. But there is no record that the Knutson expedition ever sailed, let alone reached Minnesota.",
+     "vi": "Holand lập luận rằng đoàn người trên phiến đá là một phần của chuyến đi đó. Đó là một ý tưởng hấp dẫn. Nhưng không có ghi chép nào cho thấy chuyến đi của Knutson đã thực sự khởi hành, chứ đừng nói là đến được Minnesota."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "stage",
+   "set": "hall",
+   "chapter_en": "3. The First Verdict",
+   "chapter_vi": "3. Phán quyết đầu tiên",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "newton-winchell",
+     "x": 0.3,
+     "scale": 0.42
+    },
+    {
+     "char": "hjalmar-holand",
+     "x": 0.68,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "runestone",
+     "x": 0.47,
+     "y": 0.66,
+     "line": "L032"
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L033",
+     "kind": "icons",
+     "title": "1899: THE EXPERTS",
+     "items": [
+      {
+       "icon": "book",
+       "label": "Olaus Breda"
+      },
+      {
+       "icon": "book",
+       "label": "George Curme"
+      },
+      {
+       "icon": "question",
+       "label": "verdict: fake"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "Word spread quickly. Copies of the inscription were sent to universities, and a newspaper printed it.",
+     "vi": "Tin đồn lan nhanh. Bản chép dòng chữ được gửi đến các trường đại học, và một tờ báo đã đăng nó."
+    },
+    {
+     "id": "L033",
+     "mood": "tense",
+     "en": "In 1899, the experts gave their answer. Olaus Breda, a professor of Scandinavian languages in Minnesota, and George Curme, a language scholar in Illinois, both said it was a fake.",
+     "vi": "Năm 1899, các chuyên gia đưa ra câu trả lời. Olaus Breda, giáo sư ngôn ngữ Scandinavia ở Minnesota, và George Curme, một học giả ngôn ngữ ở Illinois, đều nói đó là đồ giả."
+    },
+    {
+     "id": "L034",
+     "mood": "tense",
+     "en": "Scholars in Scandinavia agreed. The language, they said, looked far too modern for the fourteenth century.",
+     "vi": "Các học giả ở Scandinavia cũng đồng ý. Họ nói ngôn ngữ trên đó trông quá hiện đại so với thế kỷ mười bốn."
+    },
+    {
+     "id": "L035",
+     "mood": "calm",
+     "en": "So the stone went back to the Ohman farm. The family story is that it ended up lying by a granary for years.",
+     "vi": "Thế là phiến đá trở về trang trại nhà Ohman. Theo lời kể trong gia đình, nó nằm cạnh một kho thóc suốt nhiều năm."
+    },
+    {
+     "id": "L036",
+     "mood": "wonder",
+     "en": "Then, in 1907, a Norwegian-American writer named Hjalmar Holand came to see it. He was fascinated, and he got the stone from Ohman.",
+     "vi": "Rồi năm 1907, một nhà văn người Mỹ gốc Na Uy tên là Hjalmar Holand đến xem nó. Ông bị cuốn hút, và đã lấy được phiến đá từ Ohman.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.58
+     }
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "For the next fifty years, Holand wrote books, gave talks, and argued for the stone everywhere he could.",
+     "vi": "Suốt năm mươi năm sau đó, Holand viết sách, đi diễn thuyết, và bênh vực phiến đá ở mọi nơi ông có thể.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "He also pointed to holes drilled into big rocks around Minnesota, and said they were mooring stones, where Norse sailors tied up their boats. Geologists and historians have generally explained them as holes drilled by settlers splitting or blasting rock.",
+     "vi": "Ông còn chỉ vào những lỗ khoan trên các tảng đá lớn quanh Minnesota, và nói đó là đá buộc thuyền, nơi thủy thủ Bắc Âu cột thuyền. Các nhà địa chất và sử học nhìn chung giải thích chúng là lỗ khoan của người định cư khi tách hoặc phá đá."
+    },
+    {
+     "id": "L039",
+     "mood": "bright",
+     "en": "And around 1910, a committee of the Minnesota Historical Society, led by the state geologist Newton Winchell, studied it and decided the inscription was genuine.",
+     "vi": "Và khoảng năm 1910, một ủy ban của Hội Lịch sử Minnesota, do nhà địa chất của bang là Newton Winchell dẫn đầu, đã nghiên cứu và kết luận dòng chữ là thật.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L040",
+     "mood": "calm",
+     "en": "In 1911, Ohman signed over his interest in the stone to the society, for ten dollars.",
+     "vi": "Năm 1911, Ohman ký nhượng quyền của mình đối với phiến đá cho hội, với giá mười đô la."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "timeline",
+   "chapter_en": "4. A Famous Stone",
+   "chapter_vi": "4. Một phiến đá nổi tiếng",
+   "music": "bright",
+   "heading": "THE STONE'S TRAVELS",
+   "lines": [
+    {
+     "id": "L041",
+     "mood": "bright",
+     "en": "With a historical society on its side, the stone became famous.",
+     "vi": "Có một hội lịch sử đứng về phía mình, phiến đá trở nên nổi tiếng."
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "In 1928, Holand sold it to a group of businessmen in the nearby town of Alexandria.",
+     "vi": "Năm 1928, Holand bán nó cho một nhóm doanh nhân ở thị trấn Alexandria gần đó.",
+     "year": "1928",
+     "label": "sold to Alexandria businessmen"
+    },
+    {
+     "id": "L043",
+     "mood": "bright",
+     "en": "In 1948 it was shown at the Smithsonian Institution in Washington, which gave it a huge boost.",
+     "vi": "Năm 1948 nó được trưng bày ở Viện Smithsonian tại Washington, điều đó giúp nó nổi tiếng hơn rất nhiều.",
+     "year": "1948",
+     "label": "on display at the Smithsonian"
+    },
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "Remember, being displayed is not the same as being proven. But many visitors took it that way.",
+     "vi": "Hãy nhớ, được trưng bày không có nghĩa là đã được chứng minh. Nhưng nhiều khách tham quan đã hiểu như thế."
+    },
+    {
+     "id": "L045",
+     "mood": "bright",
+     "en": "In 1965 it went to the New York World's Fair, in the Minnesota pavilion.",
+     "vi": "Năm 1965 nó đến Hội chợ Thế giới New York, trong gian hàng của Minnesota.",
+     "year": "1965",
+     "label": "New York World's Fair"
+    },
+    {
+     "id": "L046",
+     "mood": "calm",
+     "en": "Meanwhile, the scholars kept looking. In 1950, Erik Moltke of the Danish National Museum called it a fake. In 1958, Erik Wahlgren published a whole book arguing it was a hoax.",
+     "vi": "Trong khi đó, giới học giả vẫn tiếp tục xem xét. Năm 1950, Erik Moltke của Bảo tàng Quốc gia Đan Mạch gọi nó là đồ giả. Năm 1958, Erik Wahlgren xuất bản cả một cuốn sách lập luận rằng nó là trò lừa bịp.",
+     "year": "1950s",
+     "label": "Moltke, Wahlgren: a hoax"
+    },
+    {
+     "id": "L047",
+     "mood": "calm",
+     "en": "And in 1968, Theodore Blegen, one of Minnesota's best-known historians, published his own study. He also concluded it was a hoax, and he named the most likely suspects among the local settlers.",
+     "vi": "Và năm 1968, Theodore Blegen, một trong những nhà sử học nổi tiếng nhất của Minnesota, công bố nghiên cứu riêng. Ông cũng kết luận đó là trò lừa bịp, và chỉ ra những nghi phạm khả dĩ nhất trong số những người định cư địa phương.",
+     "year": "1968",
+     "label": "Blegen: a hoax"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "5. The Language Clues",
+   "chapter_vi": "5. Manh mối ngôn ngữ",
+   "music": "discovery",
+   "heading": "WHY LINGUISTS DOUBT IT",
+   "lines": [
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "So what exactly is wrong with the language? This is the strongest part of the case against the stone, so let's take it slowly.",
+     "vi": "Vậy chính xác thì ngôn ngữ có vấn đề gì? Đây là phần mạnh nhất trong các lập luận chống lại phiến đá, nên ta hãy đi chậm."
+    },
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "First, words. The stone uses a word for a journey of discovery that isn't found in Scandinavian writing until centuries after 1362.",
+     "vi": "Thứ nhất là từ ngữ. Phiến đá dùng một từ chỉ chuyến thám hiểm mà mãi nhiều thế kỷ sau năm 1362 mới xuất hiện trong văn viết Scandinavia.",
+     "card": {
+      "icon": "book",
+      "title": "a word too new",
+      "sub": "'journey of discovery'"
+     }
+    },
+    {
+     "id": "L050",
+     "mood": "calm",
+     "en": "Second, grammar. Swedish in the 1300s changed its word endings for different cases, like Latin or German. The stone mostly doesn't.",
+     "vi": "Thứ hai là ngữ pháp. Tiếng Thụy Điển thế kỷ mười bốn biến đổi đuôi từ theo cách, như tiếng Latin hay tiếng Đức. Phiến đá thì hầu như không.",
+     "card": {
+      "icon": "speech",
+      "title": "missing endings",
+      "sub": "grammar of the 1800s"
+     }
+    },
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "Third, the letters themselves. At least seven of the runes aren't known from any medieval rune row.",
+     "vi": "Thứ ba là chính các con chữ. Ít nhất bảy chữ rune trên đó không có trong bất kỳ bảng chữ rune thời trung cổ nào.",
+     "card": {
+      "icon": "question",
+      "title": "7 unknown runes",
+      "sub": "no medieval match"
+     }
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "Fourth, the numbers. The stone writes numbers in a special system based on five. That system exists, but it's mostly known from much later sources.",
+     "vi": "Thứ tư là các con số. Phiến đá viết số theo một hệ đặc biệt dựa trên số năm. Hệ đó có tồn tại, nhưng chủ yếu được biết đến từ những nguồn muộn hơn nhiều.",
+     "card": {
+      "icon": "hand",
+      "title": "base-five numbers",
+      "sub": "mostly later sources"
+     }
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Put it together, and many linguists say the text reads like nineteenth-century Swedish dressed up in runes.",
+     "vi": "Gộp tất cả lại, nhiều nhà ngôn ngữ học nói văn bản đọc lên giống tiếng Thụy Điển thế kỷ mười chín được khoác áo chữ rune."
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "board",
+   "chapter_en": "6. More Clues",
+   "chapter_vi": "6. Thêm manh mối",
+   "music": "mystery",
+   "columns": [
+    "CLUE",
+    "WHAT IT SUGGESTS"
+   ],
+   "lines": [
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "Linguists found other clues too.",
+     "vi": "Các nhà ngôn ngữ học còn tìm thấy những manh mối khác."
+    },
+    {
+     "id": "L055",
+     "mood": "wonder",
+     "en": "In Sweden, researchers found sheets of runes written out in 1883 by a young man named Edward Larsson. Several of his unusual runes look very much like the ones on the stone.",
+     "vi": "Ở Thụy Điển, các nhà nghiên cứu tìm thấy những tờ giấy chép chữ rune do một chàng trai trẻ tên Edward Larsson viết năm 1883. Nhiều chữ rune lạ của anh trông rất giống những chữ trên phiến đá.",
+     "note": {
+      "col": 0,
+      "text": "Rune sheets written in Sweden, 1883"
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "calm",
+     "en": "That suggests these odd runes were in use among ordinary Swedes in the 1800s. Someone in Minnesota could have known them.",
+     "vi": "Điều đó gợi ý rằng những chữ rune kỳ lạ ấy từng được dùng trong dân thường Thụy Điển vào thế kỷ mười chín. Một người ở Minnesota có thể đã biết chúng.",
+     "note": {
+      "col": 1,
+      "text": "The odd runes were known in the 1800s"
+     }
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "And in 2019, a set of similar runes turned up in a different place in Sweden, in Hassela. More evidence that this unusual rune style was alive in the 1800s.",
+     "vi": "Và năm 2019, một bộ chữ rune tương tự được tìm thấy ở một nơi khác ở Thụy Điển, tại Hassela. Thêm bằng chứng rằng kiểu chữ rune khác thường này vẫn còn sống trong thế kỷ mười chín.",
+     "note": {
+      "col": 0,
+      "text": "2019: similar runes found at Hassela"
+     }
+    },
+    {
+     "id": "L058",
+     "mood": "calm",
+     "en": "The Swedish runologist Henrik Williams noticed something else. The story on the stone looks a lot like an old Icelandic saga about Vinland.",
+     "vi": "Nhà nghiên cứu chữ rune người Thụy Điển Henrik Williams nhận ra một điều khác. Câu chuyện trên phiến đá rất giống một bộ saga cổ của Iceland về Vinland.",
+     "note": {
+      "col": 0,
+      "text": "Story echoes the Saga of the Greenlanders"
+     }
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "Thirty men. Vinland. Exploring to the west. Fishing. A ship. An island. Williams thinks the author probably read the saga in translation.",
+     "vi": "Ba mươi người. Vinland. Thám hiểm về phía tây. Đánh cá. Một con thuyền. Một hòn đảo. Williams cho rằng tác giả có lẽ đã đọc bộ saga qua một bản dịch.",
+     "note": {
+      "col": 1,
+      "text": "Author likely read it in translation"
+     }
+    },
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "Then there's the tree. If the stone had lain under that poplar since 1362, you'd expect an old tree. But people who saw it estimated it at anywhere from about ten to forty years old.",
+     "vi": "Rồi còn cái cây. Nếu phiến đá nằm dưới gốc cây dương đó từ năm 1362, ta sẽ nghĩ đó phải là một cây già. Nhưng những người từng thấy nó ước tính nó chỉ khoảng mười đến bốn mươi năm tuổi.",
+     "note": {
+      "col": 0,
+      "text": "The poplar: roughly 10 to 40 years old"
+     }
+    },
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "A young tree doesn't prove a fake. But it means the roots tell us nothing about the fourteenth century.",
+     "vi": "Một cái cây non không chứng minh phiến đá là giả. Nhưng nó có nghĩa là bộ rễ không nói gì với chúng ta về thế kỷ mười bốn.",
+     "note": {
+      "col": 1,
+      "text": "Says nothing about 1362"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "stage",
+   "set": "farm",
+   "chapter_en": "7. Who Carved It?",
+   "chapter_vi": "7. Ai đã khắc nó?",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "olof-ohman",
+     "x": 0.35,
+     "scale": 0.42
+    },
+    {
+     "char": "john-gran",
+     "x": 0.65,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L062",
+     "mood": "tense",
+     "en": "If it's a fake, who made it? The most obvious suspect is the man who found it.",
+     "vi": "Nếu là đồ giả, ai đã làm ra nó? Nghi phạm rõ ràng nhất là chính người đã tìm thấy nó.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "Olof Ohman was a farmer and a carpenter who had come from Sweden in 1879. Wahlgren and others pointed out that he owned books on language and history.",
+     "vi": "Olof Ohman là một nông dân kiêm thợ mộc từ Thụy Điển sang năm 1879. Wahlgren và những người khác chỉ ra rằng ông có sách về ngôn ngữ và lịch sử."
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "Wahlgren pointed out that the tools needed were all close at hand. Everything necessary to make the stone, he wrote, existed in the immediate vicinity.",
+     "vi": "Wahlgren chỉ ra rằng mọi thứ cần thiết đều có sẵn quanh đó. Ông viết, tất cả những gì cần để làm ra phiến đá đều có ngay trong vùng lân cận."
+    },
+    {
+     "id": "L065",
+     "mood": "tense",
+     "en": "In 1976, a tape recording was made public. On it, a man named Walter Gran said his father John, a neighbor of Ohman's, had told him before he died that Ohman made the inscription.",
+     "vi": "Năm 1976, một đoạn băng ghi âm được công bố. Trong đó, một người tên Walter Gran nói rằng cha ông, John, hàng xóm của Ohman, đã kể với ông trước khi mất rằng chính Ohman đã khắc dòng chữ.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "Some accounts go further and say John Gran helped carve it himself.",
+     "vi": "Một vài tài liệu còn đi xa hơn, nói rằng chính John Gran đã giúp khắc nó."
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "Others have suggested different carvers, a local minister, or a group of friends playing a joke. None of those theories has been proven either.",
+     "vi": "Một số người khác đưa ra những nghi phạm khác, một mục sư địa phương, hay một nhóm bạn bè bày trò đùa. Chưa giả thuyết nào trong số đó được chứng minh."
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "But that's a son repeating what his father said, decades later. It's second-hand. On its own, it wouldn't convince a careful historian.",
+     "vi": "Nhưng đó là lời một người con nhắc lại điều cha mình nói, nhiều thập kỷ sau. Đó là thông tin gián tiếp. Riêng nó thôi thì không thuyết phục được một nhà sử học cẩn trọng."
+    },
+    {
+     "id": "L069",
+     "mood": "grave",
+     "en": "And Olof Ohman himself never admitted to a hoax. He signed a statement saying he found the stone just as he described.",
+     "vi": "Còn bản thân Olof Ohman thì chưa bao giờ thừa nhận là lừa bịp. Ông ký một bản khai nói rằng ông tìm thấy phiến đá đúng như ông đã kể.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L070",
+     "mood": "grave",
+     "en": "He lived on his farm until he died in 1935, and for the rest of his life, the stone brought him more ridicule than money.",
+     "vi": "Ông sống trên trang trại của mình cho đến khi mất năm 1935, và suốt phần đời còn lại, phiến đá mang đến cho ông sự chế giễu nhiều hơn là tiền bạc."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "board",
+   "chapter_en": "8. The Case For",
+   "chapter_vi": "8. Lập luận ủng hộ",
+   "music": "calm",
+   "columns": [
+    "FOR 1362",
+    "AGAINST"
+   ],
+   "lines": [
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "To be fair, the stone still has defenders. Here's their strongest case.",
+     "vi": "Để công bằng, phiến đá vẫn có người bênh vực. Đây là những lập luận mạnh nhất của họ."
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "Winchell, back in 1910, compared the weathering of the carved letters with the stone's surface and estimated the inscription was about five hundred years old.",
+     "vi": "Winchell, hồi năm 1910, so sánh độ phong hóa của những chữ khắc với bề mặt phiến đá và ước tính dòng chữ đã khoảng năm trăm năm tuổi.",
+     "note": {
+      "col": 0,
+      "text": "Winchell 1910: weathering, about 500 years"
+     }
+    },
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "Others looked at the same stone and disagreed. One expert said the carving looked about as sharp as the day it was made.",
+     "vi": "Những người khác nhìn cùng phiến đá ấy và không đồng ý. Một chuyên gia nói nét khắc trông sắc gần như ngày nó được khắc.",
+     "note": {
+      "col": 1,
+      "text": "\"about as sharp as the day it was carved\""
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "In 2003, a geologist named Scott Wolter studied the stone and concluded the carving was at least two hundred years old. That would mean before Ohman's time.",
+     "vi": "Năm 2003, một nhà địa chất tên Scott Wolter nghiên cứu phiến đá và kết luận nét khắc đã ít nhất hai trăm năm tuổi. Điều đó có nghĩa là trước thời của Ohman.",
+     "note": {
+      "col": 0,
+      "text": "Wolter 2003: at least 200 years"
+     }
+    },
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "The Minnesota Historical Society notes that this conclusion remains highly contested. Dating carving by weathering is very hard to do.",
+     "vi": "Hội Lịch sử Minnesota ghi chú rằng kết luận này vẫn còn bị tranh cãi gay gắt. Xác định niên đại nét khắc qua độ phong hóa là việc rất khó.",
+     "note": {
+      "col": 1,
+      "text": "MNHS: \"highly contested\""
+     }
+    },
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "Defenders also say some of the odd words and runes may have existed in local dialects that left few written records. That's possible. It just hasn't convinced most specialists.",
+     "vi": "Người bênh vực còn nói vài từ ngữ và chữ rune lạ có thể đã tồn tại trong các phương ngữ địa phương ít để lại văn bản. Điều đó có thể. Chỉ là nó chưa thuyết phục được phần lớn các chuyên gia.",
+     "note": {
+      "col": 0,
+      "text": "Lost dialects? Possible, unproven"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S10b",
+   "kind": "cards",
+   "bg": "bark",
+   "music": "discovery",
+   "heading": "WHAT WOULD SETTLE IT?",
+   "lines": [
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "So what evidence would actually settle this? Here's what historians say they'd want to see.",
+     "vi": "Vậy bằng chứng nào mới thật sự giải quyết được chuyện này? Đây là những gì các nhà sử học nói họ muốn thấy."
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "Objects in the ground. A real Norse camp leaves things behind, like iron boat rivets, tools, a spindle whorl. That's how L'Anse aux Meadows was proven. Nothing like that has been found near Kensington.",
+     "vi": "Đồ vật dưới lòng đất. Một khu trại Bắc Âu thật sẽ để lại dấu vết, như đinh tán sắt đóng thuyền, công cụ, một quả kéo sợi. Đó là cách L'Anse aux Meadows được chứng minh. Chưa từng tìm thấy thứ gì như thế gần Kensington.",
+     "card": {
+      "icon": "shovel",
+      "title": "artifacts",
+      "sub": "none found near Kensington"
+     }
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "A second piece of writing in the same language from the 1300s, found in Scandinavia, with the same odd words and runes.",
+     "vi": "Một văn bản thứ hai cùng ngôn ngữ từ thế kỷ mười bốn, tìm thấy ở Scandinavia, có cùng những từ ngữ và chữ rune kỳ lạ.",
+     "card": {
+      "icon": "book",
+      "title": "a matching text",
+      "sub": "from the 1300s"
+     }
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "Or a reliable record of a voyage. A real expedition that sailed, and failed to come home.",
+     "vi": "Hoặc một ghi chép đáng tin về một chuyến đi. Một chuyến thám hiểm có thật đã ra khơi, và không trở về.",
+     "card": {
+      "icon": "boat",
+      "title": "a voyage record",
+      "sub": "that matches the stone"
+     }
+    },
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "So far, none of the three has turned up. That's why the burden of proof sits with the stone.",
+     "vi": "Cho đến nay, chưa có điều nào trong ba điều đó xuất hiện. Đó là lý do trách nhiệm chứng minh thuộc về phiến đá."
+    },
+    {
+     "id": "L082",
+     "mood": "calm",
+     "en": "Of course, not finding something isn't the same as proving it never existed. Fourteenth-century campsites are hard to find. But a claim this big needs more than a single stone.",
+     "vi": "Tất nhiên, không tìm thấy không có nghĩa là chứng minh nó chưa từng tồn tại. Những khu trại thế kỷ mười bốn rất khó tìm. Nhưng một tuyên bố lớn đến vậy cần nhiều hơn một phiến đá duy nhất."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "stage",
+   "set": "town",
+   "chapter_en": "9. Why 1898?",
+   "chapter_vi": "9. Vì sao lại là năm 1898?",
+   "music": "reflect",
+   "cast": [
+    {
+     "char": "hjalmar-holand",
+     "x": 0.36,
+     "scale": 0.42
+    },
+    {
+     "char": "merchant",
+     "x": 0.64,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "Here's a question historians find just as interesting as who carved it. Why did this stone appear in the 1890s, of all times?",
+     "vi": "Đây là một câu hỏi mà các nhà sử học thấy thú vị chẳng kém câu hỏi ai đã khắc nó. Vì sao phiến đá lại xuất hiện vào đúng thập niên 1890?",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L084",
+     "mood": "bright",
+     "en": "In 1892 and 1893, America celebrated four hundred years since Columbus, with a giant world's fair in Chicago.",
+     "vi": "Năm 1892 và 1893, nước Mỹ kỷ niệm bốn trăm năm Columbus với một hội chợ thế giới khổng lồ ở Chicago."
+    },
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "Many Scandinavian Americans felt their own ancestors, the Norse, had reached America first, and deserved the credit. That feeling ran strong in Minnesota, which was full of Swedish and Norwegian immigrants.",
+     "vi": "Nhiều người Mỹ gốc Scandinavia cho rằng tổ tiên của họ, người Bắc Âu, mới là người đến châu Mỹ trước tiên, và xứng đáng được ghi công. Cảm giác đó rất mạnh ở Minnesota, nơi có rất đông người nhập cư Thụy Điển và Na Uy.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L086",
+     "mood": "bright",
+     "en": "In 1925, at a huge celebration of Norwegian Americans in Minnesota, President Calvin Coolidge praised Leif Erikson as an early discoverer of America. The crowd loved it.",
+     "vi": "Năm 1925, tại một lễ kỷ niệm lớn của người Mỹ gốc Na Uy ở Minnesota, Tổng thống Calvin Coolidge ca ngợi Leif Erikson là người sớm khám phá ra châu Mỹ. Đám đông rất thích điều đó."
+    },
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "And in 1964, Congress asked the president to declare October ninth Leif Erikson Day, every year. It still is.",
+     "vi": "Và năm 1964, Quốc hội đề nghị tổng thống tuyên bố ngày chín tháng Mười hằng năm là Ngày Leif Erikson. Đến nay vẫn vậy."
+    },
+    {
+     "id": "L088",
+     "mood": "calm",
+     "en": "Those immigrants were sometimes looked down on as newcomers. A stone proving that Scandinavians were here in 1362 made a powerful claim. We were here before any of you.",
+     "vi": "Những người nhập cư ấy đôi khi bị coi thường vì là dân mới đến. Một phiến đá chứng minh người Scandinavia đã ở đây năm 1362 là một tuyên bố đầy sức nặng. Chúng tôi đã ở đây trước tất cả các người."
+    },
+    {
+     "id": "L089",
+     "mood": "calm",
+     "en": "None of that proves the stone is a fake. But it does help explain why so many people wanted it to be real.",
+     "vi": "Không điều nào trong đó chứng minh phiến đá là giả. Nhưng nó giúp giải thích vì sao có quá nhiều người muốn nó là thật.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "stage",
+   "set": "museum",
+   "chapter_en": "10. The Stone Today",
+   "chapter_vi": "10. Phiến đá ngày nay",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "edward-ohman",
+     "x": 0.42,
+     "scale": 0.32
+    },
+    {
+     "char": "newton-winchell",
+     "x": 0.18,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L090",
+     "mood": "warm",
+     "en": "Today the stone sits in a museum in Alexandria, Minnesota, the Runestone Museum.",
+     "vi": "Ngày nay phiến đá nằm trong một bảo tàng ở Alexandria, Minnesota, Bảo tàng Đá Rune.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.36
+     }
+    },
+    {
+     "id": "L091",
+     "mood": "bright",
+     "en": "The town has made it part of its identity. There's even a giant statue of a Viking nicknamed Big Ole, first built for that 1965 World's Fair.",
+     "vi": "Thị trấn đã biến nó thành một phần bản sắc của mình. Thậm chí còn có một bức tượng người Viking khổng lồ có biệt danh Big Ole, ban đầu được làm cho Hội chợ Thế giới năm 1965 ấy."
+    },
+    {
+     "id": "L092",
+     "mood": "warm",
+     "en": "Visitors still come from all over the world to look at it through the glass, and make up their own minds.",
+     "vi": "Du khách vẫn đến từ khắp nơi trên thế giới để ngắm nó qua lớp kính, và tự mình đưa ra kết luận."
+    },
+    {
+     "id": "L093",
+     "mood": "bright",
+     "en": "Big Ole has a horned helmet, by the way. Real Vikings didn't wear those. That's another story.",
+     "vi": "Nhân tiện, Big Ole đội một chiếc mũ có sừng. Người Viking thật không đội loại mũ đó. Đó là một câu chuyện khác."
+    },
+    {
+     "id": "L094",
+     "mood": "calm",
+     "en": "Most historians, linguists and runologists today think the inscription was carved in the 1890s, most likely by Ohman, perhaps with help. A smaller group still argues for 1362.",
+     "vi": "Ngày nay, phần lớn các nhà sử học, ngôn ngữ học và nghiên cứu chữ rune cho rằng dòng chữ được khắc vào thập niên 1890, nhiều khả năng là do Ohman, có thể có người giúp. Một nhóm nhỏ hơn vẫn bảo vệ mốc năm 1362."
+    },
+    {
+     "id": "L095",
+     "mood": "warm",
+     "en": "Even as a modern carving, the stone is a real piece of history. It tells us about immigrants on the prairie, about who gets to claim a country's past, and how badly people want a good story to be true.",
+     "vi": "Ngay cả khi là một nét khắc hiện đại, phiến đá vẫn là một mảnh lịch sử thật. Nó kể cho ta về những người nhập cư trên thảo nguyên, về chuyện ai được quyền nhận quá khứ của một đất nước, và con người khao khát một câu chuyện hay là thật đến mức nào."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "closingcard",
+   "set": "farm",
+   "music": "reflect",
+   "end_title": "THE KENSINGTON RUNESTONE",
+   "next_en": "New stories every Tuesday and Friday",
+   "cast": [
+    {
+     "char": "olof-ohman",
+     "x": 0.5,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L096",
+     "mood": "calm",
+     "en": "Three things to remember. A Swedish farmer pulled the stone from tree roots in Minnesota in 1898, and its runes claim Norse explorers stood there in 1362.",
+     "vi": "Ba điều cần nhớ. Năm 1898, một nông dân Thụy Điển kéo phiến đá ra khỏi đám rễ cây ở Minnesota, và dòng chữ rune trên đó khẳng định các nhà thám hiểm Bắc Âu đã đứng ở đó năm 1362."
+    },
+    {
+     "id": "L097",
+     "mood": "calm",
+     "en": "The words, the grammar and the runes all point to the 1800s, which is why most experts call it a hoax.",
+     "vi": "Từ ngữ, ngữ pháp và chữ rune đều chỉ về thế kỷ mười chín, đó là lý do phần lớn chuyên gia gọi nó là trò lừa bịp."
+    },
+    {
+     "id": "L098",
+     "mood": "warm",
+     "en": "And the Norse really did reach America. Just not here, and much earlier. That's a story we'll tell soon.",
+     "vi": "Và người Bắc Âu thật sự đã đến châu Mỹ. Chỉ là không phải ở đây, và sớm hơn nhiều. Đó là câu chuyện chúng tôi sẽ kể sớm thôi."
+    },
+    {
+     "id": "L099",
+     "mood": "bright",
+     "en": "Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."
+    }
+   ]
+  }
+ ]
+}

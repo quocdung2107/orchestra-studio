@@ -1,0 +1,42 @@
+{
+ "id": "CHR-00039",
+ "handle": "hjalmar-holand",
+ "name": "Hjalmar Holand",
+ "role": "Norwegian-American writer, stone's champion from 1907",
+ "build": "average",
+ "notes": "Reconstruction: a 1900s writer in a dark suit with a moustache; photographs not checked. Not a likeness.",
+ "skin": "#EBC4A4",
+ "hair": {
+  "style": "crop",
+  "color": "#4A3626"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "mustache",
+  "facial_hair_color": "#4A3626",
+  "blush": false,
+  "collar": "band",
+  "collar_color": "cream"
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#3A3E48",
+  "waistcoat": "#5A5E68",
+  "shirt": "cream",
+  "buttons": "ink"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#3A3E48",
+  "stockings": "#3A3E48",
+  "shoes": "ink",
+  "buckle": null
+ }
+}

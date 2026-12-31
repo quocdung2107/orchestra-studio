@@ -1,0 +1,1140 @@
+{
+ "id": "EP-A06",
+ "slug": "vikings-in-vinland",
+ "status": "draft 2027-01-01, fact-checked (FACT_CHECK.md)",
+ "title_en": "Vikings in Vinland",
+ "subtitle_en": "Europeans in America, around 1000",
+ "title_vi": "Người Viking ở Vinland",
+ "subtitle_vi": "Người châu Âu ở châu Mỹ, khoảng năm 1000",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "map_details": "water",
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "norse_camp",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "george-decker",
+     "x": 0.6,
+     "scale": 0.42,
+     "facing": -1
+    },
+    {
+     "char": "helge-ingstad",
+     "x": 0.3,
+     "scale": 0.44
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "NEWFOUNDLAND · 1960",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "In the summer of 1960, a sixty-year-old Norwegian explorer named Helge Ingstad was sailing along the northern tip of Newfoundland, asking the same question in every fishing village.",
+     "vi": "Mùa hè năm 1960, một nhà thám hiểm Na Uy sáu mươi tuổi tên Helge Ingstad đi thuyền dọc mũi phía bắc đảo Newfoundland, hỏi cùng một câu ở mọi làng chài.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.38
+     }
+    },
+    {
+     "id": "L002",
+     "mood": "hushed",
+     "en": "Are there any old ruins around here? Old bumps in the ground, the kind nobody remembers building?",
+     "vi": "Quanh đây có tàn tích nào cũ không? Những gò đất lạ, kiểu mà chẳng ai nhớ là ai đã dựng?",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L003",
+     "mood": "calm",
+     "en": "Ingstad had read the old Vinland sagas, and he believed they described a real place. Plenty of experts thought he was chasing a legend.",
+     "vi": "Ingstad đã đọc các saga Vinland cổ, và ông tin chúng mô tả một nơi có thật. Nhiều chuyên gia nghĩ ông đang đuổi theo một truyền thuyết."
+    },
+    {
+     "id": "L004",
+     "mood": "calm",
+     "en": "In a tiny place called L'Anse aux Meadows, a local fisherman named George Decker said yes. He walked Ingstad out to a grassy terrace near the shore.",
+     "vi": "Ở một nơi nhỏ xíu tên L'Anse aux Meadows, một ngư dân địa phương tên George Decker trả lời có. Ông dẫn Ingstad ra một bãi cỏ cao gần bờ biển.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L005",
+     "mood": "hushed",
+     "en": "Under the grass were the faint outlines of old walls. Local people thought they might be an old Indigenous camp.",
+     "vi": "Dưới lớp cỏ là những đường viền mờ của những bức tường cũ. Người địa phương nghĩ đó có thể là một khu trại cũ của người bản địa."
+    },
+    {
+     "id": "L006",
+     "mood": "hushed",
+     "en": "They turned out to be something else. The only place in the Americas where we can say for certain that Europeans lived, five hundred years before Columbus.",
+     "vi": "Hóa ra chúng là thứ khác. Nơi duy nhất ở châu Mỹ mà chúng ta có thể nói chắc chắn rằng người châu Âu đã sống, năm trăm năm trước Columbus."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "voyage",
+   "music": "theme",
+   "title_en": "Vikings in Vinland",
+   "subtitle_en": "Europeans in America, around 1000",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "bright",
+     "en": "Vikings in Vinland.",
+     "vi": "Người Viking ở Vinland."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "mapscene",
+   "center": [
+    -30,
+    62
+   ],
+   "zoom": 1.7,
+   "music": "journey",
+   "chapter_en": "1. Island by Island",
+   "chapter_vi": "1. Từng hòn đảo một",
+   "lines": [
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "To understand how they got there, start in Scandinavia, around the year 800. This is the age we call the Viking Age.",
+     "vi": "Để hiểu họ đến đó bằng cách nào, hãy bắt đầu ở Scandinavia, khoảng năm 800. Đó là thời kỳ ta gọi là thời đại Viking.",
+     "pin": [
+      "Norway",
+      8,
+      61
+     ]
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "Viking actually describes an activity, going raiding by sea. Most Norse people were farmers, fishers and traders. But they were also superb sailors.",
+     "vi": "Từ Viking thực ra chỉ một hoạt động, đi cướp bóc bằng đường biển. Phần lớn người Bắc Âu là nông dân, ngư dân và thương nhân. Nhưng họ cũng là những thủy thủ cừ khôi."
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "Their ships were the secret. Long, light and flexible, built of overlapping planks, they could cross open ocean and still slide up onto a beach. For long voyages with cargo and animals, they used a broader, deeper ship called a knarr.",
+     "vi": "Con thuyền là bí quyết của họ. Dài, nhẹ và linh hoạt, đóng bằng những tấm ván chồng mép lên nhau, chúng có thể vượt đại dương mà vẫn trườn lên được bãi cát. Cho những chuyến đi dài chở hàng và gia súc, họ dùng một loại thuyền rộng và sâu hơn gọi là knarr."
+    },
+    {
+     "id": "L011",
+     "mood": "calm",
+     "en": "From Norway they sailed west. In the late eight hundreds, they settled Iceland.",
+     "vi": "Từ Na Uy họ đi về phía tây. Cuối thế kỷ chín, họ đến định cư ở Iceland.",
+     "pin": [
+      "Iceland",
+      -19,
+      64.9
+     ],
+     "route": [
+      [
+       8,
+       61
+      ],
+      [
+       -5,
+       62
+      ],
+      [
+       -19,
+       64.9
+      ]
+     ]
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "Around 985, a man known as Erik the Red led settlers further west, to Greenland.",
+     "vi": "Khoảng năm 985, một người được gọi là Erik Đỏ dẫn những người định cư đi xa hơn về phía tây, đến Greenland.",
+     "pin": [
+      "Greenland settlements",
+      -45.5,
+      61.2
+     ],
+     "route": [
+      [
+       -19,
+       64.9
+      ],
+      [
+       -32,
+       63
+      ],
+      [
+       -45.5,
+       61.2
+      ]
+     ]
+    },
+    {
+     "id": "L013",
+     "mood": "bright",
+     "en": "The sagas say Erik had been banished from Iceland for killing men in a feud. He named his new land Greenland, because, as one saga puts it, people would be more eager to go there if it had a good name.",
+     "vi": "Các saga kể Erik đã bị trục xuất khỏi Iceland vì giết người trong một mối thù. Ông đặt tên vùng đất mới là Greenland, Vùng đất Xanh, bởi theo lời một bộ saga, người ta sẽ hăng hái đến đó hơn nếu nó có một cái tên đẹp."
+    },
+    {
+     "id": "L014",
+     "mood": "wonder",
+     "en": "Each jump was only a few hundred miles of open sea. And from southern Greenland, the next land to the west is North America.",
+     "vi": "Mỗi chặng chỉ là vài trăm dặm biển khơi. Và từ miền nam Greenland, vùng đất kế tiếp về phía tây là Bắc Mỹ.",
+     "route": [
+      [
+       -45.5,
+       61.2
+      ],
+      [
+       -56,
+       58
+      ],
+      [
+       -55.53,
+       51.6
+      ]
+     ],
+     "pin": [
+      "L'Anse aux Meadows",
+      -55.53,
+      51.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "greenland",
+   "music": "calm",
+   "cast": [
+    {
+     "char": "leif-erikson",
+     "x": 0.34,
+     "scale": 0.42
+    },
+    {
+     "char": "gudrid",
+     "x": 0.64,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "Greenland is mostly ice. But in a few fjords in the southwest, there were green slopes where the Norse could graze cattle, sheep and goats.",
+     "vi": "Greenland phần lớn là băng. Nhưng ở vài vịnh hẹp phía tây nam có những sườn đồi xanh, nơi người Bắc Âu có thể chăn bò, cừu và dê.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.38
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "They built turf houses, thick walls of stacked sod, with grass growing on the roofs. That kept the warmth in through long winters.",
+     "vi": "Họ dựng những ngôi nhà bằng đất cỏ, tường dày xếp từ những tảng đất, cỏ mọc trên mái. Nhờ vậy hơi ấm được giữ lại suốt những mùa đông dài."
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "The colony was small. In the early ten hundreds, there were only a few hundred people in all of Norse Greenland.",
+     "vi": "Thuộc địa này rất nhỏ. Vào đầu thế kỷ mười một, toàn bộ Greenland của người Bắc Âu chỉ có vài trăm người."
+    },
+    {
+     "id": "L018",
+     "mood": "grave",
+     "en": "And it had one huge problem. There were almost no trees. No timber for houses, for ships, for fuel.",
+     "vi": "Và nó có một vấn đề rất lớn. Gần như không có cây. Không có gỗ để làm nhà, đóng thuyền, hay làm củi.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "Keep that in mind. Wood is a big part of why anyone sailed further west.",
+     "vi": "Hãy nhớ điều đó. Gỗ là một phần lớn lý do khiến người ta đi xa hơn về phía tây.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "cards",
+   "bg": "bark",
+   "chapter_en": "2. Two Sagas",
+   "chapter_vi": "2. Hai bộ saga",
+   "music": "discovery",
+   "heading": "HOW WE KNOW THE STORY",
+   "lines": [
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "Most of what we know about these voyages comes from two Icelandic stories, called the Vinland sagas.",
+     "vi": "Phần lớn những gì ta biết về các chuyến đi này đến từ hai câu chuyện Iceland, gọi là các saga Vinland."
+    },
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "One is the Saga of the Greenlanders. The other is Erik the Red's Saga.",
+     "vi": "Một là Saga người Greenland. Cái còn lại là Saga Erik Đỏ.",
+     "card": {
+      "icon": "book",
+      "title": "two sagas",
+      "sub": "Greenlanders · Erik the Red"
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "They were passed down by storytellers and written down in Iceland long afterward, probably two centuries or more after the events. The oldest manuscripts we have are later still.",
+     "vi": "Chúng được những người kể chuyện truyền lại và được chép thành văn ở Iceland rất lâu sau đó, có lẽ hai thế kỷ hoặc hơn sau các sự kiện. Những bản chép tay cổ nhất ta còn giữ thì còn muộn hơn nữa.",
+     "card": {
+      "icon": "calendar",
+      "title": "written later",
+      "sub": "200+ years after"
+     }
+    },
+    {
+     "id": "L023",
+     "mood": "calm",
+     "en": "And the two sagas don't agree. They name different people as the discoverer, and tell different versions of the same voyages.",
+     "vi": "Và hai bộ saga không khớp nhau. Chúng nêu những người khác nhau là người khám phá, và kể những phiên bản khác nhau về cùng các chuyến đi.",
+     "card": {
+      "icon": "question",
+      "title": "they disagree",
+      "sub": "names, order, details"
+     }
+    },
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "So we'll tell the saga story, and then check it against the one thing that can't change its story, the ground.",
+     "vi": "Vì thế chúng ta sẽ kể câu chuyện theo saga, rồi đối chiếu nó với thứ duy nhất không thể đổi lời, chính mặt đất.",
+     "card": {
+      "icon": "shovel",
+      "title": "then: the ground",
+      "sub": "archaeology checks the story"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "voyage",
+   "chapter_en": "3. Land That Wasn't Greenland",
+   "chapter_vi": "3. Vùng đất không phải Greenland",
+   "music": "wonder",
+   "cast": [
+    {
+     "char": "norse-explorer",
+     "x": 0.5,
+     "scale": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "In the Saga of the Greenlanders, the first sighting is an accident.",
+     "vi": "Trong Saga người Greenland, lần nhìn thấy đầu tiên là một sự tình cờ."
+    },
+    {
+     "id": "L026",
+     "mood": "tense",
+     "en": "Around 986, a young trader named Bjarni Herjolfsson was sailing to join his father in Greenland. Fog and wind pushed his ship off course.",
+     "vi": "Khoảng năm 986, một thương nhân trẻ tên Bjarni Herjolfsson đi thuyền đến Greenland để đoàn tụ với cha. Sương mù và gió đẩy con thuyền lệch hướng."
+    },
+    {
+     "id": "L027",
+     "mood": "wonder",
+     "en": "When the fog lifted, he saw land. But it was low and covered with forest. Greenland, he knew, had mountains and ice.",
+     "vi": "Khi sương tan, anh nhìn thấy đất liền. Nhưng vùng đất ấy thấp và phủ đầy rừng. Anh biết Greenland có núi và băng."
+    },
+    {
+     "id": "L028",
+     "mood": "bright",
+     "en": "So Bjarni did something that later readers found almost unbelievable. He didn't go ashore. He turned around and found Greenland.",
+     "vi": "Vì thế Bjarni làm một điều mà người đọc về sau thấy gần như không thể tin nổi. Anh không lên bờ. Anh quay thuyền và tìm về Greenland."
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "They navigated without a compass, using the sun, the stars, the color of the water, the flight of seabirds, and the shape of coastlines they had memorized.",
+     "vi": "Họ đi biển mà không có la bàn, dựa vào mặt trời, các vì sao, màu nước biển, đường bay của chim biển, và hình dáng những bờ biển họ đã thuộc lòng."
+    },
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "To be fair to Bjarni, he was a trader with a ship full of cargo and a father waiting. Exploring wasn't his job.",
+     "vi": "Công bằng mà nói với Bjarni, anh là một thương nhân với thuyền đầy hàng và người cha đang chờ. Thám hiểm không phải việc của anh."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "stage",
+   "set": "norse_camp",
+   "chapter_en": "4. Leif's Voyage",
+   "chapter_vi": "4. Chuyến đi của Leif",
+   "music": "journey",
+   "cast": [
+    {
+     "char": "leif-erikson",
+     "x": 0.3,
+     "scale": 0.42
+    },
+    {
+     "char": "norse-explorer",
+     "x": 0.6,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L033",
+     "kind": "icons",
+     "title": "THREE NEW LANDS",
+     "items": [
+      {
+       "icon": "mountain",
+       "label": "Helluland: stone"
+      },
+      {
+       "icon": "forest",
+       "label": "Markland: forest"
+      },
+      {
+       "icon": "plant",
+       "label": "Vinland: vines"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L031",
+     "mood": "calm",
+     "en": "Years later, Erik the Red's son, Leif, bought Bjarni's ship and set out to find that land on purpose. That was around the year 1000.",
+     "vi": "Nhiều năm sau, con trai Erik Đỏ là Leif mua lại con thuyền của Bjarni và lên đường cố ý tìm vùng đất ấy. Đó là khoảng năm 1000.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.36
+     }
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "He named each place by what he saw.",
+     "vi": "Ông đặt tên mỗi nơi theo những gì ông thấy."
+    },
+    {
+     "id": "L033",
+     "mood": "wonder",
+     "en": "First a land of flat stone slabs and glaciers, which he called Helluland. Then a land of forest, which he called Markland. And finally a land he called Vinland.",
+     "vi": "Đầu tiên là một vùng đá phẳng và sông băng, ông gọi là Helluland. Rồi một vùng rừng, ông gọi là Markland. Và cuối cùng là một vùng đất ông gọi là Vinland.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "Many historians think Helluland was Baffin Island, and Markland the coast of Labrador. Where exactly Vinland was is still debated.",
+     "vi": "Nhiều nhà sử học cho rằng Helluland là đảo Baffin, còn Markland là bờ biển Labrador. Vinland chính xác ở đâu thì vẫn còn tranh luận."
+    },
+    {
+     "id": "L035",
+     "mood": "bright",
+     "en": "In the saga, Leif's crew found grapes there, and wild wheat, and salmon bigger than any they had seen. They built houses and spent the winter.",
+     "vi": "Trong saga, thủy thủ của Leif tìm thấy nho ở đó, cả lúa mì dại, và cá hồi to hơn bất kỳ con nào họ từng thấy. Họ dựng nhà và ở qua mùa đông.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "One saga even says the days and nights there were more equal in length than in Greenland or Iceland. Scholars have used that line to guess how far south Vinland might have been.",
+     "vi": "Một bộ saga còn nói ngày và đêm ở đó dài bằng nhau hơn so với ở Greenland hay Iceland. Các học giả đã dựa vào câu đó để đoán Vinland có thể ở xa về phía nam đến đâu."
+    },
+    {
+     "id": "L037",
+     "mood": "warm",
+     "en": "Then they sailed home with a cargo of timber and grapes. In treeless Greenland, a shipload of wood was a fortune.",
+     "vi": "Rồi họ đi thuyền về nhà với một chuyến hàng gỗ và nho. Ở Greenland trơ trụi cây cối, một thuyền gỗ là cả một gia tài.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.12
+     }
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "stage",
+   "set": "lakeshore",
+   "chapter_en": "5. The People Already There",
+   "chapter_vi": "5. Những người đã ở đó từ trước",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "newfoundland-ancestor",
+     "x": 0.7,
+     "scale": 0.42,
+     "facing": -1
+    },
+    {
+     "char": "karlsefni",
+     "x": 0.3,
+     "scale": 0.42
+    }
+   ],
+   "lines": [
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "Of course, Vinland wasn't empty. People had lived on these coasts for thousands of years.",
+     "vi": "Tất nhiên, Vinland không hề vắng người. Con người đã sống trên những bờ biển này hàng nghìn năm.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.66
+     }
+    },
+    {
+     "id": "L039",
+     "mood": "calm",
+     "en": "The sagas call them Skraelings, an insulting word that probably meant something like wretches. Historians think they were likely ancestors of peoples such as the Beothuk, the Innu or the Mi'kmaq.",
+     "vi": "Các saga gọi họ là Skraeling, một từ miệt thị có lẽ mang nghĩa như kẻ khốn khổ. Các nhà sử học cho rằng họ có lẽ là tổ tiên của những dân tộc như Beothuk, Innu hay Mi'kmaq."
+    },
+    {
+     "id": "L040",
+     "mood": "grave",
+     "en": "We don't have their side of the story. No account from the people on shore survives, so every word we have about these meetings comes from the Norse.",
+     "vi": "Chúng ta không có câu chuyện từ phía họ. Không còn lời kể nào của những người trên bờ, nên mọi lời ta có về những cuộc gặp gỡ này đều đến từ người Bắc Âu."
+    },
+    {
+     "id": "L041",
+     "mood": "grave",
+     "en": "In the Saga of the Greenlanders, Leif's brother Thorvald came next. His crew attacked a group of people they found sleeping under canoes on a beach.",
+     "vi": "Trong Saga người Greenland, Thorvald, em trai Leif, là người đến tiếp theo. Thủy thủ của ông tấn công một nhóm người họ bắt gặp đang ngủ dưới những chiếc xuồng trên bãi biển."
+    },
+    {
+     "id": "L042",
+     "mood": "grave",
+     "en": "The local people fought back. Thorvald was badly wounded, and died there. He asked to be buried with a cross at his head and one at his feet.",
+     "vi": "Người bản địa đánh trả. Thorvald bị thương nặng và chết tại đó. Ông xin được chôn với một cây thánh giá ở đầu và một cây ở chân.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L043",
+     "mood": "grave",
+     "en": "So the first recorded meeting between Europeans and Americans began with an unprovoked attack, told by the attackers' own descendants.",
+     "vi": "Vậy là cuộc gặp gỡ đầu tiên được ghi lại giữa người châu Âu và người châu Mỹ bắt đầu bằng một cuộc tấn công vô cớ, do chính con cháu của những kẻ tấn công kể lại."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "stage",
+   "set": "norse_camp",
+   "chapter_en": "6. Gudrid and Snorri",
+   "chapter_vi": "6. Gudrid và Snorri",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "gudrid",
+     "x": 0.36,
+     "scale": 0.4
+    },
+    {
+     "char": "karlsefni",
+     "x": 0.6,
+     "scale": 0.42,
+     "facing": -1
+    },
+    {
+     "char": "newfoundland-ancestor",
+     "x": 0.86,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "The biggest voyage in the sagas was led by an Icelandic merchant named Thorfinn Karlsefni, with his wife Gudrid.",
+     "vi": "Chuyến đi lớn nhất trong các saga do một thương nhân Iceland tên Thorfinn Karlsefni dẫn đầu, cùng vợ ông là Gudrid.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.56
+     }
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "They brought women, men and livestock. They meant to stay.",
+     "vi": "Họ mang theo đàn bà, đàn ông và gia súc. Họ định ở lại lâu dài."
+    },
+    {
+     "id": "L046",
+     "mood": "warm",
+     "en": "And in Vinland, Gudrid gave birth to a son, Snorri. If the sagas are right, he was the first child of European parents born in the Americas.",
+     "vi": "Và ở Vinland, Gudrid sinh một con trai, Snorri. Nếu các saga đúng, cậu là đứa trẻ đầu tiên có cha mẹ châu Âu chào đời ở châu Mỹ.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L047",
+     "mood": "warm",
+     "en": "Gudrid had quite a life. The sagas say she later travelled all the way to Rome on pilgrimage, and ended her days as a nun in Iceland. She may have been one of the most widely travelled people of her time.",
+     "vi": "Gudrid có một cuộc đời đáng nể. Các saga nói về sau bà đi hành hương đến tận Rome, rồi sống những ngày cuối đời như một nữ tu ở Iceland. Có lẽ bà là một trong những người đi xa nhất thời của mình."
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "At first, Karlsefni's people traded with the locals. The saga says the locals wanted to trade for weapons, and Karlsefni refused, offering milk and dairy food instead.",
+     "vi": "Lúc đầu, người của Karlsefni buôn bán với dân bản địa. Saga kể dân bản địa muốn đổi lấy vũ khí, nhưng Karlsefni từ chối, đưa sữa và đồ ăn từ sữa thay vào đó.",
+     "act": {
+      "who": 2,
+      "do": "walk",
+      "to": 0.76
+     }
+    },
+    {
+     "id": "L049",
+     "mood": "tense",
+     "en": "Erik the Red's Saga adds a striking detail. A bull Karlsefni had brought ran out of the woods bellowing, and the local people, who had never seen such an animal, fled in terror.",
+     "vi": "Saga Erik Đỏ còn thêm một chi tiết ấn tượng. Một con bò đực Karlsefni mang theo lao ra khỏi rừng, rống lên, và người bản địa, chưa từng thấy con vật nào như thế, sợ hãi bỏ chạy."
+    },
+    {
+     "id": "L050",
+     "mood": "grave",
+     "en": "But trust broke down. There were fights, and people were killed. After about three years, the saga says, Karlsefni decided Vinland would never be safe, and they sailed home.",
+     "vi": "Nhưng lòng tin đổ vỡ. Đã có những cuộc giao tranh, và có người bị giết. Sau khoảng ba năm, theo saga, Karlsefni quyết định Vinland sẽ không bao giờ an toàn, và họ đi thuyền về nhà.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "board",
+   "chapter_en": "7. Freydis",
+   "chapter_vi": "7. Freydis",
+   "music": "tension",
+   "columns": [
+    "GREENLANDERS SAGA",
+    "ERIK THE RED'S SAGA"
+   ],
+   "lines": [
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "Then there's Leif's half-sister, Freydis. Here the two sagas tell completely different stories, which shows how much they can disagree.",
+     "vi": "Rồi còn Freydis, em gái cùng cha khác mẹ của Leif. Ở đây hai bộ saga kể những câu chuyện hoàn toàn khác nhau, cho thấy chúng có thể vênh nhau đến mức nào."
+    },
+    {
+     "id": "L052",
+     "mood": "grave",
+     "en": "In the Saga of the Greenlanders, Freydis goes to Vinland with two Icelandic brothers as partners. She tricks her husband into killing them and their men, and then kills the five women herself, with an axe.",
+     "vi": "Trong Saga người Greenland, Freydis đến Vinland cùng hai anh em người Iceland làm đối tác. Bà lừa chồng giết họ và người của họ, rồi tự tay giết năm người phụ nữ bằng một chiếc rìu.",
+     "note": {
+      "col": 0,
+      "text": "Freydis murders her partners"
+     }
+    },
+    {
+     "id": "L053",
+     "mood": "tense",
+     "en": "In Erik the Red's Saga, Freydis is a hero. When the Norse are attacked and the men run, she grabs a sword, and scares off the attackers while heavily pregnant.",
+     "vi": "Trong Saga Erik Đỏ, Freydis là một nữ anh hùng. Khi người Bắc Âu bị tấn công và đàn ông bỏ chạy, bà chộp lấy một thanh kiếm, và dọa lui những kẻ tấn công trong khi đang mang thai lớn.",
+     "note": {
+      "col": 1,
+      "text": "Freydis drives off attackers"
+     }
+    },
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "It's the same woman in the same land. One saga makes her a murderer, the other makes her brave.",
+     "vi": "Cùng một người phụ nữ, trên cùng một vùng đất. Một bộ saga biến bà thành kẻ sát nhân, bộ kia biến bà thành người dũng cảm."
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "Bjarni is also missing from Erik the Red's Saga, which gives the discovery to Leif. These are stories, shaped by the families who told them. They're precious, but they're not news reports.",
+     "vi": "Bjarni cũng vắng mặt trong Saga Erik Đỏ, bộ saga trao công khám phá cho Leif. Đây là những câu chuyện, được nhào nặn bởi những gia đình kể lại chúng. Chúng quý giá, nhưng chúng không phải bản tin.",
+     "note": {
+      "col": 1,
+      "text": "No Bjarni: Leif is the discoverer"
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "wonder",
+     "en": "For a long time, many scholars thought Vinland might be pure legend. Then came 1960.",
+     "vi": "Suốt một thời gian dài, nhiều học giả nghĩ Vinland có thể chỉ là truyền thuyết. Rồi đến năm 1960."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "stage",
+   "set": "norse_camp",
+   "chapter_en": "8. The Dig",
+   "chapter_vi": "8. Cuộc khai quật",
+   "music": "discovery",
+   "cast": [
+    {
+     "char": "anne-stine-ingstad",
+     "x": 0.4,
+     "scale": 0.4
+    },
+    {
+     "char": "helge-ingstad",
+     "x": 0.64,
+     "scale": 0.44,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L058",
+     "text": "1961–1968: EXCAVATION",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "Back to the grassy bumps George Decker showed Helge Ingstad.",
+     "vi": "Trở lại với những gò cỏ mà George Decker đã chỉ cho Helge Ingstad.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.44
+     }
+    },
+    {
+     "id": "L058",
+     "mood": "calm",
+     "en": "Helge's wife, the archaeologist Anne Stine Ingstad, led the digging. For eight seasons, an international team from Norway, Iceland, Sweden and the United States worked there.",
+     "vi": "Vợ của Helge, nhà khảo cổ Anne Stine Ingstad, chỉ huy việc khai quật. Suốt tám mùa, một nhóm quốc tế từ Na Uy, Iceland, Thụy Điển và Hoa Kỳ đã làm việc ở đó.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "They uncovered the remains of eight buildings. Walls and roofs of sod over a wooden frame, with long, narrow fireplaces down the middle of the floor.",
+     "vi": "Họ tìm thấy dấu tích của tám tòa nhà. Tường và mái bằng đất cỏ phủ trên khung gỗ, với những bếp lửa dài và hẹp chạy dọc giữa nền nhà."
+    },
+    {
+     "id": "L060",
+     "mood": "bright",
+     "en": "That's not how the local Indigenous peoples built. It's exactly how the Norse built in Iceland and Greenland.",
+     "vi": "Đó không phải cách người bản địa ở đây xây dựng. Đó chính xác là cách người Bắc Âu xây ở Iceland và Greenland.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "Around them, the team found that the same ground had been used by Indigenous peoples on and off for thousands of years, before and after the Norse came. The Norse were just one short chapter in a long story.",
+     "vi": "Xung quanh đó, nhóm khảo cổ thấy cùng mảnh đất này đã được các dân tộc bản địa sử dụng lúc có lúc không suốt hàng nghìn năm, cả trước và sau khi người Bắc Âu đến. Người Bắc Âu chỉ là một chương ngắn trong một câu chuyện dài."
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "Later digs by Parks Canada in the 1970s added more finds. Today the site is protected, and the buildings have been reconstructed beside the original ruins.",
+     "vi": "Các đợt khai quật sau đó của Cơ quan Công viên Canada vào thập niên 1970 tìm thêm hiện vật. Ngày nay địa điểm được bảo vệ, và các tòa nhà đã được dựng lại bên cạnh tàn tích gốc."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "9. What They Left Behind",
+   "chapter_vi": "9. Những gì họ để lại",
+   "music": "discovery",
+   "heading": "FINDS AT L'ANSE AUX MEADOWS",
+   "lines": [
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "And the small things they found tell us who was there and what they did.",
+     "vi": "Và những món đồ nhỏ họ tìm thấy cho ta biết ai đã ở đó và họ làm gì."
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "Iron boat rivets, lots of them, and slag from smelting iron. Someone was making iron from the local bog ore and repairing ships.",
+     "vi": "Đinh tán sắt đóng thuyền, rất nhiều, và xỉ từ việc luyện sắt. Có người đã luyện sắt từ quặng đầm lầy tại chỗ và sửa chữa thuyền.",
+     "card": {
+      "icon": "boat",
+      "title": "iron rivets, slag",
+      "sub": "ship repair, iron-making"
+     }
+    },
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "A bronze pin with a ring on its head, the kind Norse men used to fasten a cloak.",
+     "vi": "Một chiếc ghim đồng có vòng ở đầu, loại người Bắc Âu dùng để cài áo choàng.",
+     "card": {
+      "icon": "needle",
+      "title": "a bronze cloak pin",
+      "sub": "Norse style"
+     }
+    },
+    {
+     "id": "L066",
+     "mood": "warm",
+     "en": "A small stone spindle whorl, for spinning thread, and part of a bone needle. In Norse society that was usually women's work. So women were probably there too.",
+     "vi": "Một quả kéo sợi nhỏ bằng đá, để se chỉ, và một mẩu kim bằng xương. Trong xã hội Bắc Âu, đó thường là việc của phụ nữ. Vậy có lẽ phụ nữ cũng đã ở đó.",
+     "card": {
+      "icon": "hand",
+      "title": "a spindle whorl",
+      "sub": "women were likely there"
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "wonder",
+     "en": "And three butternuts. Butternut trees don't grow in Newfoundland. The nearest ones grow far to the south, around the Gulf of St. Lawrence and New Brunswick.",
+     "vi": "Và ba hạt óc chó trắng. Cây óc chó trắng không mọc ở Newfoundland. Những cây gần nhất mọc xa về phía nam, quanh vịnh St. Lawrence và New Brunswick.",
+     "card": {
+      "icon": "plant",
+      "title": "three butternuts",
+      "sub": "from much further south"
+     }
+    },
+    {
+     "id": "L068",
+     "mood": "bright",
+     "en": "Wild grapes grow in those southern lands too. So someone sailed south from this camp, to the kind of place the sagas call Vinland, and brought back a souvenir.",
+     "vi": "Nho dại cũng mọc ở những vùng phía nam đó. Vậy là có người đã đi thuyền về phía nam từ khu trại này, đến loại nơi mà các saga gọi là Vinland, và mang về một món kỷ niệm."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "board",
+   "chapter_en": "10. A Gateway, Not a Colony",
+   "chapter_vi": "10. Một cửa ngõ, không phải thuộc địa",
+   "music": "calm",
+   "columns": [
+    "WHAT IT WAS",
+    "WHAT IT WASN'T"
+   ],
+   "lines": [
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "So what was L'Anse aux Meadows, exactly?",
+     "vi": "Vậy chính xác L'Anse aux Meadows là gì?"
+    },
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "The buildings could hold maybe seventy to ninety people. That's a big share of the whole population of Norse Greenland at the time.",
+     "vi": "Các tòa nhà có thể chứa khoảng bảy mươi đến chín mươi người. Đó là một phần lớn dân số của toàn bộ Greenland Bắc Âu thời đó.",
+     "note": {
+      "col": 0,
+      "text": "Room for about 70 to 90 people"
+     }
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "There are no barns, and no signs of farming. Archaeologists think it was a base camp, a gateway where ships stopped, were repaired, and set off to explore further south.",
+     "vi": "Không có chuồng trại, cũng không có dấu vết trồng trọt. Các nhà khảo cổ cho rằng đó là một khu trại căn cứ, một cửa ngõ nơi thuyền dừng lại, được sửa chữa, rồi lên đường thám hiểm xa hơn về phía nam.",
+     "note": {
+      "col": 0,
+      "text": "A base camp for ship repair and exploring"
+     }
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "It wasn't a farming colony, and it wasn't used for long. Most estimates say a decade or so, maybe less.",
+     "vi": "Nó không phải một thuộc địa nông nghiệp, và không được dùng lâu. Phần lớn ước tính nói khoảng một thập kỷ, có thể ít hơn.",
+     "note": {
+      "col": 1,
+      "text": "Not a farm colony; about a decade"
+     }
+    },
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "Some historians think this could be the place one saga calls Straumfjord, the main base for the Vinland trips. Others are less sure. Vinland itself may have been a wider region, not one spot.",
+     "vi": "Một số nhà sử học cho rằng đây có thể là nơi một bộ saga gọi là Straumfjord, căn cứ chính cho các chuyến đi Vinland. Số khác không chắc như vậy. Bản thân Vinland có thể là cả một vùng rộng, chứ không phải một điểm.",
+     "note": {
+      "col": 1,
+      "text": "Maybe 'Straumfjord'; Vinland was a region"
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "bright",
+     "en": "And remember the Kensington Runestone from our earlier episode? This is what real Norse evidence looks like. Not a dramatic message on a stone, but rivets, slag, a pin and three butternuts.",
+     "vi": "Còn nhớ phiến đá rune Kensington trong tập trước không? Đây mới là hình dáng của bằng chứng Bắc Âu thật. Không phải một thông điệp kịch tính trên đá, mà là đinh tán, xỉ sắt, một chiếc ghim và ba hạt óc chó."
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "kind": "timeline",
+   "chapter_en": "11. The Year 1021",
+   "chapter_vi": "11. Năm 1021",
+   "music": "wonder",
+   "heading": "PINNING DOWN THE DATE",
+   "lines": [
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "For decades, the site was dated only roughly, to around the year 1000. Then in 2021, scientists found an exact year.",
+     "vi": "Suốt nhiều thập kỷ, địa điểm này chỉ được định niên đại đại khái, khoảng năm 1000. Rồi năm 2021, các nhà khoa học tìm ra một năm chính xác."
+    },
+    {
+     "id": "L076",
+     "mood": "wonder",
+     "en": "Here's how. In the year 993, an unusual burst of cosmic radiation hit the Earth, probably from the Sun. It left a tiny spike of radiocarbon in every tree ring that grew that year, all over the world.",
+     "vi": "Cách làm như sau. Vào năm 993, một đợt bức xạ vũ trụ bất thường ập đến Trái Đất, có lẽ từ Mặt Trời. Nó để lại một mức đỉnh nhỏ của carbon phóng xạ trong mọi vòng gỗ mọc năm đó, trên khắp thế giới.",
+     "year": "993",
+     "label": "a radiocarbon spike in every tree"
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "A team led by Margot Kuitems and Michael Dee at the University of Groningen looked at pieces of wood from the site, cut with metal tools. The local people had no metal tools then.",
+     "vi": "Một nhóm do Margot Kuitems và Michael Dee ở Đại học Groningen dẫn đầu đã xem xét những mẩu gỗ từ địa điểm này, được cắt bằng công cụ kim loại. Người bản địa khi đó không có công cụ kim loại."
+    },
+    {
+     "id": "L078",
+     "mood": "bright",
+     "en": "They found the 993 ring, then counted the rings out to the bark. The trees had been cut in 1021.",
+     "vi": "Họ tìm thấy vòng gỗ năm 993, rồi đếm các vòng ra đến lớp vỏ. Những cái cây đã bị đốn vào năm 1021.",
+     "year": "1021",
+     "label": "Norse cut these trees"
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "That's exactly four hundred and seventy-one years before Columbus reached the Caribbean in 1492.",
+     "vi": "Đó là đúng bốn trăm bảy mươi mốt năm trước khi Columbus đến vùng Caribe năm 1492.",
+     "year": "1492",
+     "label": "Columbus, 471 years later"
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "It doesn't tell us when the Norse first arrived. It just tells us they were definitely there that year.",
+     "vi": "Điều đó không cho ta biết người Bắc Âu đến lần đầu khi nào. Nó chỉ cho biết chắc chắn họ đã ở đó vào năm ấy."
+    },
+    {
+     "id": "L081",
+     "mood": "bright",
+     "en": "Here's a nice coincidence. The paper came out in October 2021, exactly one thousand years after those trees fell.",
+     "vi": "Có một sự trùng hợp thú vị. Bài báo được công bố vào tháng Mười năm 2021, đúng một nghìn năm sau khi những cái cây ấy đổ xuống."
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "kind": "stage",
+   "set": "voyage",
+   "chapter_en": "12. Why They Left",
+   "chapter_vi": "12. Vì sao họ bỏ đi",
+   "music": "reflect",
+   "cast": [
+    {
+     "char": "leif-erikson",
+     "x": 0.5,
+     "scale": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "id": "L082",
+     "mood": "calm",
+     "en": "So why didn't the Norse stay, and colonize America five hundred years before anyone else?",
+     "vi": "Vậy tại sao người Bắc Âu không ở lại, và lập thuộc địa ở châu Mỹ năm trăm năm trước bất kỳ ai?"
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "Distance, for one. Greenland was days of dangerous sailing away, and Norway much further. Greenland itself only had a few hundred people to spare.",
+     "vi": "Trước hết là khoảng cách. Greenland cách đó nhiều ngày đi biển nguy hiểm, còn Na Uy thì xa hơn nhiều. Bản thân Greenland cũng chỉ có vài trăm người."
+    },
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "And the people who already lived there were numerous, organized, and not willing to give up their land. The Norse had iron, but no guns, and no advantage in numbers.",
+     "vi": "Và những người vốn đã sống ở đó thì đông, có tổ chức, và không sẵn lòng nhường đất. Người Bắc Âu có sắt, nhưng không có súng, và không đông hơn."
+    },
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "They may have kept coming back now and then for wood. An Icelandic record from 1347 mentions a small Greenland ship that had sailed to Markland, the forest land.",
+     "vi": "Có thể họ vẫn thỉnh thoảng quay lại để lấy gỗ. Một ghi chép ở Iceland năm 1347 nhắc đến một con thuyền nhỏ của Greenland đã đi đến Markland, vùng đất rừng."
+    },
+    {
+     "id": "L086",
+     "mood": "grave",
+     "en": "Norse Greenland itself faded away in the fourteen hundreds. By the time Columbus sailed, nobody in Europe was thinking about Vinland at all.",
+     "vi": "Bản thân Greenland Bắc Âu dần lụi tàn vào thế kỷ mười lăm. Đến khi Columbus ra khơi, chẳng ai ở châu Âu còn nghĩ đến Vinland nữa."
+    },
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "Why Greenland failed is its own mystery. A colder climate, falling trade in walrus ivory, isolation, maybe all of these. People argue about it to this day.",
+     "vi": "Vì sao Greenland thất bại là một bí ẩn riêng. Khí hậu lạnh hơn, việc buôn ngà hải mã suy giảm, sự cô lập, có lẽ là tất cả. Đến nay người ta vẫn còn tranh luận."
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "kind": "closingcard",
+   "set": "norse_camp",
+   "music": "reflect",
+   "end_title": "VIKINGS IN VINLAND",
+   "next_en": "New stories every Tuesday and Friday",
+   "cast": [
+    {
+     "char": "gudrid",
+     "x": 0.42,
+     "scale": 0.4
+    },
+    {
+     "char": "leif-erikson",
+     "x": 0.6,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L088",
+     "mood": "warm",
+     "en": "In 1978, L'Anse aux Meadows became one of the very first UNESCO World Heritage Sites. You can still walk among the grassy outlines of those eight buildings today.",
+     "vi": "Năm 1978, L'Anse aux Meadows trở thành một trong những Di sản Thế giới UNESCO đầu tiên. Ngày nay bạn vẫn có thể đi giữa những đường viền cỏ của tám tòa nhà ấy."
+    },
+    {
+     "id": "L089",
+     "mood": "calm",
+     "en": "Researchers keep searching further south for other Norse sites. A few promising leads have turned out to be false alarms. For now, L'Anse aux Meadows is still the only confirmed one.",
+     "vi": "Các nhà nghiên cứu vẫn tiếp tục tìm kiếm thêm những địa điểm Bắc Âu khác xa hơn về phía nam. Vài manh mối đầy hứa hẹn hóa ra là báo động giả. Hiện tại, L'Anse aux Meadows vẫn là nơi duy nhất được xác nhận."
+    },
+    {
+     "id": "L090",
+     "mood": "calm",
+     "en": "Three things to remember. The Norse sailed from Norway to Iceland to Greenland, and from there to North America, around the year 1000.",
+     "vi": "Ba điều cần nhớ. Người Bắc Âu đi từ Na Uy đến Iceland, đến Greenland, và từ đó đến Bắc Mỹ, vào khoảng năm 1000."
+    },
+    {
+     "id": "L091",
+     "mood": "calm",
+     "en": "The sagas tell the story, but the proof is in the ground at L'Anse aux Meadows, where trees were cut in the year 1021.",
+     "vi": "Các saga kể câu chuyện, nhưng bằng chứng nằm dưới đất ở L'Anse aux Meadows, nơi cây bị đốn vào năm 1021."
+    },
+    {
+     "id": "L092",
+     "mood": "warm",
+     "en": "And they didn't stay. America's lasting contact with Europe would wait almost five more centuries. That's where we're heading next.",
+     "vi": "Và họ đã không ở lại. Sự tiếp xúc lâu dài của châu Mỹ với châu Âu phải chờ gần năm thế kỷ nữa. Đó là nơi chúng ta sẽ đến tiếp theo."
+    },
+    {
+     "id": "L093",
+     "mood": "bright",
+     "en": "Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "CHR-00038",
+ "handle": "edward-ohman",
+ "name": "Edward Ohman (age 10)",
+ "role": "Olof's son",
+ "build": "slim",
+ "notes": "Reconstruction; no portrait checked.",
+ "skin": "#EBC4A4",
+ "hair": {
+  "style": "crop",
+  "color": "#C8A060"
+ },
+ "headwear": {
+  "type": "knit_cap",
+  "color": "rust"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "button",
+  "eyes": "round",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "age": "child",
+  "freckles": true
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "teal",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

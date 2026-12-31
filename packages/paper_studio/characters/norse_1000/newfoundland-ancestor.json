@@ -1,0 +1,38 @@
+{
+ "id": "CHR-00049",
+ "handle": "newfoundland-ancestor",
+ "name": "Indigenous man, c. 1000",
+ "role": "ancestor of the Beothuk or Innu, as the sagas' 'Skraelings'",
+ "build": "average",
+ "notes": "Reconstruction: no image exists. Caribou-hide clothing simplified; red ochre accents are a later Beothuk custom and are kept light. Not a likeness.",
+ "skin": "#A06C48",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "mantle",
+  "coat": "parchment",
+  "shirt": "wood",
+  "trim": "rust"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "CHR-00047",
+ "handle": "anne-stine-ingstad",
+ "name": "Anne Stine Ingstad",
+ "role": "Norwegian archaeologist who led the dig",
+ "build": "average",
+ "notes": "Reconstruction: archaeologist in field clothes; photographs not checked. Not a likeness.",
+ "skin": "#EFCBAE",
+ "hair": {
+  "style": "bun",
+  "color": "#8A6A4A"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "small",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": true
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#8A5A3A",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#4A4A40",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

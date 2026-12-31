@@ -362,6 +362,40 @@ def make_prop(scene: Scene, kind: str, seed: int):
     if kind == "bread":
         return cut((260, 90), lambda d: [d.ellipse([i * 80, 0, i * 80 + 100, 80], fill=c("ochre")) for i in range(3)],
                    scene.style, seed=seed)
+    if kind == "stone_canoe":  # the Peacemaker's white stone canoe (oral tradition)
+        def draw(d):
+            d.polygon([(0, 40), (40, 70), (420, 70), (460, 40), (430, 110), (30, 110)], fill=c("cream"))
+            for x in range(60, 420, 50):
+                d.line([(x, 72), (x + 14, 108)], fill=c("teal_grey"), width=4)
+            d.line([(30, 74), (430, 74)], fill=c("teal_grey"), width=3)
+        return cut((470, 120), draw, scene.style, seed=seed, rough=0.5)
+    if kind == "runestone":  # grey greywacke slab with rows of runes (the Kensington stone, simplified)
+        def draw(d):
+            d.polygon([(10, 400), (0, 40), (40, 0), (200, 6), (215, 60), (220, 400)], fill=c("teal_grey"))
+            d.line([(14, 395), (6, 45), (42, 6)], fill=(110, 120, 124, 255), width=6)
+            for row in range(9):
+                for q in range(7):
+                    x, y = 26 + q * 26, 40 + row * 38
+                    d.line([(x, y), (x, y + 26)], fill=c("ink"), width=4)
+                    if (row + q) % 3 == 0:
+                        d.line([(x, y + 4), (x + 12, y + 14)], fill=c("ink"), width=4)
+                    elif (row + q) % 3 == 1:
+                        d.ellipse([x + 4, y + 8, x + 12, y + 16], fill=c("ink"))
+        return cut((230, 410), draw, scene.style, seed=seed, rough=0.6)
+    if kind == "wampum":  # Hiawatha-style belt: purple ground, white figures
+        def draw(d):
+            d.rectangle([0, 0, 520, 130], fill=(91, 62, 120, 255))
+            for x in (40, 150, 360, 470):
+                d.rectangle([x - 26, 40, x + 26, 92], outline=c("cream"), width=12)
+            d.polygon([(260, 22), (300, 66), (260, 110), (220, 66)], fill=c("cream"))
+            d.line([(66, 66), (124, 66)], fill=c("cream"), width=10)
+            d.line([(176, 66), (220, 66)], fill=c("cream"), width=10)
+            d.line([(300, 66), (334, 66)], fill=c("cream"), width=10)
+            d.line([(386, 66), (444, 66)], fill=c("cream"), width=10)
+            for x in range(0, 520, 13):
+                for y in (6, 118):
+                    d.ellipse([x + 2, y, x + 11, y + 8], fill=(120, 92, 150, 255))
+        return cut((520, 130), draw, scene.style, seed=seed, rough=0.4)
     if kind == "books":
         return props.book(scene.style, 260, 70, seed, "ALMANACK", font("stamp", 30))
     raise KeyError(kind)

@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00048",
+ "handle": "george-decker",
+ "name": "George Decker",
+ "role": "fisherman of L'Anse aux Meadows",
+ "build": "average",
+ "notes": "Reconstruction: Newfoundland fisherman with a cap; photographs not checked. Not a likeness.",
+ "skin": "#E4B896",
+ "hair": {
+  "style": "short",
+  "color": "#6A6A6A"
+ },
+ "headwear": {
+  "type": "knit_cap",
+  "color": "sea_deep"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "round",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "smile",
+  "facial_hair": "stubble",
+  "facial_hair_color": "#6A6A6A",
+  "age": "old",
+  "blush": true
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#2E3A48",
+  "shirt": "#C8B890"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#4A4A40",
+  "shoes": "ink",
+  "boot_trim": "ink",
+  "buckle": null
+ }
+}

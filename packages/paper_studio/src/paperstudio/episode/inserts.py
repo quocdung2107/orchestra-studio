@@ -142,6 +142,36 @@ def draw_icon(d: ImageDraw.ImageDraw, name: str, st: StylePack, s: int = ICON) -
         L([(50, 120), (60, 85), (80, 100)], _c(st, "teal_grey"), 5)
     elif name == "arrow":
         P([(15, 60), (95, 60), (95, 30), (140, 75), (95, 120), (95, 90), (15, 90)], rust)
+    elif name == "eagle":  # bald eagle, wings spread: dark body, white head and tail, yellow hooked beak and feet
+        brown = _c(st, "bark")
+        P([(75, 70), (10, 40), (4, 62), (18, 60), (10, 78), (26, 76), (22, 92), (40, 86), (72, 96)], brown)
+        P([(75, 70), (140, 40), (146, 62), (132, 60), (140, 78), (124, 76), (128, 92), (110, 86), (78, 96)], brown)
+        E([58, 58, 92, 112], brown)
+        P([(62, 108), (88, 108), (96, 138), (54, 138)], cream)  # tail
+        E([60, 30, 92, 64], cream)  # head
+        P([(86, 42), (104, 48), (98, 58), (88, 54)], _c(st, "mustard"))  # beak
+        E([76, 40, 82, 46], ink)
+        L([(66, 112), (62, 122)], _c(st, "mustard"), 5)
+        L([(84, 112), (88, 122)], _c(st, "mustard"), 5)
+    elif name == "compass":  # a pine on a mound with four white roots running out N, S, E, W
+        E([10, 70, 140, 140], _c(st, "ochre"))
+        for pts in (((75, 100), (30, 92), (4, 104)), ((75, 100), (120, 92), (146, 104)), ((75, 100), (60, 122), (52, 146)),
+                    ((75, 100), (92, 124), (100, 146))):
+            L(list(pts), cream, 10)
+        d.rectangle([70 * k, 30 * k, 80 * k, 100 * k], fill=bark)
+        for i, (y, w) in enumerate(((30, 26), (48, 40), (66, 52))):
+            P([(75 - w, y + 16), (75, y - 14), (75 + w, y + 16)], _c(st, "sea_deep") if i % 2 else teal)
+    elif name == "pine":  # eastern white pine, the Tree of Peace
+        d.rectangle([69 * k, 40 * k, 81 * k, 145 * k], fill=bark)
+        for i, (y, w) in enumerate(((20, 22), (42, 40), (64, 54), (88, 66), (112, 72))):
+            sd = 1 if i % 2 else -1
+            P([(75 - w, y + 18 + sd * 4), (75, y - 10), (75 + w, y + 18 - sd * 4), (75, y + 8)],
+              _c(st, "sea_deep") if i % 2 else teal)
+    elif name == "wampum":  # a belt of purple and white shell beads
+        for r in range(4):
+            for q in range(9):
+                col = _c(st, "cream") if (r in (1, 2) and q % 4 != 0) else (91, 62, 120, 255)
+                E([8 + q * 15, 40 + r * 18, 21 + q * 15, 55 + r * 18], col)
     elif name == "boat":
         P([(10, 90), (140, 90), (115, 120), (35, 120)], _c(st, "ochre"))
         for x in (50, 80, 110):

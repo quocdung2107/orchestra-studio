@@ -462,7 +462,465 @@ def _ship(scene, seed, s):
     return _sp(scene, im, seed, 0.35)
 
 
-SETS = {"town": _town, "study": _study, "hall": _hall, "harbor": _harbor}
+# ------------------------------------------------------------------ Haudenosaunee country (A05)
+def _pine(d, x, base, h, col, trunk):
+    """A tall eastern white pine: straight trunk, tiers of long sideways branches ending in soft needle tufts."""
+    d.rectangle([x - h * 0.018, base - h, x + h * 0.018, base], fill=trunk)
+    dark = _shade(col, 0.8)
+    n = 8
+    for i in range(n):
+        y = base - h * (0.3 + 0.68 * i / n)
+        w = h * (0.34 - 0.032 * i)
+        for side in (-1, 1):
+            ww = w * (1.0 if (i + (side > 0)) % 2 else 0.7)
+            ex = x + side * ww
+            d.line([(x, y + h * 0.02), (ex, y - h * 0.01)], fill=trunk, width=max(3, int(h * 0.008)))
+            for k in range(4):  # tufts along the branch, biggest at the tip
+                t = 0.4 + 0.2 * k
+                cx, cy = x + side * ww * t, y - h * 0.01 * t
+                r = h * (0.025 + 0.012 * k)
+                d.ellipse([cx - r * 1.4, cy - r, cx + r * 1.4, cy + r * 0.7], fill=dark if k % 2 else col)
+    r = h * 0.035
+    d.ellipse([x - r, base - h - r, x + r, base - h + r * 1.4], fill=col)
+
+
+def _treeline(d, y, col, seed, step=(40, 90), hh=(90, 190)):
+    rng = np.random.default_rng(seed)
+    x = -40
+    pts = [(0, H)]
+    while x < WIDE + 80:
+        w = int(rng.integers(*step))
+        h = int(rng.integers(*hh))
+        pts += [(x, y - h * 0.55), (x + w * 0.5, y - h), (x + w, y - h * 0.5)]
+        x += w
+    pts += [(WIDE, H)]
+    d.polygon(pts, fill=col)
+
+
+def _longhouse(d, x, base, w, h, bark, dark, door, smoke_tops, c):
+    """Elm-bark longhouse: rounded roof, bark sheets in rows with lashing poles, end door, smoke holes."""
+    d.rounded_rectangle([x, base - h, x + w, base], radius=int(h * 0.55), fill=bark)
+    d.rectangle([x, base - h * 0.45, x + w, base], fill=bark)
+    for r in range(1, 5):  # bark sheet seams
+        yy = base - h * r / 5
+        d.line([(x + 8, yy), (x + w - 8, yy)], fill=dark, width=3)
+    for q in range(0, int(w), 46):
+        d.line([(x + q + 20, base - h * 0.93), (x + q + 20, base)], fill=_shade(bark, 0.82), width=2)
+    for xx in (x + 14, x + w - 14):  # outside poles at the ends
+        d.line([(xx, base - h * 0.85), (xx, base)], fill=dark, width=6)
+    d.rounded_rectangle([x + w * 0.04, base - h * 0.55, x + w * 0.04 + h * 0.3, base], radius=int(h * 0.12),
+                        fill=door)
+    d.line([(x + w * 0.04, base - h * 0.56), (x + w * 0.04 + h * 0.3, base - h * 0.56)], fill=c("cream"), width=3)
+    for k in range(1, max(2, int(w // 260)) + 1):
+        hx = x + w * k / (max(2, int(w // 260)) + 1)
+        d.rectangle([hx - 18, base - h - 4, hx + 18, base - h + 10], fill=dark)
+        smoke_tops.append((hx, base - h - 8))
+
+
+def _corn(d, x, base, h, stalk, leaf, ear):
+    d.line([(x, base), (x + 4, base - h)], fill=stalk, width=9)
+    for i in range(5):
+        y = base - h * (0.2 + 0.15 * i)
+        sd = 1 if i % 2 else -1
+        d.polygon([(x + 2, y), (x + sd * h * 0.2, y - h * 0.12), (x + sd * h * 0.34, y - h * 0.02),
+                   (x + sd * h * 0.18, y - h * 0.06), (x + 2, y + 12)], fill=leaf)
+    d.ellipse([x + 4, base - h * 0.62, x + 18, base - h * 0.44], fill=ear)
+    d.line([(x + 4, base - h), (x - 6, base - h - 18)], fill=ear, width=3)
+
+
+def _village(p, scene):
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=340)
+    im, d = _canvas()
+    _treeline(d, 640, c("teal_grey"), 341, hh=(120, 220))  # far wooded hills
+    p.par.add(_sp(scene, im, 342), 0.15)
+    im, d = _canvas()
+    _treeline(d, 760, _shade(c("teal"), 0.9), 343)
+    for x in (260, 980, 2140):
+        _pine(d, x, 780, 470, _shade(c("sea_deep"), 1.05), c("bark"))
+    p.par.add(_sp(scene, im, 344), 0.3)
+    # palisade of sharpened posts with the longhouses inside
+    im, d = _canvas()
+    tops = []
+    rng = np.random.default_rng(345)
+    for x in range(0, WIDE, 22):
+        hh = 250 + int(rng.integers(-18, 18))
+        d.polygon([(x, GROUND - 120), (x, GROUND - 120 - hh + 20), (x + 9, GROUND - 120 - hh),
+                   (x + 18, GROUND - 120 - hh + 20), (x + 18, GROUND - 120)], fill=_shade(c("wood"), 0.75 + 0.1 * rng.random()))
+    d.line([(0, GROUND - 260), (WIDE, GROUND - 260)], fill=c("bark"), width=6)
+    for x, w, h in ((80, 760, 300), (980, 900, 330), (2000, 560, 280)):
+        _longhouse(d, x, GROUND - 60, w, h, c("ochre"), c("bark"), c("ink"), tops, c)
+    p.par.add(_sp(scene, im, 346), 0.5)
+    p.ambient.append(Smoke(tops, 0.5, (236, 232, 224)))
+    # ground with a fire pit, drying rack, corn hills, a mortar and pestle, at the frame edges
+    im, d = _canvas()
+    d.rectangle([0, GROUND - 60, WIDE, H], fill=_shade(c("ochre"), 0.82))
+    for x in range(0, WIDE, 64):
+        d.line([(x, GROUND - 40), (x + 30, GROUND - 46)], fill=_shade(c("ochre"), 0.7), width=3)
+    for x in list(range(30, 300, 58)) + list(range(2300, 2580, 58)):
+        _corn(d, x, GROUND + 10, 260, (96, 112, 60, 255), (128, 146, 74, 255), c("mustard"))
+        d.ellipse([x - 40, GROUND, x + 44, GROUND + 26], fill=_shade(c("wood"), 0.8))
+        d.ellipse([x + 16, GROUND - 6, x + 46, GROUND + 18], fill=c("mustard"))  # squash
+    rx = 420
+    for xx in (rx, rx + 160):
+        d.line([(xx, GROUND), (xx, GROUND - 190)], fill=c("bark"), width=8)
+    d.line([(rx - 10, GROUND - 180), (rx + 170, GROUND - 180)], fill=c("bark"), width=7)
+    for k in range(4):  # hanging corn braids and a hide
+        hx = rx + 20 + k * 38
+        d.polygon([(hx, GROUND - 178), (hx + 22, GROUND - 178), (hx + 14, GROUND - 100), (hx + 6, GROUND - 100)],
+                  fill=c("mustard") if k != 2 else c("parchment"))
+    d.rectangle([2140, GROUND - 120, 2190, GROUND], fill=c("bark"))  # wooden mortar
+    d.line([(2165, GROUND - 120), (2190, GROUND - 260)], fill=c("wood"), width=10)
+    p.par.add(_sp(scene, im, 347, 0.3), 0.9)
+    p.ambient.append(Birds(4, 348, (60, 70, 78, 255)))
+
+
+def _lakeshore(p, scene):
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("parchment"), scene.bgst, seed=350)
+    im, d = _canvas()
+    _treeline(d, 650, c("teal_grey"), 351, step=(30, 60), hh=(60, 130))  # far shore
+    d.rectangle([0, 650, WIDE, H], fill=c("teal_grey"))
+    p.par.add(_sp(scene, im, 352), 0.12)
+    for i, (y, col) in enumerate(((680, "teal"), (760, "sea_deep"))):
+        im, d = _canvas()
+        pts = [(x, y + 8 * math.sin(x / 90 + i)) for x in range(0, WIDE + 1, 20)] + [(WIDE, H), (0, H)]
+        d.polygon(pts, fill=c(col))
+        for x in range(0, WIDE, 120):
+            yy = y + 26 + (x * 7) % 40
+            d.line([(x, yy), (x + 60, yy)], fill=_shade(c(col), 1.25), width=3)
+        p.par.add(_sp(scene, im, 353 + i), 0.25 + 0.2 * i)
+    # near shore: pines, rocks, reeds and a bark canoe pulled up on the beach
+    im, d = _canvas()
+    d.polygon([(0, GROUND - 90), (700, GROUND - 40), (1600, GROUND - 60), (WIDE, GROUND - 110), (WIDE, H), (0, H)],
+              fill=c("ochre"))
+    for x, h in ((120, 760), (330, 620), (2280, 800), (2470, 600)):
+        _pine(d, x, GROUND - 40, h, c("sea_deep"), c("bark"))
+    for x, r in ((560, 46), (640, 30), (1820, 52), (1900, 34)):
+        d.ellipse([x - r, GROUND - 70 - r * 0.6, x + r, GROUND - 60 + r * 0.3], fill=c("teal_grey"))
+    for x in range(700, 1000, 16):
+        d.line([(x, GROUND - 40), (x + 6, GROUND - 130 - (x * 13) % 50)], fill=c("teal"), width=4)
+    cx = 1980
+    d.polygon([(cx, GROUND - 40), (cx + 40, GROUND - 70), (cx + 380, GROUND - 70), (cx + 420, GROUND - 40),
+               (cx + 380, GROUND - 10), (cx + 40, GROUND - 10)], fill=c("parchment"))
+    for q in range(6):
+        d.line([(cx + 60 + q * 60, GROUND - 68), (cx + 60 + q * 60, GROUND - 12)], fill=c("bark"), width=3)
+    d.line([(cx + 40, GROUND - 40), (cx + 380, GROUND - 40)], fill=c("rust"), width=4)
+    p.par.add(_sp(scene, im, 355, 0.3), 0.9)
+    p.ambient.append(Birds(5, 356, (60, 70, 78, 255), y=(120, 380)))
+
+
+def _council(p, scene):
+    """Inside a longhouse: arched bark ceiling on bent poles, sleeping platforms, a line of fires."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), _shade(st.color("bark"), 0.8)[:3], st.color("wood"), scene.bgst, seed=360)
+    im, d = _canvas()
+    for k in range(10):  # receding bark vault: each arch a little darker, toward a lit doorway
+        f = 1 - k * 0.085
+        cx, w, h = WIDE / 2, 2700 * f, 980 * f
+        box = [cx - w / 2, GROUND - h * 1.1, cx + w / 2, GROUND + h * 0.9]
+        d.pieslice(box, 180, 360, fill=_shade(c("wood"), 1.0 - 0.05 * k))
+        d.arc(box, 180, 360, fill=_shade(c("bark"), 0.8), width=max(6, int(26 * f)))
+        for q in range(-3, 4):  # bark sheet seams on the vault
+            ang = math.radians(270 + q * 22)
+            d.line([(cx + w / 2 * math.cos(ang) * 0.98, GROUND - 0.1 * h + h * math.sin(ang) * 0.98),
+                    (cx + w / 2 * math.cos(ang) * 0.9, GROUND - 0.1 * h + h * math.sin(ang) * 0.9)],
+                   fill=_shade(c("bark"), 0.9), width=3)
+    p.par.add(_sp(scene, im, 361), 0.2)
+    im, d = _canvas()
+    for side in (0, 1):  # two-level sleeping platforms with baskets, pots and hanging corn
+        x0, x1 = (0, 640) if side == 0 else (WIDE - 640, WIDE)
+        for y in (GROUND - 330, GROUND - 120):
+            d.rectangle([x0, y, x1, y + 22], fill=c("wood"))
+            for xx in range(x0 + 40, x1, 150):
+                d.line([(xx, y + 22), (xx, GROUND)], fill=c("bark"), width=9)
+        for xx in range(x0 + 60, x1 - 40, 120):
+            d.ellipse([xx, GROUND - 400, xx + 70, GROUND - 330], fill=c("ochre"))  # baskets
+            d.polygon([(xx + 20, GROUND - 210), (xx + 50, GROUND - 210), (xx + 44, GROUND - 130), (xx + 26, GROUND - 130)],
+                      fill=c("mustard"))  # hanging corn
+            d.ellipse([xx + 10, GROUND - 100, xx + 80, GROUND - 10], fill=c("rust"))  # clay pots
+    d.rectangle([0, GROUND, WIDE, H], fill=_shade(c("wood"), 0.8))
+    p.par.add(_sp(scene, im, 362, 0.3), 0.6)
+    p.fires = [(x, GROUND + 40) for x in (300, 1300, 2300)]
+    tops = [(x, GROUND - 40) for x, _ in p.fires]
+    p.ambient.append(Smoke(tops, 0.6, (200, 196, 190)))
+
+
+# ------------------------------------------------------------------ Minnesota, 1898 (B08)
+def _aspen(d, x, base, h, bark, leaf, rng):
+    d.rectangle([x - 9, base - h, x + 9, base], fill=bark)
+    for y in range(int(base - h + 30), int(base), 34):  # dark eye marks on the white bark
+        d.ellipse([x - 7, y, x + 3, y + 6], fill=(70, 66, 60, 255))
+    for _ in range(9):
+        cx = x + rng.integers(-60, 60)
+        cy = base - h + rng.integers(-40, 120)
+        r = rng.integers(36, 60)
+        d.ellipse([cx - r, cy - r * 0.8, cx + r, cy + r * 0.8], fill=leaf)
+
+
+def _farm(p, scene):
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=370)
+    im, d = _canvas()
+    pts = [(x, 700 - 40 * math.sin(x / 400) - 20 * math.sin(x / 150)) for x in range(0, WIDE + 1, 20)]
+    d.polygon(pts + [(WIDE, H), (0, H)], fill=c("teal_grey"))  # far rolling prairie
+    p.par.add(_sp(scene, im, 371), 0.12)
+    im, d = _canvas()
+    rng = np.random.default_rng(372)
+    pts = [(x, 770 - 30 * math.sin(x / 300 + 1)) for x in range(0, WIDE + 1, 20)]
+    d.polygon(pts + [(WIDE, H), (0, H)], fill=_shade(c("mustard"), 0.92))
+    for x in range(0, WIDE, 46):  # stubble rows
+        d.line([(x, 790), (x + 30, 860)], fill=_shade(c("mustard"), 0.8), width=3)
+    # frame farmhouse with a porch, a red barn, a windmill
+    hx = 1250
+    d.rectangle([hx, 520, hx + 300, 780], fill=c("cream"))
+    d.polygon([(hx - 20, 520), (hx + 150, 420), (hx + 320, 520)], fill=c("ink"))
+    for wx in (hx + 40, hx + 200):
+        _window(d, wx, 580, 50, 80, c("bark"), c("sea_deep"))
+    d.rectangle([hx + 125, 650, hx + 175, 780], fill=c("bark"))
+    d.rectangle([hx + 330, 560, hx + 340, 560], fill=c("ink"))
+    bx = 1640
+    d.rectangle([bx, 500, bx + 380, 790], fill=c("rust"))
+    d.polygon([(bx - 20, 500), (bx + 60, 400), (bx + 320, 400), (bx + 400, 500)], fill=c("bark"))
+    d.rectangle([bx + 130, 600, bx + 250, 790], fill=_shade(c("rust"), 0.75))
+    d.line([(bx + 130, 600), (bx + 250, 790)], fill=c("cream"), width=6)
+    d.line([(bx + 250, 600), (bx + 130, 790)], fill=c("cream"), width=6)
+    wx = 640  # farm windmill: lattice tower, four sails, a tail vane
+    d.polygon([(wx - 46, 790), (wx - 10, 420), (wx + 10, 420), (wx + 46, 790)], fill=(0, 0, 0, 0), outline=c("bark"))
+    for k in range(6):
+        y0, y1 = 790 - k * 62, 790 - (k + 1) * 62
+        f0, f1 = 46 - k * 6, 46 - (k + 1) * 6
+        d.line([(wx - f0, y0), (wx + f1, y1)], fill=c("bark"), width=4)
+        d.line([(wx + f0, y0), (wx - f1, y1)], fill=c("bark"), width=4)
+    d.line([(wx - 46, 790), (wx - 10, 420)], fill=c("bark"), width=7)
+    d.line([(wx + 46, 790), (wx + 10, 420)], fill=c("bark"), width=7)
+    for a in (20, 110, 200, 290):
+        r = math.radians(a)
+        ex, ey = wx + 110 * math.cos(r), 410 + 110 * math.sin(r)
+        d.line([(wx, 410), (ex, ey)], fill=c("bark"), width=6)
+        px, py = -math.sin(r) * 22, math.cos(r) * 22
+        d.polygon([(wx + 30 * math.cos(r), 410 + 30 * math.sin(r)), (ex, ey), (ex + px, ey + py),
+                   (wx + 30 * math.cos(r) + px, 410 + 30 * math.sin(r) + py)], fill=c("cream"))
+    d.polygon([(wx + 10, 400), (wx + 120, 380), (wx + 120, 430)], fill=c("rust"))
+    d.ellipse([wx - 12, 398, wx + 12, 422], fill=c("ink"))
+    for x in (100, 260, 420, 2500):
+        _aspen(d, x, 800, int(rng.integers(380, 470)), c("cream"), c("teal"), rng)
+    p.par.add(_sp(scene, im, 373), 0.4)
+    # foreground: rail fence, a haystack, a grubbing hoe, stumps
+    im, d = _canvas()
+    d.rectangle([0, GROUND - 40, WIDE, H], fill=c("wood"))
+    for x in range(0, WIDE, 60):
+        d.line([(x, GROUND - 30), (x + 40, GROUND - 36)], fill=_shade(c("wood"), 0.8), width=3)
+    for x in range(1700, WIDE, 160):
+        d.rectangle([x, GROUND - 170, x + 14, GROUND - 30], fill=c("bark"))
+        for y in (GROUND - 150, GROUND - 100):
+            d.line([(x - 10, y + 10), (x + 170, y - 10)], fill=c("bark"), width=10)
+    d.pieslice([40, GROUND - 260, 380, GROUND + 60], 180, 360, fill=c("mustard"))
+    for x in range(60, 360, 26):
+        d.line([(x, GROUND - 60), (x + 10, GROUND - 180 + abs(x - 210) * 0.5)], fill=_shade(c("mustard"), 0.85), width=3)
+    for x, r in ((560, 40), (1500, 30)):
+        d.ellipse([x - r, GROUND - 50, x + r, GROUND - 20], fill=_shade(c("bark"), 1.1))
+        d.rectangle([x - r * 0.8, GROUND - 70, x + r * 0.8, GROUND - 35], fill=c("bark"))
+        d.ellipse([x - r * 0.8, GROUND - 82, x + r * 0.8, GROUND - 58], fill=c("parchment"))
+    p.par.add(_sp(scene, im, 374, 0.3), 0.9)
+    p.ambient.append(Birds(5, 375, (60, 70, 78, 255)))
+
+
+def _museum(p, scene):
+    """A museum gallery: framed maps and pictures, a glass case on a plinth, rope barriers, a parquet floor."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("parchment"), st.color("cream"), scene.bgst, seed=380)
+    d = ImageDraw.Draw(p.bg)
+    d.rectangle([0, 0, W, 60], fill=c("cream"))
+    for x in range(0, W, 240):  # ceiling lights
+        d.polygon([(x + 90, 60), (x + 150, 60), (x + 170, 90), (x + 70, 90)], fill=c("ink"))
+        d.polygon([(x + 70, 90), (x + 170, 90), (x + 240, 300), (x, 300)], fill=(255, 246, 220, 40))
+    d.rectangle([0, 640, W, 660], fill=c("wood"))  # dado rail
+    d.rectangle([0, 660, W, GROUND], fill=_shade(c("teal_grey"), 0.9))
+    frames = [(90, 190, 300, 220, "map"), (470, 160, 220, 280, "ship"), (1250, 170, 260, 240, "runes"),
+              (1620, 190, 300, 220, "map")]
+    for x, y, w, h, kind in frames:
+        d.rectangle([x - 16, y - 16, x + w + 16, y + h + 16], fill=c("mustard"))
+        d.rectangle([x, y, x + w, y + h], fill=c("cream"))
+        if kind == "map":
+            d.polygon([(x + 30, y + 160), (x + 80, y + 60), (x + 150, y + 90), (x + 200, y + 40), (x + 270, y + 120),
+                       (x + 230, y + 200), (x + 120, y + 190)], fill=c("ochre"))
+            d.line([(x + 60, y + 150), (x + 240, y + 80)], fill=c("rust"), width=4)
+        elif kind == "ship":
+            d.polygon([(x + 30, y + 190), (x + 190, y + 190), (x + 165, y + 230), (x + 55, y + 230)], fill=c("bark"))
+            d.rectangle([x + 105, y + 60, x + 113, y + 190], fill=c("ink"))
+            d.rectangle([x + 60, y + 70, x + 160, y + 160], fill=c("rust"))
+            for k in range(4):
+                d.line([(x + 60, y + 80 + k * 22), (x + 160, y + 80 + k * 22)], fill=c("cream"), width=5)
+        else:
+            for row in range(5):
+                for q in range(8):
+                    rx, ry = x + 26 + q * 28, y + 34 + row * 40
+                    d.line([(rx, ry), (rx, ry + 28)], fill=c("ink"), width=4)
+                    d.line([(rx, ry + 6 + (q % 3) * 6), (rx + 14, ry + (q % 2) * 18)], fill=c("ink"), width=4)
+    # parquet floor
+    d.rectangle([0, GROUND, W, H], fill=c("wood"))
+    for x in range(-200, W + 200, 80):
+        d.line([(x, GROUND), (x - 160, H)], fill=_shade(c("wood"), 0.85), width=3)
+    im, d = _canvas()
+    for cx in (900, 2300):  # glass case on a plinth with a grey stone slab inside
+        d.rectangle([cx - 110, GROUND - 260, cx + 110, GROUND], fill=c("cream"))
+        d.rectangle([cx - 130, GROUND - 280, cx + 130, GROUND - 260], fill=c("wood"))
+        d.rectangle([cx - 120, GROUND - 600, cx + 120, GROUND - 280], fill=(210, 230, 236, 120))
+        d.rectangle([cx - 120, GROUND - 600, cx + 120, GROUND - 280], outline=c("ink"), width=5)
+        d.polygon([(cx - 50, GROUND - 285), (cx - 46, GROUND - 520), (cx + 40, GROUND - 530), (cx + 52, GROUND - 285)],
+                  fill=c("teal_grey"))
+        for y in range(GROUND - 500, GROUND - 300, 30):
+            d.line([(cx - 34, y), (cx + 30, y)], fill=_shade(c("teal_grey"), 0.7), width=3)
+    for x in (380, 1600):  # rope barriers
+        for px in (x, x + 300):
+            d.rectangle([px - 8, GROUND - 160, px + 8, GROUND], fill=c("mustard"))
+            d.ellipse([px - 16, GROUND - 176, px + 16, GROUND - 146], fill=c("mustard"))
+        d.arc([x, GROUND - 200, x + 300, GROUND - 60], 20, 160, fill=c("rust"), width=10)
+    p.par.add(_sp(scene, im, 381, 0.3), 0.7)
+
+
+# ------------------------------------------------------------------ the Norse North Atlantic (A06)
+def _sodhouse(d, x, base, w, h, turf, wall, door):
+    """Norse turf house: thick sod walls, a low rounded grass roof, a dark doorway, a smoke hole."""
+    d.rounded_rectangle([x, base - h, x + w, base], radius=int(h * 0.6), fill=turf)
+    d.rectangle([x + 10, base - h * 0.5, x + w - 10, base], fill=wall)
+    for y in range(int(base - h * 0.5) + 14, int(base), 22):  # stacked sod strips, herringbone
+        for q in range(int(x) + 14, int(x + w) - 20, 30):
+            d.line([(q, y), (q + 14, y - 10)], fill=_shade(wall, 0.8), width=4)
+            d.line([(q + 14, y - 10), (q + 28, y)], fill=_shade(wall, 0.9), width=4)
+    for q in range(int(x) + 20, int(x + w) - 20, 24):  # grass tufts on the roof
+        d.line([(q, base - h + 10 + abs(q - x - w / 2) * h / w * 0.5), (q + 6, base - h - 8 + abs(q - x - w / 2) * h / w * 0.5)],
+               fill=_shade(turf, 1.25), width=4)
+    d.rounded_rectangle([x + w * 0.42, base - h * 0.42, x + w * 0.42 + 54, base], 12, fill=door)
+    d.rectangle([x + w * 0.6, base - h - 4, x + w * 0.6 + 30, base - h + 12], fill=_shade(turf, 0.7))
+
+
+def _knarr(scene, seed, s, sail="rust"):
+    """A Norse trading ship (knarr): high curved stem and stern, overlapping planks, one square striped sail."""
+    c = scene.c
+    w, h = int(900 * s), int(820 * s)
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+
+    def P(pts, col):
+        d.polygon([(x * s, y * s) for x, y in pts], fill=col)
+
+    P([(60, 600), (140, 700), (760, 700), (840, 600), (870, 480), (820, 560), (80, 560), (30, 470)], c("bark"))
+    for k in range(3):  # clinker strakes
+        y = 590 + k * 34
+        d.line([(100 * s, y * s), (800 * s, y * s)], fill=_shade(c("bark"), 0.75), width=max(2, int(6 * s)))
+    P([(30, 470), (10, 410), (40, 420), (60, 470)], c("bark"))  # stern post
+    P([(870, 480), (895, 405), (860, 420), (840, 480)], c("bark"))  # stem post
+    for x in range(140, 780, 70):  # round shields are a longship thing; a knarr carries cargo: barrels and bales
+        d.rectangle([x * s, 520 * s, (x + 44) * s, 560 * s], fill=c("ochre") if x % 140 else c("wood"))
+    d.rectangle([443 * s, 90 * s, 457 * s, 560 * s], fill=c("ink"))  # mast
+    P([(250, 110), (650, 110), (680, 470), (220, 470)], c(sail))
+    for x in range(290, 640, 80):  # woven stripes in the wool sail
+        P([(x, 110), (x + 36, 110), (x + 40, 470), (x + 2, 470)], c("cream"))
+    d.line([(450 * s, 90 * s), (40 * s, 470 * s)], fill=c("ink"), width=max(1, int(3 * s)))
+    d.line([(450 * s, 90 * s), (860 * s, 470 * s)], fill=c("ink"), width=max(1, int(3 * s)))
+    return _sp(scene, im, seed, 0.35)
+
+
+def _norse_camp(p, scene):
+    """L'Anse aux Meadows: a grassy terrace by a cove, turf houses, a bog and a smithy, boats on the shore."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("parchment"), scene.bgst, seed=390)
+    im, d = _canvas()
+    d.rectangle([0, 600, WIDE, H], fill=c("sea_deep"))  # the sea behind
+    for x in range(0, WIDE, 120):
+        d.line([(x, 640 + (x * 7) % 30), (x + 60, 640 + (x * 7) % 30)], fill=_shade(c("sea_deep"), 1.3), width=3)
+    d.polygon([(1700, 600), (1850, 520), (2050, 540), (2200, 600)], fill=c("teal_grey"))  # island
+    p.par.add(_sp(scene, im, 391), 0.15)
+    p.ships, p.ships_after = [(_knarr(scene, 392, 0.32), 900, 450, 0.2)], 1
+    im, d = _canvas()
+    pts = [(x, 720 - 18 * math.sin(x / 260)) for x in range(0, WIDE + 1, 20)]
+    d.polygon(pts + [(WIDE, H), (0, H)], fill=_shade(c("teal"), 0.95))  # grassy terrace
+    for x, w, h in ((150, 520, 230), (900, 620, 250), (1800, 420, 200)):
+        _sodhouse(d, x, 800, w, h, (112, 132, 70, 255), _shade(c("wood"), 0.95), c("ink"))
+    d.polygon([(1480, 800), (1500, 720), (1640, 720), (1660, 800)], fill=_shade(c("wood"), 0.9))  # small smithy hut
+    p.par.add(_sp(scene, im, 393), 0.45)
+    p.ambient.append(Smoke([(1570, 716), (1290, 560), (465, 580)], 0.45, (236, 232, 224)))
+    im, d = _canvas()
+    d.rectangle([0, GROUND - 40, WIDE, H], fill=(124, 140, 78, 255))
+    rng = np.random.default_rng(394)
+    for _ in range(260):  # grass and crowberry tufts
+        x = int(rng.integers(0, WIDE))
+        y = int(rng.integers(GROUND - 36, H))
+        d.line([(x, y), (x + rng.integers(-6, 6), y - rng.integers(14, 30))], fill=(96, 112, 60, 255), width=3)
+    for x, y in ((420, GROUND + 20), (2200, GROUND + 30)):  # bog pools, the source of bog iron
+        d.ellipse([x - 120, y - 24, x + 120, y + 30], fill=_shade(c("sea_deep"), 0.9))
+    d.rectangle([2350, GROUND - 120, 2380, GROUND], fill=c("bark"))  # drying rack with fish
+    d.rectangle([2520, GROUND - 120, 2550, GROUND], fill=c("bark"))
+    d.line([(2340, GROUND - 116), (2560, GROUND - 116)], fill=c("bark"), width=8)
+    for x in range(2380, 2520, 30):
+        d.polygon([(x, GROUND - 112), (x + 18, GROUND - 112), (x + 12, GROUND - 50), (x + 6, GROUND - 50)], fill=c("parchment"))
+    p.par.add(_sp(scene, im, 395, 0.3), 0.9)
+    p.ambient.append(Birds(6, 396, (240, 240, 236, 255), y=(150, 420), speed=(40, 90), size=(12, 20)))
+
+
+def _greenland(p, scene):
+    """A Greenland fjord: steep grey mountains with snow, icebergs, a green shore with a turf farm."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=400)
+    im, d = _canvas()
+    rng = np.random.default_rng(401)
+    x = -100
+    while x < WIDE:
+        w = int(rng.integers(300, 520))
+        h = int(rng.integers(320, 470))
+        d.polygon([(x, 700), (x + w * 0.5, 700 - h), (x + w, 700)], fill=c("teal_grey"))
+        d.polygon([(x + w * 0.38, 700 - h * 0.76), (x + w * 0.5, 700 - h), (x + w * 0.62, 700 - h * 0.76),
+                   (x + w * 0.55, 700 - h * 0.7), (x + w * 0.45, 700 - h * 0.72)], fill=c("cream"))
+        x += int(w * 0.7)
+    d.rectangle([0, 690, WIDE, H], fill=c("sea_deep"))
+    for bx, bw in ((300, 160), (1300, 110), (2100, 200)):  # icebergs
+        d.polygon([(bx, 760), (bx + bw * 0.2, 700), (bx + bw * 0.5, 680), (bx + bw * 0.8, 710), (bx + bw, 760)], fill=c("cream"))
+        d.polygon([(bx + bw * 0.5, 680), (bx + bw * 0.8, 710), (bx + bw, 760), (bx + bw * 0.6, 760)], fill=c("sky_light"))
+    p.par.add(_sp(scene, im, 402), 0.15)
+    im, d = _canvas()
+    pts = [(x, 800 - 20 * math.sin(x / 300)) for x in range(0, WIDE + 1, 20)]
+    d.polygon(pts + [(WIDE, H), (0, H)], fill=(112, 132, 70, 255))
+    _sodhouse(d, 1500, 830, 560, 220, (124, 142, 76, 255), _shade(c("wood"), 0.95), c("ink"))
+    d.rectangle([1100, 760, 1400, 830], outline=_shade(c("wood"), 0.8), width=10)  # stone-walled pen
+    p.par.add(_sp(scene, im, 403), 0.45)
+    p.ambient.append(Smoke([(1850, 610)], 0.45, (236, 232, 224)))
+    im, d = _canvas()
+    d.rectangle([0, GROUND - 30, WIDE, H], fill=(124, 140, 78, 255))
+    for x, r in ((200, 50), (300, 34), (2300, 60)):
+        d.ellipse([x - r, GROUND - r * 0.9, x + r, GROUND + r * 0.3], fill=c("teal_grey"))
+    p.par.add(_sp(scene, im, 404, 0.3), 0.9)
+    p.ambient.append(Birds(4, 405, (240, 240, 236, 255), y=(150, 420), speed=(40, 90), size=(12, 20)))
+
+
+def _voyage(p, scene):
+    """Open North Atlantic: heavy swell, a knarr riding the waves, low clouds."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("teal_grey"), st.color("sky_light"), scene.bgst, seed=410)
+    d = ImageDraw.Draw(p.bg)
+    for cx, cy, r in ((300, 160, 120), (520, 140, 160), (1300, 200, 140), (1560, 170, 110)):
+        d.ellipse([cx - r * 1.6, cy - r * 0.6, cx + r * 1.6, cy + r * 0.6], fill=_shade(c("cream"), 0.95))
+    im, d = _canvas()
+    pts = [(x, 660 + 22 * math.sin(x / 120)) for x in range(0, WIDE + 1, 20)]
+    d.polygon(pts + [(WIDE, H), (0, H)], fill=c("teal"))
+    p.par.add(_sp(scene, im, 411), 0.25)
+    p.ships, p.ships_after = [(_knarr(scene, 412, 0.62), 700, 260, 0.3)], 1
+    for i, (y, col) in enumerate(((800, "sea_deep"), (900, "night"))):
+        im, d = _canvas()
+        pts = [(x, y + 30 * math.sin(x / 160 + i * 2)) for x in range(0, WIDE + 1, 20)] + [(WIDE, H), (0, H)]
+        d.polygon(pts, fill=c(col))
+        for x in range(0, WIDE, 160):
+            yy = y + 30 * math.sin(x / 160 + i * 2)
+            d.arc([x - 20, yy - 16, x + 60, yy + 20], 200, 340, fill=c("cream"), width=5)
+        p.par.add(_sp(scene, im, 413 + i), 0.5 + 0.3 * i)
+    p.ambient.append(Birds(3, 415, (240, 240, 236, 255), y=(150, 380), speed=(40, 90), size=(12, 20)))
+
+
+SETS = {"town": _town, "study": _study, "hall": _hall, "harbor": _harbor,
+        "longhouses": _village, "lakeshore": _lakeshore, "council": _council,
+        "farm": _farm, "museum": _museum,
+        "norse_camp": _norse_camp, "greenland": _greenland, "voyage": _voyage}
 
 
 def paint_ships(p, fr, t, cam):
@@ -486,6 +944,17 @@ def paint_extras(p, fr, t, cam):
         fr.alpha_composite(glow, (int(x - 60), int(y - 60)))
         d.ellipse([x - 7, y - 20 * fl, x + 7, y + 4], fill=(246, 190, 80, 255))
         d.ellipse([x - 3, y - 10 * fl, x + 3, y + 2], fill=(255, 246, 210, 255))
+    for i, (x, y) in enumerate(getattr(p, "fires", [])):
+        x -= cam * 0.6
+        fl = 1 + 0.18 * math.sin(t * 11 + i * 3) + 0.1 * math.sin(t * 23 + i)
+        glow = Image.new("RGBA", (360, 260), (0, 0, 0, 0))
+        ImageDraw.Draw(glow).ellipse([0, 0, 360, 260], fill=(255, 170, 80, 46))
+        fr.alpha_composite(glow, (int(x - 180), int(y - 190)))
+        for k in range(3):  # stacked logs, then layered flames
+            d.line([(x - 60 + k * 20, y + 10), (x + 40 + k * 10, y - 10 + k * 6)], fill=(70, 46, 30, 255), width=12)
+        d.polygon([(x - 50, y), (x - 20, y - 90 * fl), (x, y - 40), (x + 22, y - 120 * fl), (x + 52, y)],
+                  fill=(230, 120, 50, 255))
+        d.polygon([(x - 26, y), (x + 4, y - 70 * fl), (x + 30, y)], fill=(250, 200, 90, 255))
     for a in getattr(p, "ambient", []):
         if isinstance(a, Particles):
             a.draw(fr, t, 0.8)

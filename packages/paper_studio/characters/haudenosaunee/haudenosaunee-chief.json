@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00035",
+ "handle": "haudenosaunee-chief",
+ "name": "Confederacy chief (Hoyane)",
+ "role": "one of the 50 chiefs",
+ "build": "average",
+ "skin": "#9A6644",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "antlers",
+  "color": "bark",
+  "trim": "mustard"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "mantle",
+  "coat": "ochre",
+  "shirt": "bark",
+  "trim": "teal",
+  "wampum": "#5B3E78"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "rust",
+  "buckle": null
+ },
+ "notes": "No portrait exists. Reconstruction for a story told in Haudenosaunee oral tradition; clothing simplified, not a likeness."
+}

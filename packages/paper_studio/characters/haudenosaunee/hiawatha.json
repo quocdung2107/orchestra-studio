@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00032",
+ "handle": "hiawatha",
+ "name": "Hiawatha (Aionwatha)",
+ "role": "co-founder of the Confederacy",
+ "build": "average",
+ "skin": "#A06C48",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "headband",
+  "color": "rust",
+  "trim": "cream"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "normal",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "mantle",
+  "coat": "wood",
+  "shirt": "bark",
+  "trim": "rust",
+  "wampum": "#5B3E78"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "rust",
+  "buckle": null
+ },
+ "notes": "No portrait exists. Reconstruction for a story told in Haudenosaunee oral tradition; clothing simplified, not a likeness."
+}

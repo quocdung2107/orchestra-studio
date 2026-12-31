@@ -1,0 +1,1266 @@
+{
+ "id": "EP-A05",
+ "slug": "great-law-of-peace",
+ "status": "draft 2027-01-01, fact-checked (FACT_CHECK.md)",
+ "title_en": "The Great Law of Peace",
+ "subtitle_en": "How five nations made one",
+ "title_vi": "Đại Luật Hòa Bình",
+ "subtitle_vi": "Năm dân tộc hợp thành một",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "map_details": "water",
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "town",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "canassatego",
+     "x": 0.38,
+     "scale": 0.42
+    },
+    {
+     "char": "merchant",
+     "x": 0.68,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "LANCASTER, PENNSYLVANIA · 1744",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "In the summer of 1744, in a courthouse in Lancaster, Pennsylvania, an old Onondaga speaker stood up in front of colonial officials from three colonies.",
+     "vi": "Mùa hè năm 1744, trong một tòa án ở Lancaster, Pennsylvania, một diễn giả cao tuổi người Onondaga đứng dậy trước các quan chức thuộc địa đến từ ba thuộc địa.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L002",
+     "mood": "hushed",
+     "en": "His name was Canassatego. He was there to settle a land dispute. But near the end, he gave the colonists some advice they had not asked for.",
+     "vi": "Tên ông là Canassatego. Ông đến để giải quyết một vụ tranh chấp đất đai. Nhưng gần cuối, ông đưa ra cho những người thuộc địa một lời khuyên mà họ không hề hỏi.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L003",
+     "mood": "hushed",
+     "en": "Our wise forefathers, he said, established union and amity between the Five Nations. It made us strong. You should do the same.",
+     "vi": "Ông nói, tổ tiên khôn ngoan của chúng tôi đã lập nên sự đoàn kết và hòa thuận giữa Năm Dân tộc. Nó làm chúng tôi mạnh mẽ. Các ông cũng nên làm như vậy.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L004",
+     "mood": "calm",
+     "en": "The British colonies were thirteen separate governments that argued constantly. The nations Canassatego spoke for had been united for a very long time.",
+     "vi": "Các thuộc địa Anh khi đó là mười ba chính quyền riêng lẻ, cãi nhau không ngớt. Còn các dân tộc mà Canassatego đại diện thì đã đoàn kết từ rất lâu rồi.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L005",
+     "mood": "calm",
+     "en": "How long, and how it began, is the story of today's episode. It's a story the Haudenosaunee still tell, about a law called the Great Law of Peace.",
+     "vi": "Đã bao lâu, và nó bắt đầu thế nào, chính là câu chuyện của tập hôm nay. Đó là câu chuyện người Haudenosaunee vẫn còn kể, về một bộ luật gọi là Đại Luật Hòa Bình."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "longhouses",
+   "music": "theme",
+   "title_en": "The Great Law of Peace",
+   "subtitle_en": "How five nations made one",
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "bright",
+     "en": "The Great Law of Peace.",
+     "vi": "Đại Luật Hòa Bình."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "mapscene",
+   "center": [
+    -76,
+    43
+   ],
+   "zoom": 5.2,
+   "music": "discovery",
+   "chapter_en": "1. People of the Longhouse",
+   "chapter_vi": "1. Những người của nhà dài",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "First, where are we? Picture the land that is now upstate New York, south of Lake Ontario, full of forests, rivers and long, narrow lakes.",
+     "vi": "Trước hết, chúng ta đang ở đâu? Hãy hình dung vùng đất nay là phía bắc bang New York, nằm phía nam hồ Ontario, đầy rừng, sông và những hồ nước dài, hẹp.",
+     "label": "south of Lake Ontario"
+    },
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "Five nations lived here, in a line from east to west.",
+     "vi": "Năm dân tộc sống ở đây, trải thành một hàng từ đông sang tây."
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "In the east, the Mohawk.",
+     "vi": "Ở phía đông là người Mohawk.",
+     "pin": [
+      "Mohawk",
+      -74.4,
+      42.9
+     ]
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "Then the Oneida.",
+     "vi": "Rồi đến người Oneida.",
+     "pin": [
+      "Oneida",
+      -75.6,
+      43.05
+     ]
+    },
+    {
+     "id": "L011",
+     "mood": "calm",
+     "en": "In the middle, the Onondaga.",
+     "vi": "Ở giữa là người Onondaga.",
+     "pin": [
+      "Onondaga",
+      -76.15,
+      42.95
+     ]
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "Then the Cayuga.",
+     "vi": "Rồi người Cayuga.",
+     "pin": [
+      "Cayuga",
+      -76.7,
+      42.85
+     ]
+    },
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "And in the west, the Seneca.",
+     "vi": "Và ở phía tây là người Seneca.",
+     "pin": [
+      "Seneca",
+      -77.3,
+      42.8
+     ]
+    },
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "The French called them the Iroquois. The English called them the Five Nations. They call themselves Haudenosaunee, which means People of the Longhouse.",
+     "vi": "Người Pháp gọi họ là Iroquois. Người Anh gọi họ là Năm Dân tộc. Còn họ tự gọi mình là Haudenosaunee, nghĩa là Những người của nhà dài.",
+     "view": {
+      "center": [
+       -76,
+       43
+      ],
+      "zoom": 4.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "longhouses",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "clan-mother",
+     "x": 0.4,
+     "scale": 0.4
+    },
+    {
+     "char": "hiawatha",
+     "x": 0.66,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L018",
+     "kind": "icons",
+     "title": "THE THREE SISTERS",
+     "items": [
+      {
+       "icon": "plant",
+       "label": "corn"
+      },
+      {
+       "icon": "plant",
+       "label": "beans"
+      },
+      {
+       "icon": "plant",
+       "label": "squash"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "The name fits. People lived in villages of longhouses, long buildings made of wooden poles covered with sheets of elm bark.",
+     "vi": "Cái tên rất hợp. Người ta sống trong những ngôi làng gồm các nhà dài, những tòa nhà dài dựng bằng cột gỗ phủ những tấm vỏ cây du.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.36
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "A big one could be longer than a basketball court. Several related families lived inside, each with its own space, sharing fires down the middle.",
+     "vi": "Một ngôi nhà lớn có thể dài hơn cả sân bóng rổ. Nhiều gia đình có họ hàng với nhau sống bên trong, mỗi gia đình một khoang riêng, dùng chung những bếp lửa chạy dọc giữa nhà."
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "Inside, people slept on raised platforms along both walls. Corn, baskets and pots were stored above and below, and smoke from the fires drifted out through holes in the roof.",
+     "vi": "Bên trong, người ta ngủ trên những bục cao dọc hai bên tường. Ngô, giỏ và nồi được cất phía trên và phía dưới, còn khói bếp bay ra ngoài qua những lỗ trên mái."
+    },
+    {
+     "id": "L018",
+     "mood": "calm",
+     "en": "Families were traced through the mother. When a man married, he usually went to live in his wife's family's longhouse.",
+     "vi": "Dòng họ được tính theo bên mẹ. Khi một người đàn ông lấy vợ, anh ta thường về sống trong nhà dài của gia đình vợ.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "warm",
+     "en": "Around the villages were fields of corn, beans and squash, planted together. People called them the Three Sisters. The fields were the women's work, and the women's to manage.",
+     "vi": "Quanh làng là những cánh đồng ngô, đậu và bí trồng chung với nhau. Người ta gọi chúng là Ba Chị Em. Ruộng đồng là việc của phụ nữ, và cũng do phụ nữ quản lý."
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "Hold on to that detail about women. It becomes very important in the law we're about to see.",
+     "vi": "Hãy nhớ chi tiết về phụ nữ này. Nó sẽ trở nên rất quan trọng trong bộ luật mà ta sắp tìm hiểu.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "cards",
+   "bg": "bark",
+   "music": "tension",
+   "chapter_en": "2. A Time of Blood",
+   "chapter_vi": "2. Thời của máu",
+   "heading": "BEFORE THE PEACE",
+   "lines": [
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "Now the story itself. It comes to us from Haudenosaunee oral tradition, passed down for centuries by speakers who memorized it.",
+     "vi": "Giờ là chính câu chuyện. Nó đến với chúng ta từ truyền khẩu của người Haudenosaunee, được truyền lại qua nhiều thế kỷ bởi những người kể thuộc lòng."
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "Different nations and storytellers tell it a little differently. We'll follow the main line that most versions share.",
+     "vi": "Mỗi dân tộc, mỗi người kể lại kể hơi khác nhau. Chúng ta sẽ đi theo mạch chính mà hầu hết các phiên bản đều có."
+    },
+    {
+     "id": "L023",
+     "mood": "grave",
+     "en": "It begins in dark times. The five nations were at war, with each other and within themselves.",
+     "vi": "Câu chuyện bắt đầu trong thời đen tối. Năm dân tộc đang chiến tranh, với nhau và cả trong nội bộ.",
+     "card": {
+      "icon": "arrow",
+      "title": "war",
+      "sub": "nation against nation"
+     }
+    },
+    {
+     "id": "L024",
+     "mood": "grave",
+     "en": "When someone was killed, the family took revenge. Then the other side took revenge for that. The killing never stopped.",
+     "vi": "Khi có người bị giết, gia đình nạn nhân trả thù. Rồi phía bên kia lại trả thù lại. Vòng giết chóc không bao giờ dừng.",
+     "card": {
+      "icon": "fire",
+      "title": "revenge",
+      "sub": "one death led to another"
+     }
+    },
+    {
+     "id": "L025",
+     "mood": "grave",
+     "en": "People were afraid to travel, afraid to hunt far from home, afraid for their children.",
+     "vi": "Người ta sợ đi xa, sợ săn bắn xa nhà, sợ cho con cái mình.",
+     "card": {
+      "icon": "elder_child",
+      "title": "fear",
+      "sub": "no one was safe"
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "grave",
+     "en": "Some tellings describe things even darker, people who had stopped seeing their enemies as human at all.",
+     "vi": "Vài bản kể còn mô tả những điều đen tối hơn, những người đã không còn coi kẻ thù là con người nữa."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "lakeshore",
+   "chapter_en": "3. The Stone Canoe",
+   "chapter_vi": "3. Chiếc xuồng đá",
+   "music": "wonder",
+   "cast": [
+    {
+     "char": "peacemaker",
+     "x": 0.3,
+     "scale": 0.42
+    }
+   ],
+   "props": [
+    {
+     "kind": "stone_canoe",
+     "x": 0.66,
+     "y": 0.84,
+     "line": "L029"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L027",
+     "mood": "wonder",
+     "en": "Into this world came a man the Haudenosaunee call the Peacemaker.",
+     "vi": "Giữa thế giới ấy xuất hiện một người mà người Haudenosaunee gọi là Người Kiến tạo Hòa bình.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.36
+     }
+    },
+    {
+     "id": "L028",
+     "mood": "calm",
+     "en": "He was not from the five nations at all. Most tellings say he was born among the Wendat, the people the French called Huron, north of Lake Ontario.",
+     "vi": "Ông hoàn toàn không thuộc năm dân tộc. Phần lớn các bản kể nói ông sinh ra trong người Wendat, mà người Pháp gọi là Huron, ở phía bắc hồ Ontario."
+    },
+    {
+     "id": "L029",
+     "mood": "wonder",
+     "en": "In the story, he crossed the lake in a canoe made of white stone. People who saw it thought a stone canoe should sink. It didn't.",
+     "vi": "Trong câu chuyện, ông vượt hồ trên một chiếc xuồng làm bằng đá trắng. Ai nhìn thấy cũng nghĩ xuồng đá thì phải chìm. Nhưng nó không chìm.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L030",
+     "mood": "warm",
+     "en": "He carried a message. He said the Creator wanted the killing to end, and that people could live by what he called the Good Mind.",
+     "vi": "Ông mang theo một thông điệp. Ông nói Đấng Tạo hóa muốn sự giết chóc chấm dứt, và con người có thể sống theo điều ông gọi là Tâm Thiện.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L031",
+     "mood": "calm",
+     "en": "Many people share his name only with care, and in ceremony. So in daily speech he's usually just called the Peacemaker. We'll do the same.",
+     "vi": "Nhiều người chỉ nhắc tên ông một cách thận trọng, và trong nghi lễ. Vì vậy trong lời nói hằng ngày, người ta thường chỉ gọi ông là Người Kiến tạo Hòa bình. Chúng ta cũng sẽ làm vậy."
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "He went first to the Mohawk, in the east. They tested him, and in the end they accepted the message.",
+     "vi": "Ông đến với người Mohawk ở phía đông trước tiên. Họ thử thách ông, và cuối cùng họ chấp nhận thông điệp.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "stage",
+   "set": "lakeshore",
+   "chapter_en": "4. The Man Who Lost Everything",
+   "chapter_vi": "4. Người đàn ông mất tất cả",
+   "music": "reflect",
+   "cast": [
+    {
+     "char": "hiawatha",
+     "x": 0.3,
+     "scale": 0.42
+    },
+    {
+     "char": "peacemaker",
+     "x": 0.72,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "wampum",
+     "x": 0.5,
+     "y": 0.3,
+     "line": "L039"
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L037",
+     "kind": "icons",
+     "title": "THE CONDOLENCE",
+     "items": [
+      {
+       "icon": "elder_child",
+       "label": "dry the eyes"
+      },
+      {
+       "icon": "speech",
+       "label": "open the ears"
+      },
+      {
+       "icon": "hand",
+       "label": "clear the throat"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "Now the second hero. His name was Hiawatha.",
+     "vi": "Giờ là người anh hùng thứ hai. Tên ông là Hiawatha.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.34
+     }
+    },
+    {
+     "id": "L034",
+     "mood": "grave",
+     "en": "Hiawatha had lost his daughters, one after another, to violence. Some versions say his wife died too. He was broken with grief.",
+     "vi": "Hiawatha đã mất các con gái, hết người này đến người khác, vì bạo lực. Vài phiên bản nói vợ ông cũng chết. Ông suy sụp vì đau buồn."
+    },
+    {
+     "id": "L035",
+     "mood": "grave",
+     "en": "He left his home and wandered in the woods. At a lake, he gathered small shells, or in some tellings, pieces of rush, and strung them on cords.",
+     "vi": "Ông bỏ nhà đi lang thang trong rừng. Bên một hồ nước, ông nhặt những vỏ ốc nhỏ, hay theo vài bản kể là những đoạn cỏ bấc, rồi xâu chúng vào dây."
+    },
+    {
+     "id": "L036",
+     "mood": "grave",
+     "en": "He said that if he ever met someone grieving like him, he would hold up these strings and use them to comfort that person. But no one came.",
+     "vi": "Ông nói nếu gặp ai đang đau buồn như mình, ông sẽ giơ những chuỗi dây này lên để an ủi người đó. Nhưng chẳng có ai đến."
+    },
+    {
+     "id": "L037",
+     "mood": "warm",
+     "en": "Then he met the Peacemaker. And the Peacemaker did exactly that for him. He wiped the tears from Hiawatha's eyes, opened his ears so he could hear again, and cleared his throat so he could speak.",
+     "vi": "Rồi ông gặp Người Kiến tạo Hòa bình. Và chính Người Kiến tạo Hòa bình đã làm đúng như thế cho ông. Ông lau nước mắt cho Hiawatha, mở tai để ông có thể nghe lại, và làm thông cổ họng để ông có thể nói.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.48
+     }
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "That became the Condolence Ceremony. It's still used today, when a chief dies and the people need to grieve before they can choose a new one.",
+     "vi": "Đó trở thành Nghi lễ Chia buồn. Nó vẫn được dùng đến ngày nay, khi một vị tù trưởng qua đời và người dân cần được để tang trước khi chọn người mới."
+    },
+    {
+     "id": "L039",
+     "mood": "calm",
+     "en": "The strings of shell beads are wampum. The Haudenosaunee used wampum to record laws, treaties and messages. It was a record, not money.",
+     "vi": "Những chuỗi hạt vỏ ốc đó là wampum. Người Haudenosaunee dùng wampum để ghi lại luật lệ, hiệp ước và thông điệp. Đó là một bản ghi, không phải tiền.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L040",
+     "mood": "warm",
+     "en": "From then on, the two men traveled together. The Peacemaker had the vision. Hiawatha, many tellings say, was the better speaker.",
+     "vi": "Từ đó, hai người cùng nhau đi khắp nơi. Người Kiến tạo Hòa bình có tầm nhìn. Còn Hiawatha, theo nhiều bản kể, là người nói giỏi hơn.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "board",
+   "music": "discovery",
+   "columns": [
+    "THE POEM",
+    "THE TRADITION"
+   ],
+   "lines": [
+    {
+     "id": "L041",
+     "mood": "calm",
+     "en": "Quick detour, because you may have heard the name Hiawatha before.",
+     "vi": "Rẽ ngang một chút, vì có thể bạn đã từng nghe cái tên Hiawatha."
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "In 1855 the American poet Henry Wadsworth Longfellow published a famous poem called The Song of Hiawatha.",
+     "vi": "Năm 1855, nhà thơ Mỹ Henry Wadsworth Longfellow xuất bản một bài thơ nổi tiếng tên là Bài ca Hiawatha.",
+     "note": {
+      "col": 0,
+      "text": "Longfellow, The Song of Hiawatha, 1855"
+     }
+    },
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "But Longfellow's hero is really built from the stories of a different people, the Ojibwe, and their hero Nanabozho. He just borrowed the name.",
+     "vi": "Nhưng nhân vật của Longfellow thực ra được dựng từ chuyện kể của một dân tộc khác, người Ojibwe, và người hùng Nanabozho của họ. Ông chỉ mượn cái tên.",
+     "note": {
+      "col": 0,
+      "text": "Mostly Ojibwe stories, a borrowed name"
+     }
+    },
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "The real Hiawatha of the Haudenosaunee tradition has nothing to do with that poem.",
+     "vi": "Hiawatha thật trong truyền thống Haudenosaunee chẳng liên quan gì đến bài thơ ấy.",
+     "note": {
+      "col": 1,
+      "text": "Co-founder of the Confederacy"
+     }
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "Even in the tradition, tellings differ about his own nation. Many say Onondaga. Others say Mohawk, or Seneca.",
+     "vi": "Ngay trong truyền thống, các bản kể cũng khác nhau về dân tộc của ông. Nhiều bản nói là Onondaga. Bản khác nói là Mohawk, hoặc Seneca.",
+     "note": {
+      "col": 1,
+      "text": "Onondaga, Mohawk or Seneca: tellings differ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "stage",
+   "set": "longhouses",
+   "chapter_en": "5. The Hardest Mind to Change",
+   "chapter_vi": "5. Tâm trí khó thay đổi nhất",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "tadodaho",
+     "x": 0.68,
+     "scale": 0.44,
+     "facing": -1
+    },
+    {
+     "char": "peacemaker",
+     "x": 0.28,
+     "scale": 0.42
+    },
+    {
+     "char": "hiawatha",
+     "x": 0.16,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "L046",
+     "mood": "tense",
+     "en": "One by one, the Mohawk, the Oneida, the Cayuga and the Seneca agreed to the peace. But the Onondaga in the middle would not, unless one man agreed.",
+     "vi": "Lần lượt người Mohawk, Oneida, Cayuga và Seneca đồng ý với hòa bình. Nhưng người Onondaga ở giữa thì không, trừ khi một người đàn ông chịu đồng ý."
+    },
+    {
+     "id": "L047",
+     "mood": "tense",
+     "en": "His name was Tadodaho. In the story, he is a powerful and frightening sorcerer. His body is twisted, and his hair is full of living snakes.",
+     "vi": "Tên ông ta là Tadodaho. Trong câu chuyện, ông ta là một phù thủy quyền năng và đáng sợ. Thân thể ông ta vặn vẹo, và tóc ông ta đầy những con rắn sống.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L048",
+     "mood": "grave",
+     "en": "Some tellings say he was the one who had killed Hiawatha's daughters.",
+     "vi": "Vài bản kể nói chính ông ta là kẻ đã giết các con gái của Hiawatha."
+    },
+    {
+     "id": "L049",
+     "mood": "tense",
+     "en": "He turned them away again and again.",
+     "vi": "Ông ta đuổi họ đi hết lần này đến lần khác.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.36
+     }
+    },
+    {
+     "id": "L050",
+     "mood": "warm",
+     "en": "So the peacemakers didn't fight him. They sang to him. They combed the snakes out of his hair, and they straightened his twisted body.",
+     "vi": "Vì thế những người kiến tạo hòa bình không đánh lại ông ta. Họ hát cho ông ta nghe. Họ chải những con rắn ra khỏi tóc ông ta, và nắn thẳng thân thể vặn vẹo của ông.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L051",
+     "mood": "warm",
+     "en": "In other words, they cleared his mind. Tadodaho accepted the peace.",
+     "vi": "Nói cách khác, họ làm sáng tỏ tâm trí ông. Tadodaho chấp nhận hòa bình."
+    },
+    {
+     "id": "L052",
+     "mood": "warm",
+     "en": "Think about what that choice says. The fiercest opponent wasn't destroyed. He was healed, and given a place of honor. In a way, that's the whole idea of the Great Law in one scene.",
+     "vi": "Hãy nghĩ xem lựa chọn đó nói lên điều gì. Đối thủ dữ dằn nhất không bị tiêu diệt. Ông được chữa lành, và được trao một vị trí danh dự. Theo một cách nào đó, đó là toàn bộ tinh thần của Đại Luật trong một cảnh."
+    },
+    {
+     "id": "L053",
+     "mood": "bright",
+     "en": "And here's the surprising part. The Onondaga became the capital of the new league, the keepers of the council fire. And Tadodaho's name became the title of its leading chief, a title that is still held today.",
+     "vi": "Và đây là phần bất ngờ. Người Onondaga trở thành thủ phủ của liên minh mới, những người giữ ngọn lửa hội đồng. Và tên Tadodaho trở thành danh hiệu của vị tù trưởng đứng đầu, một danh hiệu đến nay vẫn còn người nắm giữ."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "stage",
+   "set": "longhouses",
+   "chapter_en": "6. The Mothers",
+   "chapter_vi": "6. Những người mẹ",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "clan-mother",
+     "x": 0.36,
+     "scale": 0.4
+    },
+    {
+     "char": "peacemaker",
+     "x": 0.66,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L057",
+     "text": "CLAN MOTHERS CHOOSE THE CHIEFS",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "One more person in the story matters a great deal. A woman named Jigonsaseh.",
+     "vi": "Còn một người nữa trong câu chuyện rất quan trọng. Một người phụ nữ tên là Jigonsaseh.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "In some tellings she lived beside a warpath and fed the warriors who passed by. She was the first to accept the Peacemaker's message.",
+     "vi": "Trong vài bản kể, bà sống bên một con đường chiến tranh và cho những chiến binh đi qua ăn. Bà là người đầu tiên chấp nhận thông điệp của Người Kiến tạo Hòa bình."
+    },
+    {
+     "id": "L056",
+     "mood": "warm",
+     "en": "Because a woman accepted first, the Peacemaker gave women a central role in the law.",
+     "vi": "Vì một người phụ nữ đã chấp nhận trước tiên, Người Kiến tạo Hòa bình trao cho phụ nữ một vai trò trung tâm trong bộ luật.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "Under the Great Law, chiefs are men. But they are chosen by the clan mothers, the senior women of each clan.",
+     "vi": "Theo Đại Luật, các tù trưởng là nam giới. Nhưng họ do các bà mẹ dòng tộc chọn ra, những người phụ nữ lớn tuổi nhất của mỗi dòng tộc."
+    },
+    {
+     "id": "L058",
+     "mood": "calm",
+     "en": "And if a chief doesn't lead with a good mind, the clan mothers can warn him, and if he won't listen, they can remove him.",
+     "vi": "Và nếu một tù trưởng không lãnh đạo bằng tâm thiện, các bà mẹ dòng tộc có thể cảnh cáo ông, và nếu ông không nghe, họ có thể phế truất ông.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "Some writers have linked these ideas to the women's rights movement that began in upstate New York in the 1840s, not far from Haudenosaunee land. That connection is debated too.",
+     "vi": "Một số tác giả gắn những ý tưởng này với phong trào quyền phụ nữ bắt đầu ở phía bắc bang New York vào thập niên 1840, không xa vùng đất của người Haudenosaunee. Mối liên hệ đó cũng còn tranh cãi."
+    },
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "Remember the year in the cold open, 1744. Back in the colonies, women couldn't vote, hold office or even, once married, own property in their own name.",
+     "vi": "Hãy nhớ năm ở đầu tập, 1744. Ở các thuộc địa khi ấy, phụ nữ không được bầu cử, không được giữ chức vụ, và một khi đã lấy chồng, thậm chí không được đứng tên tài sản của mình."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "7. The Tree of Peace",
+   "chapter_vi": "7. Cây Hòa bình",
+   "music": "wonder",
+   "heading": "THE TREE OF PEACE",
+   "lines": [
+    {
+     "id": "L061",
+     "mood": "wonder",
+     "en": "To seal the union, the Peacemaker used symbols that are still at the heart of the Confederacy.",
+     "vi": "Để gắn kết liên minh, Người Kiến tạo Hòa bình dùng những biểu tượng mà đến nay vẫn là trái tim của Liên minh."
+    },
+    {
+     "id": "L062",
+     "mood": "wonder",
+     "en": "He planted a great white pine at Onondaga, the Tree of Peace. Its long needles grow in bundles of five, like the five nations.",
+     "vi": "Ông trồng một cây thông trắng lớn ở Onondaga, Cây Hòa bình. Lá kim dài của nó mọc thành từng chùm năm chiếc, như năm dân tộc.",
+     "card": {
+      "icon": "pine",
+      "title": "white pine",
+      "sub": "the Tree of Peace"
+     }
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "Its white roots spread out to the north, south, east and west. Anyone who wanted peace could follow a root back to the tree.",
+     "vi": "Rễ trắng của nó tỏa ra bốn hướng bắc, nam, đông, tây. Ai muốn hòa bình đều có thể lần theo một cái rễ để trở về cây.",
+     "card": {
+      "icon": "compass",
+      "title": "white roots",
+      "sub": "to all four directions"
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "bright",
+     "en": "The leaders threw their weapons into a hole beneath the tree, and an underground river carried them away. Yes, this is where the phrase bury the hatchet comes from.",
+     "vi": "Các thủ lĩnh ném vũ khí xuống một cái hố dưới gốc cây, và một dòng sông ngầm cuốn chúng đi. Đúng vậy, đây chính là nguồn gốc của cụm từ chôn chiếc rìu chiến.",
+     "card": {
+      "icon": "hand",
+      "title": "weapons buried",
+      "sub": "\"bury the hatchet\""
+     }
+    },
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "On top of the tree he placed an eagle, to watch far away and warn the people if danger came.",
+     "vi": "Trên ngọn cây, ông đặt một con đại bàng, để canh trông thật xa và báo cho mọi người khi có nguy hiểm.",
+     "card": {
+      "icon": "eagle",
+      "title": "eagle",
+      "sub": "watching for danger"
+     }
+    },
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "And on the heads of the new chiefs he placed deer antlers, as a sign of their office.",
+     "vi": "Và trên đầu các tù trưởng mới, ông đặt những chiếc gạc hươu, làm dấu hiệu cho chức vụ của họ.",
+     "card": {
+      "icon": "caribou",
+      "title": "deer antlers",
+      "sub": "the sign of a chief"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "stage",
+   "set": "council",
+   "chapter_en": "8. How the Council Works",
+   "chapter_vi": "8. Hội đồng vận hành thế nào",
+   "music": "calm",
+   "cast": [
+    {
+     "char": "haudenosaunee-chief",
+     "x": 0.3,
+     "scale": 0.42
+    },
+    {
+     "char": "tadodaho",
+     "x": 0.5,
+     "scale": 0.42
+    },
+    {
+     "char": "clan-mother",
+     "x": 0.72,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L068",
+     "kind": "icons",
+     "title": "50 CHIEFS",
+     "items": [
+      {
+       "icon": "hat",
+       "label": "Mohawk 9"
+      },
+      {
+       "icon": "hat",
+       "label": "Oneida 9"
+      },
+      {
+       "icon": "fire",
+       "label": "Onondaga 14"
+      },
+      {
+       "icon": "hat",
+       "label": "Cayuga 10"
+      },
+      {
+       "icon": "hat",
+       "label": "Seneca 8"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "So what did the Peacemaker actually build? A league of nations with one Grand Council.",
+     "vi": "Vậy Người Kiến tạo Hòa bình thật sự đã xây dựng nên điều gì? Một liên minh các dân tộc với một Đại Hội đồng.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.34
+     }
+    },
+    {
+     "id": "L068",
+     "mood": "calm",
+     "en": "The council has fifty chief titles. Nine Mohawk, nine Oneida, fourteen Onondaga, ten Cayuga and eight Seneca.",
+     "vi": "Hội đồng có năm mươi danh hiệu tù trưởng. Chín của Mohawk, chín của Oneida, mười bốn của Onondaga, mười của Cayuga và tám của Seneca."
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "The titles are passed down. When a chief dies, his title doesn't die with him. The clan mothers choose a new man to carry it.",
+     "vi": "Các danh hiệu được truyền lại. Khi một tù trưởng qua đời, danh hiệu của ông không mất theo. Các bà mẹ dòng tộc chọn một người đàn ông mới để mang nó.",
+     "act": {
+      "who": 2,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "The Onondaga keep the fire. They open and close the meetings.",
+     "vi": "Người Onondaga giữ ngọn lửa. Họ khai mạc và bế mạc các cuộc họp.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "The league is often pictured as one great longhouse stretched across the land. The Mohawk guard the eastern door, the Seneca guard the western door, and the Onondaga keep the fire in the middle.",
+     "vi": "Liên minh thường được hình dung như một ngôi nhà dài khổng lồ trải dài trên mặt đất. Người Mohawk canh cửa phía đông, người Seneca canh cửa phía tây, còn người Onondaga giữ ngọn lửa ở giữa."
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "Decisions aren't made by a quick majority vote. The chiefs talk, pass the question across the fire, and keep talking until they reach one mind.",
+     "vi": "Quyết định không được đưa ra bằng một cuộc biểu quyết đa số chóng vánh. Các tù trưởng bàn bạc, chuyền câu hỏi qua ngọn lửa, và tiếp tục bàn cho đến khi đạt được một tâm trí chung."
+    },
+    {
+     "id": "L073",
+     "mood": "warm",
+     "en": "It's slow. That's the point. A decision everyone agrees to is much harder to break.",
+     "vi": "Cách làm đó chậm. Và đó chính là mục đích. Một quyết định mà ai cũng đồng ý thì khó bị phá vỡ hơn nhiều.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "Each nation also kept running its own affairs. The league dealt with peace, war and matters shared by all.",
+     "vi": "Mỗi dân tộc vẫn tự quản lý việc riêng của mình. Liên minh lo những việc về hòa bình, chiến tranh và những vấn đề chung của tất cả."
+    },
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "The Great Law itself was kept in memory and in wampum belts, and recited aloud. Today it's often described as about one hundred and seventeen articles.",
+     "vi": "Bản thân Đại Luật được lưu giữ trong trí nhớ và trên những dải wampum, và được đọc to lên. Ngày nay người ta thường mô tả nó gồm khoảng một trăm mười bảy điều."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "timeline",
+   "chapter_en": "9. When Did It Happen?",
+   "chapter_vi": "9. Chuyện xảy ra khi nào?",
+   "music": "mystery",
+   "heading": "WHEN WAS THE LEAGUE FOUNDED?",
+   "lines": [
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "Here's a question nobody can answer for sure. When did all this happen?",
+     "vi": "Đây là một câu hỏi không ai trả lời chắc chắn được. Tất cả những điều này xảy ra khi nào?"
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "Most scholars place the founding somewhere in the middle or late fourteen hundreds, using archaeology and early records.",
+     "vi": "Phần lớn các học giả đặt thời điểm thành lập vào khoảng giữa hoặc cuối thế kỷ mười lăm, dựa trên khảo cổ học và các ghi chép sớm.",
+     "year": "1450s",
+     "label": "mid to late 1400s, most scholars"
+    },
+    {
+     "id": "L078",
+     "mood": "wonder",
+     "en": "But the story contains a clue. In some versions, the Seneca agreed to join on a day when the sun went dark in the middle of the day. That sounds like a total eclipse.",
+     "vi": "Nhưng câu chuyện có một manh mối. Trong vài phiên bản, người Seneca đồng ý gia nhập vào một ngày mà mặt trời tối sầm giữa ban ngày. Nghe rất giống một lần nhật thực toàn phần."
+    },
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "Two researchers, Barbara Mann and Jerry Fields, looked for eclipses visible in Seneca country. They argued for one on August 31st, 1142.",
+     "vi": "Hai nhà nghiên cứu, Barbara Mann và Jerry Fields, đã tìm những lần nhật thực có thể thấy được ở vùng đất của người Seneca. Họ lập luận cho lần nhật thực ngày 31 tháng Tám năm 1142.",
+     "year": "1142",
+     "label": "eclipse date argued by Mann & Fields"
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "Many Haudenosaunee people accept that early date. Many other historians think it's too early, and that there was also an eclipse in the region in 1451.",
+     "vi": "Nhiều người Haudenosaunee chấp nhận mốc sớm đó. Nhiều nhà sử học khác lại cho rằng nó quá sớm, và rằng vùng này cũng có một lần nhật thực vào năm 1451.",
+     "year": "1451",
+     "label": "another eclipse often linked"
+    },
+    {
+     "id": "L081",
+     "mood": "calm",
+     "en": "Either way, the league was old by the time the first Europeans arrived in the region. That we know.",
+     "vi": "Dù thế nào, liên minh đã rất lâu đời khi những người châu Âu đầu tiên đến vùng này. Điều đó thì chúng ta biết chắc."
+    },
+    {
+     "id": "L082",
+     "mood": "warm",
+     "en": "Then, in the early seventeen hundreds, a sixth nation came north. The Tuscarora, driven out of North Carolina by war with the colonists, were taken in around 1722. The Five Nations became the Six Nations.",
+     "vi": "Rồi đầu thế kỷ mười tám, một dân tộc thứ sáu đến từ phương nam. Người Tuscarora, bị đuổi khỏi Bắc Carolina sau chiến tranh với người thuộc địa, được đón nhận vào khoảng năm 1722. Năm Dân tộc trở thành Sáu Dân tộc.",
+     "year": "1722",
+     "label": "Tuscarora join: the Six Nations"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "kind": "document",
+   "bg": "bark",
+   "chapter_en": "10. Franklin Takes Notes",
+   "chapter_vi": "10. Franklin ghi chép",
+   "music": "discovery",
+   "headline": "BENJAMIN FRANKLIN TO JAMES PARKER · 1751",
+   "lines": [
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "Now back to the colonists, and to that speech at Lancaster in 1744.",
+     "vi": "Giờ hãy trở lại với những người thuộc địa, và bài phát biểu ở Lancaster năm 1744."
+    },
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "A printer in Philadelphia published the record of that treaty. His name was Benjamin Franklin. He printed a number of Indian treaties in those years.",
+     "vi": "Một thợ in ở Philadelphia đã xuất bản biên bản của hiệp ước đó. Tên ông là Benjamin Franklin. Những năm ấy ông in khá nhiều hiệp ước với người bản địa.",
+     "quote": "A Treaty, Held at the Town of Lancaster... 1744",
+     "cite": "printed by B. Franklin"
+    },
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "In 1751, Franklin wrote a letter to a friend about uniting the colonies. Here's what he said.",
+     "vi": "Năm 1751, Franklin viết thư cho một người bạn về việc thống nhất các thuộc địa. Đây là điều ông viết."
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "It would be a very strange thing, he wrote, if six nations of ignorant savages should be capable of forming a scheme for such a union, and yet ten or a dozen English colonies could not.",
+     "vi": "Ông viết, sẽ là một điều rất lạ lùng nếu sáu dân tộc man di dốt nát lại có thể lập ra một kế hoạch liên minh như thế, trong khi mười hay mười hai thuộc địa Anh lại không làm nổi.",
+     "quote": "a very strange Thing, if six Nations of ignorant Savages should be capable of forming a Scheme for such an Union...",
+     "cite": "Franklin, 1751"
+    },
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "Notice both halves of that sentence. He admired the union. And in the same breath he called the people who built it ignorant savages.",
+     "vi": "Hãy để ý cả hai nửa của câu đó. Ông ngưỡng mộ liên minh. Và cùng lúc đó ông gọi những người tạo ra nó là man di dốt nát."
+    },
+    {
+     "id": "L088",
+     "mood": "calm",
+     "en": "Three years later, in 1754, delegates met at Albany, New York, with the Six Nations present. Franklin proposed a plan to unite the colonies under one council. The colonies rejected it.",
+     "vi": "Ba năm sau, năm 1754, các đại biểu họp ở Albany, New York, với sự có mặt của Sáu Dân tộc. Franklin đề xuất một kế hoạch thống nhất các thuộc địa dưới một hội đồng chung. Các thuộc địa đã bác bỏ nó.",
+     "quote": "Albany Plan of Union, 1754",
+     "cite": "proposed, not adopted"
+    },
+    {
+     "id": "L089",
+     "mood": "calm",
+     "en": "At Albany, a Mohawk leader named Hendrick Theyanoguin spoke too, and he scolded the British for leaving their frontier so poorly defended.",
+     "vi": "Ở Albany, một thủ lĩnh Mohawk tên là Hendrick Theyanoguin cũng lên tiếng, và ông trách người Anh đã để biên giới của họ được phòng thủ quá sơ sài."
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "kind": "board",
+   "chapter_en": "11. Did It Shape the Constitution?",
+   "chapter_vi": "11. Nó có định hình Hiến pháp không?",
+   "music": "tension",
+   "columns": [
+    "YES, IT INFLUENCED",
+    "THE EVIDENCE IS THIN"
+   ],
+   "lines": [
+    {
+     "id": "L090",
+     "mood": "calm",
+     "en": "So here's the big question people still argue about. Did the Great Law of Peace shape the United States Constitution?",
+     "vi": "Vậy đây là câu hỏi lớn mà người ta vẫn còn tranh luận. Đại Luật Hòa Bình có định hình Hiến pháp Hoa Kỳ không?"
+    },
+    {
+     "id": "L091",
+     "mood": "calm",
+     "en": "Historians Donald Grinde and Bruce Johansen argue yes. They point to Canassatego, to Franklin's letter, and to framers who studied Native governments.",
+     "vi": "Hai nhà sử học Donald Grinde và Bruce Johansen cho là có. Họ dẫn ra Canassatego, lá thư của Franklin, và những nhà lập quốc đã nghiên cứu các chính quyền bản địa.",
+     "note": {
+      "col": 0,
+      "text": "Grinde and Johansen: framers borrowed ideas"
+     }
+    },
+    {
+     "id": "L092",
+     "mood": "calm",
+     "en": "In 1988, the United States Congress passed a resolution saying the union of the colonies was influenced by the political system of the Iroquois Confederacy.",
+     "vi": "Năm 1988, Quốc hội Hoa Kỳ thông qua một nghị quyết nói rằng sự liên hiệp của các thuộc địa đã chịu ảnh hưởng từ hệ thống chính trị của Liên minh Iroquois.",
+     "note": {
+      "col": 0,
+      "text": "Congress, 1988: H. Con. Res. 331"
+     }
+    },
+    {
+     "id": "L093",
+     "mood": "calm",
+     "en": "Other scholars disagree. The anthropologist Elisabeth Tooker argued the direct evidence is very thin, and that the framers mostly quoted European thinkers and ancient Greece and Rome.",
+     "vi": "Các học giả khác không đồng ý. Nhà nhân học Elisabeth Tooker lập luận rằng bằng chứng trực tiếp rất mỏng, và các nhà lập quốc chủ yếu trích dẫn các nhà tư tưởng châu Âu cùng Hy Lạp, La Mã cổ đại.",
+     "note": {
+      "col": 1,
+      "text": "Tooker: direct evidence \"very thin\""
+     }
+    },
+    {
+     "id": "L094",
+     "mood": "calm",
+     "en": "They also point to big differences. The Constitution had no clan mothers, no titles passed through women, and it decides by majority vote, not consensus.",
+     "vi": "Họ cũng chỉ ra những khác biệt lớn. Hiến pháp không có bà mẹ dòng tộc, không có danh hiệu truyền qua phụ nữ, và quyết định bằng đa số phiếu, không phải đồng thuận.",
+     "note": {
+      "col": 1,
+      "text": "No clan mothers, majority vote"
+     }
+    },
+    {
+     "id": "L095",
+     "mood": "calm",
+     "en": "There's also a smaller myth to clear up. You may see claims that the eagle on the Great Seal of the United States, holding a bundle of arrows, was copied from the Haudenosaunee eagle. Eagles and arrow bundles were already common in European heraldry, so most historians see that as the likelier source.",
+     "vi": "Còn một huyền thoại nhỏ hơn cần làm rõ. Bạn có thể thấy người ta nói con đại bàng trên Đại ấn Hoa Kỳ, quắp một bó mũi tên, được chép từ con đại bàng của người Haudenosaunee. Đại bàng và bó mũi tên vốn đã phổ biến trong huy hiệu châu Âu, nên phần lớn các nhà sử học cho rằng đó mới là nguồn gốc khả dĩ hơn.",
+     "note": {
+      "col": 1,
+      "text": "Eagle and arrows: common in European heraldry"
+     }
+    },
+    {
+     "id": "L096",
+     "mood": "calm",
+     "en": "A fair reading might be this. The colonists knew the league well and admired how it held together. Whether it shaped the words of the Constitution is far less clear.",
+     "vi": "Một cách hiểu công bằng có lẽ là thế này. Người thuộc địa biết rõ liên minh và ngưỡng mộ cách nó gắn kết với nhau. Còn việc nó có định hình câu chữ của Hiến pháp hay không thì kém rõ ràng hơn nhiều."
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "kind": "closingcard",
+   "set": "lakeshore",
+   "music": "reflect",
+   "end_title": "THE GREAT LAW OF PEACE",
+   "next_en": "New stories every Tuesday and Friday",
+   "cast": [
+    {
+     "char": "haudenosaunee-chief",
+     "x": 0.42,
+     "scale": 0.42
+    },
+    {
+     "char": "clan-mother",
+     "x": 0.6,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L097",
+     "mood": "warm",
+     "en": "Here's what's easy to forget in that debate. The Great Law of Peace isn't only history.",
+     "vi": "Đây là điều dễ bị quên trong cuộc tranh luận ấy. Đại Luật Hòa Bình không chỉ là lịch sử."
+    },
+    {
+     "id": "L098",
+     "mood": "warm",
+     "en": "The Haudenosaunee Confederacy still exists. The Grand Council still meets at Onondaga, near Syracuse, New York. Clan mothers still choose chiefs. A Tadodaho still sits by the fire.",
+     "vi": "Liên minh Haudenosaunee vẫn còn tồn tại. Đại Hội đồng vẫn họp ở Onondaga, gần Syracuse, New York. Các bà mẹ dòng tộc vẫn chọn tù trưởng. Vẫn có một Tadodaho ngồi bên ngọn lửa.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L099",
+     "mood": "warm",
+     "en": "And the founding is still written on wampum. The Hiawatha Belt shows the five original nations as four squares linked to a tree, or a heart, in the middle. That middle symbol is the Onondaga. Today the same design is the Haudenosaunee flag.",
+     "vi": "Và sự thành lập ấy vẫn được ghi trên wampum. Dải Hiawatha thể hiện năm dân tộc ban đầu bằng bốn hình vuông nối với một cái cây, hay một trái tim, ở chính giữa. Biểu tượng ở giữa là người Onondaga. Ngày nay chính hình ấy là lá cờ của người Haudenosaunee."
+    },
+    {
+     "id": "L100",
+     "mood": "calm",
+     "en": "Three things to remember. Five nations, at war with each other, made a lasting peace under one law. Women chose the leaders and could remove them. And people still argue about how much the young United States learned from it.",
+     "vi": "Ba điều cần nhớ. Năm dân tộc đang chiến tranh với nhau đã lập nên một nền hòa bình lâu dài dưới cùng một bộ luật. Phụ nữ chọn người lãnh đạo và có thể phế truất họ. Và người ta vẫn tranh luận về việc nước Mỹ non trẻ đã học được bao nhiêu từ nó."
+    },
+    {
+     "id": "L101",
+     "mood": "bright",
+     "en": "Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."
+    }
+   ]
+  }
+ ]
+}

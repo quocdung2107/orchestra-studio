@@ -6,6 +6,7 @@ character, and a short hook in big type.
 Reads the "thumbnail" block of <episode_dir>/youtube.json:
   {"frame_s": 95.0, "char": "franklin", "text": ["FROM RUNAWAY", "TO FOUNDER"], "tag": "PHILADELPHIA, 1752",
    "char_side": "right", "char_height": 1.25, "char_y": 0.08, "accent": "rust", "frame_zoom": 1.0, "frame_xy": [0.5, 0.5]}
+"layout" picks a topic-specific composition (cameo, document, split, evidence; see thumblayouts.py).
 Output is 3840x2160 (YouTube's current recommendation) plus a 1280x720 copy under 2 MB.
 """
 
@@ -101,6 +102,12 @@ def torn_strip(size, color, style, seed) -> Image.Image:
 
 def compose(spec: dict, frame: Image.Image, chars: Path) -> Image.Image:
     style = load()
+    if spec.get("layout", "classic") != "classic":
+        from .thumblayouts import LAYOUTS
+
+        handles = spec["char"] if isinstance(spec["char"], list) else [spec["char"]]
+        figs = [character(chars, h, 1600, style) for h in handles if h]
+        return LAYOUTS[spec["layout"]](spec, frame, figs, style).convert("RGB")
     side = spec.get("char_side", "right")
     canvas = backdrop(frame, spec.get("frame_zoom", 1.0), tuple(spec.get("frame_xy", [0.5, 0.5])), side,
                       spec.get("blur", 9))

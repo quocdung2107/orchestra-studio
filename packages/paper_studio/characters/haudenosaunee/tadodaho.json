@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00033",
+ "handle": "tadodaho",
+ "name": "Tadodaho",
+ "role": "Onondaga leader in the founding story",
+ "build": "average",
+ "skin": "#8E5C3E",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "snakes",
+  "color": "#3E5A3A"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "frown",
+  "facial_hair": "none",
+  "blush": false,
+  "age": "old"
+ },
+ "outfit": {
+  "type": "mantle",
+  "coat": "bark",
+  "shirt": "ink",
+  "trim": "mustard"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "rust",
+  "buckle": null
+ },
+ "notes": "No portrait exists. Reconstruction for a story told in Haudenosaunee oral tradition; clothing simplified, not a likeness."
+}

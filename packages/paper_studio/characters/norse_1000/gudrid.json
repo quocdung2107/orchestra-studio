@@ -1,0 +1,43 @@
+{
+ "id": "CHR-00043",
+ "handle": "gudrid",
+ "name": "Gudrid Thorbjarnardottir",
+ "role": "Norse traveller, mother of Snorri",
+ "build": "average",
+ "notes": "No portrait exists; reconstruction of Norse dress around 1000 CE (wool tunic or apron dress, cloak). Not a likeness. No horned helmets.",
+ "skin": "#EFCBAE",
+ "hair": {
+  "style": "bun",
+  "color": "#D8B070"
+ },
+ "headwear": {
+  "type": "mob_cap",
+  "color": "cream"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "small",
+  "eyes": "oval",
+  "iris": "#4A6A8A",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": true,
+  "earrings": "mustard"
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "#7A3A2A",
+  "bodice": "#7A3A2A",
+  "shirt": "parchment",
+  "skirt": "#5A6A4A",
+  "apron": null
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#5A6A4A",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "CHR-00046",
+ "handle": "helge-ingstad",
+ "name": "Helge Ingstad (1960)",
+ "role": "Norwegian explorer who located the site",
+ "build": "average",
+ "notes": "Reconstruction: older explorer in an outdoor jacket; photographs exist but were not checked. Not a likeness.",
+ "skin": "#EBC4A4",
+ "hair": {
+  "style": "short",
+  "color": "#D8D4CC"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "long",
+  "eyes": "oval",
+  "iris": "#4A6A8A",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "age": "old",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#6A6A50",
+  "shirt": "#C8B890"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#4A4A40",
+  "shoes": "bark",
+  "boot_trim": "bark",
+  "buckle": null
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00034",
+ "handle": "clan-mother",
+ "name": "Clan mother",
+ "role": "Haudenosaunee clan mother",
+ "build": "average",
+ "skin": "#A06C48",
+ "hair": {
+  "style": "bun",
+  "color": "#CFCBC2"
+ },
+ "headwear": {
+  "type": "none"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": false,
+  "age": "old"
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "wood",
+  "bodice": "wood",
+  "shirt": "parchment",
+  "skirt": "bark",
+  "apron": null
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "wood",
+  "shoes": "bark",
+  "boot_trim": "rust",
+  "buckle": null
+ },
+ "notes": "No portrait exists. Reconstruction for a story told in Haudenosaunee oral tradition; clothing simplified, not a likeness."
+}

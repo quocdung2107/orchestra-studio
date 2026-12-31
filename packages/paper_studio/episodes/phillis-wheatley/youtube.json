@@ -1,0 +1,82 @@
+{
+ "title": "Phillis Wheatley: The Teenage Poet Boston Refused to Believe",
+ "title_vi": "Phillis Wheatley: Nữ thi sĩ tuổi teen mà Boston không chịu tin",
+ "hook": [
+  "Boston, 1772. Eighteen of the most powerful men in the colony, the royal governor, John Hancock and seven ministers, sign one sheet of paper. It says a young enslaved woman really wrote her own poems.",
+  "Her name was Phillis Wheatley. Taken from West Africa as a child and named after the slave ship that carried her, she learned to read in the house of the family that bought her, and in 1773 became the first African American to publish a book of poems. We follow her to London, to her letter about the love of freedom, her poem for George Washington and his reply, and the hard years that followed. We also look carefully at what the record shows and what it doesn't, including the famous 'trial' of her authorship and Thomas Jefferson's dismissal of her work."
+ ],
+ "hook_vi": [
+  "Boston, năm 1772. Mười tám người đàn ông quyền lực nhất thuộc địa, viên thống đốc, John Hancock và bảy mục sư, cùng ký vào một tờ giấy. Tờ giấy nói rằng một cô gái trẻ bị bắt làm nô lệ thật sự đã tự viết những bài thơ của mình.",
+  "Tên cô là Phillis Wheatley. Bị bắt khỏi Tây Phi từ khi còn nhỏ và được đặt tên theo con tàu buôn nô lệ đã chở cô, cô học đọc trong ngôi nhà của gia đình đã mua mình, và năm 1773 trở thành người Mỹ gốc Phi đầu tiên xuất bản một tập thơ. Video theo cô đến London, đến bức thư về lòng yêu tự do, bài thơ gửi George Washington và thư trả lời của ông, rồi những năm khốn khó sau đó. Video cũng xem kỹ những gì tài liệu cho thấy và không cho thấy, gồm cả 'phiên tra hỏi' nổi tiếng và lời gạt bỏ của Thomas Jefferson."
+ ],
+ "sources": [
+  {
+   "label": "Poetry Foundation: Phillis Wheatley",
+   "url": "https://www.poetryfoundation.org/poets/phillis-wheatley"
+  },
+  {
+   "label": "National Park Service: Phillis Wheatley",
+   "url": "https://home.nps.gov/articles/phillis-wheatleys-journey.htm"
+  },
+  {
+   "label": "Founders Online: George Washington to Phillis Wheatley, 28 February 1776",
+   "url": "https://founders.archives.gov/documents/Washington/03-03-02-0281"
+  },
+  {
+   "label": "Early Americas Digital Archive (Univ. of Maryland): To the Publick",
+   "url": "https://eada.lib.umd.edu/text-entries/to-the-publick"
+  },
+  {
+   "label": "World History Encyclopedia: Wheatley's poems and Jefferson's criticism",
+   "url": "https://www.worldhistory.org/article/2684/poems-of-phillis-wheatley-and-jeffersons-criticism/"
+  }
+ ],
+ "note": "Phillis Wheatley's character is based on the frontispiece of her 1773 book, the only portrait made in her lifetime. Young Phillis and Susanna Wheatley are reconstructions: no portraits of them survive.",
+ "note_vi": "Nhân vật Phillis Wheatley dựa trên tranh khắc đầu cuốn sách năm 1773, bức chân dung duy nhất làm khi cô còn sống. Phillis lúc nhỏ và Susanna Wheatley là phỏng dựng: không còn chân dung nào của họ.",
+ "tags": [
+  "Phillis Wheatley",
+  "Black History Month",
+  "African American poet",
+  "Poems on Various Subjects",
+  "colonial Boston",
+  "George Washington",
+  "Thomas Jefferson",
+  "slavery in New England",
+  "women in history",
+  "biography",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#BlackHistoryMonth",
+  "#PhillisWheatley",
+  "#AmericanHistory"
+ ],
+ "thumbnail": {
+  "layout": "cameo",
+  "frame_s": 60.0,
+  "char": "phillis-wheatley",
+  "bg": "sea_deep",
+  "tag": "BOSTON, 1773",
+  "text": [
+   "18 MEN",
+   "HAD TO SIGN",
+   "FOR HER"
+  ],
+  "accent_lines": [
+   2
+  ],
+  "font": "stamp",
+  "size": 440,
+  "sheets": [
+   {
+    "x": 0.36,
+    "y": 0.56,
+    "angle": -10,
+    "signatures": 12
+   }
+  ],
+  "stamp": "FIRST BOOK"
+ }
+}
