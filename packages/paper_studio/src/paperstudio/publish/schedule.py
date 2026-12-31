@@ -28,7 +28,7 @@ def load_plan(pack: Path, sched: Path) -> list[tuple[str, str, str]]:
         vid = state.get(code, {}).get("video_id")
         if not vid:
             sys.exit(f"{code}: no uploaded video in upload_state.json")
-        t = dt.datetime.fromisoformat(when.replace("Z", "+00:00"))
+        t = dt.datetime.fromisoformat(when)
         if t.tzinfo is None or t <= now:
             sys.exit(f"{code}: {when} must be a future UTC time like 2027-01-05T15:00:00Z")
         out.append((code, vid, t.strftime("%Y-%m-%dT%H:%M:%SZ")))
@@ -45,7 +45,7 @@ def main() -> None:
     items = load_plan(a.pack, a.schedule)
     vn = dt.timezone(dt.timedelta(hours=7))
     for code, vid, when in items:
-        local = dt.datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(vn)
+        local = dt.datetime.fromisoformat(when).astimezone(vn)
         print(f"{code} {vid} -> {when} (Vietnam {local:%a %d/%m %H:%M})")
     if a.dry_run:
         return
