@@ -1,0 +1,1004 @@
+{
+ "id": "EP-A08",
+ "slug": "columbian-exchange",
+ "status": "draft 2027-01-01, fact-checked (FACT_CHECK.md)",
+ "title_en": "The Columbian Exchange",
+ "subtitle_en": "How 1492 changed what the world eats",
+ "title_vi": "Cuộc Trao đổi Columbus",
+ "subtitle_vi": "Năm 1492 đã thay đổi bữa ăn của thế giới ra sao",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "reflect": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "map_details": "water",
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "market",
+   "music": "bright",
+   "cast": [
+    {
+     "char": "market-woman",
+     "x": 0.42,
+     "scale": 0.4
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "EUROPE · 1491",
+     "style": "label"
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L003",
+     "kind": "icons",
+     "title": "NOT YET ON THE TABLE",
+     "items": [
+      {
+       "icon": "tomato",
+       "label": "tomatoes"
+      },
+      {
+       "icon": "potato",
+       "label": "potatoes"
+      },
+      {
+       "icon": "chili",
+       "label": "chili peppers"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "warm",
+     "en": "Picture a market in Italy, in the year 1491. Bread, cheese, olives, onions, cabbages, beans.",
+     "vi": "Hãy hình dung một khu chợ ở Ý, năm 1491. Bánh mì, phô mai, ô liu, hành, bắp cải, đậu.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.46
+     }
+    },
+    {
+     "id": "L002",
+     "mood": "bright",
+     "en": "Now look for a tomato. There isn't one. Not in Italy, not anywhere in Europe, Africa or Asia.",
+     "vi": "Giờ hãy tìm một quả cà chua. Không có quả nào. Không có ở Ý, cũng không có ở bất cứ đâu tại châu Âu, châu Phi hay châu Á."
+    },
+    {
+     "id": "L003",
+     "mood": "bright",
+     "en": "No potatoes in Ireland. No chili peppers in India, Thailand or Korea. No chocolate in Switzerland. No corn in Africa.",
+     "vi": "Không có khoai tây ở Ireland. Không có ớt ở Ấn Độ, Thái Lan hay Hàn Quốc. Không có sô-cô-la ở Thụy Sĩ. Không có ngô ở châu Phi.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L004",
+     "mood": "calm",
+     "en": "And on the other side of the ocean, no horses on the Great Plains. No cattle in Texas. No coffee in Brazil, no bananas in Central America, no sugar plantations in the Caribbean.",
+     "vi": "Còn ở bờ bên kia đại dương, không có ngựa trên Đại Bình nguyên. Không có bò ở Texas. Không có cà phê ở Brazil, không có chuối ở Trung Mỹ, không có đồn điền mía ở vùng Caribe."
+    },
+    {
+     "id": "L005",
+     "mood": "grave",
+     "en": "All of that changed after 1492. Plants, animals, people, and germs began crossing the Atlantic in both directions. It was one of the biggest changes in the history of life on Earth. And it came at a terrible price.",
+     "vi": "Tất cả đã thay đổi sau năm 1492. Cây trồng, vật nuôi, con người và mầm bệnh bắt đầu vượt Đại Tây Dương theo cả hai chiều. Đó là một trong những thay đổi lớn nhất trong lịch sử sự sống trên Trái Đất. Và cái giá của nó thật khủng khiếp."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "fleet",
+   "music": "theme",
+   "title_en": "The Columbian Exchange",
+   "subtitle_en": "How 1492 changed what the world eats",
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "bright",
+     "en": "The Columbian Exchange.",
+     "vi": "Cuộc Trao đổi Columbus."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "cards",
+   "bg": "teal",
+   "chapter_en": "1. Two Halves of the World",
+   "chapter_vi": "1. Hai nửa thế giới",
+   "music": "discovery",
+   "heading": "A WORLD SPLIT IN TWO",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "For thousands of years, the Americas and the rest of the world had developed almost completely apart.",
+     "vi": "Suốt hàng nghìn năm, châu Mỹ và phần còn lại của thế giới đã phát triển gần như hoàn toàn tách biệt."
+    },
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "People in the Americas had domesticated their own crops. Corn, potatoes, beans, squash, tomatoes, peppers, cacao, cassava, and many more.",
+     "vi": "Người dân châu Mỹ đã tự thuần hóa cây trồng của riêng họ. Ngô, khoai tây, đậu, bí, cà chua, ớt, ca cao, khoai mì, và nhiều thứ khác nữa.",
+     "card": {
+      "icon": "corn",
+      "title": "in the Americas",
+      "sub": "corn, potatoes, tomatoes, cacao"
+     }
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "But very few animals. Llamas and alpacas in the Andes, turkeys, guinea pigs, and dogs. No horses, no cows, no pigs, no sheep.",
+     "vi": "Nhưng rất ít vật nuôi. Lạc đà llama và alpaca ở dãy Andes, gà tây, chuột lang, và chó. Không ngựa, không bò, không lợn, không cừu."
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "Europe, Africa and Asia had wheat, rice, barley, sugarcane, and a whole barnyard of animals. And, living among those animals, many diseases.",
+     "vi": "Châu Âu, châu Phi và châu Á có lúa mì, lúa gạo, lúa mạch, mía, và cả một chuồng trại đầy gia súc. Và sống chung với những con vật ấy là rất nhiều bệnh tật.",
+     "card": {
+      "icon": "cow",
+      "title": "in the Old World",
+      "sub": "wheat, rice, cattle, pigs, horses"
+     }
+    },
+    {
+     "id": "L011",
+     "mood": "calm",
+     "en": "In 1972, a historian named Alfred Crosby gave a name to what happened when these two worlds touched. He called it the Columbian Exchange.",
+     "vi": "Năm 1972, nhà sử học Alfred Crosby đặt tên cho những gì xảy ra khi hai thế giới này chạm vào nhau. Ông gọi đó là Cuộc Trao đổi Columbus.",
+     "card": {
+      "icon": "book",
+      "title": "Alfred Crosby, 1972",
+      "sub": "The Columbian Exchange"
+     }
+    },
+    {
+     "id": "L012",
+     "mood": "bright",
+     "en": "He later told Smithsonian magazine that publisher after publisher turned the book down. Today, the term is in almost every history textbook.",
+     "vi": "Sau này ông kể với tạp chí Smithsonian rằng hết nhà xuất bản này đến nhà xuất bản khác từ chối cuốn sách. Ngày nay, thuật ngữ ấy có mặt trong hầu hết sách giáo khoa lịch sử."
+    },
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "His point was simple, but it changed how historians think. The biggest story of 1492 may not be about kings and captains at all. It may be about seeds, animals, and germs.",
+     "vi": "Ý ông rất đơn giản, nhưng nó đã thay đổi cách các nhà sử học suy nghĩ. Câu chuyện lớn nhất của năm 1492 có lẽ không phải về vua chúa hay thuyền trưởng. Có lẽ nó là về hạt giống, vật nuôi, và mầm bệnh."
+    },
+    {
+     "id": "L014",
+     "mood": "grave",
+     "en": "One warning about the word exchange. It sounds like a fair trade. It wasn't. Nobody chose most of what crossed the ocean, least of all the people who paid for it.",
+     "vi": "Một lưu ý về chữ trao đổi. Nghe như một cuộc mua bán sòng phẳng. Không phải vậy. Phần lớn những gì vượt đại dương chẳng ai lựa chọn, càng không phải những người phải trả giá cho nó."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "caribbean_beach",
+   "chapter_en": "2. Ships Full of Animals",
+   "chapter_vi": "2. Những con tàu chở đầy gia súc",
+   "music": "journey",
+   "cast": [
+    {
+     "char": "spanish-soldier",
+     "x": 0.36,
+     "scale": 0.42
+    },
+    {
+     "char": "taino-woman",
+     "x": 0.64,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L015",
+     "text": "HISPANIOLA · 1493",
+     "style": "label"
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L016",
+     "kind": "icons",
+     "title": "ON BOARD, 1493",
+     "items": [
+      {
+       "icon": "pig",
+       "label": "pigs"
+      },
+      {
+       "icon": "cow",
+       "label": "cattle"
+      },
+      {
+       "icon": "sugarcane",
+       "label": "sugarcane"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "It started right away. When Columbus came back to Hispaniola in 1493, his seventeen ships were floating farms.",
+     "vi": "Mọi chuyện bắt đầu ngay lập tức. Khi Columbus trở lại Hispaniola năm 1493, mười bảy con tàu của ông là những trang trại nổi.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "Horses, pigs, cattle, sheep and goats, seeds of wheat and vegetables, and cuttings of sugarcane.",
+     "vi": "Ngựa, lợn, bò, cừu và dê, hạt giống lúa mì và rau, và hom mía."
+    },
+    {
+     "id": "L017",
+     "mood": "bright",
+     "en": "The animals did very well. Too well. Pigs, especially, ran wild and multiplied so fast that, within a few decades, the islands were full of them.",
+     "vi": "Lũ gia súc sinh sôi rất tốt. Quá tốt. Đặc biệt là lợn, chúng chạy hoang và sinh sôi nhanh đến mức chỉ vài chục năm sau, các hòn đảo đã đầy lợn."
+    },
+    {
+     "id": "L018",
+     "mood": "grave",
+     "en": "They trampled and ate the Taíno's conuco gardens. For the people of the islands, the new animals were not a gift. They were a disaster for the fields that fed them.",
+     "vi": "Chúng giẫm nát và ăn sạch những ruộng conuco của người Taíno. Với cư dân trên đảo, những con vật mới không phải là món quà. Chúng là thảm họa cho những cánh đồng nuôi sống họ.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "Later expeditions carried pigs and cattle onto the mainland. Herds of wild cattle spread across Mexico, and much later, across Texas and Argentina.",
+     "vi": "Các đoàn thám hiểm về sau mang lợn và bò lên đất liền. Những đàn bò hoang lan khắp Mexico, và rất lâu sau đó, khắp Texas và Argentina."
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "Old World weeds and grasses came too, often by accident, in animal feed and on muddy boots. Some of them took over whole landscapes.",
+     "vi": "Cỏ dại và cỏ chăn nuôi của Cựu Thế giới cũng theo sang, thường là vô tình, trong thức ăn gia súc và trên những đôi ủng lấm bùn. Một số loài đã chiếm lĩnh cả những vùng đất rộng lớn."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "mapscene",
+   "center": [
+    -25,
+    18
+   ],
+   "zoom": 1.0,
+   "music": "journey",
+   "chapter_en": "3. Around the World",
+   "chapter_vi": "3. Vòng quanh thế giới",
+   "lines": [
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "And the exchange didn't stay in the Atlantic.",
+     "vi": "Và cuộc trao đổi không dừng lại ở Đại Tây Dương."
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "Spanish ships sailed between Seville and the Caribbean, and later Mexico and Peru, every year.",
+     "vi": "Tàu Tây Ban Nha đi lại giữa Seville và vùng Caribe, rồi sau đó là Mexico và Peru, năm nào cũng vậy.",
+     "pin": [
+      "Seville",
+      -5.98,
+      37.39
+     ],
+     "route": [
+      [
+       -5.98,
+       37.39
+      ],
+      [
+       -16,
+       28
+      ],
+      [
+       -45,
+       20
+      ],
+      [
+       -70,
+       19
+      ]
+     ]
+    },
+    {
+     "id": "L023",
+     "mood": "calm",
+     "en": "Portuguese ships carried American crops to the coast of Africa, and on to India.",
+     "vi": "Tàu Bồ Đào Nha chở cây trồng châu Mỹ đến bờ biển châu Phi, rồi tiếp đến Ấn Độ.",
+     "pin": [
+      "West Africa",
+      -5,
+      6
+     ],
+     "route": [
+      [
+       -9.1,
+       38.7
+      ],
+      [
+       -17,
+       15
+      ],
+      [
+       -5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "And from 1565, Spanish galleons crossed the Pacific between Acapulco in Mexico and Manila in the Philippines, carrying silver one way and silk the other, and seeds in both.",
+     "vi": "Và từ năm 1565, những chiếc thuyền buồm lớn của Tây Ban Nha vượt Thái Bình Dương giữa Acapulco ở Mexico và Manila ở Philippines, chở bạc một chiều và lụa chiều kia, cùng hạt giống ở cả hai chiều.",
+     "pin": [
+      "Manila",
+      120.98,
+      14.6
+     ]
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "Silver from the mines of Mexico and Bolivia flowed to China in such amounts that, for a time, it became the money that much of China's trade ran on.",
+     "vi": "Bạc từ các mỏ ở Mexico và Bolivia chảy sang Trung Quốc nhiều đến mức, trong một thời gian, nó trở thành đồng tiền cho phần lớn hoạt động buôn bán của Trung Quốc."
+    },
+    {
+     "id": "L026",
+     "mood": "wonder",
+     "en": "Within about a century, plants from the Americas were growing in China, India and Africa. The world had become, for the first time, one connected web of life.",
+     "vi": "Chỉ trong khoảng một thế kỷ, cây trồng châu Mỹ đã mọc ở Trung Quốc, Ấn Độ và châu Phi. Lần đầu tiên, thế giới trở thành một mạng lưới sự sống liền mạch.",
+     "label": "one connected world"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "board",
+   "chapter_en": "4. The Deadliest Cargo",
+   "chapter_vi": "4. Món hàng chết chóc nhất",
+   "music": "reflect",
+   "columns": [
+    "WHAT CROSSED",
+    "WHAT IT DID"
+   ],
+   "lines": [
+    {
+     "id": "L027",
+     "mood": "grave",
+     "en": "Now the darkest part of the story. The most important thing that crossed the ocean was something nobody could see.",
+     "vi": "Giờ là phần đen tối nhất của câu chuyện. Thứ quan trọng nhất vượt đại dương lại là thứ không ai nhìn thấy."
+    },
+    {
+     "id": "L028",
+     "mood": "grave",
+     "en": "Smallpox. Measles. Influenza. Typhus. Whooping cough. Diseases that Europeans and Africans had lived with for centuries, many of them caught originally from farm animals.",
+     "vi": "Đậu mùa. Sởi. Cúm. Sốt phát ban. Ho gà. Những căn bệnh mà người châu Âu và châu Phi đã sống chung hàng thế kỷ, nhiều bệnh trong số đó ban đầu lây từ gia súc.",
+     "note": {
+      "col": 0,
+      "text": "Smallpox, measles, influenza, typhus"
+     }
+    },
+    {
+     "id": "L029",
+     "mood": "grave",
+     "en": "Native Americans had never met them, and had no immunity. Epidemics swept ahead of the Europeans themselves, along trade routes, into places no European had yet seen.",
+     "vi": "Người bản địa châu Mỹ chưa từng gặp chúng, và không có miễn dịch. Dịch bệnh lan đi trước cả chính người châu Âu, theo các tuyến thương mại, đến những nơi chưa người châu Âu nào đặt chân tới.",
+     "note": {
+      "col": 1,
+      "text": "Epidemics ran ahead of the Europeans"
+     }
+    },
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "How many died? Estimates of the Americas' population in 1491 range enormously, from about eight million to more than a hundred million. Scholars still don't agree.",
+     "vi": "Bao nhiêu người đã chết? Ước tính dân số châu Mỹ năm 1491 chênh nhau khủng khiếp, từ khoảng tám triệu đến hơn một trăm triệu. Các học giả đến nay vẫn chưa thống nhất.",
+     "note": {
+      "col": 0,
+      "text": "1491: 8 million to 100+ million"
+     }
+    },
+    {
+     "id": "L031",
+     "mood": "grave",
+     "en": "But most agree on the scale of the loss. In many regions, eighty to ninety-five percent of the Native population died within a hundred to a hundred and fifty years.",
+     "vi": "Nhưng phần lớn đồng ý về quy mô mất mát. Ở nhiều vùng, tám mươi đến chín mươi lăm phần trăm dân bản địa đã chết trong vòng một trăm đến một trăm năm mươi năm.",
+     "note": {
+      "col": 1,
+      "text": "80–95% died in many regions"
+     }
+    },
+    {
+     "id": "L032",
+     "mood": "grave",
+     "en": "In central Mexico, one widely cited estimate falls from about fifteen million people in 1519 to about one and a half million a century later.",
+     "vi": "Ở miền trung Mexico, một ước tính được trích dẫn rộng rãi cho thấy dân số giảm từ khoảng mười lăm triệu người năm 1519 xuống còn khoảng một triệu rưỡi một thế kỷ sau.",
+     "note": {
+      "col": 1,
+      "text": "Central Mexico: ~15 million to ~1.5 million"
+     }
+    },
+    {
+     "id": "L033",
+     "mood": "grave",
+     "en": "Disease wasn't the only killer. War, enslavement, forced labor and famine made people far more vulnerable, as we saw with the Taíno. But disease turned conquest into catastrophe.",
+     "vi": "Bệnh tật không phải sát thủ duy nhất. Chiến tranh, nô lệ, lao động cưỡng bức và nạn đói khiến con người yếu ớt hơn rất nhiều, như chúng ta đã thấy với người Taíno. Nhưng chính bệnh tật đã biến cuộc chinh phục thành thảm họa."
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "Did anything deadly go the other way? Possibly syphilis. Some researchers argue it came from the Americas. Others think it existed in Europe already. That debate is still going.",
+     "vi": "Có thứ gì chết người đi theo chiều ngược lại không? Có thể là bệnh giang mai. Một số nhà nghiên cứu cho rằng nó đến từ châu Mỹ. Những người khác nghĩ nó đã có sẵn ở châu Âu. Cuộc tranh luận ấy vẫn đang tiếp diễn.",
+     "note": {
+      "col": 0,
+      "text": "Syphilis? Still debated"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "cards",
+   "bg": "bark",
+   "chapter_en": "5. Sugar and Slavery",
+   "chapter_vi": "5. Đường mía và chế độ nô lệ",
+   "music": "reflect",
+   "heading": "SUGAR, MALARIA AND SLAVERY",
+   "lines": [
+    {
+     "id": "L035",
+     "mood": "grave",
+     "en": "Some of the crops that crossed the ocean reshaped the Americas just as violently. Above all, sugar.",
+     "vi": "Một số cây trồng vượt đại dương cũng làm biến đổi châu Mỹ một cách dữ dội không kém. Trên hết là mía đường.",
+     "card": {
+      "icon": "sugarcane",
+      "title": "sugarcane",
+      "sub": "carried to the Caribbean in 1493"
+     }
+    },
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "Sugarcane loved the hot, wet Caribbean and Brazil. By around 1680, the Americas produced most of the world's sugar. Europe's appetite for it seemed endless.",
+     "vi": "Cây mía rất hợp với khí hậu nóng ẩm của vùng Caribe và Brazil. Đến khoảng năm 1680, châu Mỹ sản xuất phần lớn đường của thế giới. Cơn thèm đường của châu Âu dường như không có đáy."
+    },
+    {
+     "id": "L037",
+     "mood": "grave",
+     "en": "Growing and boiling sugar was brutal, dangerous work. With Native populations collapsing, planters turned to enslaved Africans.",
+     "vi": "Trồng và nấu đường là công việc tàn khốc và nguy hiểm. Khi dân bản địa sụp đổ, các chủ đồn điền chuyển sang dùng người châu Phi bị bắt làm nô lệ."
+    },
+    {
+     "id": "L038",
+     "mood": "grave",
+     "en": "Over three and a half centuries, more than twelve million Africans were forced across the Atlantic. It was the largest forced migration in history, and a central part of the Columbian Exchange.",
+     "vi": "Trong ba thế kỷ rưỡi, hơn mười hai triệu người châu Phi bị cưỡng ép đưa qua Đại Tây Dương. Đó là cuộc di dân cưỡng bức lớn nhất lịch sử, và là một phần cốt lõi của Cuộc Trao đổi Columbus.",
+     "card": {
+      "icon": "chain",
+      "title": "12 million+",
+      "sub": "Africans forced across the Atlantic"
+     }
+    },
+    {
+     "id": "L039",
+     "mood": "grave",
+     "en": "Two diseases came with the slave ships from Africa. Malaria and yellow fever. They killed many Europeans and Native people in the tropical Americas, and shaped where plantations, and slavery, took hold.",
+     "vi": "Hai căn bệnh theo tàu chở nô lệ từ châu Phi sang. Sốt rét và sốt vàng da. Chúng giết chết nhiều người châu Âu và người bản địa ở vùng châu Mỹ nhiệt đới, và định hình nơi đồn điền, cùng chế độ nô lệ, bám rễ.",
+     "card": {
+      "icon": "sick",
+      "title": "malaria, yellow fever",
+      "sub": "from Africa, on the slave ships"
+     }
+    },
+    {
+     "id": "L040",
+     "mood": "calm",
+     "en": "Enslaved Africans also brought knowledge. Rice growing in South Carolina, for example, depended heavily on the skills of people from West Africa's rice-growing regions.",
+     "vi": "Những người châu Phi bị bắt làm nô lệ cũng mang theo tri thức. Ví dụ, nghề trồng lúa ở Nam Carolina phụ thuộc rất nhiều vào kỹ năng của những người đến từ các vùng trồng lúa ở Tây Phi.",
+     "card": {
+      "icon": "plant",
+      "title": "knowledge",
+      "sub": "rice farming from West Africa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "stage",
+   "set": "plains",
+   "chapter_en": "6. Horse Nations",
+   "chapter_vi": "6. Những dân tộc trên lưng ngựa",
+   "music": "wonder",
+   "cast": [
+    {
+     "char": "comanche-rider",
+     "x": 0.46,
+     "scale": 0.42
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L044",
+     "text": "1680: THE PUEBLO REVOLT",
+     "style": "label"
+    },
+    {
+     "line": "L046",
+     "text": "SCIENCE, 2023: EARLY 1600s",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L041",
+     "mood": "warm",
+     "en": "Not every change in the Americas came from European plans. Some, Native peoples took and made their own. The best example is the horse.",
+     "vi": "Không phải mọi thay đổi ở châu Mỹ đều đến từ kế hoạch của người châu Âu. Có những thứ người bản địa tự giành lấy và biến thành của mình. Ví dụ rõ nhất là con ngựa.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.5
+     }
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "Horses had actually evolved in North America, millions of years ago, but they had died out there at the end of the Ice Age. The Spanish brought them back.",
+     "vi": "Thật ra loài ngựa đã tiến hóa ở Bắc Mỹ từ hàng triệu năm trước, nhưng chúng đã tuyệt chủng ở đó vào cuối Kỷ Băng hà. Người Tây Ban Nha đã mang chúng trở lại."
+    },
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "The Spanish tried hard to keep horses away from Native people. It didn't work. Strays formed wild herds, and others were taken in raids and trade.",
+     "vi": "Người Tây Ban Nha cố hết sức giữ ngựa khỏi tay người bản địa. Không được. Ngựa lạc tạo thành những đàn hoang, và nhiều con khác bị lấy đi qua các cuộc đột kích và trao đổi."
+    },
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "The old textbook story says the turning point was 1680, when the Pueblo people of New Mexico drove the Spanish out. According to the Smithsonian's National Museum of the American Indian, perhaps more than fifteen hundred horses were left behind.",
+     "vi": "Câu chuyện trong sách giáo khoa cũ nói bước ngoặt là năm 1680, khi người Pueblo ở New Mexico đánh đuổi người Tây Ban Nha. Theo Bảo tàng Quốc gia về Người Mỹ bản địa của Smithsonian, có lẽ hơn một nghìn năm trăm con ngựa đã bị bỏ lại."
+    },
+    {
+     "id": "L045",
+     "mood": "warm",
+     "en": "But that's not the whole story. Comanche and Lakota oral histories have long said their people knew horses earlier than the written records claimed.",
+     "vi": "Nhưng đó chưa phải toàn bộ câu chuyện. Lịch sử truyền miệng của người Comanche và Lakota từ lâu đã nói rằng dân tộc họ biết đến ngựa sớm hơn những gì sổ sách ghi lại."
+    },
+    {
+     "id": "L046",
+     "mood": "wonder",
+     "en": "In 2023, a study in the journal Science, written with Pueblo, Pawnee, Comanche and Lakota scholars, dated horse bones from across the West. Horses were already part of Native life in places like Wyoming and Kansas by the early sixteen hundreds, before the revolt.",
+     "vi": "Năm 2023, một nghiên cứu trên tạp chí Science, được viết cùng các học giả người Pueblo, Pawnee, Comanche và Lakota, đã xác định niên đại xương ngựa khắp miền Tây. Ngựa đã là một phần đời sống bản địa ở những nơi như Wyoming và Kansas từ đầu những năm 1600, trước cả cuộc nổi dậy.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L047",
+     "mood": "bright",
+     "en": "On horseback, hunting bison became far easier, and peoples like the Comanche, Lakota and Cheyenne built powerful horse cultures that ruled the Plains for generations.",
+     "vi": "Trên lưng ngựa, việc săn bò rừng trở nên dễ dàng hơn rất nhiều, và những dân tộc như Comanche, Lakota và Cheyenne đã xây dựng những nền văn hóa ngựa hùng mạnh làm chủ Đại Bình nguyên qua nhiều thế hệ."
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "The Comanche, in particular, became so strong on horseback that for much of the seventeen hundreds they dominated a huge region of the Southwest, and Spanish settlements there had to deal with them on their terms.",
+     "vi": "Đặc biệt người Comanche trở nên hùng mạnh trên lưng ngựa đến mức trong phần lớn thế kỷ mười tám, họ làm chủ một vùng rộng lớn ở Tây Nam, và các khu định cư Tây Ban Nha ở đó phải giao thiệp với họ theo điều kiện của họ."
+    },
+    {
+     "id": "L049",
+     "mood": "warm",
+     "en": "Horses changed daily life too. Families could move faster and carry more, bigger tipis, more food. Wealth itself came to be counted in horses.",
+     "vi": "Ngựa còn thay đổi cả đời sống thường ngày. Các gia đình di chuyển nhanh hơn và chở được nhiều hơn, tipi lớn hơn, nhiều lương thực hơn. Bản thân sự giàu có dần được tính bằng số ngựa."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "7. Feeding the World",
+   "chapter_vi": "7. Nuôi sống thế giới",
+   "music": "discovery",
+   "heading": "FROM THE AMERICAS TO THE WORLD",
+   "lines": [
+    {
+     "id": "L050",
+     "mood": "bright",
+     "en": "Now the other direction. What the Americas gave the world may matter even more to you, because you probably ate some of it today.",
+     "vi": "Giờ là chiều ngược lại. Những gì châu Mỹ trao cho thế giới có lẽ còn quan trọng hơn với bạn, vì có lẽ hôm nay bạn đã ăn một vài thứ trong số đó."
+    },
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "Start with the potato, first grown in the Andes of South America. It grows in cold, poor soil, and an acre of potatoes can feed far more people than an acre of wheat.",
+     "vi": "Bắt đầu với khoai tây, được trồng đầu tiên ở dãy Andes, Nam Mỹ. Nó mọc được ở đất lạnh, cằn cỗi, và một mẫu khoai tây có thể nuôi nhiều người hơn hẳn một mẫu lúa mì.",
+     "card": {
+      "icon": "potato",
+      "title": "potato",
+      "sub": "from the Andes"
+     }
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "The economists Nathan Nunn and Nancy Qian estimated that the potato explains about an eighth of the growth in Old World population between 1700 and 1900, and nearly half of the growth of its cities.",
+     "vi": "Hai nhà kinh tế học Nathan Nunn và Nancy Qian ước tính rằng khoai tây giải thích khoảng một phần tám mức tăng dân số ở Cựu Thế giới từ năm 1700 đến 1900, và gần một nửa mức tăng dân số đô thị."
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Corn spread across Africa. In some countries, like Lesotho, it now provides more than half of all the calories people eat. Cassava, too, became a staple across Africa.",
+     "vi": "Ngô lan khắp châu Phi. Ở một số nước, như Lesotho, ngày nay nó cung cấp hơn một nửa lượng calo người dân ăn vào. Khoai mì cũng trở thành lương thực chính khắp châu Phi.",
+     "card": {
+      "icon": "corn",
+      "title": "corn and cassava",
+      "sub": "staples across Africa"
+     }
+    },
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "Sweet potatoes and corn reached China through the Pacific trade, and could grow on hillsides where rice couldn't.",
+     "vi": "Khoai lang và ngô đến Trung Quốc qua tuyến thương mại Thái Bình Dương, và mọc được trên những sườn đồi nơi lúa gạo không thể sống.",
+     "card": {
+      "icon": "plant",
+      "title": "sweet potato",
+      "sub": "to China via Manila"
+     }
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "And the medicine quinine, from the bark of the Andean cinchona tree, became the first effective treatment for malaria.",
+     "vi": "Và thuốc quinine, chiết từ vỏ cây canh-ki-na ở dãy Andes, trở thành loại thuốc chữa sốt rét hiệu quả đầu tiên.",
+     "card": {
+      "icon": "forest",
+      "title": "quinine",
+      "sub": "from cinchona bark"
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "bright",
+     "en": "There's more. Peanuts, from South America, became part of West African stews and Chinese cooking. Pumpkins, squash and many kinds of beans traveled everywhere.",
+     "vi": "Còn nữa. Đậu phộng, từ Nam Mỹ, trở thành một phần của các món hầm Tây Phi và ẩm thực Trung Hoa. Bí ngô, bí và nhiều loại đậu đi khắp mọi nơi.",
+     "card": {
+      "icon": "plant",
+      "title": "peanuts, squash, beans",
+      "sub": "into kitchens everywhere"
+     }
+    },
+    {
+     "id": "L057",
+     "mood": "bright",
+     "en": "And the turkey, a bird of Mexico and North America, reached Europe early. The English name comes from a mix-up. People confused it with birds brought by traders from the lands of Turkey.",
+     "vi": "Và gà tây, loài chim của Mexico và Bắc Mỹ, đến châu Âu từ rất sớm. Tên tiếng Anh của nó xuất phát từ một sự nhầm lẫn. Người ta lẫn nó với loài chim mà các thương nhân mang về từ vùng đất Thổ Nhĩ Kỳ."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "stage",
+   "set": "market",
+   "chapter_en": "8. A New Taste",
+   "chapter_vi": "8. Một hương vị mới",
+   "music": "bright",
+   "cast": [
+    {
+     "char": "market-woman",
+     "x": 0.4,
+     "scale": 0.4
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L059",
+     "text": "1544: FIRST WRITTEN MENTION IN EUROPE",
+     "style": "label"
+    },
+    {
+     "line": "L061",
+     "text": "PAPRIKA · CURRY · KIMCHI",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L058",
+     "mood": "bright",
+     "en": "Then there's flavor. Some of the most famous national dishes on Earth were built on ingredients from the Americas.",
+     "vi": "Rồi còn hương vị nữa. Một số món ăn quốc gia nổi tiếng nhất Trái Đất được xây dựng từ nguyên liệu châu Mỹ.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.44
+     }
+    },
+    {
+     "id": "L059",
+     "mood": "bright",
+     "en": "Tomatoes were first mentioned in a European book in 1544. For a long time, many Europeans grew them as a curiosity, and some suspected they were poisonous. Pizza with tomato sauce came much later.",
+     "vi": "Cà chua được nhắc đến lần đầu trong một cuốn sách châu Âu năm 1544. Suốt một thời gian dài, nhiều người châu Âu trồng nó cho lạ, và có người còn ngờ rằng nó có độc. Pizza với sốt cà chua ra đời muộn hơn rất nhiều.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L060",
+     "mood": "bright",
+     "en": "Chili peppers spread fastest of all. Within decades, they were in the cooking of India, Southeast Asia and China.",
+     "vi": "Ớt là thứ lan nhanh nhất. Chỉ trong vài chục năm, nó đã có mặt trong bếp của Ấn Độ, Đông Nam Á và Trung Quốc."
+    },
+    {
+     "id": "L061",
+     "mood": "bright",
+     "en": "Hungary turned them into paprika. Korea into the red spice of kimchi. Today it's hard to imagine Indian curry, Thai food, or Sichuan cooking without them.",
+     "vi": "Hungary biến nó thành bột ớt paprika. Hàn Quốc biến nó thành gia vị đỏ của kim chi. Ngày nay khó mà hình dung cà ri Ấn Độ, món Thái, hay ẩm thực Tứ Xuyên mà thiếu ớt."
+    },
+    {
+     "id": "L062",
+     "mood": "warm",
+     "en": "Chocolate came from cacao, a sacred drink of the Maya and the Aztecs. Europeans added sugar and made it a craze. Today, most of the world's cacao grows in West Africa.",
+     "vi": "Sô-cô-la đến từ ca cao, thức uống linh thiêng của người Maya và Aztec. Người châu Âu thêm đường và biến nó thành cơn sốt. Ngày nay, phần lớn ca cao của thế giới được trồng ở Tây Phi."
+    },
+    {
+     "id": "L063",
+     "mood": "calm",
+     "en": "And it worked the other way too. Coffee, first grown in Ethiopia and Arabia, is now mostly grown in the Americas. So are a huge share of the world's bananas.",
+     "vi": "Và chiều ngược lại cũng vậy. Cà phê, được trồng đầu tiên ở Ethiopia và bán đảo Ả Rập, giờ phần lớn được trồng ở châu Mỹ. Một phần rất lớn chuối của thế giới cũng vậy."
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "Even tobacco, from the Americas, became so valuable in colonial Virginia that people used it as money.",
+     "vi": "Ngay cả thuốc lá, từ châu Mỹ, cũng trở nên quý giá đến mức ở thuộc địa Virginia, người ta dùng nó làm tiền."
+    },
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "Vanilla, from Mexico, is now grown mostly in Madagascar and Indonesia. Rubber, from the Amazon, ended up on plantations in Southeast Asia. The plants went wherever they grew best, and wherever empires sent them.",
+     "vi": "Vani, từ Mexico, giờ chủ yếu được trồng ở Madagascar và Indonesia. Cao su, từ rừng Amazon, cuối cùng lại nằm trong các đồn điền ở Đông Nam Á. Cây trồng đi đến bất cứ nơi nào chúng mọc tốt nhất, và bất cứ nơi nào các đế quốc gửi chúng tới."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "stage",
+   "set": "harbor",
+   "chapter_en": "9. A Warning from Ireland",
+   "chapter_vi": "9. Bài học từ Ireland",
+   "music": "reflect",
+   "cast": [
+    {
+     "char": "irish-farmer",
+     "x": 0.42,
+     "scale": 0.42
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L068",
+     "text": "1845–1852",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "But depending on one new crop could be dangerous. The clearest example is Ireland.",
+     "vi": "Nhưng phụ thuộc vào một loại cây trồng mới có thể rất nguy hiểm. Ví dụ rõ ràng nhất là Ireland.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.46
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "By the 1840s, millions of poor Irish farmers lived almost entirely on potatoes. They grew a lot of food on a small plot, and kept people alive on land too poor for much else.",
+     "vi": "Đến những năm 1840, hàng triệu nông dân nghèo ở Ireland sống gần như hoàn toàn nhờ khoai tây. Khoai cho nhiều lương thực trên một mảnh đất nhỏ, và nuôi sống con người trên những vùng đất quá cằn cỗi để trồng thứ khác."
+    },
+    {
+     "id": "L068",
+     "mood": "grave",
+     "en": "Then in 1845, a potato disease, a blight probably carried from the Americas, destroyed the crop. And again, year after year.",
+     "vi": "Rồi năm 1845, một bệnh hại khoai tây, bệnh mốc sương có lẽ theo tàu từ châu Mỹ sang, phá hủy cả vụ mùa. Rồi lại thế, năm này qua năm khác."
+    },
+    {
+     "id": "L069",
+     "mood": "grave",
+     "en": "About a million people died, and about a million more emigrated, many of them to the United States. Government policy, and food still being exported from Ireland, made the famine far worse.",
+     "vi": "Khoảng một triệu người chết, và khoảng một triệu người khác di cư, nhiều người sang Hoa Kỳ. Chính sách của chính phủ, cùng việc lương thực vẫn được xuất khẩu khỏi Ireland, khiến nạn đói tồi tệ hơn rất nhiều.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "Historians still argue about how much blame belongs to the British government of the day. But most agree that a natural disaster became a human catastrophe because of the choices that were made.",
+     "vi": "Các nhà sử học vẫn còn tranh luận chính phủ Anh thời đó phải chịu bao nhiêu phần trách nhiệm. Nhưng phần lớn đồng ý rằng một thảm họa tự nhiên đã trở thành thảm kịch của con người vì những lựa chọn đã được đưa ra."
+    },
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "So the Columbian Exchange reached across centuries. A plant from the Andes helped shape the Irish American communities of Boston, New York and Chicago.",
+     "vi": "Vậy là Cuộc Trao đổi Columbus vươn qua nhiều thế kỷ. Một loài cây từ dãy Andes đã góp phần định hình cộng đồng người Mỹ gốc Ireland ở Boston, New York và Chicago."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "board",
+   "chapter_en": "10. Who Gained, Who Paid?",
+   "chapter_vi": "10. Ai được, ai mất?",
+   "music": "reflect",
+   "columns": [
+    "WHO GAINED",
+    "WHO PAID"
+   ],
+   "lines": [
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "So how should we judge the Columbian Exchange? Historians look at it from both sides.",
+     "vi": "Vậy nên đánh giá Cuộc Trao đổi Columbus thế nào? Các nhà sử học nhìn nó từ cả hai phía."
+    },
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "On one side, new crops helped feed a growing world. Many people living today exist, in a real sense, because their ancestors had potatoes, corn or cassava to eat.",
+     "vi": "Một mặt, những cây trồng mới giúp nuôi sống một thế giới ngày càng đông. Nhiều người đang sống hôm nay, theo một nghĩa thực tế, tồn tại được là nhờ tổ tiên họ có khoai tây, ngô hay khoai mì để ăn.",
+     "note": {
+      "col": 0,
+      "text": "A better-fed, growing world"
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "Europe gained the most. Land, silver, sugar and new foods poured in, and helped make Europe rich and powerful.",
+     "vi": "Châu Âu được lợi nhiều nhất. Đất đai, bạc, đường và thực phẩm mới đổ về, giúp châu Âu trở nên giàu mạnh.",
+     "note": {
+      "col": 0,
+      "text": "Europe: land, silver, sugar"
+     }
+    },
+    {
+     "id": "L075",
+     "mood": "grave",
+     "en": "On the other side, the costs fell on Native Americans, who lost most of their people and much of their land, and on the millions of Africans forced into slavery to work it.",
+     "vi": "Mặt khác, cái giá đổ lên đầu người bản địa châu Mỹ, những người mất phần lớn dân số và phần lớn đất đai, và lên hàng triệu người châu Phi bị bắt làm nô lệ để canh tác trên đó.",
+     "note": {
+      "col": 1,
+      "text": "Native Americans: people and land"
+     }
+    },
+    {
+     "id": "L076",
+     "mood": "warm",
+     "en": "Native peoples weren't only victims, though. They adapted, resisted, and took what was useful, like the horse, and their crops and knowledge fed the world.",
+     "vi": "Tuy vậy, người bản địa không chỉ là nạn nhân. Họ thích nghi, kháng cự, và tiếp nhận những gì hữu ích, như con ngựa, còn cây trồng và tri thức của họ đã nuôi sống cả thế giới.",
+     "note": {
+      "col": 0,
+      "text": "Native crops fed the world"
+     }
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "Both things are true at once. That's what makes 1492 so hard to sum up in a single word.",
+     "vi": "Cả hai điều cùng đúng một lúc. Đó là lý do năm 1492 thật khó tóm gọn trong một từ duy nhất.",
+     "note": {
+      "col": 1,
+      "text": "Africans: 12 million+ enslaved"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "closingcard",
+   "set": "fleet",
+   "music": "reflect",
+   "end_title": "THE COLUMBIAN EXCHANGE",
+   "next_en": "New stories every Tuesday and Friday",
+   "cast": [],
+   "lines": [
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "Three things to remember. After 1492, plants, animals, people and diseases crossed between the two halves of the world for the first time. The historian Alfred Crosby called it the Columbian Exchange.",
+     "vi": "Ba điều cần nhớ. Sau năm 1492, cây trồng, vật nuôi, con người và bệnh tật lần đầu tiên đi lại giữa hai nửa thế giới. Nhà sử học Alfred Crosby gọi đó là Cuộc Trao đổi Columbus."
+    },
+    {
+     "id": "L079",
+     "mood": "grave",
+     "en": "For Native Americans, it brought epidemics that killed most of their people. For Africa, it brought the Atlantic slave trade.",
+     "vi": "Với người bản địa châu Mỹ, nó mang đến những trận dịch giết chết phần lớn dân số của họ. Với châu Phi, nó mang đến nạn buôn bán nô lệ xuyên Đại Tây Dương."
+    },
+    {
+     "id": "L080",
+     "mood": "warm",
+     "en": "And for the whole world, it changed what we eat, from tomatoes in Italy to chili in Korea and corn in Africa. Next time you sit down to dinner, look at your plate. 1492 is probably on it.",
+     "vi": "Và với cả thế giới, nó thay đổi những gì chúng ta ăn, từ cà chua ở Ý đến ớt ở Hàn Quốc và ngô ở châu Phi. Lần tới khi ngồi vào bàn ăn, hãy nhìn đĩa của bạn. Có lẽ năm 1492 đang nằm trên đó."
+    },
+    {
+     "id": "L081",
+     "mood": "bright",
+     "en": "Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."
+    }
+   ]
+  }
+ ]
+}

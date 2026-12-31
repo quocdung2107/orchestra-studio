@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00070",
+ "handle": "comanche-rider",
+ "name": "Comanche horseman (1700s)",
+ "role": "Comanche man of the southern Plains",
+ "build": "average",
+ "skin": "#9C6844",
+ "notes": "Reconstruction of an 18th-century Comanche man: long braids, hide shirt, leggings. Not a specific person; no Plains feather bonnet.",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "headband",
+  "color": "rust",
+  "trim": "cream",
+  "feather": "ink"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "mantle",
+  "coat": "#C8A878",
+  "shirt": "#B89868",
+  "trim": "rust"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#B89868",
+  "shoes": "#8A6A4A",
+  "boot_trim": "rust",
+  "buckle": null
+ }
+}

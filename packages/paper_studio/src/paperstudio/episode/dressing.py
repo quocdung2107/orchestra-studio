@@ -1129,8 +1129,13 @@ def _taino_village(p, scene):
     for k, (x0, top, col) in enumerate(((-200, 430, "teal_grey"), (900, 380, "teal"), (1800, 450, "teal_grey"))):
         d.polygon([(x0, 760), (x0 + 600, top), (x0 + 1300, 760)], fill=_shade(c(col), 1.0 - 0.05 * k))
     d.rectangle([0, 740, WIDE, H], fill=_shade(c("teal"), 0.9))
-    for x in range(60, WIDE, 170):
-        _palm(d, x, 760, 190 + (x * 7) % 90, 20, _shade(c("teal_grey"), 0.85), _shade(c("teal"), 0.8))
+    for x in range(60, WIDE, 170):  # distant forest of palms: simple crowns, no fruit
+        hh = 170 + (x * 7) % 90
+        d.line([(x, 760), (x + 14, 760 - hh)], fill=_shade(c("teal_grey"), 0.85), width=10)
+        for a in range(0, 360, 45):
+            r = math.radians(a)
+            d.line([(x + 14, 760 - hh), (x + 14 + 70 * math.cos(r), 760 - hh + 30 * math.sin(r) + 22)],
+                   fill=_shade(c("teal"), 0.8), width=12)
     p.par.add(_sp(scene, im, 441), 0.15)
     im, d = _canvas()  # middle: houses and the caney
     d.polygon([(0, 820), (WIDE, 800), (WIDE, H), (0, H)], fill=(150, 152, 92, 255))
@@ -1151,9 +1156,17 @@ def _taino_village(p, scene):
     p.par.add(_sp(scene, im, 442), 0.5)
     im, d = _canvas()  # near: batey stones, conucos, hammock, cooking
     d.polygon([(0, GROUND - 70), (WIDE, GROUND - 80), (WIDE, H), (0, H)], fill=(196, 170, 118, 255))
-    for x in range(900, 1700, 60):  # stone slabs lining the batey
-        d.rounded_rectangle([x, GROUND - 100, x + 40, GROUND - 60], 8, fill=c("teal_grey"))
-        d.arc([x + 8, GROUND - 94, x + 32, GROUND - 70], 0, 360, fill=c("ink"), width=3)
+    for k, x in enumerate(range(900, 1700, 70)):  # upright stone slabs lining the batey, some carved
+        h = 70 + (k * 17) % 30
+        d.polygon([(x, GROUND - 60), (x + 6, GROUND - 60 - h), (x + 40, GROUND - 66 - h), (x + 48, GROUND - 60)],
+                  fill=_shade(c("teal_grey"), 1.1 - 0.06 * (k % 3)))
+        if k % 3 == 1:  # petroglyph face
+            cy = GROUND - 60 - h / 2
+            d.ellipse([x + 10, cy - 18, x + 38, cy + 14], outline=c("ink"), width=3)
+            d.ellipse([x + 14, cy - 10, x + 22, cy - 2], outline=c("ink"), width=2)
+            d.ellipse([x + 26, cy - 10, x + 34, cy - 2], outline=c("ink"), width=2)
+            d.ellipse([x + 19, cy + 3, x + 29, cy + 9], outline=c("ink"), width=2)
+            d.line([(x + 24, cy - 18), (x + 24, cy - 30)], fill=c("ink"), width=3)
     for x in (80, 300, 2260, 2470):  # conuco mounds of manioc
         d.chord([x - 110, GROUND - 90, x + 110, GROUND + 10], 180, 360, fill=(132, 96, 60, 255))
         _manioc(d, x, GROUND - 80, 110, c("bark"), PALM)
@@ -1307,9 +1320,11 @@ def _riverbank(p, scene):
         d.polygon([(0, GROUND - 120), (WIDE, GROUND - 140), (WIDE, GROUND - 100), (0, GROUND - 80)], fill=(120, 140, 70, 255))
         for x in (60, 330, 2300, 2520):
             _cottonwood(d, x, GROUND - 100, 640, c("bark"), PALM, rng)
-        for x in range(900, 1700, 24):  # plank landing with bales and barrels
-            d.line([(x, GROUND - 30), (x + 6, GROUND + 40)], fill=_shade(c("wood"), 0.85), width=4)
-        d.rectangle([880, GROUND - 40, 1720, GROUND + 40], outline=_shade(c("wood"), 0.7), width=6)
+        d.rectangle([880, GROUND - 40, 1720, GROUND + 40], fill=c("wood"))  # plank landing with bales and barrels
+        for x in range(900, 1720, 40):
+            d.line([(x, GROUND - 40), (x, GROUND + 40)], fill=_shade(c("wood"), 0.8), width=4)
+        for x in (900, 1300, 1700):
+            d.rectangle([x - 8, GROUND - 90, x + 8, GROUND + 40], fill=c("bark"))  # mooring posts
         for x in (1760, 1850):
             d.rounded_rectangle([x, GROUND - 120, x + 80, GROUND - 40], 14, fill=c("cream"))  # cotton bales
             for k in (0.3, 0.6):
@@ -1322,19 +1337,147 @@ def _riverbank(p, scene):
         for x in range(120, WIDE, 260):  # tents of a relief camp
             d.polygon([(x, GROUND - 60), (x + 90, GROUND - 200), (x + 180, GROUND - 60)], fill=c("cream"))
             d.line([(x + 90, GROUND - 200), (x + 90, GROUND - 60)], fill=_shade(c("cream"), 0.7), width=5)
-        for x in range(160, WIDE, 520):
-            for k in range(3):
-                d.rectangle([x + k * 30, GROUND - 230 - k * 20, x + k * 30 + 26, GROUND - 210 - k * 20], fill=_shade(c("cream"), 0.86))  # sandbags
         p.rain = None
     p.par.add(_sp(scene, im, 465, 0.3), 0.9)
     p.ambient.append(Birds(5, 466, (60, 70, 78, 255), y=(120, 360)))
+
+
+def _animal(im, kind, x, base, scale, col, cream, seed, flip=False):
+    """Paste a standing v2 paper animal (legs + body, uncut) with its feet on `base`, centred on x."""
+    from . import animals
+    from .kit import paste_clipped
+    body = animals.art(kind, col, cream, seed)
+    a = Image.new("RGBA", body.size, (0, 0, 0, 0))
+    for far in (True, False):
+        for hx, hy, ln, wd, f in animals.SPECS[kind]["legs"]:
+            if f == far:
+                leg, cc = animals.leg_image(kind, ln, wd, col, f)
+                paste_clipped(a, leg, round(hx - cc), round(hy - cc))
+    a.alpha_composite(body)
+    a = a.resize((int(a.width * scale), int(a.height * scale)), Image.LANCZOS)
+    if flip:
+        a = a.transpose(Image.FLIP_LEFT_RIGHT)
+    g = animals.SPECS[kind]["ground"] * scale
+    im.alpha_composite(a, (int(x - a.width / 2), int(base - g)))
+
+
+def _tipi(d, x, base, h, hide, paint, dark):
+    w = h * 0.62
+    d.polygon([(x - w / 2, base), (x, base - h), (x + w / 2, base)], fill=hide)
+    for k in (-1, 1):  # poles crossing at the top
+        d.line([(x, base - h), (x + k * 26, base - h - 60)], fill=dark, width=6)
+    d.line([(x - 6, base - h), (x - 30, base - h - 50)], fill=dark, width=5)
+    d.polygon([(x - w * 0.12, base), (x, base - h * 0.32), (x + w * 0.12, base)], fill=dark)  # door
+    for k, y in enumerate((0.62, 0.72)):  # painted bands with triangles
+        yy = base - h * (1 - y)
+        hw = w / 2 * y
+        d.line([(x - hw, yy), (x + hw, yy)], fill=paint, width=10)
+        if k == 1:
+            for j in range(-3, 4):
+                tx = x + j * hw / 4
+                d.polygon([(tx - 14, yy + 6), (tx, yy + 30), (tx + 14, yy + 6)], fill=paint)
+    d.ellipse([x - 20, base - h * 0.55, x + 20, base - h * 0.55 + 40], fill=paint)
+
+
+def _plains(p, scene):
+    """The Great Plains in the horse era: tall grass to the horizon, a bison herd far off, a camp of painted
+    tipis, horses grazing in the foreground, a meat drying rack."""
+    c, st = scene.c, scene.style
+    cream = c("cream")
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("parchment"), scene.bgst, seed=470)
+    d = ImageDraw.Draw(p.bg)
+    for cx, cy, r in ((420, 160, 130), (1500, 120, 160)):
+        d.ellipse([cx - r * 1.8, cy - r * 0.45, cx + r * 1.8, cy + r * 0.45], fill=c("cream"))
+    im, d = _canvas()
+    pts = [(x, 640 + 22 * math.sin(x / 300)) for x in range(0, WIDE + 1, 20)]
+    d.polygon(pts + [(WIDE, H), (0, H)], fill=(176, 166, 104, 255))
+    for k, x in enumerate(range(1400, 2400, 70)):  # distant bison herd
+        _animal(im, "bison", x + (k % 3) * 20, 670 + (k % 2) * 14, 0.16, c("bark"), cream, 471 + k, flip=k % 2 == 0)
+    p.par.add(_sp(scene, im, 472), 0.15)
+    im, d = _canvas()
+    d.polygon([(0, 760), (WIDE, 740), (WIDE, H), (0, H)], fill=(160, 150, 90, 255))
+    hide = (226, 208, 170, 255)
+    for x, h, paint in ((380, 330, c("rust")), (700, 380, c("sea_deep")), (1040, 320, c("mustard")), (1960, 360, c("rust"))):
+        _tipi(d, x, 790, h, hide, paint, c("bark"))
+    d.rectangle([1260, 640, 1270, 790], fill=c("bark"))  # drying rack
+    d.rectangle([1470, 640, 1480, 790], fill=c("bark"))
+    d.line([(1255, 650), (1485, 650)], fill=c("bark"), width=8)
+    for x in range(1290, 1470, 34):
+        d.rectangle([x, 652, x + 18, 720], fill=c("rust"))
+    p.par.add(_sp(scene, im, 473), 0.45)
+    im, d = _canvas()
+    d.polygon([(0, GROUND - 80), (WIDE, GROUND - 100), (WIDE, H), (0, H)], fill=(150, 140, 80, 255))
+    for x in range(0, WIDE, 18):  # grass blades
+        h = 40 + (x * 37) % 50
+        d.line([(x, GROUND - 60), (x + 8, GROUND - 60 - h)], fill=(120, 124, 64, 255), width=4)
+    for x, col, flip in ((300, "ochre", False), (1700, "bark", True), (2350, "cream", True)):
+        _animal(im, "horse", x, GROUND - 40, 1.05, c(col) if col != "cream" else (214, 200, 176, 255), cream, 474 + x, flip)
+    p.par.add(_sp(scene, im, 475, 0.3), 0.9)
+    p.ambient.append(Birds(4, 476, (60, 70, 78, 255), y=(120, 360)))
+
+
+def _stall(d, x, base, w, awning, goods, c):
+    d.rectangle([x, base - 170, x + w, base], fill=c("wood"))
+    d.rectangle([x, base - 180, x + w, base - 160], fill=_shade(c("wood"), 0.8))
+    for k in range(5):  # striped awning
+        d.polygon([(x - 20 + k * (w + 40) / 5, base - 380), (x - 20 + (k + 1) * (w + 40) / 5, base - 380),
+                   (x - 20 + (k + 1) * (w + 40) / 5, base - 320), (x - 20 + k * (w + 40) / 5, base - 320)],
+                  fill=awning if k % 2 == 0 else c("cream"))
+    for px in (x + 10, x + w - 20):
+        d.rectangle([px, base - 380, px + 10, base - 170], fill=c("bark"))
+    for k, (col, shape) in enumerate(goods):  # baskets of produce on the counter
+        bx = x + 30 + k * (w - 60) / max(1, len(goods) - 1 or 1) if len(goods) > 1 else x + w / 2
+        d.chord([bx - 50, base - 230, bx + 50, base - 150], 0, 180, fill=c("bark"))
+        for j in range(5):
+            ox, oy = (j - 2) * 16, -abs(j - 2) * 6
+            if shape == "round":
+                d.ellipse([bx + ox - 16, base - 214 + oy, bx + ox + 16, base - 182 + oy], fill=col)
+            elif shape == "long":  # chilies / corn
+                d.polygon([(bx + ox - 6, base - 230 + oy), (bx + ox + 8, base - 228 + oy), (bx + ox + 2, base - 184 + oy)], fill=col)
+            else:  # lumpy potatoes
+                d.ellipse([bx + ox - 18, base - 208 + oy, bx + ox + 18, base - 184 + oy], fill=col)
+
+
+def _market(p, scene):
+    """A European market square around 1600-1700: tall gabled houses, a church tower, market stalls with baskets
+    of the new foods (tomatoes, peppers, potatoes, maize) beside the old (cabbages, onions, bread)."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=480)
+    im, d = _canvas()
+    _steeple(d, 1300, 700, _shade(c("teal_grey"), 1.05), c("sea_deep"))
+    for k, x in enumerate(range(-40, WIDE, 230)):  # gabled town houses
+        h = 360 + (k * 53) % 120
+        col = (c("parchment"), _shade(c("ochre"), 1.05), c("cream"), _shade(c("rust"), 1.2))[k % 4]
+        d.rectangle([x, 760 - h, x + 220, 760], fill=col)
+        d.polygon([(x, 760 - h), (x + 110, 760 - h - 120), (x + 220, 760 - h)], fill=col)
+        d.line([(x - 10, 760 - h + 6), (x + 110, 760 - h - 126), (x + 230, 760 - h + 6)], fill=c("bark"), width=12)
+        for j in range(3):  # half-timbering
+            d.line([(x + 20 + j * 80, 760 - h), (x + 20 + j * 80, 760)], fill=c("bark"), width=6)
+        d.line([(x, 760 - h * 0.55), (x + 220, 760 - h * 0.55)], fill=c("bark"), width=6)
+        for j in range(2):
+            d.rectangle([x + 45 + j * 90, 760 - h * 0.85, x + 85 + j * 90, 760 - h * 0.65], fill=c("sea_deep"))
+    p.par.add(_sp(scene, im, 481), 0.3)
+    im, d = _canvas()
+    d.polygon([(0, GROUND - 120), (WIDE, GROUND - 120), (WIDE, H), (0, H)], fill=(186, 170, 140, 255))
+    for x in range(0, WIDE, 60):  # cobbles
+        for y in range(GROUND - 110, H, 40):
+            d.ellipse([x + (y // 40 % 2) * 30, y, x + (y // 40 % 2) * 30 + 46, y + 26], outline=_shade((186, 170, 140, 255), 0.85), width=3)
+    red, green, yel = (200, 70, 50, 255), (96, 124, 66, 255), (220, 180, 70, 255)
+    _stall(d, 120, GROUND - 60, 420, c("rust"), [(red, "round"), (red, "long"), (green, "round")], c)
+    _stall(d, 700, GROUND - 60, 420, c("sea_deep"), [((176, 140, 96, 255), "lump"), (yel, "long"), ((236, 224, 190, 255), "round")], c)
+    _stall(d, 1850, GROUND - 60, 460, c("mustard"), [((120, 70, 50, 255), "round"), (green, "round"), (red, "round")], c)
+    for x in (1400, 1470):
+        _barrel(d, x, GROUND - 60, 36, c("bark"), c("ink"))
+    _crate(d, 1560, GROUND - 60, 80, c("wood"))
+    p.par.add(_sp(scene, im, 482, 0.3), 0.9)
+    p.ambient.append(Birds(3, 483, (60, 70, 78, 255), y=(120, 300)))
 
 
 SETS = {"town": _town, "study": _study, "hall": _hall, "harbor": _harbor,
         "longhouses": _village, "lakeshore": _lakeshore, "council": _council,
         "farm": _farm, "museum": _museum,
         "norse_camp": _norse_camp, "greenland": _greenland, "voyage": _voyage,
-        "fleet": _fleet, "deck": _deck, "taino_village": _taino_village, "caribbean_beach": _caribbean_beach, "riverbank": _riverbank}
+        "fleet": _fleet, "deck": _deck, "taino_village": _taino_village, "caribbean_beach": _caribbean_beach, "riverbank": _riverbank, "plains": _plains, "market": _market}
 
 
 def paint_ships(p, fr, t, cam):

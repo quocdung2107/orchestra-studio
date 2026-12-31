@@ -1,0 +1,77 @@
+{
+ "title": "The Columbian Exchange: How 1492 Changed What the World Eats",
+ "title_vi": "Cuộc Trao đổi Columbus: Năm 1492 đã thay đổi bữa ăn của thế giới",
+ "hook": [
+  "Picture a market in Italy in 1491. No tomatoes. No potatoes in Ireland, no chili in India or Korea, no chocolate in Switzerland. And across the ocean, no horses on the Great Plains and no cattle in Texas.",
+  "After 1492, plants, animals, people and germs began crossing the Atlantic in both directions. We follow the pigs and sugarcane of 1493, the epidemics that killed most Native Americans, sugar and the Atlantic slave trade, the horse nations of the Plains (and the 2023 study that rewrote their story), the potato, corn and chili that fed and flavored the world, and Ireland's warning about depending on one crop."
+ ],
+ "hook_vi": [
+  "Hãy hình dung một khu chợ ở Ý năm 1491. Không có cà chua. Không có khoai tây ở Ireland, không có ớt ở Ấn Độ hay Hàn Quốc, không có sô-cô-la ở Thụy Sĩ. Còn bên kia đại dương, không có ngựa trên Đại Bình nguyên và không có bò ở Texas.",
+  "Sau năm 1492, cây trồng, vật nuôi, con người và mầm bệnh bắt đầu vượt Đại Tây Dương theo cả hai chiều. Video theo dấu đàn lợn và hom mía năm 1493, những trận dịch giết chết phần lớn người bản địa châu Mỹ, đường mía và nạn buôn bán nô lệ xuyên Đại Tây Dương, các dân tộc trên lưng ngựa ở Đại Bình nguyên (và nghiên cứu năm 2023 đã viết lại câu chuyện của họ), khoai tây, ngô và ớt đã nuôi sống và tạo hương vị cho thế giới, cùng bài học từ Ireland về việc phụ thuộc vào một loại cây."
+ ],
+ "sources": [
+  {
+   "label": "Nunn & Qian (2010), The Columbian Exchange: A History of Disease, Food, and Ideas, Journal of Economic Perspectives",
+   "url": "https://www.kellogg.northwestern.edu/faculty/qian/resources/NunnQianJEP.pdf"
+  },
+  {
+   "label": "Smithsonian Magazine: Alfred W. Crosby on the Columbian Exchange",
+   "url": "https://www.smithsonianmag.com/history/alfred-w-crosby-on-the-columbian-exchange-98116477/"
+  },
+  {
+   "label": "Smithsonian NMAI: Horse Nation, horses spread across the land",
+   "url": "https://americanindian.si.edu/exhibitions/horsenation/spread.html"
+  },
+  {
+   "label": "Smithsonian Magazine (2023): Native Americans spread horses through the West earlier than thought",
+   "url": "https://www.smithsonianmag.com/smart-news/native-americans-spread-horses-through-the-west-earlier-than-thought-180981912/"
+  }
+ ],
+ "note": "All characters in this episode are paper reconstructions of ordinary people, not specific individuals. Comanche dress is shown without the feather bonnets of later films.",
+ "note_vi": "Mọi nhân vật trong tập này là người thường được phỏng dựng bằng giấy, không phải cá nhân cụ thể. Trang phục Comanche được vẽ không có mũ lông vũ kiểu phim ảnh về sau.",
+ "tags": [
+  "Columbian Exchange",
+  "1492",
+  "Alfred Crosby",
+  "history of food",
+  "potato",
+  "tomato",
+  "chili peppers",
+  "smallpox",
+  "Atlantic slave trade",
+  "horses",
+  "Comanche",
+  "Irish famine",
+  "world history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#ColumbianExchange",
+  "#FoodHistory",
+  "#AmericanHistory"
+ ],
+ "thumbnail": {
+  "layout": "plate",
+  "frame_s": 30.0,
+  "char": "",
+  "bg": "sea_deep",
+  "tag": "BEFORE 1492",
+  "text": [
+   "NONE OF",
+   "THIS EXISTED",
+   "IN EUROPE"
+  ],
+  "accent_lines": [
+   1
+  ],
+  "accent": "mustard",
+  "icons": [
+   "tomato",
+   "potato",
+   "corn",
+   "chili"
+  ],
+  "size": 360
+ }
+}

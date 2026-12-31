@@ -6,6 +6,7 @@ Selected with "layout" in the youtube.json thumbnail block (default "classic", t
   document  a tilted parchment sheet with handwriting and signatures, a red stamp, the character cut out
   split     a sharp episode still on one side behind a torn edge, a solid paper slab with the hook
   evidence  a sharp still (map or object) under a pinned label card and a red circle
+  plate     a paper dinner plate piled with food icons beside the hook (food and everyday-life topics)
   banner    a full-bleed sharp still crossed by a tilted torn paper banner carrying the hook (places, maps)
   versus    two characters face to face across a torn diagonal between two paper colours (encounters)
 
@@ -370,4 +371,34 @@ def layout_banner(spec, frame, figs, style):
     return canvas
 
 
-LAYOUTS = {"cameo": layout_cameo, "document": layout_document, "split": layout_split, "evidence": layout_evidence, "versus": layout_versus, "banner": layout_banner}
+def layout_plate(spec, frame, figs, style):
+    from ..episode.inserts import icon_image
+    canvas = paper_bg(style, spec.get("bg", "rust"), 29)
+    rays(canvas, (W * 0.7, H * 0.52), _col(style, spec.get("ray", "mustard")), 22, 6, alpha=40)
+    r = round(H * 0.42)
+    cx, cy = round(W * 0.7), round(H * 0.54)
+    plate = Image.new("RGBA", (2 * r, 2 * r), (0, 0, 0, 0))
+    pd = ImageDraw.Draw(plate)
+    pd.ellipse([0, 0, 2 * r - 1, 2 * r - 1], fill=style.color("cream") + (255,))
+    pd.ellipse([r * 0.16, r * 0.16, r * 1.84, r * 1.84], outline=_col(style, "parchment") + (255,), width=26)
+    plate, _ = paper.paperize(plate, style, seed=31, shadow=True, roughness=0.4)
+    canvas.alpha_composite(plate, (cx - plate.width // 2, cy - plate.height // 2))
+    icons = spec.get("icons", ["tomato", "potato", "corn", "chili"])
+    n = len(icons)
+    for i, name in enumerate(icons):
+        a = math.radians(-90 + 360 * i / n + 20)
+        size = round(r * 0.78)
+        ic = icon_image(name, style, size)
+        ic = ic.rotate(-25 + 50 * (i % 2), expand=True, resample=Image.BICUBIC)
+        canvas.alpha_composite(ic, (round(cx + r * 0.42 * math.cos(a) - ic.width / 2), round(cy + r * 0.42 * math.sin(a) - ic.height / 2)))
+    y = 260
+    if spec.get("tag"):
+        y = tag_strip(canvas, spec["tag"], style, 180, y, spec.get("accent", "mustard"))
+    hook(canvas, spec, style, 180, y, round(W * 0.42), size0=spec.get("size", 400))
+    if spec.get("stamp"):
+        st = stamp(spec["stamp"], style, spec.get("stamp_size", 260), color=spec.get("stamp_color", "cream"), angle=-8)
+        canvas.alpha_composite(st, (200, round(H * 0.72)))
+    return canvas
+
+
+LAYOUTS = {"cameo": layout_cameo, "document": layout_document, "split": layout_split, "evidence": layout_evidence, "versus": layout_versus, "banner": layout_banner, "plate": layout_plate}

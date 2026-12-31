@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00071",
+ "handle": "market-woman",
+ "name": "Market woman (1600s Europe)",
+ "role": "seller of vegetables in a European town",
+ "build": "stout",
+ "skin": "#EAC09A",
+ "notes": "Reconstruction; not a specific person.",
+ "hair": {
+  "style": "bun",
+  "color": "#7A5A3A"
+ },
+ "headwear": {
+  "type": "mob_cap",
+  "color": "cream"
+ },
+ "face": {
+  "head_shape": "round",
+  "nose": "round",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": true
+ },
+ "outfit": {
+  "type": "dress",
+  "coat": "#46607A",
+  "bodice": "#46607A",
+  "shirt": "cream",
+  "skirt": "#7A3A2E",
+  "apron": "cream"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "cream",
+  "stockings": "cream",
+  "shoes": "ink",
+  "buckle": null
+ }
+}

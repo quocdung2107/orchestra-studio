@@ -1,0 +1,38 @@
+{
+ "id": "CHR-00072",
+ "handle": "irish-farmer",
+ "name": "Irish farmer (1840s)",
+ "role": "tenant farmer who lived on potatoes",
+ "build": "slim",
+ "skin": "#EEC6A4",
+ "notes": "Reconstruction of a poor Irish tenant farmer of the 1840s; not a specific person.",
+ "hair": {
+  "style": "crop",
+  "color": "#8A4A2A"
+ },
+ "headwear": {
+  "type": "brim_hat",
+  "color": "#4A4440"
+ },
+ "face": {
+  "head_shape": "long",
+  "nose": "straight",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": true,
+  "freckles": true
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#5A5A48",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "#6A6050",
+  "shoes": "bark",
+  "buckle": null
+ }
+}
