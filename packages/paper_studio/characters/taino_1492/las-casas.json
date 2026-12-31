@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00061",
+ "handle": "las-casas",
+ "name": "Bartolomé de las Casas",
+ "role": "Spanish settler turned Dominican friar and defender of Native rights",
+ "build": "slim",
+ "notes": "No portrait from life survives; follows the 16th-century posthumous portrait type (bald crown, white fringe, Dominican habit). Reconstruction.",
+ "skin": "#E2B892",
+ "hair": {
+  "style": "loose",
+  "color": "cream"
+ },
+ "headwear": {
+  "type": "none",
+  "color": "ink"
+ },
+ "face": {
+  "head_shape": "long",
+  "nose": "hook",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false,
+  "age": "old"
+ },
+ "outfit": {
+  "type": "habit",
+  "coat": "cream",
+  "cape": "ink",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "cream",
+  "stockings": "cream",
+  "shoes": "ink",
+  "buckle": null
+ }
+}

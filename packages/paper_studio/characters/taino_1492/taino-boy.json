@@ -1,0 +1,40 @@
+{
+ "id": "CHR-00059",
+ "handle": "taino-boy",
+ "name": "Lucayan boy",
+ "role": "boy of Guanahani",
+ "build": "slim",
+ "notes": "Reconstruction of a Lucayan Taíno boy; not a specific person.",
+ "skin": "#A06C48",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none",
+  "color": "ink"
+ },
+ "face": {
+  "head_shape": "round",
+  "nose": "round",
+  "eyes": "round",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": true,
+  "age": "child"
+ },
+ "outfit": {
+  "type": "taino",
+  "coat": "cream",
+  "trim": "teal",
+  "paint": "ink"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#A06C48",
+  "shoes": "#A06C48",
+  "boot_trim": "#A06C48",
+  "buckle": null
+ }
+}

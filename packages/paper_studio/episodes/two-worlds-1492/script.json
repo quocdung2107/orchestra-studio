@@ -1,0 +1,1150 @@
+{
+ "id": "EP-A07",
+ "slug": "two-worlds-1492",
+ "status": "draft 2027-01-01, fact-checked (FACT_CHECK.md)",
+ "title_en": "1492: Two Worlds Meet",
+ "subtitle_en": "The Taíno and the Spanish",
+ "title_vi": "1492: Hai thế giới gặp nhau",
+ "subtitle_vi": "Người Taíno và người Tây Ban Nha",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "reflect": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "map_details": "water",
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "caribbean_beach",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "taino-boy",
+     "x": 0.4,
+     "scale": 0.3
+    },
+    {
+     "char": "taino-woman",
+     "x": 0.6,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "GUANAHANI · OCTOBER 12, 1492",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "Early morning, the twelfth of October, 1492. On a small island in what we now call the Bahamas, people walk down to the beach to look at something they've never seen.",
+     "vi": "Sáng sớm ngày mười hai tháng Mười năm 1492. Trên một hòn đảo nhỏ ở vùng mà nay ta gọi là Bahamas, người dân bước xuống bãi biển để nhìn một thứ họ chưa từng thấy.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.44
+     }
+    },
+    {
+     "id": "L002",
+     "mood": "hushed",
+     "en": "Three enormous canoes, with white cloth hanging from tall poles, sitting just past the reef.",
+     "vi": "Ba chiếc xuồng khổng lồ, với những tấm vải trắng treo trên những cây sào cao, nằm ngay bên ngoài rạn san hô.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L003",
+     "mood": "calm",
+     "en": "The island is called Guanahani. The people on the beach are Lucayans, part of a larger family of Caribbean peoples we now call the Taíno.",
+     "vi": "Hòn đảo tên là Guanahani. Những người trên bãi biển là người Lucayan, thuộc một đại gia đình các dân tộc vùng Caribe mà nay ta gọi là người Taíno."
+    },
+    {
+     "id": "L004",
+     "mood": "calm",
+     "en": "Most stories of 1492 start on the ships. This time, let's start on the beach. Who were these people, what happened when the two worlds met, and why does the story of the Taíno still matter today?",
+     "vi": "Phần lớn câu chuyện về năm 1492 bắt đầu trên những con tàu. Lần này, hãy bắt đầu trên bãi biển. Những người này là ai, chuyện gì đã xảy ra khi hai thế giới gặp nhau, và vì sao câu chuyện của người Taíno vẫn còn quan trọng hôm nay?"
+    },
+    {
+     "id": "L005",
+     "mood": "calm",
+     "en": "One thing to know first. The Taíno didn't write. So most of what we know comes from Spanish writers, who had their own reasons and blind spots, and from archaeology. We'll try to keep both in view.",
+     "vi": "Một điều cần biết trước. Người Taíno không có chữ viết. Nên phần lớn những gì ta biết đến từ các tác giả Tây Ban Nha, những người có lý do và điểm mù riêng, và từ khảo cổ học. Chúng ta sẽ cố nhìn cả hai."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "taino_village",
+   "music": "theme",
+   "title_en": "1492: Two Worlds Meet",
+   "subtitle_en": "The Taíno and the Spanish",
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "bright",
+     "en": "1492. Two worlds meet.",
+     "vi": "Năm 1492. Hai thế giới gặp nhau."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "cards",
+   "bg": "teal",
+   "chapter_en": "1. Island People",
+   "chapter_vi": "1. Người của những hòn đảo",
+   "music": "discovery",
+   "heading": "WHO WERE THE TAÍNO?",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "People had been living in the Caribbean islands for thousands of years before 1492.",
+     "vi": "Con người đã sống trên các đảo Caribe hàng nghìn năm trước năm 1492."
+    },
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "The ancestors of the Taíno came later, from South America, along the Orinoco River in what is now Venezuela. They paddled north from island to island, and reached Hispaniola, the island of Haiti and the Dominican Republic, by around 250 BC.",
+     "vi": "Tổ tiên người Taíno đến sau, từ Nam Mỹ, dọc theo sông Orinoco ở vùng nay là Venezuela. Họ chèo thuyền lên phía bắc từ đảo này sang đảo khác, và đến Hispaniola, hòn đảo của Haiti và Cộng hòa Dominica, vào khoảng năm 250 trước Công nguyên.",
+     "card": {
+      "icon": "boat",
+      "title": "from South America",
+      "sub": "by canoe, island to island"
+     }
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "Over many centuries their way of life grew and changed. By about 1200, archaeologists see bigger villages, more intensive farming, and the art and ceremonies we call Taíno.",
+     "vi": "Qua nhiều thế kỷ, lối sống của họ lớn lên và đổi khác. Đến khoảng năm 1200, các nhà khảo cổ thấy những ngôi làng lớn hơn, nông nghiệp thâm canh hơn, cùng nghệ thuật và nghi lễ mà ta gọi là Taíno.",
+     "card": {
+      "icon": "calendar",
+      "title": "about AD 1200",
+      "sub": "the Taíno way of life takes shape"
+     }
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "By 1492 they lived across the Greater Antilles, Cuba, Jamaica, Hispaniola and Puerto Rico, and in the Bahamas, where they were called Lucayans.",
+     "vi": "Đến năm 1492, họ sống khắp quần đảo Đại Antilles, gồm Cuba, Jamaica, Hispaniola và Puerto Rico, và cả Bahamas, nơi họ được gọi là người Lucayan.",
+     "card": {
+      "icon": "globe",
+      "title": "many islands",
+      "sub": "Cuba, Jamaica, Hispaniola, Puerto Rico, Bahamas"
+     }
+    },
+    {
+     "id": "L011",
+     "mood": "calm",
+     "en": "They weren't one single nation. They spoke related languages and shared a lot of culture, but each island, and each region, had its own leaders.",
+     "vi": "Họ không phải là một quốc gia duy nhất. Họ nói những ngôn ngữ gần nhau và có nhiều nét văn hóa chung, nhưng mỗi hòn đảo, mỗi vùng, có thủ lĩnh riêng."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "stage",
+   "set": "taino_village",
+   "chapter_en": "2. A Taíno Village",
+   "chapter_vi": "2. Một ngôi làng Taíno",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "taino-woman",
+     "x": 0.34,
+     "scale": 0.4
+    },
+    {
+     "char": "guacanagari",
+     "x": 0.62,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L014",
+     "kind": "icons",
+     "title": "IN THE CONUCO",
+     "items": [
+      {
+       "icon": "plant",
+       "label": "manioc"
+      },
+      {
+       "icon": "plant",
+       "label": "sweet potato"
+      },
+      {
+       "icon": "plant",
+       "label": "corn, beans, squash"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L012",
+     "mood": "warm",
+     "en": "Picture a Taíno village on Hispaniola. The Taíno called a village a yucayeque.",
+     "vi": "Hãy hình dung một ngôi làng Taíno trên đảo Hispaniola. Người Taíno gọi làng là yucayeque.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.38
+     }
+    },
+    {
+     "id": "L013",
+     "mood": "warm",
+     "en": "Round houses, called bohíos, with walls of cane and tall roofs of palm thatch. The chief's house, the caney, was bigger and rectangular, facing an open plaza.",
+     "vi": "Những ngôi nhà tròn, gọi là bohío, tường bằng cây sậy và mái lá cọ cao vút. Nhà của tù trưởng, gọi là caney, to hơn và hình chữ nhật, nhìn ra một quảng trường."
+    },
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "Around the village were fields of raised mounds, called conucos. The loose soil drained well, and the main crop was manioc, also called cassava, a root that could feed a lot of people.",
+     "vi": "Quanh làng là những ruộng gò đất đắp cao, gọi là conuco. Đất tơi thoát nước tốt, và cây trồng chính là khoai mì, còn gọi là sắn, một loại củ có thể nuôi sống rất nhiều người.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "Raw manioc can be poisonous, so it was grated, squeezed and baked into flat cassava bread on a clay griddle. Bread like that could keep for months.",
+     "vi": "Khoai mì sống có thể có độc, nên người ta nạo, vắt kiệt nước rồi nướng thành bánh sắn dẹt trên một chiếc chảo đất nung. Bánh như vậy có thể để được hàng tháng."
+    },
+    {
+     "id": "L016",
+     "mood": "warm",
+     "en": "They grew sweet potatoes, corn, beans, peppers and cotton. They fished from dugout canoes, some big enough to carry dozens of paddlers between islands.",
+     "vi": "Họ trồng khoai lang, ngô, đậu, ớt và bông. Họ đánh cá bằng những chiếc xuồng độc mộc, có chiếc đủ lớn chở hàng chục tay chèo đi giữa các đảo."
+    },
+    {
+     "id": "L017",
+     "mood": "bright",
+     "en": "And they slept in hammocks, woven from cotton. Spanish sailors had never seen one. Within a few decades, sailors everywhere were using them.",
+     "vi": "Và họ ngủ trên võng, dệt từ bông. Thủy thủ Tây Ban Nha chưa từng thấy chiếc võng nào. Chỉ vài chục năm sau, thủy thủ khắp nơi đều dùng võng.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L018",
+     "mood": "bright",
+     "en": "In the plaza they played batú, a ball game with a heavy rubber ball, hit with the hips, shoulders and head, but never the hands.",
+     "vi": "Trên quảng trường, họ chơi batú, một trò chơi bóng với quả bóng cao su nặng, đánh bằng hông, vai và đầu, nhưng không bao giờ bằng tay."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "stage",
+   "set": "taino_village",
+   "chapter_en": "3. Chiefs and Spirits",
+   "chapter_vi": "3. Tù trưởng và thần linh",
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "guacanagari",
+     "x": 0.36,
+     "scale": 0.42
+    },
+    {
+     "char": "behique",
+     "x": 0.64,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L020",
+     "text": "AT LEAST 5 CHIEFDOMS ON HISPANIOLA",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "Each village had a leader, a cacique. And caciques answered to more powerful caciques above them.",
+     "vi": "Mỗi làng có một thủ lĩnh, gọi là cacique. Và các cacique lại chịu sự lãnh đạo của những cacique quyền lực hơn.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "On Hispaniola there were at least five large chiefdoms. Each one, according to the Florida Museum of Natural History, included somewhere between seventy and a hundred communities.",
+     "vi": "Trên đảo Hispaniola có ít nhất năm vương quốc tù trưởng lớn. Theo Bảo tàng Lịch sử Tự nhiên Florida, mỗi vương quốc gồm khoảng bảy mươi đến một trăm cộng đồng."
+    },
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "Women could be caciques too. And noble rank often passed through the mother's family, not the father's.",
+     "vi": "Phụ nữ cũng có thể làm cacique. Và tước vị quý tộc thường được truyền qua dòng họ mẹ, chứ không phải dòng họ cha."
+    },
+    {
+     "id": "L022",
+     "mood": "calm",
+     "en": "Below the caciques were nobles, called nitaínos, and ordinary people, called naborías. And there were the behiques, healers and priests, who spoke with the spirit world.",
+     "vi": "Dưới các cacique là quý tộc, gọi là nitaíno, và dân thường, gọi là naboría. Còn có các behique, thầy chữa bệnh kiêm thầy cúng, những người nói chuyện với thế giới thần linh.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L023",
+     "mood": "hushed",
+     "en": "Spirits lived in objects called cemís, carved from stone, wood or bone, or woven from cotton. A cemí could hold the spirit of an ancestor, or a force of nature.",
+     "vi": "Thần linh ngự trong những vật gọi là cemí, chạm từ đá, gỗ hay xương, hoặc dệt từ bông. Một cemí có thể chứa linh hồn tổ tiên, hay một sức mạnh của tự nhiên."
+    },
+    {
+     "id": "L024",
+     "mood": "bright",
+     "en": "One of those forces was a storm spirit. The Taíno word for the great storms was huracán. That's where our word hurricane comes from.",
+     "vi": "Một trong những sức mạnh ấy là thần bão. Từ của người Taíno chỉ những cơn bão lớn là huracán. Từ hurricane trong tiếng Anh bắt nguồn từ đó."
+    },
+    {
+     "id": "L025",
+     "mood": "warm",
+     "en": "And at important gatherings, people sang and danced areítos, long songs that carried history, family lines and stories from one generation to the next.",
+     "vi": "Và trong những buổi tụ họp quan trọng, người ta hát và múa areíto, những bài ca dài lưu giữ lịch sử, gia phả và chuyện kể từ đời này sang đời khác."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "caribbean_beach",
+   "chapter_en": "4. First Contact",
+   "chapter_vi": "4. Lần gặp đầu tiên",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "columbus",
+     "x": 0.34,
+     "scale": 0.42
+    },
+    {
+     "char": "taino-man",
+     "x": 0.64,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "lines": [
+    {
+     "id": "L026",
+     "mood": "calm",
+     "en": "Back to the beach on October 12th. Columbus and his captains row ashore with the royal banners, and claim the island for Spain. The people watching have no idea what that ceremony means.",
+     "vi": "Trở lại bãi biển ngày 12 tháng Mười. Columbus và các thuyền trưởng chèo vào bờ cùng cờ hiệu hoàng gia, và tuyên bố hòn đảo thuộc về Tây Ban Nha. Những người đứng xem không hề biết nghi thức ấy có nghĩa gì.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L027",
+     "mood": "calm",
+     "en": "Columbus renamed the island San Salvador. Its people already had a name for it, of course.",
+     "vi": "Columbus đặt lại tên hòn đảo là San Salvador. Tất nhiên người dân ở đó đã có tên cho nó từ lâu."
+    },
+    {
+     "id": "L028",
+     "mood": "warm",
+     "en": "According to his log, the meeting was friendly. The Spanish gave red caps and glass beads. The Lucayans brought parrots, balls of cotton thread and spears, and traded freely.",
+     "vi": "Theo nhật ký của ông, cuộc gặp diễn ra thân thiện. Người Tây Ban Nha tặng mũ đỏ và hạt cườm thủy tinh. Người Lucayan mang đến vẹt, cuộn chỉ bông và giáo, và trao đổi một cách thoải mái.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L029",
+     "mood": "grave",
+     "en": "But in the same entry, Columbus also wrote that they would make good servants, and that they could easily be made Christians.",
+     "vi": "Nhưng cũng trong trang nhật ký ấy, Columbus viết rằng họ sẽ là những người hầu tốt, và có thể dễ dàng cải đạo theo Kitô giáo."
+    },
+    {
+     "id": "L030",
+     "mood": "grave",
+     "en": "Two days later he wrote that he could conquer all of them with fifty men, and govern them as he pleased.",
+     "vi": "Hai ngày sau, ông viết rằng chỉ với năm mươi người, ông có thể chinh phục tất cả họ, và cai trị họ tùy ý mình."
+    },
+    {
+     "id": "L031",
+     "mood": "grave",
+     "en": "He also took several men from the island on board, to learn Spanish and act as guides. They had not been asked.",
+     "vi": "Ông còn bắt vài người đàn ông trên đảo lên tàu, để học tiếng Tây Ban Nha và làm người dẫn đường. Không ai hỏi ý họ."
+    },
+    {
+     "id": "L032",
+     "mood": "tense",
+     "en": "And there was one thing Columbus kept asking about, island after island. Gold. He'd noticed small gold ornaments in people's noses, and he wanted to know where it came from.",
+     "vi": "Và có một thứ Columbus cứ hỏi mãi, hết đảo này đến đảo khác. Vàng. Ông để ý thấy những món trang sức nhỏ bằng vàng trên mũi người dân, và ông muốn biết nó đến từ đâu."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "mapscene",
+   "center": [
+    -75,
+    21.5
+   ],
+   "zoom": 4.2,
+   "music": "journey",
+   "chapter_en": "5. Island to Island",
+   "chapter_vi": "5. Từ đảo này sang đảo khác",
+   "lines": [
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "Here's where they went next.",
+     "vi": "Đây là nơi họ đi tiếp."
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "From Guanahani, the Lucayan guides led the ships south through the Bahamas.",
+     "vi": "Từ Guanahani, những người dẫn đường Lucayan đưa đoàn tàu xuống phía nam qua quần đảo Bahamas.",
+     "pin": [
+      "Guanahani",
+      -74.5,
+      24.05
+     ]
+    },
+    {
+     "id": "L035",
+     "mood": "calm",
+     "en": "On October 28th they reached Cuba. Columbus was sure it was part of Asia, and sent men inland to look for the court of the Great Khan.",
+     "vi": "Ngày 28 tháng Mười, họ đến Cuba. Columbus tin chắc đó là một phần của châu Á, và cử người vào sâu trong đất liền để tìm triều đình của Đại Hãn.",
+     "pin": [
+      "Cuba",
+      -77.9,
+      21.5
+     ],
+     "route": [
+      [
+       -74.5,
+       24.05
+      ],
+      [
+       -75.5,
+       22.8
+      ],
+      [
+       -76.3,
+       21.2
+      ]
+     ]
+    },
+    {
+     "id": "L036",
+     "mood": "bright",
+     "en": "They found villages and fields, and people smoking rolled leaves, the first Europeans to see tobacco.",
+     "vi": "Họ chỉ thấy làng mạc và ruộng đồng, và những người hút lá cuộn tròn, những người châu Âu đầu tiên nhìn thấy thuốc lá."
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "Then, in early December, they crossed to a big mountainous island. Columbus called it La Española, the Spanish island. We call it Hispaniola.",
+     "vi": "Rồi đầu tháng Mười Hai, họ vượt sang một hòn đảo lớn nhiều núi. Columbus gọi nó là La Española, hòn đảo Tây Ban Nha. Ta gọi nó là Hispaniola.",
+     "pin": [
+      "Hispaniola",
+      -71.2,
+      19.0
+     ],
+     "route": [
+      [
+       -76.3,
+       21.2
+      ],
+      [
+       -74.5,
+       20.3
+      ],
+      [
+       -72.8,
+       19.95
+      ]
+     ]
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "This is where the real story of the encounter would play out. Of all the Taíno islands, it had the most people and the most powerful chiefs.",
+     "vi": "Đây là nơi câu chuyện thật sự của cuộc gặp gỡ sẽ diễn ra. Trong mọi hòn đảo của người Taíno, đây là đảo đông dân nhất và có những tù trưởng quyền lực nhất."
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "stage",
+   "set": "taino_village",
+   "chapter_en": "6. Guacanagarí",
+   "chapter_vi": "6. Guacanagarí",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "guacanagari",
+     "x": 0.36,
+     "scale": 0.42
+    },
+    {
+     "char": "columbus",
+     "x": 0.64,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L040",
+     "text": "CHRISTMAS EVE, 1492",
+     "style": "label"
+    },
+    {
+     "line": "L044",
+     "text": "LA NAVIDAD: 39 MEN",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L039",
+     "mood": "warm",
+     "en": "On the north coast of Hispaniola lived a cacique named Guacanagarí. He sent gifts, and invited Columbus to visit.",
+     "vi": "Trên bờ biển phía bắc Hispaniola có một cacique tên là Guacanagarí. Ông gửi quà, và mời Columbus đến thăm.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L040",
+     "mood": "tense",
+     "en": "Then, on Christmas Eve, the Santa María ran onto a reef near his town and couldn't be saved.",
+     "vi": "Rồi đêm Giáng sinh, tàu Santa María mắc cạn trên một rạn san hô gần làng ông và không thể cứu được."
+    },
+    {
+     "id": "L041",
+     "mood": "warm",
+     "en": "According to Columbus's log, Guacanagarí was so upset that he wept. He sent his people out in canoes to help unload the ship, and had everything guarded. Columbus wrote that not so much as a lace was taken.",
+     "vi": "Theo nhật ký của Columbus, Guacanagarí buồn đến mức bật khóc. Ông cho người của mình chèo xuồng ra giúp dỡ hàng khỏi tàu, và cho canh giữ mọi thứ. Columbus viết rằng không mất dù chỉ một sợi dây buộc.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L042",
+     "mood": "calm",
+     "en": "Why help? We only have the Spanish side. But Guacanagarí had powerful rivals on the island, and strange allies with thunder sticks may have looked useful.",
+     "vi": "Vì sao lại giúp? Ta chỉ có lời kể của phía Tây Ban Nha. Nhưng Guacanagarí có những đối thủ hùng mạnh trên đảo, và những đồng minh lạ lùng cầm gậy sấm có lẽ trông rất hữu ích."
+    },
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "Archaeologists from the Florida Museum have excavated a large Taíno town site in Haiti, called En Bas Saline, that many think was Guacanagarí's town. It was lived in for about three hundred years.",
+     "vi": "Các nhà khảo cổ của Bảo tàng Florida đã khai quật một địa điểm làng Taíno lớn ở Haiti, tên là En Bas Saline, mà nhiều người cho là làng của Guacanagarí. Nơi đó có người ở suốt khoảng ba trăm năm."
+    },
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "With timber from the wreck, the Spanish built a small fort, and called it La Navidad, Christmas. Thirty-nine men stayed behind. Columbus sailed home to Spain with news, some gold, parrots, and several Taíno people.",
+     "vi": "Với gỗ từ xác tàu, người Tây Ban Nha dựng một pháo đài nhỏ, đặt tên là La Navidad, nghĩa là Giáng sinh. Ba mươi chín người ở lại. Columbus về Tây Ban Nha mang theo tin tức, một ít vàng, vẹt, và vài người Taíno.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "timeline",
+   "chapter_en": "7. The Second Voyage",
+   "chapter_vi": "7. Chuyến đi thứ hai",
+   "music": "tension",
+   "heading": "1493–1500",
+   "lines": [
+    {
+     "id": "L045",
+     "mood": "tense",
+     "en": "In Spain, the news caused a sensation. And in late 1493 Columbus came back, this time with seventeen ships and more than a thousand men, plus horses, pigs, cattle and sugarcane. This was not a visit. It was a colony.",
+     "vi": "Ở Tây Ban Nha, tin tức gây chấn động. Cuối năm 1493, Columbus quay lại, lần này với mười bảy con tàu và hơn một nghìn người, cùng ngựa, lợn, bò và mía. Đây không phải chuyến thăm. Đây là một thuộc địa.",
+     "year": "1493"
+    },
+    {
+     "id": "L046",
+     "mood": "grave",
+     "en": "At La Navidad, they found the fort burned and all thirty-nine men dead. Guacanagarí said some had died fighting each other, and the rest were killed when a rival cacique, Caonabo, attacked, because the Spanish had been taking women and gold.",
+     "vi": "Ở La Navidad, họ thấy pháo đài bị đốt và cả ba mươi chín người đã chết. Guacanagarí nói một số người chết vì đánh nhau, số còn lại bị giết khi một cacique đối địch, Caonabo, tấn công, vì người Tây Ban Nha đã cướp phụ nữ và vàng.",
+     "year": "1493"
+    },
+    {
+     "id": "L047",
+     "mood": "calm",
+     "en": "The Spanish founded a new town, La Isabela, further east. It struggled from the start, with sickness, hunger and quarrels among the settlers.",
+     "vi": "Người Tây Ban Nha lập một thị trấn mới, La Isabela, xa hơn về phía đông. Ngay từ đầu nó đã chật vật vì bệnh tật, đói kém và những cuộc cãi vã giữa những người định cư.",
+     "year": "1494"
+    },
+    {
+     "id": "L048",
+     "mood": "grave",
+     "en": "Soon came fighting. And after the Taíno lost a major battle in 1495, Columbus imposed a tribute. In the gold regions, every Taíno over fourteen had to hand over a small bell full of gold dust every three months.",
+     "vi": "Rồi chiến sự nổ ra. Sau khi người Taíno thua một trận lớn năm 1495, Columbus áp đặt cống nạp. Ở những vùng có vàng, mỗi người Taíno trên mười bốn tuổi phải nộp đầy một chiếc chuông nhỏ bột vàng mỗi ba tháng.",
+     "year": "1495"
+    },
+    {
+     "id": "L049",
+     "mood": "grave",
+     "en": "There wasn't that much gold in the rivers. People who couldn't pay were punished. Many fled to the mountains, and their fields went untended.",
+     "vi": "Sông suối không có nhiều vàng đến thế. Ai không nộp đủ thì bị trừng phạt. Nhiều người bỏ trốn lên núi, và ruộng nương bị bỏ hoang.",
+     "year": "1495"
+    },
+    {
+     "id": "L050",
+     "mood": "grave",
+     "en": "Columbus also shipped hundreds of Taíno captives to Spain to be sold as slaves. Many died on the voyage. Queen Isabella questioned whether it was lawful, and in 1500 ordered some of them sent home.",
+     "vi": "Columbus còn chở hàng trăm người Taíno bị bắt về Tây Ban Nha để bán làm nô lệ. Nhiều người chết trên đường đi. Nữ hoàng Isabella đặt câu hỏi liệu việc đó có hợp pháp không, và năm 1500 đã ra lệnh đưa một số người trở về.",
+     "year": "1495"
+    },
+    {
+     "id": "L051",
+     "mood": "calm",
+     "en": "That same year, a royal investigator arrived, arrested Columbus over his harsh rule of the colony, Spanish settlers included, and sent him back to Spain in chains. He was freed, but he never governed Hispaniola again.",
+     "vi": "Cùng năm đó, một quan điều tra của hoàng gia đến nơi, bắt giữ Columbus vì cách cai trị hà khắc của ông ở thuộc địa, kể cả với người Tây Ban Nha, và giải ông về nước trong xiềng xích. Ông được thả, nhưng không bao giờ cai quản Hispaniola nữa.",
+     "year": "1500"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "stage",
+   "set": "taino_village",
+   "chapter_en": "8. Anacaona",
+   "chapter_vi": "8. Anacaona",
+   "music": "reflect",
+   "cast": [
+    {
+     "char": "anacaona",
+     "x": 0.38,
+     "scale": 0.4
+    },
+    {
+     "char": "spanish-soldier",
+     "x": 0.66,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L056",
+     "text": "JARAGUA, 1503",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L052",
+     "mood": "warm",
+     "en": "Now meet one of the most remarkable people of these years. Anacaona.",
+     "vi": "Giờ hãy gặp một trong những con người đáng chú ý nhất của những năm ấy. Anacaona.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "She was the sister of the cacique of Jaragua, in the southwest of Hispaniola, and the wife of Caonabo, the chief blamed for La Navidad.",
+     "vi": "Bà là em gái của cacique xứ Jaragua, ở tây nam Hispaniola, và là vợ của Caonabo, vị tù trưởng bị quy trách nhiệm về vụ La Navidad."
+    },
+    {
+     "id": "L054",
+     "mood": "warm",
+     "en": "Spanish writers described her as wise, respected, and a composer of areítos, the great songs. When her brother died, she ruled Jaragua herself.",
+     "vi": "Các tác giả Tây Ban Nha mô tả bà là người khôn ngoan, được kính trọng, và là người sáng tác areíto, những bài ca lớn. Khi anh trai qua đời, bà tự mình cai quản Jaragua.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "In 1502 a new governor arrived, Nicolás de Ovando, with thousands of settlers. Jaragua was one of the last independent chiefdoms.",
+     "vi": "Năm 1502, một thống đốc mới đến, Nicolás de Ovando, cùng hàng nghìn người định cư. Jaragua là một trong những vương quốc tù trưởng độc lập cuối cùng."
+    },
+    {
+     "id": "L056",
+     "mood": "grave",
+     "en": "In 1503 Ovando visited Jaragua with hundreds of soldiers. Anacaona welcomed them, and gathered her caciques. Then, at a signal, the soldiers attacked.",
+     "vi": "Năm 1503, Ovando đến Jaragua cùng hàng trăm binh lính. Anacaona đón tiếp họ, và triệu tập các cacique của mình. Rồi, theo một hiệu lệnh, binh lính tấn công.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.6
+     }
+    },
+    {
+     "id": "L057",
+     "mood": "grave",
+     "en": "According to Bartolomé de las Casas, who was on the island at the time, dozens of caciques were trapped in a house and burned. Anacaona was taken prisoner and later executed.",
+     "vi": "Theo Bartolomé de las Casas, người đang ở trên đảo lúc ấy, hàng chục cacique bị nhốt trong một ngôi nhà rồi bị thiêu. Anacaona bị bắt và sau đó bị hành quyết."
+    },
+    {
+     "id": "L058",
+     "mood": "reflect",
+     "en": "Ovando claimed he was stopping a plot against the Spanish. Most historians see it as a massacre. Today, Anacaona is remembered across the Caribbean, in songs, schools and statues.",
+     "vi": "Ovando nói rằng ông đang ngăn chặn một âm mưu chống lại người Tây Ban Nha. Phần lớn các nhà sử học coi đó là một cuộc thảm sát. Ngày nay, Anacaona được tưởng nhớ khắp vùng Caribe, trong những bài hát, trường học và tượng đài."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "board",
+   "chapter_en": "9. How Many?",
+   "chapter_vi": "9. Bao nhiêu người?",
+   "music": "mystery",
+   "columns": [
+    "HOW MANY IN 1492?",
+    "WHAT THE RECORDS SHOW"
+   ],
+   "lines": [
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "So how many Taíno were there? This is one of the most argued-about numbers in history.",
+     "vi": "Vậy có bao nhiêu người Taíno? Đây là một trong những con số bị tranh cãi nhiều nhất trong lịch sử."
+    },
+    {
+     "id": "L060",
+     "mood": "calm",
+     "en": "Las Casas claimed there had been more than three million people on Hispaniola alone. Most historians today think that's far too high.",
+     "vi": "Las Casas cho rằng riêng đảo Hispaniola đã có hơn ba triệu người. Phần lớn các nhà sử học ngày nay cho rằng con số đó quá cao.",
+     "note": {
+      "col": 0,
+      "text": "Las Casas: over 3 million"
+     }
+    },
+    {
+     "id": "L061",
+     "mood": "calm",
+     "en": "Modern estimates for Hispaniola have ranged from about a hundred thousand to over a million. The Florida Museum notes the size of the villages points toward the higher end.",
+     "vi": "Các ước tính hiện đại cho Hispaniola dao động từ khoảng một trăm nghìn đến hơn một triệu. Bảo tàng Florida lưu ý rằng quy mô các ngôi làng nghiêng về phía con số cao.",
+     "note": {
+      "col": 0,
+      "text": "Historians: 100,000 to 1 million+"
+     }
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "In 2020, a large ancient DNA study suggested a much smaller population, perhaps tens of thousands across Hispaniola and Puerto Rico. Its authors warned that this should not be used to downplay what happened.",
+     "vi": "Năm 2020, một nghiên cứu lớn về ADN cổ cho thấy dân số có thể nhỏ hơn nhiều, có lẽ chỉ vài chục nghìn người trên Hispaniola và Puerto Rico. Chính các tác giả cảnh báo rằng không nên dùng kết quả này để giảm nhẹ những gì đã xảy ra.",
+     "note": {
+      "col": 0,
+      "text": "DNA study, 2020: tens of thousands"
+     }
+    },
+    {
+     "id": "L063",
+     "mood": "grave",
+     "en": "Because whatever the starting number, the Spanish records show where it ended. A count in 1514 found only about thirty thousand Taíno left on Hispaniola.",
+     "vi": "Vì dù con số ban đầu là bao nhiêu, sổ sách Tây Ban Nha cho thấy nó kết thúc ở đâu. Một cuộc kiểm đếm năm 1514 chỉ còn thấy khoảng ba mươi nghìn người Taíno trên Hispaniola.",
+     "note": {
+      "col": 1,
+      "text": "1514 count: about 30,000"
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "grave",
+     "en": "By the 1540s, only a few hundred were counted. Within about fifty years of Columbus's arrival, Taíno society on the island, as an independent world, was gone.",
+     "vi": "Đến những năm 1540, chỉ còn vài trăm người được đếm. Trong vòng khoảng năm mươi năm sau khi Columbus đến, xã hội Taíno trên đảo, như một thế giới độc lập, đã không còn.",
+     "note": {
+      "col": 1,
+      "text": "1540s: a few hundred counted"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "cards",
+   "bg": "bark",
+   "chapter_en": "10. Why?",
+   "chapter_vi": "10. Vì sao?",
+   "music": "reflect",
+   "heading": "WHAT CAUSED THE COLLAPSE?",
+   "lines": [
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "Why did it happen so fast? Historians point to several causes, working together.",
+     "vi": "Vì sao mọi chuyện diễn ra nhanh đến vậy? Các nhà sử học chỉ ra nhiều nguyên nhân cùng tác động."
+    },
+    {
+     "id": "L066",
+     "mood": "grave",
+     "en": "First, disease. The Taíno had no immunity to illnesses from Europe and Africa. Epidemics of influenza and other sicknesses hit early. Then, at the end of 1518, smallpox reached Hispaniola, the first recorded smallpox epidemic in the Americas.",
+     "vi": "Thứ nhất là bệnh tật. Người Taíno không có miễn dịch với các bệnh từ châu Âu và châu Phi. Dịch cúm và nhiều bệnh khác ập đến từ sớm. Rồi cuối năm 1518, bệnh đậu mùa đến Hispaniola, trận dịch đậu mùa đầu tiên được ghi nhận ở châu Mỹ.",
+     "card": {
+      "icon": "sick",
+      "title": "disease",
+      "sub": "smallpox from 1518"
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "grave",
+     "en": "Second, forced labor. Under a system called the encomienda, groups of Taíno were handed over to Spanish settlers, to work in gold mines and fields, in theory in exchange for protection and Christian teaching.",
+     "vi": "Thứ hai là lao động cưỡng bức. Dưới một chế độ gọi là encomienda, từng nhóm người Taíno bị giao cho những người định cư Tây Ban Nha, để làm việc ở mỏ vàng và đồng ruộng, trên lý thuyết là để đổi lấy sự bảo hộ và việc dạy đạo Kitô.",
+     "card": {
+      "icon": "gold",
+      "title": "forced labor",
+      "sub": "the encomienda, the gold mines"
+     }
+    },
+    {
+     "id": "L068",
+     "mood": "grave",
+     "en": "In practice it was brutal. Families were split up, people were worked to exhaustion, and the farming that fed the villages collapsed. So hunger followed.",
+     "vi": "Trên thực tế, nó vô cùng tàn bạo. Gia đình bị chia cắt, con người bị bắt làm đến kiệt sức, và nghề nông vốn nuôi sống các làng bị sụp đổ. Thế là nạn đói kéo đến.",
+     "card": {
+      "icon": "plant",
+      "title": "hunger",
+      "sub": "fields left untended"
+     }
+    },
+    {
+     "id": "L069",
+     "mood": "grave",
+     "en": "Third, violence and slavery. War, massacres like Jaragua, and slave raids that carried people from other islands to Hispaniola to replace the dead.",
+     "vi": "Thứ ba là bạo lực và nô lệ. Chiến tranh, những cuộc thảm sát như ở Jaragua, và những cuộc săn nô lệ bắt người từ các đảo khác về Hispaniola để thay cho những người đã chết.",
+     "card": {
+      "icon": "chain",
+      "title": "violence and slavery",
+      "sub": "war, massacres, slave raids"
+     }
+    },
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "Historians weigh these differently. Some stress disease above all. Others, like the historian Andrés Reséndez, argue that slavery and forced labor were major killers, and left people weakened before smallpox ever arrived.",
+     "vi": "Các nhà sử học đánh giá những nguyên nhân này khác nhau. Một số nhấn mạnh bệnh tật trên hết. Những người khác, như nhà sử học Andrés Reséndez, cho rằng nô lệ và lao động cưỡng bức là những sát thủ chính, khiến con người suy kiệt từ trước khi bệnh đậu mùa đến."
+    },
+    {
+     "id": "L071",
+     "mood": "grave",
+     "en": "Some scholars, including Yale's Genocide Studies Program, call what happened a genocide. Others prefer different words. But almost no one disputes the scale of the loss.",
+     "vi": "Một số học giả, trong đó có Chương trình Nghiên cứu Diệt chủng của Đại học Yale, gọi những gì đã xảy ra là một cuộc diệt chủng. Những người khác dùng từ ngữ khác. Nhưng gần như không ai phủ nhận quy mô của mất mát."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "stage",
+   "set": "study",
+   "chapter_en": "11. Voices of Protest",
+   "chapter_vi": "11. Những tiếng nói phản đối",
+   "music": "reflect",
+   "cast": [
+    {
+     "char": "las-casas",
+     "x": 0.42,
+     "scale": 0.42
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L073",
+     "text": "\"ARE THESE NOT MEN?\" · 1511",
+     "style": "stamp"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "Not every Spaniard stayed silent.",
+     "vi": "Không phải người Tây Ban Nha nào cũng im lặng.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.46
+     }
+    },
+    {
+     "id": "L073",
+     "mood": "tense",
+     "en": "In December 1511, a Dominican friar named Antonio de Montesinos stood up in church on Hispaniola, in front of the colony's leaders, and asked them. Are these not men? Do they not have rational souls?",
+     "vi": "Tháng Mười Hai năm 1511, một tu sĩ dòng Đa Minh tên là Antonio de Montesinos đứng lên trong nhà thờ ở Hispaniola, trước mặt các nhà lãnh đạo thuộc địa, và hỏi họ. Những người này không phải là người sao? Họ không có linh hồn biết suy nghĩ sao?"
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "The settlers were furious and complained to the king. But the sermon started a debate in Spain, and in 1512 the crown issued the Laws of Burgos, rules meant to limit the abuse. They were widely ignored.",
+     "vi": "Những người định cư nổi giận và khiếu nại lên nhà vua. Nhưng bài giảng đã mở ra một cuộc tranh luận ở Tây Ban Nha, và năm 1512 triều đình ban hành Luật Burgos, những quy định nhằm hạn chế sự ngược đãi. Chúng phần lớn bị phớt lờ."
+    },
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "In the congregation, or near it, was a young settler who himself held Taíno workers. His name was Bartolomé de las Casas.",
+     "vi": "Trong số người nghe, hoặc ở gần đó, có một người định cư trẻ, chính ông cũng có người Taíno làm việc cho mình. Tên ông là Bartolomé de las Casas.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L076",
+     "mood": "warm",
+     "en": "A few years later he changed his mind completely. He gave up his workers, became a friar, and spent the next fifty years fighting for Native rights, writing book after book about what he had seen.",
+     "vi": "Vài năm sau, ông thay đổi hoàn toàn. Ông từ bỏ những người làm việc cho mình, trở thành tu sĩ, và dành năm mươi năm tiếp theo đấu tranh cho quyền của người bản địa, viết hết cuốn sách này đến cuốn khác về những gì mình đã chứng kiến."
+    },
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "His accounts are powerful, and historians rely on them. They also warn that his numbers are often exaggerated. And early on, he even suggested bringing enslaved Africans to spare the Taíno, an idea he later bitterly regretted.",
+     "vi": "Những ghi chép của ông rất mạnh mẽ, và các nhà sử học dựa vào chúng. Họ cũng cảnh báo rằng các con số của ông thường bị phóng đại. Và thời gian đầu, ông từng đề nghị đưa người châu Phi bị bắt làm nô lệ sang để bảo vệ người Taíno, một ý tưởng mà sau này ông hối hận cay đắng."
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "A note on our paper Las Casas. No portrait of him from life survives. Ours follows the later portraits, which show an old friar in the black and white habit of the Dominicans.",
+     "vi": "Một lưu ý về Las Casas bằng giấy của chúng tôi. Không có bức chân dung nào vẽ ông khi còn sống. Nhân vật ở đây dựa theo các bức chân dung về sau, vẽ một tu sĩ già mặc áo dòng đen trắng của dòng Đa Minh."
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "kind": "stage",
+   "set": "taino_village",
+   "chapter_en": "12. Enriquillo",
+   "chapter_vi": "12. Enriquillo",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "enriquillo",
+     "x": 0.4,
+     "scale": 0.42
+    },
+    {
+     "char": "taino-man",
+     "x": 0.64,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L081",
+     "text": "1519–1533: 14 YEARS",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "The Taíno resisted too, from the start. Caonabo fought. So did many others. One of the most famous was a young cacique the Spanish called Enriquillo.",
+     "vi": "Người Taíno cũng kháng cự, ngay từ đầu. Caonabo đã chiến đấu. Nhiều người khác cũng vậy. Một trong những người nổi tiếng nhất là một cacique trẻ mà người Tây Ban Nha gọi là Enriquillo.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.44
+     }
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "He was a relative of Anacaona, raised by Spanish friars after the massacre. He spoke Spanish, could read and write, and was a Christian.",
+     "vi": "Ông là họ hàng của Anacaona, được các tu sĩ Tây Ban Nha nuôi dạy sau vụ thảm sát. Ông nói tiếng Tây Ban Nha, biết đọc biết viết, và theo đạo Kitô."
+    },
+    {
+     "id": "L081",
+     "mood": "tense",
+     "en": "In 1519, after years of abuse and a failed attempt to get justice in the Spanish courts, he led his people into the Bahoruco mountains. For fourteen years, Spanish troops couldn't defeat him.",
+     "vi": "Năm 1519, sau nhiều năm bị ngược đãi và một lần tìm công lý ở tòa án Tây Ban Nha thất bại, ông dẫn người của mình vào dãy núi Bahoruco. Suốt mười bốn năm, quân Tây Ban Nha không thể đánh bại ông.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L082",
+     "mood": "warm",
+     "en": "In 1533, the emperor Charles the Fifth agreed to a peace treaty with him. Enriquillo and his followers were given freedom and land. It was one of the very few times the Spanish crown made a treaty like that in the Caribbean.",
+     "vi": "Năm 1533, hoàng đế Charles Đệ Ngũ đồng ý ký một hiệp ước hòa bình với ông. Enriquillo và những người theo ông được tự do và có đất đai. Đó là một trong số rất ít lần triều đình Tây Ban Nha ký một hiệp ước như vậy ở vùng Caribe."
+    },
+    {
+     "id": "L083",
+     "mood": "bright",
+     "en": "Like Anacaona, he's a national hero in the Dominican Republic today. And a lake, the biggest in the Caribbean, carries his name.",
+     "vi": "Giống như Anacaona, ông là anh hùng dân tộc ở Cộng hòa Dominica ngày nay. Và một hồ nước, hồ lớn nhất vùng Caribe, mang tên ông."
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "kind": "cards",
+   "bg": "teal",
+   "chapter_en": "13. Still Here",
+   "chapter_vi": "13. Vẫn còn đây",
+   "music": "wonder",
+   "heading": "THE TAÍNO TODAY",
+   "lines": [
+    {
+     "id": "L084",
+     "mood": "calm",
+     "en": "For a long time, history books said the Taíno simply died out. Spanish officials even declared them extinct. That turns out to be wrong, or at least far too simple.",
+     "vi": "Trong một thời gian dài, sách lịch sử nói rằng người Taíno đã biến mất hoàn toàn. Các quan chức Tây Ban Nha thậm chí còn tuyên bố họ đã tuyệt chủng. Hóa ra điều đó sai, hoặc ít nhất là quá đơn giản."
+    },
+    {
+     "id": "L085",
+     "mood": "calm",
+     "en": "Many Taíno women married or lived with Spanish and African men. Some people escaped to the mountains, or to other islands. Families and traditions carried on, quietly.",
+     "vi": "Nhiều phụ nữ Taíno kết hôn hoặc chung sống với đàn ông Tây Ban Nha và châu Phi. Một số người trốn lên núi, hoặc sang các đảo khác. Gia đình và truyền thống vẫn tiếp nối, một cách lặng lẽ.",
+     "card": {
+      "icon": "elder_child",
+      "title": "families",
+      "sub": "Taíno, Spanish and African"
+     }
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "Genetic studies have found Native Caribbean ancestry in many people from Puerto Rico, the Dominican Republic and Cuba today.",
+     "vi": "Các nghiên cứu di truyền đã tìm thấy dòng máu bản địa vùng Caribe ở rất nhiều người Puerto Rico, Cộng hòa Dominica và Cuba ngày nay.",
+     "card": {
+      "icon": "dna",
+      "title": "DNA",
+      "sub": "Native ancestry lives on"
+     }
+    },
+    {
+     "id": "L087",
+     "mood": "bright",
+     "en": "And Taíno words are in your mouth every day. Hammock. Hurricane. Canoe. Barbecue. Even tobacco probably comes from a Taíno word.",
+     "vi": "Và những từ ngữ của người Taíno vẫn ở trên môi bạn mỗi ngày. Hammock, cái võng. Hurricane, cơn bão. Canoe, chiếc xuồng. Barbecue, món nướng. Ngay cả tobacco, thuốc lá, có lẽ cũng bắt nguồn từ một từ Taíno.",
+     "card": {
+      "icon": "hammock",
+      "title": "hamaca, huracán",
+      "sub": "hammock, hurricane, canoe, barbecue"
+     }
+    },
+    {
+     "id": "L088",
+     "mood": "warm",
+     "en": "Today, a growing movement of people in the Caribbean and the United States proudly claim Taíno heritage, play batú, grow conucos and study the old language.",
+     "vi": "Ngày nay, ngày càng nhiều người ở vùng Caribe và nước Mỹ tự hào nhận mình mang di sản Taíno, chơi batú, làm ruộng conuco và học lại ngôn ngữ xưa.",
+     "card": {
+      "icon": "speech",
+      "title": "a living heritage",
+      "sub": "Caribbean and US communities"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "kind": "closingcard",
+   "set": "caribbean_beach",
+   "ships": false,
+   "music": "reflect",
+   "end_title": "1492: TWO WORLDS MEET",
+   "next_en": "Next: the Columbian Exchange",
+   "cast": [],
+   "lines": [
+    {
+     "id": "L089",
+     "mood": "calm",
+     "en": "Three things to remember. Before 1492, the Caribbean islands were home to the Taíno, farmers, sailors, and artists, with chiefs, women among them, and a rich spiritual world.",
+     "vi": "Ba điều cần nhớ. Trước năm 1492, các đảo vùng Caribe là quê hương của người Taíno, những nông dân, thủy thủ và nghệ nhân, có các tù trưởng, trong đó có cả phụ nữ, và một thế giới tâm linh phong phú."
+    },
+    {
+     "id": "L090",
+     "mood": "grave",
+     "en": "Within fifty years of Columbus's arrival, disease, forced labor, hunger and violence destroyed their independent world on Hispaniola. How many died, and how to name it, is still debated. That it happened is not.",
+     "vi": "Trong vòng năm mươi năm sau khi Columbus đến, bệnh tật, lao động cưỡng bức, nạn đói và bạo lực đã hủy diệt thế giới độc lập của họ trên đảo Hispaniola. Bao nhiêu người đã chết, và gọi nó bằng tên gì, vẫn còn tranh luận. Còn việc nó đã xảy ra thì không."
+    },
+    {
+     "id": "L091",
+     "mood": "warm",
+     "en": "And the Taíno didn't vanish. Their names, their words and their descendants are still here. Next time, we'll follow everything else that crossed the ocean after 1492, the plants, animals and germs of the Columbian Exchange.",
+     "vi": "Và người Taíno không biến mất. Tên tuổi, từ ngữ và con cháu của họ vẫn còn đây. Lần tới, chúng ta sẽ theo dõi mọi thứ khác đã vượt đại dương sau năm 1492, cây trồng, vật nuôi và mầm bệnh của cuộc Trao đổi Columbus."
+    },
+    {
+     "id": "L092",
+     "mood": "bright",
+     "en": "Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."
+    }
+   ]
+  }
+ ]
+}

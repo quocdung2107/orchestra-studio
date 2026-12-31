@@ -1,0 +1,45 @@
+{
+ "id": "CHR-00057",
+ "handle": "anacaona",
+ "name": "Anacaona",
+ "role": "Taíno cacica of Jaragua, poet and composer of areítos",
+ "build": "slim",
+ "notes": "Reconstruction: no portraits exist. Long cotton nagua marks a woman of high rank in Spanish accounts; not a likeness.",
+ "skin": "#A57050",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "headband",
+  "color": "cream",
+  "trim": "mustard",
+  "feather": "rust"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": true,
+  "lashes": true,
+  "earrings": "mustard"
+ },
+ "outfit": {
+  "type": "taino",
+  "coat": "cream",
+  "trim": "mustard",
+  "beads": "rust",
+  "nagua": true,
+  "guanin": "mustard"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#A57050",
+  "shoes": "#A57050",
+  "boot_trim": "#A57050",
+  "buckle": null
+ }
+}

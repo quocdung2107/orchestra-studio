@@ -6,6 +6,7 @@ Selected with "layout" in the youtube.json thumbnail block (default "classic", t
   document  a tilted parchment sheet with handwriting and signatures, a red stamp, the character cut out
   split     a sharp episode still on one side behind a torn edge, a solid paper slab with the hook
   evidence  a sharp still (map or object) under a pinned label card and a red circle
+  versus    two characters face to face across a torn diagonal between two paper colours (encounters)
 
 Shared keys: "text" (lines), "accent_lines", "tag", "bg" (palette name), "font" (stamp|title|hand|type).
 """
@@ -307,4 +308,43 @@ def layout_evidence(spec, frame, figs, style):
     return canvas
 
 
-LAYOUTS = {"cameo": layout_cameo, "document": layout_document, "split": layout_split, "evidence": layout_evidence}
+def layout_versus(spec, frame, figs, style):
+    """Encounter episodes: left and right halves in two paper colours split by a torn diagonal, a character
+    on each side facing the other, the hook across the top and an optional stamp between them."""
+    left = paper_bg(style, spec.get("bg", "teal"), 17)
+    right = paper_bg(style, spec.get("bg2", "rust"), 19)
+    mask = Image.new("L", (W, H), 0)
+    md = ImageDraw.Draw(mask)
+    rng = random.Random(5)
+    top, bot = W * 0.56, W * 0.44
+    pts = [(top + rng.uniform(-30, 30), 0)]
+    for k in range(1, 24):
+        f = k / 24
+        pts.append((top + (bot - top) * f + rng.uniform(-36, 36), H * f))
+    pts += [(bot, H), (W, H), (W, 0)]
+    md.polygon(pts, fill=255)
+    canvas = Image.composite(right, left, mask.filter(ImageFilter.GaussianBlur(2)))
+    edge = ImageDraw.Draw(canvas)
+    edge.line(pts[:25], fill=style.color("cream") + (255,), width=26)
+    for i, fig in enumerate(figs[:2]):
+        k = H * spec.get("char_height", 1.25) / fig.height
+        fig = fig.resize((round(fig.width * k), round(fig.height * k)), Image.LANCZOS)
+        if i == 0:
+            fx = W * spec.get("left_x", 0.19) - fig.width / 2
+        else:
+            fig = fig.transpose(Image.FLIP_LEFT_RIGHT)
+            fx = W * spec.get("right_x", 0.81) - fig.width / 2
+        canvas.alpha_composite(fig, (round(fx), round(H * spec.get("head_y", 0.1))))
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shade)
+    for y in range(0, 900, 6):
+        sd.rectangle([0, y, W, y + 6], fill=(10, 14, 18, round(150 * (1 - y / 900) ** 1.5)))
+    canvas.alpha_composite(shade)
+    hook(canvas, spec, style, round(W * 0.3), 160, round(W * 0.4), size0=spec.get("size", 380), align="center")
+    if spec.get("stamp"):
+        st = stamp(spec["stamp"], style, spec.get("stamp_size", 300), color=spec.get("stamp_color", "cream"), angle=-8)
+        canvas.alpha_composite(st, (round(W / 2 - st.width / 2), round(H * 0.7)))
+    return canvas
+
+
+LAYOUTS = {"cameo": layout_cameo, "document": layout_document, "split": layout_split, "evidence": layout_evidence, "versus": layout_versus}

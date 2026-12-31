@@ -19,8 +19,8 @@
    "url": "https://www.floridamuseum.ufl.edu/caribarch/columbus/"
   },
   {
-   "label": "Christian Science Monitor (1992): excerpts from Columbus's log",
-   "url": "https://www.csmonitor.com/1992/1009/09121.html"
+   "label": "Fordham Internet History Sourcebooks: extracts from Columbus's journal (Olson & Bourne translation)",
+   "url": "https://sourcebooks.web.fordham.edu/source/columbus1.asp"
   },
   {
    "label": "Marine sandglass (overview)",
@@ -51,7 +51,8 @@
   "#AmericanHistory"
  ],
  "thumbnail": {
-  "layout": "split", "photo_side": "left",
+  "layout": "split",
+  "photo_side": "left",
   "frame_s": 420.0,
   "char": "grumete",
   "bg": "night",

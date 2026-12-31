@@ -10,6 +10,7 @@ Foreground dressing stays at the frame edges and below knee height, so it never 
 
 from __future__ import annotations
 
+import itertools
 import math
 
 import numpy as np
@@ -1055,11 +1056,176 @@ def _deck(p, scene):
     p.ambient.append(Birds(3, 433, (240, 240, 236, 255), y=(120, 380), speed=(40, 90), size=(12, 20)))
 
 
+PALM = (92, 124, 66, 255)
+
+
+def _palm(d, x, base, h, lean, trunk, leaf):
+    """Coconut/royal palm: a curved ringed trunk and a crown of drooping, feathered fronds."""
+    pts = [(x + lean * (k / 12) ** 1.6, base - h * k / 12) for k in range(13)]
+    for (x0, y0), (x1, y1) in itertools.pairwise(pts):
+        d.line([(x0, y0), (x1, y1)], fill=trunk, width=26)
+        d.line([(x1 - 13, y1 + 4), (x1 + 13, y1 + 4)], fill=_shade(trunk, 0.8), width=3)
+    tx, ty = pts[-1]
+    for a in range(0, 360, 40):
+        r = math.radians(a)
+        L = h * 0.42
+        ex, ey = tx + L * math.cos(r), ty + L * 0.5 * math.sin(r) + L * 0.35
+        mx, my = (tx + ex) / 2, min(ty, ey) - L * 0.18
+        d.line([(tx, ty), (mx, my), (ex, ey)], fill=_shade(leaf, 0.8), width=6, joint="curve")
+        for k in range(1, 9):
+            f = k / 9
+            px = (1 - f) ** 2 * tx + 2 * (1 - f) * f * mx + f * f * ex
+            py = (1 - f) ** 2 * ty + 2 * (1 - f) * f * my + f * f * ey
+            ln = 46 * (1 - f * 0.6)
+            d.line([(px, py), (px - ln * 0.4, py + ln)], fill=leaf, width=7)
+            d.line([(px, py), (px + ln * 0.4, py + ln)], fill=_shade(leaf, 1.1), width=7)
+    for k in range(3):
+        d.ellipse([tx - 22 + k * 14, ty + 4, tx - 2 + k * 14, ty + 24], fill=(118, 92, 54, 255))  # coconuts
+
+
+def _bohio(d, x, base, r, wall, thatch, door):
+    """Round Taíno house: cane walls on posts, a tall conical palm-thatch roof."""
+    d.rectangle([x - r, base - r * 1.1, x + r, base], fill=wall)
+    for k in range(-r + 10, r, 18):
+        d.line([(x + k, base - r * 1.1), (x + k, base)], fill=_shade(wall, 0.82), width=4)
+    d.rectangle([x - r * 0.22, base - r * 0.8, x + r * 0.22, base], fill=door)
+    d.polygon([(x - r * 1.25, base - r * 1.05), (x, base - r * 2.7), (x + r * 1.25, base - r * 1.05)], fill=thatch)
+    for k in range(1, 6):
+        y = base - r * 1.05 - (r * 1.65) * k / 6
+        w = r * 1.25 * (1 - k / 6)
+        d.line([(x - w, y), (x + w, y)], fill=_shade(thatch, 0.8), width=4)
+    for k in range(-5, 6):
+        d.line([(x + k * r * 0.22, base - r * 1.05), (x + k * r * 0.22 + 4, base - r * 0.92)], fill=_shade(thatch, 0.75), width=4)
+    d.line([(x, base - r * 2.7), (x, base - r * 2.95)], fill=_shade(thatch, 0.6), width=6)
+
+
+def _manioc(d, x, base, h, stem, leaf):
+    """Manioc (cassava) bush on a conuco mound: knobbly stems and hand-shaped leaves."""
+    for dx in (-18, 0, 20):
+        top = (x + dx * 1.6, base - h)
+        d.line([(x + dx * 0.3, base), top], fill=stem, width=6)
+        for k in range(5):
+            a = math.radians(-150 + k * 30)
+            d.polygon([top, (top[0] + 46 * math.cos(a - 0.12), top[1] + 46 * math.sin(a - 0.12)),
+                       (top[0] + 58 * math.cos(a), top[1] + 58 * math.sin(a)),
+                       (top[0] + 46 * math.cos(a + 0.12), top[1] + 46 * math.sin(a + 0.12))], fill=leaf)
+
+
+def _dugout(d, x, base, L, col, dark):
+    d.polygon([(x, base - 30), (x + 30, base - 46), (x + L - 30, base - 46), (x + L, base - 30), (x + L - 40, base), (x + 40, base)],
+              fill=col)
+    d.line([(x + 30, base - 40), (x + L - 30, base - 40)], fill=dark, width=6)
+    for k in (0.3, 0.7):
+        d.line([(x + L * k, base - 44), (x + L * k + 60, base - 110)], fill=dark, width=6)  # paddle
+        d.ellipse([x + L * k + 48, base - 140, x + L * k + 76, base - 96], fill=dark)
+
+
+def _taino_village(p, scene):
+    """A Taíno yucayeque on Hispaniola: hills, royal palms, round bohíos, the cacique's caney, the batey
+    ball court lined with stones, conuco mounds of manioc, a hammock, a cassava griddle on the fire."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=440)
+    im, d = _canvas()
+    for k, (x0, top, col) in enumerate(((-200, 430, "teal_grey"), (900, 380, "teal"), (1800, 450, "teal_grey"))):
+        d.polygon([(x0, 760), (x0 + 600, top), (x0 + 1300, 760)], fill=_shade(c(col), 1.0 - 0.05 * k))
+    d.rectangle([0, 740, WIDE, H], fill=_shade(c("teal"), 0.9))
+    for x in range(60, WIDE, 170):
+        _palm(d, x, 760, 190 + (x * 7) % 90, 20, _shade(c("teal_grey"), 0.85), _shade(c("teal"), 0.8))
+    p.par.add(_sp(scene, im, 441), 0.15)
+    im, d = _canvas()  # middle: houses and the caney
+    d.polygon([(0, 820), (WIDE, 800), (WIDE, H), (0, H)], fill=(150, 152, 92, 255))
+    thatch, wall = (186, 152, 92, 255), (170, 136, 88, 255)
+    for x, r in ((260, 95), (620, 110), (1900, 100), (2300, 115)):
+        _bohio(d, x, 830, r, wall, thatch, c("ink"))
+    x0, x1 = 1020, 1560  # the caney: long rectangular house of the cacique
+    d.rectangle([x0, 690, x1, 830], fill=wall)
+    for x in range(x0 + 10, x1, 22):
+        d.line([(x, 690), (x, 830)], fill=_shade(wall, 0.82), width=4)
+    d.polygon([(x0 - 50, 700), ((x0 + x1) / 2, 520), (x1 + 50, 700)], fill=thatch)
+    for k in range(1, 4):
+        y = 700 - 180 * k / 4
+        d.line([(x0 - 50 + 220 * k / 4 * 2.6, y), (x1 + 50 - 220 * k / 4 * 2.6, y)], fill=_shade(thatch, 0.8), width=4)
+    d.rectangle([1260, 740, 1320, 830], fill=c("ink"))
+    for x in (950, 1630):
+        _palm(d, x, 830, 420, 40 if x > 1000 else -40, c("bark"), PALM)
+    p.par.add(_sp(scene, im, 442), 0.5)
+    im, d = _canvas()  # near: batey stones, conucos, hammock, cooking
+    d.polygon([(0, GROUND - 70), (WIDE, GROUND - 80), (WIDE, H), (0, H)], fill=(196, 170, 118, 255))
+    for x in range(900, 1700, 60):  # stone slabs lining the batey
+        d.rounded_rectangle([x, GROUND - 100, x + 40, GROUND - 60], 8, fill=c("teal_grey"))
+        d.arc([x + 8, GROUND - 94, x + 32, GROUND - 70], 0, 360, fill=c("ink"), width=3)
+    for x in (80, 300, 2260, 2470):  # conuco mounds of manioc
+        d.chord([x - 110, GROUND - 90, x + 110, GROUND + 10], 180, 360, fill=(132, 96, 60, 255))
+        _manioc(d, x, GROUND - 80, 110, c("bark"), PALM)
+    hx = 520  # hammock slung between two posts
+    for px in (hx, hx + 300):
+        d.rectangle([px - 8, GROUND - 260, px + 8, GROUND - 40], fill=c("bark"))
+    d.chord([hx, GROUND - 330, hx + 300, GROUND - 130], 20, 160, fill=c("cream"))
+    for k in range(6):
+        d.line([(hx + 30 + k * 48, GROUND - 210), (hx + 40 + k * 44, GROUND - 160)], fill=c("rust"), width=3)
+    bx = 1880  # burén: clay griddle for cassava bread over the fire
+    d.ellipse([bx - 90, GROUND - 120, bx + 90, GROUND - 90], fill=(150, 96, 64, 255))
+    d.ellipse([bx - 60, GROUND - 124, bx + 60, GROUND - 104], fill=c("cream"))
+    for k in (-60, 0, 60):
+        d.rectangle([bx + k - 14, GROUND - 92, bx + k + 14, GROUND - 60], fill=c("teal_grey"))
+    for x in (2060, 2110):  # calabash gourds and a clay pot
+        d.ellipse([x - 26, GROUND - 100, x + 26, GROUND - 52], fill=(170, 150, 70, 255))
+    d.ellipse([2150, GROUND - 120, 2230, GROUND - 50], fill=(150, 96, 64, 255))
+    p.par.add(_sp(scene, im, 443, 0.3), 0.9)
+    p.fires = [(bx, GROUND - 90)]
+    p.ambient.append(Birds(5, 444, (60, 70, 78, 255), y=(120, 360)))
+
+
+def _caribbean_beach(p, scene):
+    """Caribbean shore: turquoise shallows over sand, a reef line, palms, dugout canoes on the beach,
+    and (scene "ships": true) the three Spanish ships anchored offshore."""
+    c, st = scene.c, scene.style
+    p.bg = vertical_gradient((W, H), st.color("sky_light"), st.color("cream"), scene.bgst, seed=450)
+    d = ImageDraw.Draw(p.bg)
+    for cx, cy, r in ((380, 170, 120), (1300, 120, 150)):
+        d.ellipse([cx - r * 1.7, cy - r * 0.5, cx + r * 1.7, cy + r * 0.5], fill=c("cream"))
+    im, d = _canvas()
+    d.rectangle([0, 600, WIDE, H], fill=c("sea_deep"))
+    p.par.add(_sp(scene, im, 451), 0.15)
+    if scene.sc.get("ships", True):
+        p.ships, p.ships_after = [(_caravel(scene, 452, 0.26), 300, 470, 0.18),
+                                  (_caravel(scene, 453, 0.36, nao=True), 760, 420, 0.22),
+                                  (_caravel(scene, 454, 0.28), 1250, 470, 0.18)], 1
+    im, d = _canvas()
+    turq = _mix_rgba(c("teal"), (120, 200, 196, 255), 0.55)
+    pts = [(x, 700 + 6 * math.sin(x / 80)) for x in range(0, WIDE + 1, 20)] + [(WIDE, H), (0, H)]
+    d.polygon(pts, fill=turq)
+    for x in range(0, WIDE, 90):  # reef breakers
+        d.arc([x, 690, x + 70, 712], 180, 360, fill=c("cream"), width=4)
+    for x in range(40, WIDE, 160):
+        yy = 760 + (x * 11) % 50
+        d.line([(x, yy), (x + 70, yy)], fill=_shade(turq, 1.15), width=3)
+    p.par.add(_sp(scene, im, 455), 0.4)
+    im, d = _canvas()
+    sand = (226, 206, 160, 255)
+    d.polygon([(0, GROUND - 90), (800, GROUND - 60), (1700, GROUND - 80), (WIDE, GROUND - 120), (WIDE, H), (0, H)], fill=sand)
+    d.line([(0, GROUND - 88), (800, GROUND - 58), (1700, GROUND - 78), (WIDE, GROUND - 118)], fill=c("cream"), width=8)
+    for x, h, lean in ((110, 640, 70), (300, 520, -40), (2250, 700, -90), (2480, 560, 50)):
+        _palm(d, x, GROUND - 40, h, lean, c("bark"), PALM)
+    _dugout(d, 1820, GROUND - 20, 360, c("bark"), c("ink"))
+    _dugout(d, 560, GROUND, 300, _shade(c("bark"), 1.15), c("ink"))
+    for x in (1450, 1500, 980):  # shells and a conch
+        d.chord([x, GROUND - 40, x + 30, GROUND - 14], 180, 360, fill=(236, 190, 170, 255))
+    for x in range(1080, 1300, 26):
+        d.line([(x, GROUND - 30), (x + 8, GROUND - 76 - (x * 7) % 30)], fill=PALM, width=5)
+    p.par.add(_sp(scene, im, 456, 0.3), 0.9)
+    p.ambient.append(Birds(4, 457, (240, 240, 236, 255), y=(120, 360), speed=(40, 90), size=(12, 20)))
+
+
+def _mix_rgba(a, b, f):
+    return tuple(round(a[i] * (1 - f) + b[i] * f) for i in range(3)) + (255,)
+
+
 SETS = {"town": _town, "study": _study, "hall": _hall, "harbor": _harbor,
         "longhouses": _village, "lakeshore": _lakeshore, "council": _council,
         "farm": _farm, "museum": _museum,
         "norse_camp": _norse_camp, "greenland": _greenland, "voyage": _voyage,
-        "fleet": _fleet, "deck": _deck}
+        "fleet": _fleet, "deck": _deck, "taino_village": _taino_village, "caribbean_beach": _caribbean_beach}
 
 
 def paint_ships(p, fr, t, cam):

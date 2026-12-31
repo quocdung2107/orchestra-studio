@@ -98,10 +98,14 @@ class _Builder:
         far = side == "l"
         f = 0.82 if far else 1.0
         sleeve = self.c(o["coat"]) if o["type"] != "dress" else self.c(o.get("bodice", o["coat"]))
+        if o["type"] == "taino":  # bare arms
+            sleeve = self.c(self.s["skin"])
         sleeve = _shade(sleeve, f)
         w = int(92 * min(self.width(), 1.25))
         d = self.layer(f"upper_arm_{side}")
         _capsule(d, (x, 640), (x, 910), w, sleeve)
+        if o["type"] == "taino" and o.get("trim"):  # woven cotton armband above the elbow
+            d.rectangle([x - w // 2, 820, x + w // 2, 856], fill=_shade(self.c(o["trim"]), f))
         d = self.layer(f"forearm_{side}")
         _capsule(d, (x, 910), (x, 1140), w - 12, sleeve)
         cuff = _shade(self.c(o.get("lapels") or o["shirt"]), f)
@@ -109,6 +113,8 @@ class _Builder:
             d.rectangle([x - 52, 960, x + 52, 1000], fill=_shade(self.c(o["shirt"]), f))
             skin = _shade(self.c(self.s["skin"]), f)
             _capsule(d, (x, 1000), (x, 1140), w - 30, skin)
+        elif o["type"] == "taino":
+            pass
         elif o["type"] == "parka":
             fur = _shade(self.c(o.get("trim") or "cream"), f)
             for k in range(4):
@@ -133,11 +139,11 @@ class _Builder:
         lg = self.s["legs"]
         x = JOINTS[f"hip_{side}"][0]
         f = 0.82 if side == "l" else 1.0
-        dress = self.s["outfit"]["type"] == "dress"
+        dress = self.s["outfit"]["type"] in ("dress", "habit")
         d = self.layer(f"thigh_{side}")
         if dress:
             # skirt panel: back half (far) / front half (near); swings with the hip like a paper puppet
-            sk = _shade(self.c(self.s["outfit"]["skirt"]), f)
+            sk = _shade(self.c(self.s["outfit"].get("skirt") or self.s["outfit"]["coat"]), f)
             if side == "l":
                 d.polygon([(905, 1100), (1000, 1100), (1010, 1500), (990, 1790), (800, 1790), (850, 1400)], fill=sk)
             else:
@@ -152,6 +158,11 @@ class _Builder:
             _capsule(d, (x, 1130), (x, 1470), int(104 * min(self.width(), 1.3)), _shade(self.c(col), f))
             if lg["type"] == "breeches":
                 d.rectangle([x - 48, 1440, x + 48, 1468], fill=_shade(self.c(col), f * 0.85))  # knee band
+            o = self.s["outfit"]
+            if o["type"] == "taino" and not o.get("nagua") and side == "r":  # loin cloth over the near thigh
+                cot = self.c(o.get("coat") or "cream")
+                d.polygon([(x - 60, 1110), (x + 70, 1110), (x + 60, 1290), (x + 5, 1310), (x - 50, 1290)], fill=cot)
+                d.rectangle([x - 70, 1100, x + 80, 1135], fill=self.c(o.get("trim") or "rust"))
         d = self.layer(f"shin_{side}")
         if lg["type"] == "hide" and not dress:  # hide leggings into tall fur-topped boots
             _capsule(d, (x, 1470), (x, 1790), 90, _shade(self.c(lg["trousers"]), f))
@@ -259,8 +270,51 @@ class _Builder:
                     for j, y in enumerate(range(610, 900, 26)):
                         d.ellipse([x - 9, y, x + 9, y + 20],
                                   fill=self.c("cream") if (j + k) % 3 else self.c(o["wampum"]))
+        elif t == "taino":  # Taíno dress: bare torso, cotton belt and loin cloth or nagua skirt, body paint, guanín
+            skin = self.c(self.s["skin"])
+            d.polygon([(X(905), 575), (X(1105), 575), (X(1125), 1000), (X(1120), 1150), (X(885), 1150), (X(880), 1000)],
+                      fill=skin)
+            d.line([(X(940), 760), (X(1080), 770)], fill=_shade(skin, 0.9), width=5)  # chest line
+            if o.get("paint"):  # achiote red / jagua black bands
+                pc = self.c(o["paint"])
+                for y in (700, 740):
+                    d.line([(X(900), y), (X(1110), y + 10)], fill=pc, width=12)
+                for j in range(4):
+                    d.ellipse([X(930) + j * 40, 880, X(930) + j * 40 + 20, 900], fill=pc)
+            cot = self.c(o.get("coat") or "cream")
+            if o.get("nagua"):  # women's cotton skirt; length showed rank in Spanish accounts
+                d.polygon([(X(880), 1090), (X(1125), 1090), (X(1170), 1330), (X(840), 1330)], fill=cot)
+                for x0 in range(int(X(850)), int(X(1165)), 34):
+                    d.line([(x0, 1130), (x0 + 6, 1320)], fill=_shade(cot, 0.86), width=5)
+            else:
+                d.polygon([(X(985), 1110), (X(1065), 1110), (X(1075), 1270), (X(1025), 1290), (X(975), 1270)], fill=cot)
+            d.rectangle([X(880), 1090, X(1125), 1130], fill=self.c(o.get("trim") or "rust"))
+            if o.get("beads"):
+                bc = self.c(o["beads"])
+                for j in range(9):
+                    a = math.radians(20 + j * 17.5)
+                    bx, by = 1005 + 85 * math.cos(a), 590 + 90 * math.sin(a)
+                    d.ellipse([bx - 11, by - 11, bx + 11, by + 11], fill=bc if j % 2 else self.c("cream"))
+            if o.get("guanin"):  # gold-copper guanín disc, a mark of a cacique
+                g = self.c(o["guanin"])
+                gx = X(1100)
+                d.line([(gx - 40, 600), (gx, 690)], fill=self.c("ink"), width=4)
+                d.ellipse([gx - 40, 680, gx + 40, 760], fill=g)
+                d.ellipse([gx - 20, 700, gx + 20, 740], outline=_shade(g, 0.7), width=5)
+        elif t == "habit":  # friar's habit: long white tunic, scapular, black cape (Dominican)
+            tun = self.c(o["coat"])
+            d.polygon([(X(905), 575), (X(1105), 575), (X(1135), 1000), (X(1150), 1150), (X(865), 1150), (X(875), 1000)], fill=tun)
+            d.polygon([(X(975), 585), (X(1045), 585), (X(1050), 1150), (X(970), 1150)], fill=_shade(tun, 0.92))  # scapular
+            cape = self.c(o.get("cape") or "ink")
+            d.polygon([(X(895), 575), (X(960), 575), (X(925), 1000), (X(900), 1300), (X(850), 1300), (X(865), 990)], fill=cape)
+            d.polygon([(X(1060), 575), (X(1115), 575), (X(1150), 990), (X(1170), 1300), (X(1110), 1300), (X(1080), 1000)],
+                      fill=_shade(cape, 1.1))
+            d.chord([X(900), 520, X(1110), 660], 0, 180, fill=cape)  # hood folded at the neck
+            d.line([(X(880), 1100), (X(1130), 1100)], fill=_shade(tun, 0.7), width=10)  # belt
         else:
             raise ValueError(f"outfit type {t!r}")
+        if t in ("taino", "habit"):
+            return
         if t == "mantle":
             return
         if t == "parka":
@@ -536,6 +590,21 @@ class _Builder:
                 fc = self.c(hw["feather"])
                 d.polygon([(1080, 330), (1120, 210), (1140, 140), (1150, 215), (1100, 335)], fill=fc)
                 d.line([(1090, 330), (1140, 150)], fill=_shade(fc, 0.6), width=4)
+        elif hw["type"] == "morion":  # 16th-century Spanish soldier's helmet: comb crest, upturned brim
+            d.chord([915, 230, 1100, 420], 180, 360, fill=col)
+            d.polygon([(965, 240), (1005, 175), (1050, 240)], fill=_shade(col, 0.9))  # comb
+            d.polygon([(840, 300), (905, 330), (1110, 330), (1175, 300), (1150, 345), (865, 345)], fill=_shade(col, 0.85))
+            d.line([(950, 300), (1080, 300)], fill=_shade(col, 1.2), width=6)
+        elif hw["type"] == "feather_crown":  # cacique's band of upright parrot feathers
+            d.rounded_rectangle([905, 318, 1105, 356], 12, fill=col)
+            cols = [self.c(x) for x in (hw.get("feathers") or ["rust", "mustard", "teal"])]
+            for k, x in enumerate(range(915, 1105, 26)):
+                fc = cols[k % len(cols)]
+                h = 120 + 30 * math.sin(k * 0.9)
+                d.polygon([(x, 330), (x + 12, 330 - h), (x + 24, 330)], fill=fc)
+                d.line([(x + 12, 328), (x + 12, 336 - h)], fill=_shade(fc, 0.65), width=3)
+            for x in range(925, 1100, 40):
+                d.ellipse([x, 328, x + 18, 346], fill=self.c(hw.get("trim") or "cream"))
         elif hw["type"] == "snakes":  # Tadodaho in the oral tradition: snakes twisting in his hair
             for k, (x0, a0) in enumerate(((900, 0.0), (950, 1.3), (1010, 2.2), (1070, 0.7), (1110, 1.9))):
                 pts = [(x0 + 40 * math.sin(a0 + j * 0.7), 360 - j * 22) for j in range(9)]
@@ -560,7 +629,7 @@ class _Builder:
 
     # ------------------------------------------------------------ assemble
     def build(self) -> tuple[dict[str, Image.Image], list[str]]:
-        dress = self.s["outfit"]["type"] == "dress"
+        dress = self.s["outfit"]["type"] in ("dress", "habit")
         self.arm("l")
         self.leg("l")
         self.torso()

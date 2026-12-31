@@ -224,6 +224,42 @@ def draw_icon(d: ImageDraw.ImageDraw, name: str, st: StylePack, s: int = ICON) -
             L([(75 - x, y), (75 + x, y)], _c(st, "teal_grey"), 4)
             E([75 - x - 8, y - 8, 75 - x + 8, y + 8], rust)
             E([75 + x - 8, y - 8, 75 + x + 8, y + 8], teal)
+    elif name == "gold":  # a gold nugget and a hammered guanín disc
+        E([60, 40, 140, 120], _c(st, "mustard"))
+        E([80, 60, 120, 100], _c(st, "ochre"))
+        P([(12, 110), (30, 84), (58, 92), (66, 124), (40, 138), (16, 132)], _c(st, "mustard"))
+        L([(30, 100), (48, 108)], _c(st, "cream"), 5)
+    elif name == "chain":  # three heavy iron links
+        for i, (x, y) in enumerate(((20, 30), (55, 62), (90, 94))):
+            if i % 2 == 0:
+                E([x, y, x + 50, y + 34], ink)
+                E([x + 12, y + 10, x + 38, y + 24], (0, 0, 0, 0))
+            else:
+                E([x + 8, y - 6, x + 42, y + 44], ink)
+                E([x + 18, y + 6, x + 32, y + 32], (0, 0, 0, 0))
+    elif name == "cross":  # a church: walls, door and a cross on top
+        P([(30, 140), (30, 70), (75, 40), (120, 70), (120, 140)], _c(st, "parchment"))
+        d.rectangle([62 * k, 100 * k, 88 * k, 140 * k], fill=ink)
+        L([(75, 4), (75, 40)], ink, 8)
+        L([(60, 18), (90, 18)], ink, 8)
+    elif name == "hammock":
+        L([(15, 30), (15, 140)], wood, 8)
+        L([(135, 30), (135, 140)], wood, 8)
+        P([(15, 50), (75, 105), (135, 50), (75, 85)], _c(st, "cream"))
+        for x in (40, 75, 110):
+            L([(x, 70 if x != 75 else 88), (x, 95 if x != 75 else 104)], rust, 4)
+    elif name == "hurricane":  # spiral storm arms around an eye
+        for a0 in (0, 120, 240):
+            pts = [(75 + (8 + t * 3.2) * math.cos(math.radians(a0 + t * 14)), 75 + (8 + t * 3.2) * math.sin(math.radians(a0 + t * 14)))
+                   for t in range(20)]
+            L(pts, teal, 12)
+        E([65, 65, 85, 85], ink)
+    elif name == "sick":  # a figure lying on a mat, with fever marks
+        E([18, 80, 48, 110], bark)
+        P([(45, 88), (138, 88), (138, 112), (45, 112)], bark)
+        L([(10, 118), (145, 118)], _c(st, "ochre"), 8)
+        for x in (24, 36, 48):
+            L([(x, 70), (x - 4, 56)], rust, 5)
     elif name == "elder_child":
         E([30, 20, 70, 60], bark)
         P([(25, 60), (75, 60), (85, 140), (15, 140)], bark)

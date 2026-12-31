@@ -1,0 +1,42 @@
+{
+ "id": "CHR-00060",
+ "handle": "behique",
+ "name": "Behique",
+ "role": "Taíno healer and keeper of the cemís",
+ "build": "stout",
+ "notes": "Reconstruction of a behique (healer/priest); jagua-black paint; not a specific person.",
+ "skin": "#94603C",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "headband",
+  "color": "ink",
+  "trim": "cream"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "hook",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false,
+  "age": "old"
+ },
+ "outfit": {
+  "type": "taino",
+  "coat": "parchment",
+  "trim": "ink",
+  "paint": "ink",
+  "beads": "cream"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#94603C",
+  "shoes": "#94603C",
+  "boot_trim": "#94603C",
+  "buckle": null
+ }
+}

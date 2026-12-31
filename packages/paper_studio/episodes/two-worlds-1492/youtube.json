@@ -1,0 +1,78 @@
+{
+ "title": "1492 From the Beach: The Taíno and the Spanish",
+ "title_vi": "Năm 1492 nhìn từ bãi biển: Người Taíno và người Tây Ban Nha",
+ "hook": [
+  "October 12, 1492. On an island the Lucayans called Guanahani, people walk down to the beach to look at three huge canoes with white cloth on tall poles. Most stories of 1492 start on the ships. This one starts on the beach.",
+  "We meet the Taíno of the Caribbean: their villages, conucos and cassava bread, their caciques (women among them), cemís and ball games. Then we follow what happened after first contact, from Guacanagarí and La Navidad to the gold tribute, Anacaona and the Jaragua massacre, the collapse of Taíno society on Hispaniola and the debate over its causes and numbers, the friars who protested, Enriquillo's fourteen-year resistance, and the Taíno heritage that is still alive today."
+ ],
+ "hook_vi": [
+  "Ngày 12 tháng Mười năm 1492. Trên một hòn đảo người Lucayan gọi là Guanahani, người dân bước xuống bãi biển nhìn ba chiếc xuồng khổng lồ với vải trắng trên những cây sào cao. Phần lớn câu chuyện về năm 1492 bắt đầu trên những con tàu. Câu chuyện này bắt đầu trên bãi biển.",
+  "Video giới thiệu người Taíno vùng Caribe: làng mạc, ruộng conuco và bánh sắn, các cacique (trong đó có cả phụ nữ), cemí và trò chơi bóng. Rồi video theo dõi những gì xảy ra sau lần gặp đầu tiên, từ Guacanagarí và La Navidad đến chế độ cống nạp vàng, Anacaona và cuộc thảm sát Jaragua, sự sụp đổ của xã hội Taíno trên đảo Hispaniola cùng cuộc tranh luận về nguyên nhân và con số, những tu sĩ lên tiếng phản đối, cuộc kháng chiến mười bốn năm của Enriquillo, và di sản Taíno vẫn còn sống đến hôm nay."
+ ],
+ "sources": [
+  {
+   "label": "Florida Museum of Natural History: Taíno society and En Bas Saline, Haiti",
+   "url": "https://www.floridamuseum.ufl.edu/histarch/research/haiti/en-bas-saline/taino-society/"
+  },
+  {
+   "label": "Florida Museum: Taíno culture history",
+   "url": "https://www.flmnh.ufl.edu/histarch/ebs_taino_culturehistory.htm"
+  },
+  {
+   "label": "Smithsonian NMAI: Taíno, Native Heritage and Identity in the Caribbean (gallery guide)",
+   "url": "https://b.asp.si.edu/nk360/pdf/Taino-Gallery-Guide-English.pdf"
+  },
+  {
+   "label": "Harvard Gazette (2020): Ancient DNA shines light on Caribbean history",
+   "url": "https://news.harvard.edu/gazette/story/2020/12/ancient-dna-shines-light-on-caribbean-history-prehistory"
+  },
+  {
+   "label": "Fordham Internet History Sourcebooks: extracts from Columbus's journal (Olson & Bourne translation)",
+   "url": "https://sourcebooks.web.fordham.edu/source/columbus1.asp"
+  }
+ ],
+ "note": "No portraits exist of Guacanagarí, Anacaona or Enriquillo; they and all Taíno characters are paper reconstructions based on Spanish descriptions and archaeology. No portrait of Columbus or Las Casas painted from life survives; ours follow written descriptions and later portraits. Columbus's log survives only in Las Casas's summary.",
+ "note_vi": "Không có chân dung nào của Guacanagarí, Anacaona hay Enriquillo; họ và mọi nhân vật Taíno là phỏng dựng bằng giấy theo mô tả của người Tây Ban Nha và khảo cổ học. Không có chân dung Columbus hay Las Casas vẽ khi còn sống; nhân vật dựa theo mô tả bằng chữ và các chân dung về sau. Nhật ký của Columbus chỉ còn lại qua bản tóm tắt của Las Casas.",
+ "tags": [
+  "Taino",
+  "1492",
+  "Columbus",
+  "Hispaniola",
+  "Caribbean history",
+  "Anacaona",
+  "Guacanagari",
+  "Enriquillo",
+  "Bartolome de las Casas",
+  "encomienda",
+  "Indigenous history",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#Taino",
+  "#1492",
+  "#AmericanHistory"
+ ],
+ "thumbnail": {
+  "layout": "versus",
+  "frame_s": 60.0,
+  "char": [
+   "guacanagari",
+   "columbus"
+  ],
+  "bg": "teal",
+  "bg2": "rust",
+  "text": [
+   "WHAT",
+   "THE TAÍNO",
+   "SAW"
+  ],
+  "accent_lines": [
+   1
+  ],
+  "accent": "mustard",
+  "stamp": "1492",
+  "size": 420
+ }
+}

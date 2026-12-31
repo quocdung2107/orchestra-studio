@@ -1,0 +1,48 @@
+{
+ "id": "CHR-00056",
+ "handle": "guacanagari",
+ "name": "Guacanagarí",
+ "role": "Taíno cacique of Marién, northern Hispaniola",
+ "build": "average",
+ "notes": "Reconstruction: no portraits exist. Feather crown, guanín disc and cotton belt follow Spanish descriptions of caciques; not a likeness.",
+ "skin": "#9C6844",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "feather_crown",
+  "color": "cream",
+  "trim": "mustard",
+  "feathers": [
+   "rust",
+   "mustard",
+   "teal",
+   "rust"
+  ]
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "normal",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "taino",
+  "coat": "cream",
+  "trim": "rust",
+  "paint": "rust",
+  "beads": "teal",
+  "guanin": "mustard"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#9C6844",
+  "shoes": "#9C6844",
+  "boot_trim": "#9C6844",
+  "buckle": null
+ }
+}

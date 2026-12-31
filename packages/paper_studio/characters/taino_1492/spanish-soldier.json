@@ -1,0 +1,38 @@
+{
+ "id": "CHR-00062",
+ "handle": "spanish-soldier",
+ "name": "Spanish soldier (1500s)",
+ "role": "soldier of the early colony",
+ "build": "stout",
+ "notes": "Reconstruction: morion helmet and steel breastplate of the period; not a specific person.",
+ "skin": "#DDB08A",
+ "hair": {
+  "style": "short",
+  "color": "bark"
+ },
+ "headwear": {
+  "type": "morion",
+  "color": "#9AA0A4"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "beard",
+  "facial_hair_color": "bark",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#8A9094",
+  "shirt": "rust"
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "#5A4A3A",
+  "shoes": "bark",
+  "buckle": null
+ }
+}

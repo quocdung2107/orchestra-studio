@@ -1,0 +1,38 @@
+{
+ "id": "CHR-00063",
+ "handle": "enriquillo",
+ "name": "Enriquillo (Guarocuya)",
+ "role": "Taíno cacique who led a 14-year resistance in the Bahoruco mountains",
+ "build": "average",
+ "notes": "Reconstruction: no portraits exist. Raised by Franciscans, he wore Spanish clothes; shown in a plain jacket. Not a likeness.",
+ "skin": "#9C6844",
+ "hair": {
+  "style": "short",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "headband",
+  "color": "rust",
+  "trim": "cream"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#6A5A44",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "#5A4A3A",
+  "shoes": "bark",
+  "buckle": null
+ }
+}

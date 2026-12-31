@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00058",
+ "handle": "taino-woman",
+ "name": "Taíno woman",
+ "role": "farmer and potter of a yucayeque",
+ "build": "average",
+ "notes": "Reconstruction of a Taíno woman around 1492; not a specific person.",
+ "skin": "#A06C48",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "none",
+  "color": "ink"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "round",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": true,
+  "lashes": true
+ },
+ "outfit": {
+  "type": "taino",
+  "coat": "cream",
+  "trim": "rust",
+  "beads": "teal",
+  "nagua": true
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#A06C48",
+  "shoes": "#A06C48",
+  "boot_trim": "#A06C48",
+  "buckle": null
+ }
+}
