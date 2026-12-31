@@ -1,0 +1,36 @@
+{
+ "title": "Hernando de Soto: Four Years Across the American South (1539-1543)",
+ "title_vi": "Hernando de Soto: Bốn năm xuyên miền Nam nước Mỹ (1539-1543)",
+ "hook": [
+  "May 1542. On the bank of the Mississippi, Spanish soldiers wait for dark so they can sink their commander's body in the river. Hernando de Soto had told the chiefs he was a child of the sun who could not die.",
+  "We follow the expedition from Peru's gold to Tampa Bay and Juan Ortiz, through the mound towns of the Mississippian South: the Lady of Cofitachequi, Tascalusa and the battle of Mabila, the Chickasaw night attack at Chicaza, the crossing of the Mississippi, a year in Arkansas, de Soto's death, and the 311 survivors who reached Mexico. Then the debate over what the expedition left behind, and how we know any of it."
+ ],
+ "hook_vi": [
+  "Tháng Năm năm 1542. Bên bờ sông Mississippi, những người lính Tây Ban Nha chờ trời tối để thả thi thể chỉ huy của họ xuống sông. Hernando de Soto từng nói với các tù trưởng rằng ông là con của mặt trời, không thể chết.",
+  "Video theo chân cuộc viễn chinh từ vàng của Peru đến vịnh Tampa và Juan Ortiz, qua những thị trấn có gò đất của miền Nam Mississippian: Nữ chúa Cofitachequi, Tascalusa và trận Mabila, cuộc tập kích ban đêm của người Chickasaw ở Chicaza, cuộc vượt sông Mississippi, một năm ở Arkansas, cái chết của de Soto, và 311 người sống sót đến được Mexico. Rồi đến cuộc tranh luận về những gì cuộc viễn chinh để lại, và vì sao ta biết được những điều ấy."
+ ],
+ "sources": [
+  {"label": "Encyclopedia of Arkansas: Hernando de Soto (1500?-1542)", "url": "https://encyclopediaofarkansas.net/entries/hernando-de-soto-1770/"},
+  {"label": "Encyclopedia of Arkansas: Route of the De Soto Expedition", "url": "https://encyclopediaofarkansas.net/entries/route-of-the-de-soto-expedition-7679/"},
+  {"label": "National Park Service, Ocmulgee Mounds: Hernando de Soto", "url": "https://www.nps.gov/ocmu/learn/historyculture/hernando-de-soto.htm"},
+  {"label": "Arkansas Archeological Survey: Expedition of Hernando de Soto (PDF)", "url": "https://archeology.uark.edu/wp-content/uploads/2015/06/Expedition-of-Hernando-de-Soto.pdf"},
+  {"label": "Chickasaw Nation (Chickasaw.tv): Hernando de Soto", "url": "https://www.chickasaw.tv/events/hernando-de-soto"},
+  {"label": "Alabama Heritage: The Battle of Mabila", "url": "https://www.alabamaheritage.com/alabama-heritage-blog/the-battle-of-mabila"}
+ ],
+ "note": "No portrait of Hernando de Soto made in his lifetime survives; our paper de Soto, Juan Ortiz, the Lady of Cofitachequi, Tascalusa and all other characters are reconstructions. Casualty figures are given as ranges because the sources disagree. The expedition's exact route is still debated.",
+ "note_vi": "Không có chân dung nào của Hernando de Soto vẽ khi ông còn sống; de Soto, Juan Ortiz, Nữ chúa Cofitachequi, Tascalusa và mọi nhân vật khác bằng giấy đều là phỏng dựng. Số thương vong được nêu thành khoảng vì các nguồn không thống nhất. Lộ trình chính xác của cuộc viễn chinh đến nay vẫn còn tranh luận.",
+ "tags": ["Hernando de Soto", "de Soto expedition", "Mississippian culture", "Mabila", "Tascalusa", "Chickasaw", "Cofitachequi", "Mississippi River", "Spanish conquistadors", "Native American history", "American history", "animated history", "paper cutout animation"],
+ "hashtags": ["#DeSoto", "#NativeHistory", "#AmericanHistory"],
+ "thumbnail": {
+  "layout": "split",
+  "photo_side": "right",
+  "frame_s": 300.0,
+  "char": "de-soto",
+  "bg": "rust",
+  "accent": "mustard",
+  "text": ["4 YEARS.", "NO GOLD."],
+  "accent_lines": [1],
+  "tag": "1539-1543",
+  "size": 420
+ }
+}

@@ -47,10 +47,10 @@
  ],
  "thumbnail": {
   "layout": "evidence",
-  "frame_s": 200.0,
-  "frame_zoom": 1.25,
+  "frame_s": 880.0,
+  "frame_zoom": 1.35,
   "frame_xy": [
-   0.62,
+   0.38,
    0.5
   ],
   "char": "",
@@ -65,8 +65,8 @@
    2
   ],
   "circle": [
-   0.72,
-   0.5,
+   0.63,
+   0.47,
    330
   ],
   "size": 360

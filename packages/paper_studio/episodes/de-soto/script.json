@@ -1,0 +1,1539 @@
+{
+ "id": "EP-A09",
+ "slug": "de-soto",
+ "status": "draft 2027-01-01, fact-checked (FACT_CHECK.md)",
+ "title_en": "Hernando de Soto",
+ "subtitle_en": "The march across the South, 1539-1543",
+ "title_vi": "Hernando de Soto",
+ "subtitle_vi": "Cuộc hành quân xuyên miền Nam, 1539-1543",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "reflect": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "map_details": "water",
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "riverbank",
+   "wild": true,
+   "music": "mystery",
+   "cast": [
+    {
+     "char": "spanish-soldier",
+     "x": 0.4,
+     "scale": 0.4
+    },
+    {
+     "char": "spanish-soldier",
+     "x": 0.6,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "THE MISSISSIPPI · MAY 1542",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "In the spring of 1542, on the west bank of the Mississippi River, a group of Spanish soldiers waited for dark.",
+     "vi": "Mùa xuân năm 1542, trên bờ tây sông Mississippi, một nhóm lính Tây Ban Nha chờ trời tối."
+    },
+    {
+     "id": "L002",
+     "mood": "hushed",
+     "en": "Their commander had died of a fever a few days before. They had buried him quietly, inside the town where they were camped.",
+     "vi": "Viên chỉ huy của họ đã chết vì sốt vài ngày trước. Họ lặng lẽ chôn ông ngay trong thị trấn nơi họ đóng trại."
+    },
+    {
+     "id": "L003",
+     "mood": "hushed",
+     "en": "But the people of that town had been told that this man could not die. So the soldiers dug him up again.",
+     "vi": "Nhưng người dân thị trấn ấy đã được bảo rằng người đàn ông này không thể chết. Vì thế những người lính lại đào ông lên.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L004",
+     "mood": "hushed",
+     "en": "They wrapped the body, weighted it, paddled out to the middle of the river at night, and let it sink.",
+     "vi": "Họ bọc thi thể, buộc vật nặng, chèo ra giữa dòng sông trong đêm, rồi thả cho nó chìm xuống."
+    },
+    {
+     "id": "L005",
+     "mood": "grave",
+     "en": "That was the end of Hernando de Soto, the richest conquistador of his day, who had come looking for another Peru.",
+     "vi": "Đó là kết cục của Hernando de Soto, viên chinh phục giàu có nhất thời bấy giờ, người đã đến đây để tìm một Peru thứ hai."
+    },
+    {
+     "id": "L006",
+     "mood": "grave",
+     "en": "He never found it. But the four years he spent marching across the American South changed that land in ways we're still arguing about.",
+     "vi": "Ông không bao giờ tìm thấy nó. Nhưng bốn năm ông hành quân khắp miền Nam nước Mỹ đã thay đổi vùng đất ấy theo những cách mà đến nay ta vẫn còn tranh luận."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "mississippian_town",
+   "music": "theme",
+   "title_en": "Hernando de Soto",
+   "subtitle_en": "The march across the South, 1539-1543",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "bright",
+     "en": "This is the story of Hernando de Soto's expedition.",
+     "vi": "Đây là câu chuyện về cuộc viễn chinh của Hernando de Soto."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "mapscene",
+   "center": [
+    -60,
+    10
+   ],
+   "zoom": 1.6,
+   "music": "journey",
+   "chapter_en": "1. A Soldier from Extremadura",
+   "chapter_vi": "1. Người lính xứ Extremadura",
+   "map_details": "water",
+   "lines": [
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "De Soto was born around 1500 in Extremadura, a dry, poor region in western Spain. His family were minor nobles with more pride than money.",
+     "vi": "De Soto sinh khoảng năm 1500 ở Extremadura, một vùng khô cằn, nghèo khó ở miền tây Tây Ban Nha. Gia đình ông là quý tộc nhỏ, nhiều thể diện hơn tiền bạc.",
+     "pin": [
+      "Extremadura",
+      -6.4,
+      38.7
+     ]
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "As a teenager, in 1514, he sailed to the Americas, and became a soldier in Panama and Nicaragua.",
+     "vi": "Khi còn là thiếu niên, năm 1514, ông vượt biển sang châu Mỹ, và trở thành lính ở Panama và Nicaragua.",
+     "pin": [
+      "Panama",
+      -79.5,
+      9.0
+     ],
+     "route": [
+      [
+       -6.4,
+       38.7
+      ],
+      [
+       -30,
+       30
+      ],
+      [
+       -60,
+       18
+      ],
+      [
+       -79.5,
+       9.0
+      ]
+     ],
+     "label": "1514: to Panama"
+    },
+    {
+     "id": "L010",
+     "mood": "tense",
+     "en": "Then he joined Francisco Pizarro's invasion of the Inca Empire in Peru. He was one of the captains there when the Inca ruler Atahualpa was captured in 1532.",
+     "vi": "Rồi ông tham gia cuộc xâm lược Đế quốc Inca ở Peru của Francisco Pizarro. Ông là một trong những đội trưởng có mặt khi vua Inca Atahualpa bị bắt năm 1532.",
+     "pin": [
+      "Peru",
+      -78.5,
+      -7.2
+     ]
+    },
+    {
+     "id": "L011",
+     "mood": "grave",
+     "en": "Peru made him very rich. Part of that fortune, historians note, came from selling Native people as slaves.",
+     "vi": "Peru khiến ông trở nên rất giàu. Các nhà sử học lưu ý rằng một phần gia tài ấy đến từ việc bán người bản địa làm nô lệ."
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "In 1536 he went home to Spain, married a noblewoman named Isabel de Bobadilla, and asked the emperor, Charles the Fifth, for a land of his own to conquer.",
+     "vi": "Năm 1536, ông về Tây Ban Nha, cưới một phụ nữ quý tộc tên Isabel de Bobadilla, và xin hoàng đế Charles Đệ Ngũ cho mình một vùng đất riêng để chinh phục."
+    },
+    {
+     "id": "L013",
+     "mood": "calm",
+     "en": "He got La Florida, which to the Spanish meant the whole unknown country north of the Gulf of Mexico. He was also made governor of Cuba.",
+     "vi": "Ông được trao La Florida, mà với người Tây Ban Nha nghĩa là toàn bộ vùng đất chưa ai biết ở phía bắc Vịnh Mexico. Ông cũng được phong làm thống đốc Cuba.",
+     "pin": [
+      "La Florida",
+      -84,
+      32
+     ],
+     "view": {
+      "center": [
+       -80,
+       25
+      ],
+      "zoom": 3.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "portrait",
+   "bg": "bark",
+   "char": "de-soto",
+   "name": "Hernando de Soto",
+   "source": "Paper reconstruction: no portrait made in his lifetime survives",
+   "music": "reflect",
+   "lines": [
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "A quick word about our paper de Soto. No portrait of him made during his lifetime survives.",
+     "vi": "Một lưu ý nhanh về de Soto bằng giấy của chúng tôi. Không có bức chân dung nào vẽ ông khi còn sống còn lại đến nay.",
+     "fact": "No life portrait survives"
+    },
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "The famous engravings of him in a big lace collar were made long after he died. Nobody knows how accurate they are.",
+     "vi": "Những bức khắc nổi tiếng vẽ ông với cổ áo ren lớn được làm rất lâu sau khi ông mất. Không ai biết chúng chính xác đến đâu.",
+     "fact": "Later engravings: imaginary"
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "So ours is a reconstruction: a steel helmet called a morion, a breastplate, and the dark beard of a Spanish captain of the 1530s.",
+     "vi": "Vì thế bản của chúng tôi là một sự tái dựng: mũ sắt kiểu morion, áo giáp ngực, và bộ râu sẫm của một đội trưởng Tây Ban Nha thập niên 1530.",
+     "fact": "Morion, breastplate: 1530s"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "2. What He Brought",
+   "chapter_vi": "2. Những gì ông mang theo",
+   "music": "tension",
+   "heading": "THE EXPEDITION, 1539",
+   "lines": [
+    {
+     "id": "L017",
+     "mood": "tense",
+     "en": "In May 1539, de Soto sailed from Cuba with nine ships. Here's what was on board.",
+     "vi": "Tháng Năm năm 1539, de Soto rời Cuba với chín con tàu. Đây là những gì có trên tàu."
+    },
+    {
+     "id": "L018",
+     "mood": "calm",
+     "en": "About six hundred people. Mostly soldiers, but also craftsmen, priests, servants, a few women, and enslaved Africans.",
+     "vi": "Khoảng sáu trăm người. Phần lớn là lính, nhưng cũng có thợ thủ công, linh mục, người hầu, vài phụ nữ, và những người châu Phi bị bắt làm nô lệ.",
+     "card": {
+      "icon": "hat",
+      "title": "~600 people",
+      "sub": "soldiers, priests, craftsmen"
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "calm",
+     "en": "Two to three hundred horses. Most people in North America had never seen one.",
+     "vi": "Từ hai đến ba trăm con ngựa. Phần lớn người dân Bắc Mỹ chưa từng thấy con ngựa nào.",
+     "card": {
+      "icon": "horse",
+      "title": "200-300 horses",
+      "sub": "never seen here before"
+     }
+    },
+    {
+     "id": "L020",
+     "mood": "calm",
+     "en": "A herd of pigs, brought along as walking food. They multiplied on the march, and some escaped into the woods.",
+     "vi": "Một đàn lợn, mang theo làm thức ăn biết đi. Chúng sinh sôi trên đường hành quân, và một số trốn vào rừng.",
+     "card": {
+      "icon": "pig",
+      "title": "pigs",
+      "sub": "food on four legs"
+     }
+    },
+    {
+     "id": "L021",
+     "mood": "grave",
+     "en": "War dogs, big mastiffs and greyhounds trained to attack people.",
+     "vi": "Chó chiến, những con chó ngao và chó săn lớn được huấn luyện để tấn công người.",
+     "card": {
+      "icon": "wolf",
+      "title": "war dogs",
+      "sub": "trained to attack"
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "grave",
+     "en": "And iron chains and collars. They were brought to hold the Native people the army planned to force into carrying its baggage.",
+     "vi": "Và xích sắt cùng vòng cổ. Chúng được mang theo để giữ những người bản địa mà đạo quân định bắt khuân vác hành lý.",
+     "card": {
+      "icon": "chain",
+      "title": "chains",
+      "sub": "for captive porters"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "caribbean_beach",
+   "music": "discovery",
+   "cast": [
+    {
+     "char": "de-soto",
+     "x": 0.34,
+     "scale": 0.4
+    },
+    {
+     "char": "juan-ortiz",
+     "x": 0.66,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L023",
+     "text": "TAMPA BAY · MAY 1539",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L023",
+     "mood": "calm",
+     "en": "They landed on the west coast of Florida, around Tampa Bay, at the end of May 1539.",
+     "vi": "Họ đổ bộ lên bờ biển phía tây Florida, quanh vịnh Tampa, cuối tháng Năm năm 1539.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.4
+     }
+    },
+    {
+     "id": "L024",
+     "mood": "tense",
+     "en": "The local towns had emptied. People here remembered the last Spanish expedition, eleven years earlier, and it had not gone well for them.",
+     "vi": "Các thị trấn quanh đó đã bỏ trống. Người dân ở đây còn nhớ đoàn Tây Ban Nha trước, mười một năm về trước, và nó đã chẳng tốt lành gì với họ."
+    },
+    {
+     "id": "L025",
+     "mood": "bright",
+     "en": "Then something strange happened. A group of Native men approached, and, according to one account, one of them called out in broken Spanish: Seville! Seville!",
+     "vi": "Rồi một chuyện lạ xảy ra. Một nhóm đàn ông bản địa tiến lại gần, và theo một ghi chép, một người trong số họ kêu lên bằng thứ tiếng Tây Ban Nha lơ lớ: Seville! Seville!",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.58
+     }
+    },
+    {
+     "id": "L026",
+     "mood": "calm",
+     "en": "His name was Juan Ortiz. He was a Spaniard from that earlier expedition who had been captured as a young man and had lived among the peoples of Tampa Bay for about twelve years.",
+     "vi": "Tên anh là Juan Ortiz. Anh là người Tây Ban Nha thuộc đoàn thám hiểm trước, bị bắt khi còn trẻ, và đã sống giữa các dân tộc vùng vịnh Tampa khoảng mười hai năm."
+    },
+    {
+     "id": "L027",
+     "mood": "calm",
+     "en": "He was tattooed, dressed like the local men, and had almost forgotten his own language. But he spoke the local one.",
+     "vi": "Anh xăm mình, ăn mặc như đàn ông bản xứ, và gần như đã quên tiếng mẹ đẻ. Nhưng anh nói được tiếng địa phương.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L028",
+     "mood": "calm",
+     "en": "De Soto had found his interpreter. Ortiz would travel with the army almost to the Mississippi, translating every demand.",
+     "vi": "De Soto đã tìm được người phiên dịch. Ortiz sẽ đi cùng đạo quân gần đến tận sông Mississippi, dịch từng mệnh lệnh một."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "mapscene",
+   "center": [
+    -87,
+    32.5
+   ],
+   "zoom": 4.2,
+   "music": "journey",
+   "chapter_en": "3. The Route",
+   "chapter_vi": "3. Con đường",
+   "lines": [
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "Here is the rough path of the next four years. Rough, because nobody agrees exactly where they went.",
+     "vi": "Đây là con đường đại khái của bốn năm tiếp theo. Đại khái thôi, vì không ai thống nhất chính xác họ đã đi qua những đâu.",
+     "pin": [
+      "Tampa Bay",
+      -82.6,
+      27.8
+     ]
+    },
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "North through Florida to Apalachee, near today's Tallahassee, where they spent the first winter.",
+     "vi": "Đi lên phía bắc qua Florida đến Apalachee, gần Tallahassee ngày nay, nơi họ trú mùa đông đầu tiên.",
+     "pin": [
+      "Apalachee",
+      -84.28,
+      30.44
+     ],
+     "route": [
+      [
+       -82.6,
+       27.8
+      ],
+      [
+       -82.4,
+       29.2
+      ],
+      [
+       -83.4,
+       30.2
+      ],
+      [
+       -84.28,
+       30.44
+      ]
+     ],
+     "label": "1539: winter at Apalachee"
+    },
+    {
+     "id": "L031",
+     "mood": "calm",
+     "en": "Then northeast across Georgia into the Carolinas, to a town called Cofitachequi.",
+     "vi": "Rồi về phía đông bắc, băng qua Georgia vào vùng Carolina, đến một thị trấn tên là Cofitachequi.",
+     "pin": [
+      "Cofitachequi",
+      -80.6,
+      34.25
+     ],
+     "route": [
+      [
+       -84.28,
+       30.44
+      ],
+      [
+       -83.6,
+       32.8
+      ],
+      [
+       -81.9,
+       33.6
+      ],
+      [
+       -80.6,
+       34.25
+      ]
+     ],
+     "label": "1540: Cofitachequi"
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "Over the mountains and back south through Tennessee and Georgia to Coosa, and down into Alabama, to Mabila.",
+     "vi": "Vượt núi rồi quay xuống phía nam qua Tennessee và Georgia đến Coosa, rồi xuống Alabama, đến Mabila.",
+     "pin": [
+      "Mabila",
+      -87.3,
+      32.4
+     ],
+     "route": [
+      [
+       -80.6,
+       34.25
+      ],
+      [
+       -82.6,
+       35.6
+      ],
+      [
+       -84.8,
+       34.5
+      ],
+      [
+       -86.2,
+       33.2
+      ],
+      [
+       -87.3,
+       32.4
+      ]
+     ],
+     "label": "1540: Coosa, then Mabila"
+    },
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "Northwest to Chicaza, in what is now Mississippi, and then west to the great river itself.",
+     "vi": "Lên tây bắc đến Chicaza, nay thuộc bang Mississippi, rồi về phía tây đến chính dòng sông lớn.",
+     "pin": [
+      "Chicaza",
+      -88.7,
+      34.25
+     ],
+     "route": [
+      [
+       -87.3,
+       32.4
+      ],
+      [
+       -88.5,
+       33.6
+      ],
+      [
+       -88.7,
+       34.25
+      ],
+      [
+       -90.4,
+       34.6
+      ]
+     ],
+     "label": "1541: Chicaza, the Mississippi"
+    },
+    {
+     "id": "L034",
+     "mood": "calm",
+     "en": "Then a year of wandering in Arkansas, and the end at a town called Guachoya. Several thousand miles on foot and horseback, through about ten of today's states.",
+     "vi": "Rồi một năm lang thang ở Arkansas, và kết thúc ở một thị trấn tên Guachoya. Hàng nghìn dặm đi bộ và cưỡi ngựa, qua khoảng mười bang ngày nay.",
+     "pin": [
+      "Guachoya",
+      -91.28,
+      33.33
+     ],
+     "route": [
+      [
+       -90.4,
+       34.6
+      ],
+      [
+       -90.55,
+       35.27
+      ],
+      [
+       -92.3,
+       34.75
+      ],
+      [
+       -94.4,
+       35.38
+      ],
+      [
+       -92.3,
+       34.6
+      ],
+      [
+       -91.28,
+       33.33
+      ]
+     ],
+     "label": "1541-42: Arkansas, Guachoya"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "stage",
+   "set": "mississippian_town",
+   "chapter_en": "4. The Towns of the Mound Builders",
+   "chapter_vi": "4. Những thị trấn của người đắp gò",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "cahokia-woman",
+     "x": 0.22,
+     "scale": 0.39
+    },
+    {
+     "char": "cahokia-man",
+     "x": 0.44,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L037",
+     "kind": "icons",
+     "title": "A MISSISSIPPIAN TOWN",
+     "items": [
+      {
+       "icon": "mountain",
+       "label": "earthen mounds"
+      },
+      {
+       "icon": "corn",
+       "label": "corn fields"
+      },
+      {
+       "icon": "hat",
+       "label": "chiefs"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L035",
+     "mood": "warm",
+     "en": "What de Soto found was not empty wilderness. It was a land of towns.",
+     "vi": "Những gì de Soto tìm thấy không phải là vùng hoang vu trống trải. Đó là một vùng đất của những thị trấn.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.27
+     }
+    },
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "Archaeologists call the people of this region Mississippians. If you watched our episode on Cahokia, these were their cultural heirs.",
+     "vi": "Các nhà khảo cổ gọi người dân vùng này là người Mississippian. Nếu bạn đã xem tập về Cahokia của chúng tôi, thì đây là những người kế thừa nền văn hóa ấy."
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "Their towns had flat-topped earthen mounds, with the chief's house or a temple on top, around an open plaza.",
+     "vi": "Thị trấn của họ có những gò đất đỉnh bằng, trên đỉnh là nhà của tù trưởng hoặc một ngôi đền, quây quanh một quảng trường rộng.",
+     "act": {
+      "who": 1,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "Around them were fields of corn, beans and squash, and storehouses full of food. That food is what kept the Spanish alive.",
+     "vi": "Bao quanh là những cánh đồng ngô, đậu và bí, cùng những kho đầy lương thực. Chính lương thực ấy giữ cho người Tây Ban Nha sống sót."
+    },
+    {
+     "id": "L039",
+     "mood": "calm",
+     "en": "Powerful chiefs ruled groups of towns, sometimes over hundreds of miles, collecting tribute and leading in war.",
+     "vi": "Những tù trưởng quyền lực cai quản cả cụm thị trấn, có khi trải dài hàng trăm dặm, thu cống phẩm và cầm quân khi có chiến tranh."
+    },
+    {
+     "id": "L040",
+     "mood": "tense",
+     "en": "Many of them met de Soto politely at first, with food and gifts. The Spanish usually answered with demands.",
+     "vi": "Ban đầu, nhiều người trong số họ đón de Soto lịch sự, với thức ăn và quà tặng. Người Tây Ban Nha thường đáp lại bằng những đòi hỏi."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "board",
+   "music": "tension",
+   "columns": [
+    "WHAT THE ARMY TOOK",
+    "HOW"
+   ],
+   "lines": [
+    {
+     "id": "L041",
+     "mood": "tense",
+     "en": "The expedition had a method, and it was the same almost everywhere.",
+     "vi": "Đoàn viễn chinh có một cách làm, và gần như ở đâu cũng vậy."
+    },
+    {
+     "id": "L042",
+     "mood": "tense",
+     "en": "They took food. Whole storehouses of corn, emptied to feed six hundred people and their animals.",
+     "vi": "Họ lấy lương thực. Cả những kho ngô bị vét sạch để nuôi sáu trăm con người và đàn gia súc.",
+     "note": {
+      "col": 0,
+      "text": "Corn from the storehouses"
+     }
+    },
+    {
+     "id": "L043",
+     "mood": "grave",
+     "en": "They took people. Men were chained together and forced to carry the baggage. Women were taken from their towns.",
+     "vi": "Họ bắt người. Đàn ông bị xích vào nhau và bị ép khuân hành lý. Phụ nữ bị bắt đi khỏi thị trấn của mình.",
+     "note": {
+      "col": 0,
+      "text": "Porters in chains; women seized"
+     }
+    },
+    {
+     "id": "L044",
+     "mood": "tense",
+     "en": "And they took chiefs. De Soto would hold a chief as a hostage until the army was safely through his land.",
+     "vi": "Và họ bắt cả tù trưởng. De Soto giữ tù trưởng làm con tin cho đến khi đạo quân đi qua lãnh thổ của ông ấy an toàn.",
+     "note": {
+      "col": 1,
+      "text": "Chiefs held as hostages"
+     }
+    },
+    {
+     "id": "L045",
+     "mood": "calm",
+     "en": "He also asked, everywhere, about gold. People soon learned that the quickest way to get rid of him was to say: there's gold, further on.",
+     "vi": "Ông cũng hỏi về vàng ở khắp mọi nơi. Người dân sớm nhận ra cách nhanh nhất để tống khứ ông là nói: có vàng đấy, ở xa hơn nữa.",
+     "note": {
+      "col": 1,
+      "text": "\"Gold? Further on.\""
+     }
+    },
+    {
+     "id": "L046",
+     "mood": "calm",
+     "en": "And he planted crosses, in plazas and even on top of sacred mounds.",
+     "vi": "Và ông dựng thánh giá, ở các quảng trường, thậm chí trên đỉnh những gò đất linh thiêng.",
+     "note": {
+      "col": 1,
+      "text": "Crosses on sacred mounds"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "stage",
+   "set": "riverbank",
+   "wild": true,
+   "chapter_en": "5. The Lady of Cofitachequi",
+   "chapter_vi": "5. Nữ chúa Cofitachequi",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "lady-cofitachequi",
+     "x": 0.62,
+     "scale": 0.4,
+     "facing": -1
+    },
+    {
+     "char": "de-soto",
+     "x": 0.34,
+     "scale": 0.4
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L047",
+     "text": "SOUTH CAROLINA · MAY 1540",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L047",
+     "mood": "calm",
+     "en": "In the spring of 1540 the army reached Cofitachequi, a powerful chiefdom in what's now South Carolina.",
+     "vi": "Mùa xuân năm 1540, đạo quân đến Cofitachequi, một xứ tù trưởng hùng mạnh ở vùng nay là Nam Carolina."
+    },
+    {
+     "id": "L048",
+     "mood": "warm",
+     "en": "Its ruler was a woman. The Spanish never wrote down her name. They just called her the Lady of Cofitachequi.",
+     "vi": "Người cai trị là một phụ nữ. Người Tây Ban Nha không bao giờ ghi lại tên bà. Họ chỉ gọi bà là Nữ chúa xứ Cofitachequi."
+    },
+    {
+     "id": "L049",
+     "mood": "warm",
+     "en": "She came across the river in a canoe to meet de Soto, and gave him a long string of freshwater pearls from around her own neck.",
+     "vi": "Bà vượt sông bằng xuồng để gặp de Soto, và tặng ông một chuỗi ngọc trai nước ngọt dài lấy từ chính cổ mình.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L050",
+     "mood": "grave",
+     "en": "The Spanish were thrilled with the pearls. They went into the town's sacred burial temple and took hundreds of pounds more from the graves.",
+     "vi": "Người Tây Ban Nha mê mẩn những viên ngọc. Họ vào ngôi đền mai táng linh thiêng của thị trấn và lấy thêm hàng trăm cân ngọc từ những ngôi mộ.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L051",
+     "mood": "grave",
+     "en": "When the army left, they took the Lady with them as a hostage, to make sure her people would cooperate.",
+     "vi": "Khi đạo quân rời đi, họ mang theo Nữ chúa làm con tin, để chắc rằng dân của bà sẽ hợp tác."
+    },
+    {
+     "id": "L052",
+     "mood": "bright",
+     "en": "A few days into the mountains, she slipped away, with a box of the best pearls. The chroniclers don't hide their annoyance. It's hard not to cheer for her.",
+     "vi": "Vài ngày sau khi vào vùng núi, bà lẻn trốn mất, mang theo một hộp ngọc đẹp nhất. Các nhà ghi chép chẳng giấu nổi sự bực bội. Thật khó mà không cổ vũ cho bà."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "stage",
+   "set": "mississippian_town",
+   "chapter_en": "6. Tascalusa",
+   "chapter_vi": "6. Tascalusa",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "de-soto",
+     "x": 0.32,
+     "scale": 0.4
+    },
+    {
+     "char": "tascalusa",
+     "x": 0.64,
+     "scale": 0.43,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L053",
+     "text": "ALABAMA · OCTOBER 1540",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L053",
+     "mood": "tense",
+     "en": "In October 1540, in what's now central Alabama, the army met a very different kind of leader.",
+     "vi": "Tháng Mười năm 1540, ở vùng nay là miền trung Alabama, đạo quân gặp một kiểu thủ lĩnh rất khác."
+    },
+    {
+     "id": "L054",
+     "mood": "tense",
+     "en": "His name was Tascalusa. The Spanish wrote that he was a giant, a head taller than any of them, sitting on cushions with a feather cloak that reached his feet.",
+     "vi": "Tên ông là Tascalusa. Người Tây Ban Nha viết rằng ông là một người khổng lồ, cao hơn bất cứ ai trong số họ cả một cái đầu, ngồi trên nệm với tấm áo choàng lông vũ dài chấm chân.",
+     "act": {
+      "who": 1,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L055",
+     "mood": "tense",
+     "en": "He wasn't impressed. When de Soto had horsemen gallop right up to him, he didn't move.",
+     "vi": "Ông chẳng hề nao núng. Khi de Soto cho kỵ binh phi ngựa thẳng đến trước mặt ông, ông không nhúc nhích.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "tense",
+     "en": "De Soto took him hostage anyway, and demanded porters and women. Tascalusa said he would provide them, at his town called Mabila.",
+     "vi": "De Soto vẫn bắt ông làm con tin, và đòi người khuân vác cùng phụ nữ. Tascalusa nói ông sẽ giao, tại thị trấn của ông tên là Mabila."
+    },
+    {
+     "id": "L057",
+     "mood": "tense",
+     "en": "Mabila was surrounded by a tall wooden wall with towers. Inside, thousands of warriors were waiting.",
+     "vi": "Mabila được bao quanh bởi một bức tường gỗ cao có tháp canh. Bên trong, hàng nghìn chiến binh đang chờ sẵn."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "stage",
+   "set": "mississippian_town",
+   "palisade": true,
+   "burning": true,
+   "chapter_en": "7. Mabila",
+   "chapter_vi": "7. Mabila",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "chickasaw-warrior",
+     "x": 0.36,
+     "scale": 0.4
+    },
+    {
+     "char": "spanish-soldier",
+     "x": 0.64,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L058",
+     "text": "OCTOBER 18, 1540",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L058",
+     "mood": "tense",
+     "en": "On October 18, 1540, de Soto rode into Mabila with a small group. Women danced in the plaza. Tascalusa stepped into a house and refused to come out.",
+     "vi": "Ngày 18 tháng Mười năm 1540, de Soto cưỡi ngựa vào Mabila cùng một nhóm nhỏ. Phụ nữ nhảy múa giữa quảng trường. Tascalusa bước vào một ngôi nhà và không chịu ra."
+    },
+    {
+     "id": "L059",
+     "mood": "tense",
+     "en": "A Spaniard grabbed one of the chief's men, and the town exploded. Warriors poured out of the houses, shooting arrows from the walls.",
+     "vi": "Một người Tây Ban Nha túm lấy một thuộc hạ của tù trưởng, và cả thị trấn bùng nổ. Các chiến binh ùa ra từ những ngôi nhà, bắn tên từ trên tường thành.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L060",
+     "mood": "grave",
+     "en": "The Spanish fought their way out, then circled the town on horseback, and set it on fire.",
+     "vi": "Người Tây Ban Nha mở đường thoát ra, rồi cưỡi ngựa bao vây thị trấn, và phóng hỏa.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.58
+     }
+    },
+    {
+     "id": "L061",
+     "mood": "grave",
+     "en": "The fighting went on all day. By evening, Mabila was ash.",
+     "vi": "Trận đánh kéo dài suốt cả ngày. Đến chiều tối, Mabila chỉ còn là tro."
+    },
+    {
+     "id": "L062",
+     "mood": "calm",
+     "en": "The numbers are uncertain. The Spanish accounts say around twenty of their own died and a hundred and fifty or more were wounded. Others put Spanish losses higher.",
+     "vi": "Các con số không chắc chắn. Những ghi chép của người Tây Ban Nha nói khoảng hai mươi người của họ chết và từ một trăm năm mươi người trở lên bị thương. Những nguồn khác đưa ra số thương vong cao hơn."
+    },
+    {
+     "id": "L063",
+     "mood": "grave",
+     "en": "For the people of Mabila, estimates run from about two and a half thousand to five thousand dead. It may have been one of the bloodiest battles ever fought on what is now United States soil.",
+     "vi": "Với người dân Mabila, các ước tính dao động từ khoảng hai nghìn rưỡi đến năm nghìn người chết. Đó có thể là một trong những trận đánh đẫm máu nhất từng diễn ra trên lãnh thổ nay là Hoa Kỳ."
+    },
+    {
+     "id": "L064",
+     "mood": "calm",
+     "en": "Tascalusa was never seen again. And the site of Mabila itself has never been found for certain.",
+     "vi": "Không ai còn thấy Tascalusa nữa. Và chính địa điểm của Mabila đến nay vẫn chưa được xác định chắc chắn."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "stage",
+   "set": "mississippian_town",
+   "burning": true,
+   "chapter_en": "8. Chicaza",
+   "chapter_vi": "8. Chicaza",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "chickasaw-warrior",
+     "x": 0.4,
+     "scale": 0.4
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L065",
+     "text": "MISSISSIPPI · MARCH 1541",
+     "style": "label"
+    }
+   ],
+   "inserts": [
+    {
+     "line": "L068",
+     "kind": "icons",
+     "title": "ONE NIGHT AT CHICAZA",
+     "items": [
+      {
+       "icon": "hat",
+       "label": "12 soldiers"
+      },
+      {
+       "icon": "horse",
+       "label": "~50 horses"
+      },
+      {
+       "icon": "pig",
+       "label": "hundreds of pigs"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "id": "L065",
+     "mood": "tense",
+     "en": "De Soto had ships waiting on the Gulf coast, just a few days' march away. He didn't go to them. He turned north instead, and spent the winter at Chicaza, a town of the Chickasaw people.",
+     "vi": "De Soto có tàu chờ sẵn ở bờ Vịnh, chỉ cách vài ngày đường. Ông không đến đó. Thay vào đó ông quay lên phía bắc, và trú đông ở Chicaza, một thị trấn của người Chickasaw."
+    },
+    {
+     "id": "L066",
+     "mood": "tense",
+     "en": "In March 1541, as he got ready to leave, he demanded two hundred Chickasaw people to carry his supplies.",
+     "vi": "Tháng Ba năm 1541, khi chuẩn bị rời đi, ông đòi hai trăm người Chickasaw khuân đồ tiếp tế cho mình.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L067",
+     "mood": "tense",
+     "en": "The Chickasaw answered before dawn. Warriors attacked the sleeping camp and set it on fire.",
+     "vi": "Người Chickasaw trả lời trước lúc bình minh. Các chiến binh tấn công doanh trại đang ngủ và phóng hỏa.",
+     "act": {
+      "who": 0,
+      "do": "point"
+     }
+    },
+    {
+     "id": "L068",
+     "mood": "grave",
+     "en": "About a dozen Spaniards died. Around fifty horses and hundreds of pigs were killed. Clothes, saddles and weapons burned.",
+     "vi": "Khoảng một chục người Tây Ban Nha chết. Khoảng năm mươi con ngựa và hàng trăm con lợn bị giết. Quần áo, yên ngựa và vũ khí bị thiêu rụi."
+    },
+    {
+     "id": "L069",
+     "mood": "calm",
+     "en": "The survivors spent weeks shivering in the grass, making new clothes and saddles from whatever they could find.",
+     "vi": "Những người sống sót co ro nhiều tuần trong cỏ, may lại quần áo và yên ngựa từ bất cứ thứ gì tìm được."
+    },
+    {
+     "id": "L070",
+     "mood": "warm",
+     "en": "The Chickasaw Nation today tells this as a message: do not come back to our land. It was well over a century before another European expedition did.",
+     "vi": "Ngày nay, Quốc gia Chickasaw kể lại chuyện này như một lời nhắn: đừng quay lại đất của chúng tôi. Phải hơn một thế kỷ sau mới có một đoàn thám hiểm châu Âu khác đến đó."
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "kind": "stage",
+   "set": "riverbank",
+   "wild": true,
+   "chapter_en": "9. The Great River",
+   "chapter_vi": "9. Dòng sông lớn",
+   "music": "discovery",
+   "cast": [
+    {
+     "char": "de-soto",
+     "x": 0.36,
+     "scale": 0.4
+    },
+    {
+     "char": "spanish-soldier",
+     "x": 0.56,
+     "scale": 0.4
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L071",
+     "text": "MAY 1541",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L071",
+     "mood": "calm",
+     "en": "In May 1541, the army reached the Mississippi, somewhere south of present-day Memphis.",
+     "vi": "Tháng Năm năm 1541, đạo quân đến sông Mississippi, ở đâu đó phía nam thành phố Memphis ngày nay.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.42
+     }
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "Textbooks often say de Soto discovered the Mississippi. That needs two corrections.",
+     "vi": "Sách giáo khoa thường nói de Soto đã khám phá ra sông Mississippi. Câu đó cần sửa hai chỗ."
+    },
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "First, millions of people had been living along it for thousands of years. Second, Spanish sailors had already seen its mouth from the Gulf years before.",
+     "vi": "Thứ nhất, hàng triệu người đã sống dọc theo nó hàng nghìn năm. Thứ hai, các thủy thủ Tây Ban Nha đã nhìn thấy cửa sông từ ngoài Vịnh nhiều năm trước đó.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "What he was, was probably the first European to see the river this far inland, and to cross it.",
+     "vi": "Điều đúng hơn là ông có lẽ là người châu Âu đầu tiên nhìn thấy dòng sông ở sâu trong đất liền như thế này, và vượt qua nó."
+    },
+    {
+     "id": "L075",
+     "mood": "tense",
+     "en": "Crossing took weeks. The men built big flat barges, while fleets of war canoes from the towns on the far bank watched them, some carrying hundreds of warriors.",
+     "vi": "Việc vượt sông mất nhiều tuần. Những người lính đóng những chiếc sà lan lớn đáy bằng, trong khi những đoàn xuồng chiến của các thị trấn bên kia sông theo dõi họ, có chiếc chở hàng trăm chiến binh."
+    },
+    {
+     "id": "L076",
+     "mood": "calm",
+     "en": "In June 1541, they rowed across, into what is now Arkansas.",
+     "vi": "Tháng Sáu năm 1541, họ chèo sang bờ bên kia, vào vùng nay là Arkansas."
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "kind": "timeline",
+   "chapter_en": "10. A Year in Arkansas",
+   "chapter_vi": "10. Một năm ở Arkansas",
+   "music": "journey",
+   "heading": "ARKANSAS, 1541-1542",
+   "lines": [
+    {
+     "id": "L077",
+     "mood": "calm",
+     "en": "They spent about a year wandering through Arkansas. The places they visited are a puzzle that archaeologists are still putting together.",
+     "vi": "Họ lang thang khoảng một năm khắp Arkansas. Những nơi họ đến là một câu đố mà các nhà khảo cổ vẫn đang ghép lại."
+    },
+    {
+     "id": "L078",
+     "mood": "calm",
+     "en": "At Casqui, a chief asked them for help against his rivals. The Spanish raised a huge cross on top of his mound. Most scholars place Casqui at the Parkin site, where Spanish glass beads and a brass bell have been dug up.",
+     "vi": "Ở Casqui, một tù trưởng nhờ họ giúp chống lại các đối thủ. Người Tây Ban Nha dựng một cây thánh giá khổng lồ trên đỉnh gò của ông. Phần lớn học giả đặt Casqui ở di chỉ Parkin, nơi người ta đã đào được những hạt thủy tinh và một chiếc chuông đồng của người Tây Ban Nha.",
+     "year": "1541",
+     "label": "Casqui: the cross on the mound"
+    },
+    {
+     "id": "L079",
+     "mood": "tense",
+     "en": "In October they fought the Tula, near today's Fort Smith. The Spanish called them the fiercest fighters they had met.",
+     "vi": "Tháng Mười, họ giao chiến với người Tula, gần thành phố Fort Smith ngày nay. Người Tây Ban Nha gọi họ là những chiến binh dữ dằn nhất mà họ từng gặp.",
+     "year": "Oct 1541",
+     "label": "the Tula, near Fort Smith"
+    },
+    {
+     "id": "L080",
+     "mood": "grave",
+     "en": "They spent a hard winter near present-day Little Rock. Juan Ortiz, the interpreter, died there. From then on, nobody could really talk to the people they met.",
+     "vi": "Họ trải qua một mùa đông khắc nghiệt gần Little Rock ngày nay. Juan Ortiz, người phiên dịch, mất ở đó. Từ đó trở đi, không ai thật sự nói chuyện được với những người họ gặp.",
+     "year": "1541-42",
+     "label": "winter; Juan Ortiz dies"
+    },
+    {
+     "id": "L081",
+     "mood": "grave",
+     "en": "By the spring of 1542, about half of the original six hundred were dead. There was no gold. De Soto decided to go back to the Mississippi.",
+     "vi": "Đến mùa xuân năm 1542, khoảng một nửa trong sáu trăm người ban đầu đã chết. Không có vàng. De Soto quyết định quay lại sông Mississippi.",
+     "year": "1542",
+     "label": "half the army dead"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "kind": "stage",
+   "set": "riverbank",
+   "wild": true,
+   "chapter_en": "11. Child of the Sun",
+   "chapter_vi": "11. Con của Mặt Trời",
+   "music": "reflect",
+   "cast": [
+    {
+     "char": "de-soto",
+     "x": 0.4,
+     "scale": 0.4
+    },
+    {
+     "char": "casqui",
+     "x": 0.64,
+     "scale": 0.4,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L082",
+     "text": "GUACHOYA · MAY 1542",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L082",
+     "mood": "grave",
+     "en": "At a town called Guachoya, on the river in southeast Arkansas, de Soto fell ill with a fever.",
+     "vi": "Tại một thị trấn tên Guachoya, bên sông ở đông nam Arkansas, de Soto lâm bệnh sốt."
+    },
+    {
+     "id": "L083",
+     "mood": "calm",
+     "en": "He had been telling the chiefs along the way that he was a child of the sun, who could not die. A nearby chief had just dared him to prove it by drying up the river.",
+     "vi": "Suốt dọc đường ông vẫn nói với các tù trưởng rằng ông là con của mặt trời, không thể chết. Một tù trưởng gần đó vừa thách ông chứng minh điều ấy bằng cách làm cạn dòng sông.",
+     "act": {
+      "who": 1,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L084",
+     "mood": "grave",
+     "en": "Before he died, he ordered one more massacre, at a nearby town called Anilco, to frighten the people around him.",
+     "vi": "Trước khi chết, ông ra lệnh thêm một cuộc thảm sát nữa, ở một thị trấn gần đó tên Anilco, để khiến người dân xung quanh khiếp sợ."
+    },
+    {
+     "id": "L085",
+     "mood": "grave",
+     "en": "He died on May 21, 1542, by the calendar of his time. He was about forty-two.",
+     "vi": "Ông mất ngày 21 tháng Năm năm 1542, theo lịch thời ấy. Ông khoảng bốn mươi hai tuổi.",
+     "act": {
+      "who": 0,
+      "do": "idle"
+     }
+    },
+    {
+     "id": "L086",
+     "mood": "calm",
+     "en": "That's why his men sank him in the river. A god's body would raise awkward questions.",
+     "vi": "Đó là lý do lính của ông thả ông xuống sông. Thi thể của một vị thần sẽ gây ra những câu hỏi khó trả lời."
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "kind": "mapscene",
+   "center": [
+    -93,
+    28
+   ],
+   "zoom": 3.4,
+   "chapter_en": "12. Getting Out",
+   "chapter_vi": "12. Tìm đường thoát",
+   "music": "journey",
+   "lines": [
+    {
+     "id": "L087",
+     "mood": "calm",
+     "en": "A captain named Luis de Moscoso took command. He had one goal now: get everyone out alive.",
+     "vi": "Một đội trưởng tên Luis de Moscoso lên nắm quyền chỉ huy. Giờ ông chỉ có một mục tiêu: đưa mọi người ra khỏi đây còn sống.",
+     "pin": [
+      "Guachoya",
+      -91.28,
+      33.33
+     ]
+    },
+    {
+     "id": "L088",
+     "mood": "tense",
+     "en": "First they tried walking west, toward Mexico, deep into what's now Texas. The land grew drier, the towns smaller, the food scarcer. They turned back.",
+     "vi": "Đầu tiên họ thử đi bộ về phía tây, hướng về Mexico, vào sâu vùng nay là Texas. Đất đai khô cằn dần, thị trấn nhỏ dần, thức ăn hiếm dần. Họ quay lại.",
+     "route": [
+      [
+       -91.28,
+       33.33
+      ],
+      [
+       -93.8,
+       33.4
+      ],
+      [
+       -96.2,
+       32.2
+      ],
+      [
+       -96.8,
+       31.5
+      ],
+      [
+       -93.8,
+       33.0
+      ],
+      [
+       -91.2,
+       34.0
+      ]
+     ],
+     "label": "1542: west into Texas and back"
+    },
+    {
+     "id": "L089",
+     "mood": "calm",
+     "en": "They spent another winter on the Mississippi, melting down chains and stirrups to make nails, and built seven small boats.",
+     "vi": "Họ trải qua thêm một mùa đông bên sông Mississippi, nung chảy xích sắt và bàn đạp ngựa để làm đinh, và đóng bảy chiếc thuyền nhỏ."
+    },
+    {
+     "id": "L090",
+     "mood": "tense",
+     "en": "On July 2, 1543, they pushed off and floated down the river, attacked from canoes for days, then sailed along the Gulf coast.",
+     "vi": "Ngày 2 tháng Bảy năm 1543, họ đẩy thuyền ra và xuôi dòng, bị tấn công từ những chiếc xuồng suốt nhiều ngày, rồi đi dọc bờ Vịnh.",
+     "route": [
+      [
+       -91.2,
+       34.0
+      ],
+      [
+       -91.0,
+       32.0
+      ],
+      [
+       -91.3,
+       30.6
+      ],
+      [
+       -89.6,
+       29.2
+      ],
+      [
+       -93,
+       29.5
+      ],
+      [
+       -97.3,
+       27.0
+      ],
+      [
+       -98.2,
+       22.05
+      ]
+     ],
+     "label": "1543: down the river to Mexico"
+    },
+    {
+     "id": "L091",
+     "mood": "calm",
+     "en": "On September 10, 1543, three hundred and eleven survivors reached the Spanish town of Pánuco, in Mexico. Most were dressed in deerskins and furs.",
+     "vi": "Ngày 10 tháng Chín năm 1543, ba trăm mười một người sống sót đến được thị trấn Pánuco của người Tây Ban Nha ở Mexico. Phần lớn họ mặc da hươu và da thú.",
+     "pin": [
+      "Pánuco",
+      -98.2,
+      22.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "kind": "board",
+   "chapter_en": "13. What They Left Behind",
+   "chapter_vi": "13. Những gì họ để lại",
+   "music": "mystery",
+   "columns": [
+    "ONE VIEW",
+    "ANOTHER VIEW"
+   ],
+   "lines": [
+    {
+     "id": "L092",
+     "mood": "calm",
+     "en": "Here's the big question historians argue about. What did the expedition do to the people of the South?",
+     "vi": "Đây là câu hỏi lớn mà các nhà sử học tranh luận. Cuộc viễn chinh đã gây ra điều gì cho người dân miền Nam?"
+    },
+    {
+     "id": "L093",
+     "mood": "calm",
+     "en": "Some point to disease. The army carried germs, and so did its pigs. Epidemics, in this view, raced ahead and behind the march.",
+     "vi": "Một số người chỉ vào dịch bệnh. Đạo quân mang theo mầm bệnh, và đàn lợn của họ cũng vậy. Theo quan điểm này, dịch bệnh lan nhanh cả trước lẫn sau đường hành quân.",
+     "note": {
+      "col": 0,
+      "text": "Epidemics spread by the march"
+     }
+    },
+    {
+     "id": "L094",
+     "mood": "calm",
+     "en": "When the French explorer La Salle came down the Mississippi in 1682, he found far fewer and smaller towns than de Soto's men had described.",
+     "vi": "Khi nhà thám hiểm người Pháp La Salle xuôi sông Mississippi năm 1682, ông thấy số thị trấn ít hơn và nhỏ hơn rất nhiều so với mô tả của lính de Soto.",
+     "note": {
+      "col": 0,
+      "text": "1682: far fewer towns"
+     }
+    },
+    {
+     "id": "L095",
+     "mood": "calm",
+     "en": "Other historians, like Paul Kelton, argue there's little direct evidence of big epidemics in de Soto's time. The worst came later, they say, with the English slave trade of the late 1600s.",
+     "vi": "Những nhà sử học khác, như Paul Kelton, lập luận rằng có rất ít bằng chứng trực tiếp về những trận dịch lớn vào thời de Soto. Họ cho rằng tồi tệ nhất đến muộn hơn, cùng nạn buôn nô lệ của người Anh cuối thế kỷ mười bảy.",
+     "note": {
+      "col": 1,
+      "text": "Worst epidemics came later"
+     }
+    },
+    {
+     "id": "L096",
+     "mood": "grave",
+     "en": "What almost everyone agrees on is the violence: the burned towns, the captives, the emptied storehouses. Some of the great chiefdoms never recovered.",
+     "vi": "Điều gần như ai cũng đồng ý là bạo lực: những thị trấn bị đốt, những người bị bắt, những kho lương bị vét sạch. Một số xứ tù trưởng lớn đã không bao giờ hồi phục.",
+     "note": {
+      "col": 1,
+      "text": "The violence: agreed"
+     }
+    },
+    {
+     "id": "L097",
+     "mood": "warm",
+     "en": "And the people survived and rebuilt. The Chickasaw, Choctaw, Creek and other nations of later centuries descend from the towns de Soto marched through.",
+     "vi": "Và người dân đã sống sót và dựng lại. Người Chickasaw, Choctaw, Creek và những dân tộc khác của các thế kỷ sau là hậu duệ của những thị trấn mà de Soto từng đi qua.",
+     "note": {
+      "col": 0,
+      "text": "The nations rebuilt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "kind": "cards",
+   "bg": "bark",
+   "chapter_en": "14. How We Know",
+   "chapter_vi": "14. Vì sao ta biết",
+   "music": "discovery",
+   "heading": "FOUR ACCOUNTS AND A FEW BEADS",
+   "lines": [
+    {
+     "id": "L098",
+     "mood": "calm",
+     "en": "Almost everything we know comes from four written accounts, all by people on the Spanish side.",
+     "vi": "Gần như mọi điều chúng ta biết đến từ bốn bản ghi chép, tất cả đều của những người phía Tây Ban Nha."
+    },
+    {
+     "id": "L099",
+     "mood": "calm",
+     "en": "Three were written by men who were there: de Soto's secretary Rodrigo Rangel, an officer named Luis Hernández de Biedma, and an unnamed Portuguese gentleman from the town of Elvas.",
+     "vi": "Ba bản do những người có mặt viết: thư ký của de Soto là Rodrigo Rangel, một sĩ quan tên Luis Hernández de Biedma, và một quý ông người Bồ Đào Nha không rõ tên đến từ thị trấn Elvas.",
+     "card": {
+      "icon": "book",
+      "title": "three eyewitnesses",
+      "sub": "Rangel, Biedma, the Gentleman of Elvas"
+     }
+    },
+    {
+     "id": "L100",
+     "mood": "calm",
+     "en": "The fourth was written decades later by Garcilaso de la Vega, from interviews. It's vivid, but historians treat its details with caution.",
+     "vi": "Bản thứ tư được Garcilaso de la Vega viết nhiều thập kỷ sau, dựa trên các cuộc phỏng vấn. Nó sống động, nhưng các nhà sử học thận trọng với những chi tiết trong đó.",
+     "card": {
+      "icon": "speech",
+      "title": "Garcilaso",
+      "sub": "decades later, embellished"
+     }
+    },
+    {
+     "id": "L101",
+     "mood": "calm",
+     "en": "None of them were written by the people of the South. Their side survives in archaeology, and in the oral histories of nations like the Chickasaw.",
+     "vi": "Không bản nào do người dân miền Nam viết. Phía của họ còn lại qua khảo cổ học, và qua lịch sử truyền miệng của những dân tộc như người Chickasaw.",
+     "card": {
+      "icon": "hand",
+      "title": "oral history",
+      "sub": "the Native side"
+     }
+    },
+    {
+     "id": "L102",
+     "mood": "bright",
+     "en": "And archaeology keeps adding pieces. In 1987, in Tallahassee, digging for an office building turned up de Soto's first winter camp: chain mail, beads, coins and pig bones.",
+     "vi": "Và khảo cổ học vẫn đang bổ sung thêm những mảnh ghép. Năm 1987, ở Tallahassee, khi đào móng xây một tòa văn phòng, người ta tìm thấy trại trú đông đầu tiên của de Soto: mảnh áo giáp lưới, hạt cườm, tiền xu và xương lợn.",
+     "card": {
+      "icon": "shovel",
+      "title": "Tallahassee, 1987",
+      "sub": "the first winter camp"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "kind": "closingcard",
+   "set": "riverbank",
+   "wild": true,
+   "music": "reflect",
+   "end_title": "HERNANDO DE SOTO",
+   "next_en": "New stories every Tuesday and Friday",
+   "cast": [],
+   "lines": [
+    {
+     "id": "L103",
+     "mood": "calm",
+     "en": "Three things to remember. From 1539 to 1543, de Soto's army marched through the towns of the Mississippian South, looking for gold that wasn't there.",
+     "vi": "Ba điều cần nhớ. Từ năm 1539 đến 1543, đạo quân của de Soto hành quân qua những thị trấn của miền Nam Mississippian, tìm thứ vàng không hề có."
+    },
+    {
+     "id": "L104",
+     "mood": "calm",
+     "en": "It lived by taking food, captives and hostages, and it met fierce resistance at places like Mabila and Chicaza.",
+     "vi": "Nó sống nhờ cướp lương thực, bắt người và bắt con tin, và gặp sự kháng cự quyết liệt ở những nơi như Mabila và Chicaza."
+    },
+    {
+     "id": "L105",
+     "mood": "bright",
+     "en": "And it ended with its leader at the bottom of the Mississippi, and half his men dead. Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Và nó kết thúc với người chỉ huy nằm dưới đáy sông Mississippi, cùng một nửa số lính đã chết. Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."
+    }
+   ]
+  }
+ ]
+}
