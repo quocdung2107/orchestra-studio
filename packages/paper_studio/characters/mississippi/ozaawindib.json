@@ -1,0 +1,41 @@
+{
+ "id": "CHR-00069",
+ "handle": "ozaawindib",
+ "name": "Ozaawindib",
+ "role": "Ojibwe guide who led Schoolcraft to Lake Itasca in 1832",
+ "build": "average",
+ "skin": "#A06C48",
+ "notes": "No portrait exists. Reconstruction of an Ojibwe man of the 1830s: cloth shirt, sash and leggings, as worn in the fur-trade era.",
+ "hair": {
+  "style": "loose",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "headband",
+  "color": "rust",
+  "trim": "cream",
+  "feather": "cream"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "narrow",
+  "brows": "normal",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#7A3A2E",
+  "shirt": "cream",
+  "neckerchief": "mustard"
+ },
+ "legs": {
+  "type": "hide",
+  "trousers": "#8A6A4A",
+  "shoes": "#8A6A4A",
+  "boot_trim": "rust",
+  "buckle": null
+ }
+}

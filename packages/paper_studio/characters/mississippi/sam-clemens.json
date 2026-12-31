@@ -1,0 +1,39 @@
+{
+ "id": "CHR-00067",
+ "handle": "sam-clemens",
+ "name": "Samuel Clemens (Mark Twain) as a river pilot",
+ "role": "steamboat pilot 1857–1861, later the writer Mark Twain",
+ "build": "slim",
+ "skin": "#E9BE96",
+ "notes": "Based on photographs of the young Samuel Clemens (1850s–early 1860s): thick dark curly hair, bushy moustache. Clothing simplified.",
+ "hair": {
+  "style": "crop",
+  "color": "#5A3A24"
+ },
+ "headwear": {
+  "type": "none",
+  "color": "ink"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "long",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "mustache",
+  "facial_hair_color": "#5A3A24",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "ink",
+  "shirt": "cream",
+  "neckerchief": "ink"
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "#3A3A40",
+  "shoes": "ink",
+  "buckle": null
+ }
+}

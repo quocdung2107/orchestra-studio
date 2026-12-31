@@ -1,0 +1,69 @@
+{
+ "title": "The Mississippi: The River That Won't Sit Still",
+ "title_vi": "Sông Mississippi: Dòng sông không chịu đứng yên",
+ "hook": [
+  "In the pine woods of Minnesota you can walk across the Mississippi in a few steps. Three months later the same water reaches New Orleans, in one of the biggest river systems on Earth.",
+  "We follow the river from Lake Itasca to the Gulf: its Ojibwe name, the Native peoples who traveled it, Marquette, Jolliet and La Salle, the empires that traded it, steamboats and the young pilot Samuel Clemens, the Great Flood of 1927 and the Great Migration, the Old River Control Structure that stops the Mississippi from changing course, and the delta that is slowly disappearing."
+ ],
+ "hook_vi": [
+  "Trong rừng thông Minnesota, bạn có thể lội qua sông Mississippi chỉ bằng vài bước chân. Ba tháng sau, cũng dòng nước ấy đến New Orleans, trong một trong những hệ thống sông lớn nhất Trái Đất.",
+  "Video đi theo con sông từ hồ Itasca đến vịnh Mexico: cái tên Ojibwe của nó, những dân tộc bản địa đã đi lại trên nó, Marquette, Jolliet và La Salle, các đế quốc trao tay nó, tàu hơi nước và chàng hoa tiêu trẻ Samuel Clemens, trận đại hồng thủy 1927 và cuộc Đại Di cư, công trình Old River ngăn sông Mississippi đổi dòng, và vùng châu thổ đang dần biến mất."
+ ],
+ "sources": [
+  {
+   "label": "National Park Service: Mississippi River Facts",
+   "url": "https://nps.gov/miss/riverfacts.htm"
+  },
+  {
+   "label": "USGS: Louisiana's rate of coastal wetland loss continues to slow",
+   "url": "https://www.usgs.gov/news/national-news-release/usgs-louisianas-rate-coastal-wetland-loss-continues-slow"
+  },
+  {
+   "label": "US Army Corps of Engineers, Vicksburg District: 1927, The Great Flood",
+   "url": "https://www.mvk.usace.army.mil/Contact/1927/"
+  },
+  {
+   "label": "Smithsonian NMAAHC: The Great Mississippi River Flood of 1927",
+   "url": "https://nmaahc.si.edu/explore/stories/great-mississippi-river-flood-1927"
+  }
+ ],
+ "note": "No portraits from life survive of Marquette, Jolliet, La Salle or Ozaawindib; they are paper reconstructions. Samuel Clemens is based on photographs of him as a young man.",
+ "note_vi": "Không có chân dung vẽ lúc sống nào của Marquette, Jolliet, La Salle hay Ozaawindib; họ là nhân vật phỏng dựng bằng giấy. Samuel Clemens dựa theo các bức ảnh chụp ông thời trẻ.",
+ "tags": [
+  "Mississippi River",
+  "Lake Itasca",
+  "Mark Twain",
+  "steamboats",
+  "Louisiana Purchase",
+  "Great Flood of 1927",
+  "Great Migration",
+  "Atchafalaya",
+  "Old River Control",
+  "Louisiana coast",
+  "geography",
+  "American history",
+  "animated history",
+  "paper cutout animation"
+ ],
+ "hashtags": [
+  "#MississippiRiver",
+  "#Geography",
+  "#AmericanHistory"
+ ],
+ "thumbnail": {
+  "layout": "banner",
+  "frame_s": 75.0,
+  "frame_zoom": 1.25,
+  "char": "sam-clemens",
+  "tag": "MISSISSIPPI",
+  "text": [
+   "THE RIVER",
+   "THAT MOVES"
+  ],
+  "accent_lines": [
+   1
+  ],
+  "accent": "rust",
+  "size": 420
+ }
+}

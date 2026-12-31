@@ -1,0 +1,38 @@
+{
+ "id": "CHR-00064",
+ "handle": "marquette",
+ "name": "Jacques Marquette",
+ "role": "French Jesuit missionary, 1673 expedition",
+ "build": "slim",
+ "skin": "#E6BC98",
+ "notes": "No authenticated portrait from life survives (the 'Marquette portrait' of 1669 is disputed). Reconstruction: young Jesuit in a black cassock.",
+ "hair": {
+  "style": "short",
+  "color": "bark"
+ },
+ "headwear": {
+  "type": "none",
+  "color": "ink"
+ },
+ "face": {
+  "head_shape": "oval",
+  "nose": "straight",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "smile",
+  "facial_hair": "none",
+  "blush": true
+ },
+ "outfit": {
+  "type": "habit",
+  "coat": "ink",
+  "cape": "#2E3438",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "ink",
+  "shoes": "ink",
+  "buckle": null
+ }
+}

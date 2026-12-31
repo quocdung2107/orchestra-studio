@@ -1,0 +1,43 @@
+{
+ "id": "CHR-00066",
+ "handle": "la-salle",
+ "name": "René-Robert Cavelier, Sieur de La Salle",
+ "role": "French explorer who reached the river's mouth in 1682",
+ "build": "average",
+ "skin": "#E6BC98",
+ "notes": "No authenticated portrait from life survives; the familiar image is a later engraving. Reconstruction: long hair, broad hat, 1680s coat.",
+ "hair": {
+  "style": "page",
+  "color": "#3A2A20"
+ },
+ "headwear": {
+  "type": "brim_hat",
+  "color": "ink"
+ },
+ "face": {
+  "head_shape": "long",
+  "nose": "hook",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "mustache",
+  "facial_hair_color": "#3A2A20",
+  "blush": false
+ },
+ "outfit": {
+  "type": "coat",
+  "coat": "#7A3A2E",
+  "waistcoat": "mustard",
+  "shirt": "cream",
+  "lapels": null,
+  "crossbelts": null,
+  "buttons": "mustard"
+ },
+ "legs": {
+  "type": "breeches",
+  "breeches": "#5A4A3A",
+  "stockings": "cream",
+  "shoes": "ink",
+  "buckle": "mustard"
+ }
+}

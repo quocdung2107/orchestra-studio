@@ -1221,11 +1221,120 @@ def _mix_rgba(a, b, f):
     return tuple(round(a[i] * (1 - f) + b[i] * f) for i in range(3)) + (255,)
 
 
+def _steamboat(scene, seed, s):
+    """1850s Mississippi sternwheeler: white decks with railings, pilothouse, two tall stacks, red paddle wheel."""
+    c = scene.c
+    w, h = int(900 * s), int(620 * s)
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    white, rail = c("cream"), _shade(c("cream"), 0.7)
+    hull = h - int(70 * s)
+    d.polygon([(0, hull - 40 * s), (w * 0.86, hull - 40 * s), (w * 0.98, hull - 90 * s), (w, hull), (w * 0.02, hull)], fill=c("ink"))
+    for k, (x0, x1, y0, y1) in enumerate(((0.04, 0.86, hull - 150 * s, hull - 40 * s), (0.1, 0.8, hull - 250 * s, hull - 150 * s),
+                                          (0.32, 0.6, hull - 320 * s, hull - 250 * s))):
+        d.rectangle([w * x0, y0, w * x1, y1], fill=white)
+        d.rectangle([w * x0 - 10 * s, y0 - 10 * s, w * x1 + 10 * s, y0], fill=_shade(white, 0.85))  # deck roof edge
+        for x in range(int(w * x0) + 8, int(w * x1), int(34 * s)):
+            d.line([(x, y0 + 8 * s), (x, y1)], fill=rail, width=max(2, int(3 * s)))
+        d.line([(w * x0, y1 - 22 * s), (w * x1, y1 - 22 * s)], fill=rail, width=max(2, int(4 * s)))
+        if k == 0:
+            for x in range(int(w * 0.1), int(w * 0.8), int(70 * s)):
+                d.rectangle([x, y0 + 30 * s, x + 30 * s, y0 + 70 * s], fill=c("ochre"))
+    d.rectangle([w * 0.42, hull - 400 * s, w * 0.52, hull - 320 * s], fill=white)  # pilothouse
+    d.rectangle([w * 0.44, hull - 385 * s, w * 0.5, hull - 350 * s], fill=c("sea_deep"))
+    d.polygon([(w * 0.4, hull - 400 * s), (w * 0.47, hull - 430 * s), (w * 0.54, hull - 400 * s)], fill=c("rust"))
+    for sx in (0.66, 0.74):  # smokestacks with feathered crowns
+        d.rectangle([w * sx, 0 + 60 * s, w * sx + 30 * s, hull - 250 * s], fill=c("ink"))
+        d.polygon([(w * sx - 18 * s, 60 * s), (w * sx - 6 * s, 30 * s), (w * sx + 15 * s, 56 * s), (w * sx + 36 * s, 30 * s),
+                   (w * sx + 48 * s, 60 * s)], fill=c("mustard"))
+    cx, r = 0.05 * w, 120 * s  # stern paddle wheel
+    d.pieslice([cx - r, hull - 2 * r + 30 * s, cx + r, hull + 30 * s], 90, 270, fill=c("rust"))
+    for a in range(90, 271, 30):
+        rr = math.radians(a)
+        d.line([(cx, hull - r + 30 * s), (cx + r * math.cos(rr), hull - r + 30 * s + r * math.sin(rr))], fill=c("ink"), width=max(2, int(5 * s)))
+    return _sp(scene, im, seed, 0.3)
+
+
+def _cottonwood(d, x, base, h, bark, leaf, rng):
+    d.polygon([(x - 16, base), (x - 8, base - h * 0.55), (x + 8, base - h * 0.55), (x + 16, base)], fill=bark)
+    d.line([(x, base - h * 0.5), (x - 60, base - h * 0.75)], fill=bark, width=12)
+    d.line([(x, base - h * 0.5), (x + 70, base - h * 0.8)], fill=bark, width=12)
+    for _ in range(14):
+        cx = x + rng.integers(-130, 130)
+        cy = base - h * 0.7 + rng.integers(-130, 90)
+        r = rng.integers(50, 80)
+        d.ellipse([cx - r, cy - r * 0.75, cx + r, cy + r * 0.75], fill=_shade(leaf, 0.9 + rng.random() * 0.2))
+
+
+def _riverbank(p, scene):
+    """The lower Mississippi: a wide brown river, the far bank of cottonwoods and willows, a sandbar, a levee
+    and landing on the near bank. Scene flags: "steamboat" (a sternwheeler passes), "flood" (water over the land)."""
+    c, st = scene.c, scene.style
+    flood = scene.sc.get("flood", False)
+    rng = np.random.default_rng(460)
+    p.bg = vertical_gradient((W, H), st.color("sky_light") if not flood else st.color("teal_grey"), st.color("cream"),
+                             scene.bgst, seed=460)
+    im, d = _canvas()
+    _treeline(d, 600, c("teal_grey"), 461, step=(30, 60), hh=(50, 110))  # far bank
+    d.rectangle([0, 600, WIDE, 640], fill=c("teal_grey"))
+    p.par.add(_sp(scene, im, 462), 0.12)
+    river = (146, 124, 92, 255)
+    im, d = _canvas()
+    top = 640 if not flood else 610
+    d.rectangle([0, top, WIDE, H], fill=river)
+    for x in range(0, WIDE, 110):  # current lines and eddies
+        yy = top + 30 + (x * 13) % 150
+        d.line([(x, yy), (x + 70, yy)], fill=_shade(river, 1.15), width=4)
+        if x % 440 == 0:
+            d.arc([x, yy + 20, x + 60, yy + 44], 0, 300, fill=_shade(river, 1.12), width=3)
+    if not flood:
+        d.ellipse([1500, top + 40, 2200, top + 110], fill=(206, 186, 140, 255))  # sandbar
+        for x in range(1560, 2160, 40):
+            d.line([(x, top + 70), (x + 4, top + 40)], fill=PALM, width=4)
+    else:  # drowned farm: roofs and treetops above the water
+        for x in (300, 1300, 2100):
+            d.polygon([(x, top + 120), (x + 110, top + 50), (x + 220, top + 120)], fill=c("bark"))
+            d.rectangle([x + 20, top + 120, x + 200, top + 140], fill=_shade(c("bark"), 0.7))
+        for x in (700, 900, 1750):
+            d.ellipse([x - 70, top + 20, x + 70, top + 110], fill=_shade(PALM, 0.85))
+    p.par.add(_sp(scene, im, 463), 0.35)
+    if scene.sc.get("steamboat"):
+        p.ships, p.ships_after = [(_steamboat(scene, 464, 0.62), 700, 250, 0.25)], 1
+    im, d = _canvas()
+    bank = (150, 132, 86, 255)
+    if not flood:
+        d.polygon([(0, GROUND - 120), (WIDE, GROUND - 140), (WIDE, H), (0, H)], fill=bank)  # levee crown
+        d.polygon([(0, GROUND - 120), (WIDE, GROUND - 140), (WIDE, GROUND - 100), (0, GROUND - 80)], fill=(120, 140, 70, 255))
+        for x in (60, 330, 2300, 2520):
+            _cottonwood(d, x, GROUND - 100, 640, c("bark"), PALM, rng)
+        for x in range(900, 1700, 24):  # plank landing with bales and barrels
+            d.line([(x, GROUND - 30), (x + 6, GROUND + 40)], fill=_shade(c("wood"), 0.85), width=4)
+        d.rectangle([880, GROUND - 40, 1720, GROUND + 40], outline=_shade(c("wood"), 0.7), width=6)
+        for x in (1760, 1850):
+            d.rounded_rectangle([x, GROUND - 120, x + 80, GROUND - 40], 14, fill=c("cream"))  # cotton bales
+            for k in (0.3, 0.6):
+                d.line([(x, GROUND - 120 + 80 * k), (x + 80, GROUND - 120 + 80 * k)], fill=c("bark"), width=5)
+        _barrel(d, 2000, GROUND - 40, 34, c("bark"), c("ink"))
+        _barrel(d, 2070, GROUND - 40, 34, c("bark"), c("ink"))
+    else:  # people waiting on the levee top, the only dry ground
+        d.polygon([(0, GROUND - 60), (WIDE, GROUND - 80), (WIDE, H), (0, H)], fill=bank)
+        d.polygon([(0, GROUND - 60), (WIDE, GROUND - 80), (WIDE, GROUND - 50), (0, GROUND - 30)], fill=(110, 120, 70, 255))
+        for x in range(120, WIDE, 260):  # tents of a relief camp
+            d.polygon([(x, GROUND - 60), (x + 90, GROUND - 200), (x + 180, GROUND - 60)], fill=c("cream"))
+            d.line([(x + 90, GROUND - 200), (x + 90, GROUND - 60)], fill=_shade(c("cream"), 0.7), width=5)
+        for x in range(160, WIDE, 520):
+            for k in range(3):
+                d.rectangle([x + k * 30, GROUND - 230 - k * 20, x + k * 30 + 26, GROUND - 210 - k * 20], fill=_shade(c("cream"), 0.86))  # sandbags
+        p.rain = None
+    p.par.add(_sp(scene, im, 465, 0.3), 0.9)
+    p.ambient.append(Birds(5, 466, (60, 70, 78, 255), y=(120, 360)))
+
+
 SETS = {"town": _town, "study": _study, "hall": _hall, "harbor": _harbor,
         "longhouses": _village, "lakeshore": _lakeshore, "council": _council,
         "farm": _farm, "museum": _museum,
         "norse_camp": _norse_camp, "greenland": _greenland, "voyage": _voyage,
-        "fleet": _fleet, "deck": _deck, "taino_village": _taino_village, "caribbean_beach": _caribbean_beach}
+        "fleet": _fleet, "deck": _deck, "taino_village": _taino_village, "caribbean_beach": _caribbean_beach, "riverbank": _riverbank}
 
 
 def paint_ships(p, fr, t, cam):

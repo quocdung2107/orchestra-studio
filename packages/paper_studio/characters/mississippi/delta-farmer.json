@@ -1,0 +1,37 @@
+{
+ "id": "CHR-00068",
+ "handle": "delta-farmer",
+ "name": "Delta farmer (1927)",
+ "role": "Black sharecropper in the Mississippi Delta",
+ "build": "average",
+ "skin": "#7A4E34",
+ "notes": "Reconstruction of a 1920s Delta farmer; not a specific person.",
+ "hair": {
+  "style": "short",
+  "color": "ink"
+ },
+ "headwear": {
+  "type": "brim_hat",
+  "color": "#8A7A5A"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "round",
+  "eyes": "oval",
+  "brows": "normal",
+  "mouth": "line",
+  "facial_hair": "none",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#4A6A8A",
+  "shirt": "cream"
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "#4A6A8A",
+  "shoes": "bark",
+  "buckle": null
+ }
+}

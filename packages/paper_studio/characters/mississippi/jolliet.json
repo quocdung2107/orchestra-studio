@@ -1,0 +1,39 @@
+{
+ "id": "CHR-00065",
+ "handle": "jolliet",
+ "name": "Louis Jolliet",
+ "role": "explorer and fur trader born in Quebec",
+ "build": "average",
+ "skin": "#E2B48C",
+ "notes": "No portrait from life survives. Reconstruction: a Canadian voyageur-explorer of the 1670s.",
+ "hair": {
+  "style": "loose",
+  "color": "bark"
+ },
+ "headwear": {
+  "type": "knit_cap",
+  "color": "rust"
+ },
+ "face": {
+  "head_shape": "square",
+  "nose": "straight",
+  "eyes": "oval",
+  "brows": "heavy",
+  "mouth": "line",
+  "facial_hair": "mustache",
+  "facial_hair_color": "bark",
+  "blush": false
+ },
+ "outfit": {
+  "type": "jacket",
+  "coat": "#46607A",
+  "shirt": "cream",
+  "neckerchief": "rust"
+ },
+ "legs": {
+  "type": "trousers",
+  "trousers": "#6A5A44",
+  "shoes": "bark",
+  "buckle": null
+ }
+}

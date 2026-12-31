@@ -6,6 +6,7 @@ Selected with "layout" in the youtube.json thumbnail block (default "classic", t
   document  a tilted parchment sheet with handwriting and signatures, a red stamp, the character cut out
   split     a sharp episode still on one side behind a torn edge, a solid paper slab with the hook
   evidence  a sharp still (map or object) under a pinned label card and a red circle
+  banner    a full-bleed sharp still crossed by a tilted torn paper banner carrying the hook (places, maps)
   versus    two characters face to face across a torn diagonal between two paper colours (encounters)
 
 Shared keys: "text" (lines), "accent_lines", "tag", "bg" (palette name), "font" (stamp|title|hand|type).
@@ -347,4 +348,26 @@ def layout_versus(spec, frame, figs, style):
     return canvas
 
 
-LAYOUTS = {"cameo": layout_cameo, "document": layout_document, "split": layout_split, "evidence": layout_evidence, "versus": layout_versus}
+def layout_banner(spec, frame, figs, style):
+    ph = sharp_frame(frame, spec.get("frame_zoom", 1.2), tuple(spec.get("frame_xy", [0.5, 0.5])), (W, H))
+    canvas = ph.convert("RGBA")
+    band = torn((round(W * 0.74), round(H * 0.56)), _col(style, spec.get("band", "cream")), style, 23, rough=1.3)
+    lay = Image.new("RGBA", band.size, (0, 0, 0, 0))
+    lay.alpha_composite(band)
+    if spec.get("tag"):
+        tag_strip(lay, spec["tag"], style, 120, 70, spec.get("accent", "rust"))
+    hook(lay, spec, style, 120, 250 if spec.get("tag") else 120, band.width - 240, size0=spec.get("size", 360), dark=True)
+    lay = lay.rotate(spec.get("angle", 4), expand=True, resample=Image.BICUBIC)
+    canvas.alpha_composite(lay, (60, round(H * 0.42 - lay.height / 2)))
+    if figs:
+        fig = figs[0]
+        k = H * spec.get("char_height", 0.95) / fig.height
+        fig = fig.resize((round(fig.width * k), round(fig.height * k)), Image.LANCZOS).transpose(Image.FLIP_LEFT_RIGHT)
+        canvas.alpha_composite(fig, (round(W * spec.get("char_x", 0.86) - fig.width / 2), H - fig.height + 40))
+    if spec.get("stamp"):
+        st = stamp(spec["stamp"], style, spec.get("stamp_size", 280), color=spec.get("stamp_color", "rust"), angle=-10)
+        canvas.alpha_composite(st, (round(W * 0.5), round(H * 0.7)))
+    return canvas
+
+
+LAYOUTS = {"cameo": layout_cameo, "document": layout_document, "split": layout_split, "evidence": layout_evidence, "versus": layout_versus, "banner": layout_banner}

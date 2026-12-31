@@ -1,0 +1,978 @@
+{
+ "id": "EP-B10",
+ "slug": "mississippi-river",
+ "status": "draft 2027-01-01, fact-checked (FACT_CHECK.md)",
+ "title_en": "The Mississippi",
+ "subtitle_en": "A river that won't sit still",
+ "title_vi": "Sông Mississippi",
+ "subtitle_vi": "Dòng sông không chịu đứng yên",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us"
+ },
+ "moods": {
+  "hushed": {
+   "speed": 0.86,
+   "pause": 0.85
+  },
+  "wonder": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "calm": {
+   "speed": 0.93,
+   "pause": 0.6
+  },
+  "warm": {
+   "speed": 0.9,
+   "pause": 0.7
+  },
+  "tense": {
+   "speed": 0.97,
+   "pause": 0.55
+  },
+  "grave": {
+   "speed": 0.86,
+   "pause": 0.9
+  },
+  "reflect": {
+   "speed": 0.88,
+   "pause": 0.8
+  },
+  "bright": {
+   "speed": 0.97,
+   "pause": 0.6
+  }
+ },
+ "map_details": true,
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "stage",
+   "set": "lakeshore",
+   "music": "wonder",
+   "cast": [
+    {
+     "char": "ozaawindib",
+     "x": 0.42,
+     "scale": 0.42
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L001",
+     "text": "LAKE ITASCA, MINNESOTA",
+     "style": "label"
+    },
+    {
+     "line": "L003",
+     "text": "20–30 FEET WIDE",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L001",
+     "mood": "hushed",
+     "en": "In the pine woods of northern Minnesota, a little stream slips out of a lake and runs over a line of stones.",
+     "vi": "Trong rừng thông phía bắc Minnesota, một dòng suối nhỏ lách ra khỏi một cái hồ và chảy qua một hàng đá.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.46
+     }
+    },
+    {
+     "id": "L002",
+     "mood": "bright",
+     "en": "Every summer, visitors take off their shoes and walk across it. It's ankle deep. Kids do it in a few steps.",
+     "vi": "Mỗi mùa hè, du khách cởi giày và lội qua. Nước chỉ đến mắt cá chân. Trẻ con bước vài bước là qua."
+    },
+    {
+     "id": "L003",
+     "mood": "wonder",
+     "en": "Here it's about twenty to thirty feet wide. And this is the Mississippi River.",
+     "vi": "Ở đây nó chỉ rộng chừng sáu đến chín mét. Và đây chính là sông Mississippi."
+    },
+    {
+     "id": "L004",
+     "mood": "calm",
+     "en": "By the time it reaches New Orleans, about three months later for the water you're standing in, it's one of the great rivers of the world, deep enough for ocean ships.",
+     "vi": "Khi đến New Orleans, khoảng ba tháng sau đối với dòng nước bạn đang đứng, nó đã là một trong những con sông lớn của thế giới, đủ sâu cho tàu biển."
+    },
+    {
+     "id": "L005",
+     "mood": "calm",
+     "en": "Today we follow it from top to bottom. Who named it, who traveled it, how it built a nation's trade, and why the river keeps trying to move, while people keep trying to hold it still.",
+     "vi": "Hôm nay chúng ta đi theo nó từ đầu đến cuối. Ai đã đặt tên cho nó, ai đã đi trên nó, nó đã xây dựng thương mại của cả một quốc gia ra sao, và vì sao con sông cứ muốn dời chỗ, trong khi con người cứ cố giữ nó đứng yên."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "titlecard",
+   "set": "riverbank",
+   "music": "theme",
+   "title_en": "The Mississippi",
+   "subtitle_en": "A river that won't sit still",
+   "lines": [
+    {
+     "id": "L006",
+     "mood": "bright",
+     "en": "The Mississippi.",
+     "vi": "Sông Mississippi."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "mapscene",
+   "center": [
+    -93,
+    38
+   ],
+   "zoom": 2.6,
+   "music": "journey",
+   "chapter_en": "1. The Shape of a River",
+   "chapter_vi": "1. Hình dáng một dòng sông",
+   "lines": [
+    {
+     "id": "L007",
+     "mood": "calm",
+     "en": "Here's the whole thing on a map.",
+     "vi": "Đây là toàn bộ con sông trên bản đồ."
+    },
+    {
+     "id": "L008",
+     "mood": "calm",
+     "en": "It starts at Lake Itasca, in Minnesota.",
+     "vi": "Nó bắt đầu từ hồ Itasca, ở Minnesota.",
+     "pin": [
+      "Lake Itasca",
+      -95.2,
+      47.24
+     ]
+    },
+    {
+     "id": "L009",
+     "mood": "calm",
+     "en": "It runs south, past Minneapolis and Saint Paul, past Saint Louis, where the Missouri River pours in from the west.",
+     "vi": "Nó chảy về phía nam, qua Minneapolis và Saint Paul, qua Saint Louis, nơi sông Missouri đổ vào từ phía tây.",
+     "pin": [
+      "St. Louis",
+      -90.2,
+      38.63
+     ],
+     "route": [
+      [
+       -95.2,
+       47.24
+      ],
+      [
+       -93.2,
+       44.95
+      ],
+      [
+       -91.2,
+       43.5
+      ],
+      [
+       -91.1,
+       40.8
+      ],
+      [
+       -90.2,
+       38.63
+      ]
+     ]
+    },
+    {
+     "id": "L010",
+     "mood": "calm",
+     "en": "Then, at Cairo, Illinois, the Ohio River joins from the east. Below that point the river is huge.",
+     "vi": "Rồi ở Cairo, Illinois, sông Ohio nhập vào từ phía đông. Từ điểm đó trở xuống, con sông trở nên khổng lồ.",
+     "pin": [
+      "Cairo",
+      -89.18,
+      37.0
+     ],
+     "route": [
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -89.5,
+       37.6
+      ],
+      [
+       -89.18,
+       37.0
+      ]
+     ]
+    },
+    {
+     "id": "L011",
+     "mood": "calm",
+     "en": "Memphis, Vicksburg, Baton Rouge, New Orleans, and finally the Gulf of Mexico.",
+     "vi": "Memphis, Vicksburg, Baton Rouge, New Orleans, và cuối cùng là vịnh Mexico.",
+     "pin": [
+      "New Orleans",
+      -90.07,
+      29.95
+     ],
+     "route": [
+      [
+       -89.18,
+       37.0
+      ],
+      [
+       -90.05,
+       35.15
+      ],
+      [
+       -90.9,
+       32.35
+      ],
+      [
+       -91.19,
+       30.45
+      ],
+      [
+       -90.07,
+       29.95
+      ],
+      [
+       -89.4,
+       29.2
+      ]
+     ]
+    },
+    {
+     "id": "L012",
+     "mood": "calm",
+     "en": "Now add everything that drains into it. Rain that falls in Montana, in Pennsylvania, even in two Canadian provinces, can end up in this river.",
+     "vi": "Giờ thêm vào mọi thứ đổ vào nó. Mưa rơi ở Montana, ở Pennsylvania, thậm chí ở hai tỉnh của Canada, đều có thể đổ về con sông này."
+    },
+    {
+     "id": "L013",
+     "mood": "bright",
+     "en": "According to the National Park Service, its basin covers all or part of thirty-one states, about forty percent of the lower forty-eight. It's one of the largest river systems on Earth.",
+     "vi": "Theo Cơ quan Công viên Quốc gia Mỹ, lưu vực của nó bao trùm toàn bộ hoặc một phần ba mươi mốt bang, khoảng bốn mươi phần trăm diện tích bốn mươi tám bang lục địa. Đây là một trong những hệ thống sông lớn nhất Trái Đất.",
+     "label": "31 states · 2 Canadian provinces"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "cards",
+   "bg": "sea_deep",
+   "chapter_en": "2. By the Numbers",
+   "chapter_vi": "2. Những con số",
+   "music": "discovery",
+   "heading": "HOW LONG IS IT?",
+   "lines": [
+    {
+     "id": "L014",
+     "mood": "calm",
+     "en": "So how long is the Mississippi? You'd think that would be an easy question. It isn't.",
+     "vi": "Vậy sông Mississippi dài bao nhiêu? Bạn sẽ nghĩ đó là câu hỏi dễ. Không hề."
+    },
+    {
+     "id": "L015",
+     "mood": "calm",
+     "en": "The National Park Service says about two thousand three hundred and fifty miles. The U.S. Geological Survey says twenty-three hundred. The Environmental Protection Agency, twenty-three twenty.",
+     "vi": "Cơ quan Công viên Quốc gia nói khoảng hai nghìn ba trăm năm mươi dặm. Cục Địa chất Mỹ nói hai nghìn ba trăm. Cơ quan Bảo vệ Môi trường nói hai nghìn ba trăm hai mươi.",
+     "card": {
+      "icon": "question",
+      "title": "2,300 to 2,350 miles",
+      "sub": "NPS, USGS and EPA disagree"
+     }
+    },
+    {
+     "id": "L016",
+     "mood": "calm",
+     "en": "Why the difference? Because a river that bends this much is hard to measure, and because the Mississippi keeps changing its own length. Engineers have cut off bends. Floods have made new ones.",
+     "vi": "Vì sao lại khác nhau? Vì một con sông uốn khúc nhiều như vậy rất khó đo, và vì chính sông Mississippi cứ tự thay đổi chiều dài của mình. Kỹ sư đã cắt bỏ những khúc quanh. Lũ lụt lại tạo ra những khúc mới."
+    },
+    {
+     "id": "L017",
+     "mood": "calm",
+     "en": "At the top, the water moves about one mile an hour, a slow walk. Near New Orleans, about three.",
+     "vi": "Ở thượng nguồn, nước chảy khoảng một dặm một giờ, như người đi bộ chậm. Gần New Orleans, khoảng ba dặm.",
+     "card": {
+      "icon": "arrow",
+      "title": "1 to 3 mph",
+      "sub": "the speed of the current"
+     }
+    },
+    {
+     "id": "L018",
+     "mood": "bright",
+     "en": "Its widest spot isn't in the south at all. Up in Minnesota the river flows through Lake Winnibigoshish, more than eleven miles across. On the main shipping channel, the widest stretch is Lake Pepin, about two miles.",
+     "vi": "Chỗ rộng nhất của nó lại hoàn toàn không nằm ở phía nam. Trên Minnesota, con sông chảy qua hồ Winnibigoshish, rộng hơn mười một dặm. Trên luồng tàu chính, đoạn rộng nhất là hồ Pepin, khoảng hai dặm.",
+     "card": {
+      "icon": "mountain",
+      "title": "11+ miles wide",
+      "sub": "Lake Winnibigoshish, Minnesota"
+     }
+    },
+    {
+     "id": "L019",
+     "mood": "bright",
+     "en": "At least two hundred and sixty kinds of fish live in it, about a quarter of all the fish species in North America.",
+     "vi": "Ít nhất hai trăm sáu mươi loài cá sống trong đó, khoảng một phần tư số loài cá ở Bắc Mỹ.",
+     "card": {
+      "icon": "fish",
+      "title": "260+ fish species",
+      "sub": "a quarter of North America's"
+     }
+    },
+    {
+     "id": "L020",
+     "mood": "bright",
+     "en": "And each spring and fall, around sixty percent of North American bird species use the basin as a highway for migration.",
+     "vi": "Và mỗi mùa xuân, mùa thu, khoảng sáu mươi phần trăm số loài chim Bắc Mỹ dùng lưu vực này làm xa lộ di cư.",
+     "card": {
+      "icon": "eagle",
+      "title": "326 bird species",
+      "sub": "migrate along the river"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "stage",
+   "set": "lakeshore",
+   "chapter_en": "3. The Great River",
+   "chapter_vi": "3. Dòng sông lớn",
+   "music": "warm",
+   "cast": [
+    {
+     "char": "ozaawindib",
+     "x": 0.4,
+     "scale": 0.42
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L022",
+     "text": "MISI-ZIIBI · \"GREAT RIVER\"",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L021",
+     "mood": "calm",
+     "en": "The name came first, long before any map.",
+     "vi": "Cái tên có trước, từ rất lâu trước mọi tấm bản đồ.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.44
+     }
+    },
+    {
+     "id": "L022",
+     "mood": "warm",
+     "en": "Mississippi comes from the Ojibwe words misi-ziibi, which means great river, or big river. The French heard the name and wrote it down, and it stuck.",
+     "vi": "Mississippi bắt nguồn từ hai chữ misi-ziibi của người Ojibwe, nghĩa là dòng sông lớn. Người Pháp nghe cái tên ấy, ghi lại, và nó ở lại mãi."
+    },
+    {
+     "id": "L023",
+     "mood": "calm",
+     "en": "Native peoples had lived along the river for thousands of years. Its valleys fed some of the biggest towns in North America. Near today's Saint Louis stood Cahokia, a city we visited in an earlier episode.",
+     "vi": "Các dân tộc bản địa đã sống dọc con sông hàng nghìn năm. Những thung lũng của nó nuôi sống một số thị trấn lớn nhất Bắc Mỹ. Gần Saint Louis ngày nay từng có Cahokia, thành phố chúng ta đã ghé thăm trong một tập trước."
+    },
+    {
+     "id": "L024",
+     "mood": "calm",
+     "en": "For them the river was a road. Canoes carried copper from the Great Lakes, shells from the Gulf, and stone for tools across half a continent.",
+     "vi": "Với họ, con sông là một con đường. Những chiếc xuồng chở đồng từ vùng Ngũ Đại Hồ, vỏ sò từ vịnh Mexico, và đá làm công cụ đi khắp nửa lục địa.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L025",
+     "mood": "calm",
+     "en": "And the lake at the top? It was the Ojibwe who knew the way. In 1832, an Ojibwe guide named Ozaawindib led the American explorer Henry Schoolcraft there.",
+     "vi": "Còn cái hồ ở đầu nguồn? Chính người Ojibwe biết đường. Năm 1832, một người dẫn đường Ojibwe tên là Ozaawindib đã đưa nhà thám hiểm Mỹ Henry Schoolcraft đến đó."
+    },
+    {
+     "id": "L026",
+     "mood": "calm",
+     "en": "Schoolcraft named it Itasca, made from pieces of two Latin words, veritas caput, true head. The Ojibwe already had their own name for it.",
+     "vi": "Schoolcraft đặt tên nó là Itasca, ghép từ mảnh của hai chữ Latinh, veritas caput, nghĩa là đầu nguồn thật sự. Người Ojibwe vốn đã có tên riêng cho nó."
+    },
+    {
+     "id": "L027",
+     "mood": "calm",
+     "en": "Other peoples lived along the upper river too, among them the Dakota, whose homeland included the place where the Minnesota River meets the Mississippi. For them, that meeting of waters is a sacred place, called Bdote.",
+     "vi": "Nhiều dân tộc khác cũng sống dọc thượng nguồn, trong đó có người Dakota, quê hương của họ gồm cả nơi sông Minnesota gặp sông Mississippi. Với họ, nơi hai dòng nước gặp nhau ấy là chốn linh thiêng, gọi là Bdote."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "stage",
+   "set": "riverbank",
+   "chapter_en": "4. The French on the River",
+   "chapter_vi": "4. Người Pháp trên sông",
+   "music": "journey",
+   "cast": [
+    {
+     "char": "marquette",
+     "x": 0.36,
+     "scale": 0.42
+    },
+    {
+     "char": "jolliet",
+     "x": 0.62,
+     "scale": 0.42,
+     "facing": -1
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L029",
+     "text": "1673",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L028",
+     "mood": "calm",
+     "en": "The first Europeans to see the river were Spanish. Hernando de Soto's army crossed it in 1541, a story we'll tell in its own episode. They left it alone for more than a century after.",
+     "vi": "Những người châu Âu đầu tiên nhìn thấy con sông là người Tây Ban Nha. Đạo quân của Hernando de Soto vượt qua nó năm 1541, một câu chuyện chúng ta sẽ kể trong tập riêng. Sau đó họ bỏ mặc nó hơn một thế kỷ."
+    },
+    {
+     "id": "L029",
+     "mood": "calm",
+     "en": "Then, in 1673, two Frenchmen from Canada set out in birchbark canoes. Louis Jolliet, a fur trader and mapmaker, and Jacques Marquette, a Jesuit priest who spoke several Native languages.",
+     "vi": "Rồi năm 1673, hai người Pháp từ Canada lên đường trên những chiếc xuồng vỏ cây bạch dương. Louis Jolliet, một nhà buôn lông thú kiêm vẽ bản đồ, và Jacques Marquette, một linh mục dòng Tên nói được nhiều thứ tiếng bản địa.",
+     "act": {
+      "who": 1,
+      "do": "walk",
+      "to": 0.58
+     }
+    },
+    {
+     "id": "L030",
+     "mood": "calm",
+     "en": "With five other men, they paddled from the Great Lakes, down the Wisconsin River, and onto the Mississippi.",
+     "vi": "Cùng năm người khác, họ chèo từ vùng Ngũ Đại Hồ, xuôi sông Wisconsin, rồi ra sông Mississippi."
+    },
+    {
+     "id": "L031",
+     "mood": "warm",
+     "en": "They went south for weeks, meeting peoples like the Illinois, who welcomed them with a feast. They got as far as the mouth of the Arkansas River.",
+     "vi": "Họ đi về phía nam nhiều tuần liền, gặp những dân tộc như người Illinois, những người chào đón họ bằng một bữa tiệc. Họ đi xa đến cửa sông Arkansas.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L032",
+     "mood": "calm",
+     "en": "There, they learned two things. The river flowed into the Gulf of Mexico, not the Pacific, so it wasn't a route to China. And the Spanish were further south. So they turned back.",
+     "vi": "Ở đó họ biết được hai điều. Con sông đổ ra vịnh Mexico, chứ không phải Thái Bình Dương, nên nó không phải đường sang Trung Hoa. Và người Tây Ban Nha đang ở phía nam. Thế là họ quay về."
+    },
+    {
+     "id": "L033",
+     "mood": "calm",
+     "en": "On the way home, Jolliet's canoe overturned in rapids near Montreal. His journal and his maps were lost, and he barely survived. Much of what we know comes from Marquette's account. Marquette himself died in 1675, on another journey, still in his thirties.",
+     "vi": "Trên đường về, xuồng của Jolliet bị lật ở một ghềnh nước gần Montreal. Nhật ký và bản đồ của ông mất sạch, ông suýt mất mạng. Phần lớn những gì ta biết đến từ ghi chép của Marquette. Còn Marquette mất năm 1675, trong một chuyến đi khác, khi chưa đầy bốn mươi tuổi."
+    },
+    {
+     "id": "L034",
+     "mood": "bright",
+     "en": "Nine years later, in 1682, René-Robert Cavelier, Sieur de La Salle, made it all the way to the mouth. He claimed the whole basin for King Louis the Fourteenth, and named it Louisiana.",
+     "vi": "Chín năm sau, năm 1682, René-Robert Cavelier, Sieur de La Salle, đi đến tận cửa sông. Ông tuyên bố toàn bộ lưu vực thuộc về vua Louis Mười Bốn, và đặt tên nó là Louisiana."
+    },
+    {
+     "id": "L035",
+     "mood": "calm",
+     "en": "Of course, the peoples who actually lived there weren't consulted. A word about our paper explorers. No portraits from life survive of Marquette, Jolliet or La Salle. These are reconstructions.",
+     "vi": "Tất nhiên, những dân tộc thật sự sống ở đó không được ai hỏi ý. Một lưu ý về các nhà thám hiểm bằng giấy. Không có chân dung vẽ lúc sống nào của Marquette, Jolliet hay La Salle. Đây là những nhân vật phỏng dựng."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "timeline",
+   "chapter_en": "5. Who Owns the River?",
+   "chapter_vi": "5. Con sông của ai?",
+   "music": "tension",
+   "heading": "THE RIVER CHANGES HANDS",
+   "lines": [
+    {
+     "id": "L036",
+     "mood": "calm",
+     "en": "For the next hundred and twenty years, the river was a prize that empires traded back and forth.",
+     "vi": "Suốt một trăm hai mươi năm sau, con sông là phần thưởng mà các đế quốc trao qua đổi lại."
+    },
+    {
+     "id": "L037",
+     "mood": "calm",
+     "en": "In 1718 the French founded New Orleans, on a bend near the mouth. Whoever held that city controlled the river's door to the sea.",
+     "vi": "Năm 1718, người Pháp lập ra New Orleans, trên một khúc quanh gần cửa sông. Ai giữ thành phố ấy là giữ cánh cửa ra biển của con sông.",
+     "year": "1718"
+    },
+    {
+     "id": "L038",
+     "mood": "calm",
+     "en": "After the French lost a war with Britain, the land west of the river, and New Orleans, went to Spain. The land east of it went to Britain.",
+     "vi": "Sau khi Pháp thua Anh trong một cuộc chiến, vùng đất phía tây con sông, cùng New Orleans, về tay Tây Ban Nha. Vùng đất phía đông về tay Anh.",
+     "year": "1763"
+    },
+    {
+     "id": "L039",
+     "mood": "tense",
+     "en": "After American independence, the river became the western edge of the United States. Farmers in Kentucky and Ohio floated their crops down on flatboats. If Spain closed New Orleans, they were ruined.",
+     "vi": "Sau khi nước Mỹ độc lập, con sông trở thành biên giới phía tây của Hoa Kỳ. Nông dân ở Kentucky và Ohio thả bè chở nông sản xuôi dòng. Nếu Tây Ban Nha đóng cửa New Orleans, họ sẽ phá sản.",
+     "year": "1783"
+    },
+    {
+     "id": "L040",
+     "mood": "calm",
+     "en": "Then Spain quietly handed Louisiana back to France, under Napoleon. President Jefferson tried to buy just New Orleans.",
+     "vi": "Rồi Tây Ban Nha lặng lẽ trao Louisiana lại cho Pháp, dưới thời Napoleon. Tổng thống Jefferson tìm cách chỉ mua New Orleans.",
+     "year": "1800"
+    },
+    {
+     "id": "L041",
+     "mood": "bright",
+     "en": "Instead, in 1803, Napoleon offered all of Louisiana. The United States bought it, and almost doubled in size overnight. Now the whole river was American.",
+     "vi": "Thay vào đó, năm 1803, Napoleon đề nghị bán toàn bộ Louisiana. Hoa Kỳ mua lại, và gần như tăng gấp đôi diện tích chỉ sau một đêm. Giờ cả con sông thuộc về nước Mỹ.",
+     "year": "1803"
+    },
+    {
+     "id": "L042",
+     "mood": "tense",
+     "en": "Sixty years later, in the Civil War, the river was the prize again. Whoever held it could split the Confederacy in two. In July 1863, after a long siege, the Union took Vicksburg, the last big Confederate fortress on the river.",
+     "vi": "Sáu mươi năm sau, trong Nội chiến, con sông lại là phần thưởng. Ai giữ được nó có thể chẻ đôi phe Liên minh miền Nam. Tháng Bảy năm 1863, sau một cuộc vây hãm dài, quân Liên bang chiếm Vicksburg, pháo đài lớn cuối cùng của miền Nam trên sông.",
+     "year": "1863"
+    },
+    {
+     "id": "L043",
+     "mood": "calm",
+     "en": "Abraham Lincoln wrote that the Father of Waters again goes unvexed to the sea.",
+     "vi": "Abraham Lincoln viết rằng Người Cha của Các Dòng Nước lại thong dong chảy ra biển.",
+     "year": "1863"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "stage",
+   "set": "riverbank",
+   "steamboat": true,
+   "chapter_en": "6. Steam",
+   "chapter_vi": "6. Hơi nước",
+   "music": "bright",
+   "cast": [
+    {
+     "char": "sam-clemens",
+     "x": 0.42,
+     "scale": 0.42
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L044",
+     "text": "1811: THE NEW ORLEANS",
+     "style": "label"
+    },
+    {
+     "line": "L050",
+     "text": "MARK TWAIN = 2 FATHOMS = 12 FEET",
+     "style": "stamp"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L044",
+     "mood": "calm",
+     "en": "Floating down was easy. Getting back up, against the current, was brutal. Then in 1811 a steamboat called the New Orleans came down from Pittsburgh, and everything changed.",
+     "vi": "Xuôi dòng thì dễ. Ngược dòng mới là cực hình. Rồi năm 1811, một con tàu hơi nước tên là New Orleans đi xuống từ Pittsburgh, và mọi thứ thay đổi."
+    },
+    {
+     "id": "L045",
+     "mood": "bright",
+     "en": "Within a few decades, hundreds of steamboats were working the river. Wedding cake boats, all white decks and tall black smokestacks, carrying cotton, sugar, passengers and mail.",
+     "vi": "Chỉ vài chục năm sau, hàng trăm tàu hơi nước làm ăn trên sông. Những con tàu như chiếc bánh cưới, toàn boong trắng và ống khói đen cao vút, chở bông, đường, hành khách và thư từ."
+    },
+    {
+     "id": "L046",
+     "mood": "grave",
+     "en": "Much of that cotton was grown and picked by enslaved people, on plantations along the lower river. The wealth the steamboats carried was built on their labor. And people were bought and sold, and shipped downriver, too.",
+     "vi": "Phần lớn số bông ấy do những người bị bắt làm nô lệ trồng và hái, trên các đồn điền dọc hạ lưu sông. Sự giàu có mà tàu hơi nước chở đi được xây trên sức lao động của họ. Và con người cũng bị mua bán, và bị chở xuôi dòng."
+    },
+    {
+     "id": "L047",
+     "mood": "tense",
+     "en": "The steamboats were also dangerous. Boilers exploded. Hidden snags, sunken tree trunks, tore open hulls. Thousands of people died in steamboat accidents.",
+     "vi": "Tàu hơi nước cũng rất nguy hiểm. Nồi hơi phát nổ. Những cây gỗ chìm ẩn dưới nước xé toạc thân tàu. Hàng nghìn người đã chết trong các tai nạn tàu hơi nước."
+    },
+    {
+     "id": "L048",
+     "mood": "calm",
+     "en": "So the most important person on board was the pilot. And one young pilot became the river's most famous voice. Samuel Clemens got his pilot's license in 1859.",
+     "vi": "Vì thế người quan trọng nhất trên tàu là hoa tiêu. Và một hoa tiêu trẻ đã trở thành tiếng nói nổi tiếng nhất của con sông. Samuel Clemens nhận bằng hoa tiêu năm 1859.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.46
+     }
+    },
+    {
+     "id": "L049",
+     "mood": "calm",
+     "en": "A pilot had to know the whole river by heart, every bend, every sandbar, in daylight and in the dark, going up and going down. And the river kept changing, so you had to learn it again and again.",
+     "vi": "Một hoa tiêu phải thuộc lòng cả con sông, từng khúc quanh, từng bãi cát, lúc ban ngày lẫn trong đêm tối, lúc ngược lẫn lúc xuôi. Mà con sông cứ thay đổi, nên phải học đi học lại mãi.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L050",
+     "mood": "bright",
+     "en": "The crew measured the depth by calling it out. Mark twain meant two fathoms, twelve feet, just deep enough. Clemens took it as his pen name.",
+     "vi": "Thủy thủ đo độ sâu rồi hô to. Mark twain nghĩa là hai sải, khoảng ba mét sáu, vừa đủ sâu. Clemens lấy nó làm bút danh."
+    },
+    {
+     "id": "L051",
+     "mood": "warm",
+     "en": "He piloted until the Civil War shut down river traffic in 1861. Years later he wrote it all down in Life on the Mississippi, published in 1883, still one of the best books ever written about a river.",
+     "vi": "Ông làm hoa tiêu cho đến khi Nội chiến làm tê liệt giao thông trên sông năm 1861. Nhiều năm sau, ông viết lại tất cả trong cuốn Cuộc sống trên sông Mississippi, xuất bản năm 1883, đến nay vẫn là một trong những cuốn sách hay nhất từng viết về một dòng sông."
+    },
+    {
+     "id": "L052",
+     "mood": "calm",
+     "en": "Our paper Samuel Clemens is based on photographs of him as a young man, with the thick dark hair and moustache he had before it all turned white.",
+     "vi": "Samuel Clemens bằng giấy của chúng tôi dựa theo những bức ảnh chụp ông thời trẻ, với mái tóc dày sẫm màu và bộ ria mép trước khi tất cả bạc trắng."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "board",
+   "chapter_en": "7. A River That Moves",
+   "chapter_vi": "7. Một dòng sông biết dời chỗ",
+   "music": "mystery",
+   "columns": [
+    "WHAT THE RIVER DOES",
+    "WHAT IT LEAVES BEHIND"
+   ],
+   "lines": [
+    {
+     "id": "L053",
+     "mood": "calm",
+     "en": "Here's the strangest thing about the Mississippi. On its lower course, it doesn't stay in one place.",
+     "vi": "Đây là điều lạ lùng nhất về sông Mississippi. Ở hạ lưu, nó không chịu ở yên một chỗ."
+    },
+    {
+     "id": "L054",
+     "mood": "calm",
+     "en": "The river carries a huge load of mud and sand. On the outside of each bend, the fast water eats the bank away. On the inside, it drops sand. So the bends slowly crawl across the valley.",
+     "vi": "Con sông chở một khối lượng bùn cát khổng lồ. Ở phía ngoài mỗi khúc quanh, dòng nước chảy xiết ăn mòn bờ. Ở phía trong, nó bồi cát. Thế là các khúc quanh chậm rãi bò ngang qua thung lũng.",
+     "note": {
+      "col": 0,
+      "text": "Bends wander across the valley"
+     }
+    },
+    {
+     "id": "L055",
+     "mood": "calm",
+     "en": "Sometimes, in a flood, the river cuts straight across the neck of a loop. The old loop is left behind as a curved lake, called an oxbow lake.",
+     "vi": "Đôi khi, trong một trận lũ, con sông cắt thẳng qua cổ của một vòng uốn. Vòng cũ bị bỏ lại thành một cái hồ cong, gọi là hồ móng ngựa.",
+     "note": {
+      "col": 1,
+      "text": "Oxbow lakes from cut-off loops"
+     }
+    },
+    {
+     "id": "L056",
+     "mood": "wonder",
+     "en": "In 1944 a geologist named Harold Fisk mapped the old channels for the Army Corps of Engineers. His maps, swirling bands of color, show a river that has swung back and forth across its valley for thousands of years.",
+     "vi": "Năm 1944, nhà địa chất Harold Fisk vẽ bản đồ các dòng chảy cũ cho Công binh Lục quân Mỹ. Những tấm bản đồ của ông, với những dải màu xoáy tròn, cho thấy một con sông đã đong đưa qua lại khắp thung lũng suốt hàng nghìn năm.",
+     "note": {
+      "col": 1,
+      "text": "Fisk's 1944 maps of old channels"
+     }
+    },
+    {
+     "id": "L057",
+     "mood": "calm",
+     "en": "And every thousand years or so, near its mouth, the river jumps to a new, shorter path to the sea, and builds a new piece of delta. That's how the land of southern Louisiana was made.",
+     "vi": "Và cứ khoảng một nghìn năm, gần cửa sông, con sông lại nhảy sang một đường ngắn hơn ra biển, và bồi nên một mảnh châu thổ mới. Vùng đất miền nam Louisiana đã được tạo ra như thế.",
+     "note": {
+      "col": 0,
+      "text": "Jumps to a shorter path to the sea"
+     }
+    },
+    {
+     "id": "L058",
+     "mood": "calm",
+     "en": "Which is a problem, if you've built cities, farms and ports along the river where it is now.",
+     "vi": "Mà đó là một rắc rối, nếu bạn đã xây thành phố, trang trại và bến cảng dọc theo con sông ở đúng chỗ nó đang chảy."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "stage",
+   "set": "riverbank",
+   "flood": true,
+   "chapter_en": "8. The Great Flood of 1927",
+   "chapter_vi": "8. Trận đại hồng thủy 1927",
+   "music": "tension",
+   "cast": [
+    {
+     "char": "delta-farmer",
+     "x": 0.42,
+     "scale": 0.42
+    }
+   ],
+   "kinetic": [
+    {
+     "line": "L060",
+     "text": "1927",
+     "style": "stamp"
+    },
+    {
+     "line": "L061",
+     "text": "27,000 SQUARE MILES · 10 STATES",
+     "style": "label"
+    }
+   ],
+   "lines": [
+    {
+     "id": "L059",
+     "mood": "calm",
+     "en": "To protect the land, people built levees, long walls of earth along the banks. For a while, the idea was simple. Levees only, and make them higher.",
+     "vi": "Để bảo vệ đất đai, con người đắp đê, những bức tường đất dài dọc hai bờ. Trong một thời gian, ý tưởng rất đơn giản. Chỉ cần đê, và đắp cho cao hơn."
+    },
+    {
+     "id": "L060",
+     "mood": "tense",
+     "en": "Then came 1927. Heavy rain had been falling since the summer of 1926. By spring, the river was carrying more water than the levees could hold.",
+     "vi": "Rồi đến năm 1927. Mưa lớn đã trút xuống từ mùa hè năm 1926. Đến mùa xuân, con sông chở nhiều nước hơn sức chứa của những con đê."
+    },
+    {
+     "id": "L061",
+     "mood": "grave",
+     "en": "The levees broke in dozens of places. According to the Army Corps of Engineers, water covered more than twenty-seven thousand square miles, across ten states. Around Vicksburg, the river spread out to some eighty miles wide.",
+     "vi": "Đê vỡ ở hàng chục nơi. Theo Công binh Lục quân Mỹ, nước bao phủ hơn hai mươi bảy nghìn dặm vuông, trên mười bang. Quanh Vicksburg, mặt sông lan rộng ra đến khoảng tám mươi dặm."
+    },
+    {
+     "id": "L062",
+     "mood": "grave",
+     "en": "Hundreds of people died, an estimated two hundred and fifty to five hundred, and roughly seven hundred thousand lost their homes.",
+     "vi": "Hàng trăm người thiệt mạng, ước tính từ hai trăm năm mươi đến năm trăm người, và khoảng bảy trăm nghìn người mất nhà cửa."
+    },
+    {
+     "id": "L063",
+     "mood": "grave",
+     "en": "In the Mississippi Delta, most of the people who lost their homes were Black sharecroppers. According to the Smithsonian's National Museum of African American History and Culture, more than two hundred thousand African Americans were steered into relief camps.",
+     "vi": "Ở vùng châu thổ Mississippi, phần lớn những người mất nhà là các tá điền da đen. Theo Bảo tàng Quốc gia Lịch sử và Văn hóa người Mỹ gốc Phi của Smithsonian, hơn hai trăm nghìn người Mỹ gốc Phi đã bị dồn vào các trại cứu trợ.",
+     "act": {
+      "who": 0,
+      "do": "gesture"
+     }
+    },
+    {
+     "id": "L064",
+     "mood": "grave",
+     "en": "At Greenville, National Guard troops kept people from leaving the camp. Many were made to work, and planters wanted them returned afterward, to stay on the land.",
+     "vi": "Ở Greenville, Vệ binh Quốc gia không cho người dân rời trại. Nhiều người bị bắt làm việc, và các chủ đồn điền muốn họ được trả về sau đó, để ở lại trên đất."
+    },
+    {
+     "id": "L065",
+     "mood": "calm",
+     "en": "Thousands left anyway, heading north to Chicago, Detroit and other cities. The flood helped speed up the Great Migration, one of the biggest movements of people in American history.",
+     "vi": "Dù vậy hàng nghìn người vẫn ra đi, lên phía bắc đến Chicago, Detroit và nhiều thành phố khác. Trận lũ đã góp phần đẩy nhanh cuộc Đại Di cư, một trong những cuộc dịch chuyển dân cư lớn nhất lịch sử nước Mỹ.",
+     "act": {
+      "who": 0,
+      "do": "walk",
+      "to": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "timeline",
+   "chapter_en": "9. Holding the River",
+   "chapter_vi": "9. Giữ chân dòng sông",
+   "music": "reflect",
+   "heading": "TAMING THE MISSISSIPPI",
+   "lines": [
+    {
+     "id": "L066",
+     "mood": "calm",
+     "en": "After 1927, the government changed its approach.",
+     "vi": "Sau năm 1927, chính phủ thay đổi cách tiếp cận."
+    },
+    {
+     "id": "L067",
+     "mood": "calm",
+     "en": "In 1928, Congress passed a Flood Control Act, and the Army Corps of Engineers took charge of the whole lower river. Not just higher levees, but floodways and spillways, places where floodwater could be let out on purpose.",
+     "vi": "Năm 1928, Quốc hội thông qua Đạo luật Kiểm soát Lũ, và Công binh Lục quân Mỹ nắm quyền quản lý toàn bộ hạ lưu. Không chỉ đê cao hơn, mà còn có đường thoát lũ và đập tràn, những nơi có thể chủ động xả nước lũ ra ngoài.",
+     "year": "1928"
+    },
+    {
+     "id": "L068",
+     "mood": "tense",
+     "en": "Then, in the 1950s, the engineers saw a bigger danger. In Louisiana, a smaller river called the Atchafalaya offered the Mississippi a shorter, steeper path to the Gulf.",
+     "vi": "Rồi đến những năm 1950, các kỹ sư nhìn thấy một mối nguy lớn hơn. Ở Louisiana, một con sông nhỏ hơn tên là Atchafalaya mở ra cho sông Mississippi một đường ngắn hơn, dốc hơn ra vịnh.",
+     "year": "1950s"
+    },
+    {
+     "id": "L069",
+     "mood": "tense",
+     "en": "Year by year the Atchafalaya was taking a bigger share of the water, from under ten percent to about thirty. In 1953 the Corps concluded that, left alone, the Mississippi could switch course to it, maybe by 1990.",
+     "vi": "Năm này qua năm khác, sông Atchafalaya lấy đi phần nước ngày càng lớn, từ dưới mười phần trăm lên khoảng ba mươi. Năm 1953, Công binh kết luận rằng nếu để mặc, sông Mississippi có thể đổi dòng sang đó, có lẽ vào khoảng năm 1990.",
+     "year": "1953"
+    },
+    {
+     "id": "L070",
+     "mood": "calm",
+     "en": "That would have left Baton Rouge and New Orleans on a dying channel of salty water. So the Corps built the Old River Control Structure, finished in 1963, to hold the split at about seventy percent and thirty.",
+     "vi": "Khi đó Baton Rouge và New Orleans sẽ nằm bên một dòng chảy đang chết dần, đầy nước mặn. Vì vậy Công binh xây Công trình Kiểm soát Old River, hoàn thành năm 1963, để giữ tỷ lệ chia nước ở khoảng bảy mươi và ba mươi.",
+     "year": "1963"
+    },
+    {
+     "id": "L071",
+     "mood": "tense",
+     "en": "In the flood of 1973, it nearly failed. The gates were damaged, and a second structure was added in 1986. Today, the river is held in place by concrete and steel, and constant watching.",
+     "vi": "Trong trận lũ năm 1973, nó suýt sụp đổ. Các cửa cống bị hư hại, và một công trình thứ hai được xây thêm năm 1986. Ngày nay, con sông bị giữ yên tại chỗ bằng bê tông, thép, và sự canh chừng không ngừng.",
+     "year": "1973"
+    },
+    {
+     "id": "L072",
+     "mood": "calm",
+     "en": "The writer John McPhee made this standoff the center of a famous essay, simply called Atchafalaya. Engineers and geologists still argue about how long the river can be held.",
+     "vi": "Nhà văn John McPhee đã lấy cuộc giằng co này làm trung tâm của một bài tiểu luận nổi tiếng, tên đơn giản là Atchafalaya. Các kỹ sư và nhà địa chất đến nay vẫn tranh luận con sông còn bị giữ được bao lâu.",
+     "year": "today"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "cards",
+   "bg": "teal",
+   "chapter_en": "10. The Disappearing Delta",
+   "chapter_vi": "10. Châu thổ đang biến mất",
+   "music": "reflect",
+   "heading": "THE PRICE OF A RIVER HELD STILL",
+   "lines": [
+    {
+     "id": "L073",
+     "mood": "calm",
+     "en": "But holding a river still has a cost.",
+     "vi": "Nhưng giữ một dòng sông đứng yên cũng có cái giá của nó."
+    },
+    {
+     "id": "L074",
+     "mood": "calm",
+     "en": "Remember, the delta was built from mud the river spread across the land in floods. Now levees keep that mud in the channel, and much of it shoots out into the deep Gulf.",
+     "vi": "Hãy nhớ, châu thổ được bồi đắp bằng bùn mà con sông rải khắp mặt đất trong những mùa lũ. Giờ đê giữ bùn lại trong lòng sông, và phần lớn số bùn ấy bị đẩy thẳng ra vùng nước sâu của vịnh.",
+     "card": {
+      "icon": "arrow",
+      "title": "no new mud",
+      "sub": "levees keep it in the channel"
+     }
+    },
+    {
+     "id": "L075",
+     "mood": "calm",
+     "en": "Meanwhile the old delta sinks, slowly, under its own weight. Canals cut for shipping and for oil and gas let salt water in. Hurricanes tear at the edges.",
+     "vi": "Trong khi đó châu thổ cũ lún dần, chậm rãi, dưới sức nặng của chính nó. Những con kênh đào cho tàu bè và cho dầu khí để nước mặn tràn vào. Bão xé toạc các mép đất.",
+     "card": {
+      "icon": "hurricane",
+      "title": "sinking land, storms",
+      "sub": "canals let salt water in"
+     }
+    },
+    {
+     "id": "L076",
+     "mood": "grave",
+     "en": "The U.S. Geological Survey measured the result. Between 1932 and 2016, coastal Louisiana lost about two thousand square miles of land. That's about a quarter of its wetlands.",
+     "vi": "Cục Địa chất Mỹ đã đo kết quả. Từ năm 1932 đến 2016, vùng ven biển Louisiana mất khoảng hai nghìn dặm vuông đất. Tức là khoảng một phần tư diện tích đất ngập nước.",
+     "card": {
+      "icon": "globe",
+      "title": "about 2,000 sq miles",
+      "sub": "lost from 1932 to 2016"
+     }
+    },
+    {
+     "id": "L077",
+     "mood": "grave",
+     "en": "At its worst, a football field of wetland vanished about every thirty-four minutes. The loss has slowed, to about one football field every hundred minutes, but it hasn't stopped.",
+     "vi": "Lúc tồi tệ nhất, cứ khoảng ba mươi tư phút lại mất một diện tích đất ngập nước bằng một sân bóng. Tốc độ đã chậm lại, còn khoảng một sân bóng mỗi một trăm phút, nhưng vẫn chưa dừng.",
+     "card": {
+      "icon": "calendar",
+      "title": "1 football field",
+      "sub": "every 100 minutes, recently"
+     }
+    },
+    {
+     "id": "L078",
+     "mood": "warm",
+     "en": "Louisiana is now trying something old and new at once. Letting some of the river back onto the land, through controlled gaps in the levees, so the mud can start building again.",
+     "vi": "Louisiana giờ đang thử một cách vừa cũ vừa mới. Cho một phần con sông trở lại mặt đất, qua những lỗ hổng có kiểm soát trên đê, để bùn có thể bắt đầu bồi đắp trở lại.",
+     "card": {
+      "icon": "plant",
+      "title": "rebuilding",
+      "sub": "letting the river back in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "closingcard",
+   "set": "riverbank",
+   "steamboat": true,
+   "music": "reflect",
+   "end_title": "THE MISSISSIPPI",
+   "next_en": "New stories every Tuesday and Friday",
+   "cast": [],
+   "lines": [
+    {
+     "id": "L079",
+     "mood": "calm",
+     "en": "Three things to remember. The Mississippi's name is Ojibwe, misi-ziibi, the great river. It drains about forty percent of the lower forty-eight states, and people have traveled it for thousands of years.",
+     "vi": "Ba điều cần nhớ. Tên sông Mississippi là tiếng Ojibwe, misi-ziibi, dòng sông lớn. Nó thu nước của khoảng bốn mươi phần trăm diện tích bốn mươi tám bang lục địa, và con người đã đi lại trên nó hàng nghìn năm."
+    },
+    {
+     "id": "L080",
+     "mood": "calm",
+     "en": "Empires fought over it, steamboats built fortunes on it, many of them on the backs of enslaved people, and its great flood of 1927 helped send hundreds of thousands north.",
+     "vi": "Các đế quốc tranh giành nó, tàu hơi nước làm giàu trên nó, mà nhiều phần là trên lưng những người bị bắt làm nô lệ, và trận đại hồng thủy năm 1927 của nó đã góp phần đẩy hàng trăm nghìn người lên phía bắc."
+    },
+    {
+     "id": "L081",
+     "mood": "warm",
+     "en": "And it's still a river that wants to move. Every day, engineers work to keep it where it is. Mark Twain, who knew it better than almost anyone, wrote that ten thousand river commissions could not tame that lawless stream.",
+     "vi": "Và đến giờ nó vẫn là một dòng sông muốn dời chỗ. Mỗi ngày, các kỹ sư làm việc để giữ nó ở yên chỗ cũ. Mark Twain, người hiểu nó hơn hầu hết mọi người, từng viết rằng mười nghìn ủy ban sông ngòi cũng không thể thuần phục dòng sông ngang tàng ấy."
+    },
+    {
+     "id": "L082",
+     "mood": "bright",
+     "en": "Thanks for watching. Subscribe, and come along for the next one.",
+     "vi": "Cảm ơn bạn đã xem. Hãy đăng ký kênh, và đón xem tập tiếp theo."
+    }
+   ]
+  }
+ ]
+}
