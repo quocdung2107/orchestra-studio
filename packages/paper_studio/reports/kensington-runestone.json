@@ -1,0 +1,103 @@
+{
+ "slug": "kensington-runestone",
+ "code": "EPB08",
+ "status": "ok",
+ "version": 1,
+ "content_key": "ec54fd2c351e052d",
+ "finished_utc": "2027-01-01T21:43:19Z",
+ "warnings": 2,
+ "duration_s": 956.966,
+ "words": 2168,
+ "steps": [
+  {
+   "step": "characters",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "step": "voice",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "step": "stills",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "step": "render",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "step": "qa",
+   "skipped": false,
+   "seconds": 73.6
+  },
+  {
+   "step": "pack",
+   "skipped": false,
+   "seconds": 3.9
+  }
+ ],
+ "video": "EPB08_kensington_runestone_v1.mp4",
+ "bytes": 274414955,
+ "sha256": "3b56ff352bd5c99d329abf523153e59ca809fe02c7e474efb06327c42a489421",
+ "qa": [
+  {
+   "id": "video",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "id": "size",
+   "ok": true,
+   "detail": "1920x1080"
+  },
+  {
+   "id": "fps",
+   "ok": true,
+   "detail": "24.00, want 24"
+  },
+  {
+   "id": "audio",
+   "ok": true,
+   "detail": "aac 2 channels"
+  },
+  {
+   "id": "duration",
+   "ok": true,
+   "detail": "file 958.0s, timeline 957.0s"
+  },
+  {
+   "id": "loudness",
+   "ok": true,
+   "detail": "-16.0 LUFS, want -18.0 to -14.0"
+  },
+  {
+   "id": "peak",
+   "ok": true,
+   "detail": "-0.6 dBFS"
+  },
+  {
+   "id": "no-black",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "no-silence",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "subtitles",
+   "ok": true,
+   "detail": "tracks ['eng', 'vie'], cues {'en': 99, 'vi': 99}, script lines 99"
+  },
+  {
+   "id": "decodes",
+   "ok": true,
+   "detail": "whole file read"
+  }
+ ]
+}
