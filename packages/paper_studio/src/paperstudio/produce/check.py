@@ -30,8 +30,13 @@ ROOT = Path(__file__).resolve().parents[3]  # packages/paper_studio
 KINDS = {**SCENES, **TEMPLATES}
 PLAIN_SETS = {"town", "harbor", "field", "storm", "mounds", "cliff", "fort", "village", "greathouse", "shop", "study", "hall",
               "kitchen", "smokehouse"}  # templates.SetPainter's own sets; the dressed ones are in dressing.SETS
-MAX_WORDS = 20  # per English sentence (SCRIPT_WORKFLOW B4)
+# Length is a matter of rhythm, not a cap. Kokoro read sentences of up to 36 words as cleanly and at the same pace as short
+# ones (docs/paper/VOICE_LENGTH_TEST.md), so only flag what a listener would feel.
+BREATH_WORDS = 20  # words in a row with no punctuation to pause on
+SENTENCE_WORDS = 35  # past this a listener loses the thread, however well it is read
+LONG_WORDS, LONG_SHARE = 20, 0.20  # an episode where more than a fifth of the sentences are long sounds heavy
 LINE_REFS = ("kinetic", "cards", "inserts", "props")  # lists whose items point at a line with "line"
+PAUSE = re.compile(r"[,.;:?!()]+(?:\s|$)|\s*[—–]\s*")
 SENTENCE = re.compile(r"(?<=[.?!])[\"'”’]?\s+")
 
 
@@ -67,6 +72,7 @@ def _chars(node) -> list[str]:
 
 def check_script(s: dict, known: set[str]) -> list[Issue]:
     out: list[Issue] = []
+    lengths: list[int] = []
 
     def add(level: str, code: str, where: str, message: str) -> None:
         out.append(Issue(level, code, where, message))
@@ -109,8 +115,15 @@ def check_script(s: dict, known: set[str]) -> list[Issue]:
                 add("error", "unknown-mood", ln["id"], f"mood '{ln.get('mood')}'")
             for sent in SENTENCE.split(ln.get("en", "")):
                 n = len(sent.split())
-                if n > MAX_WORDS:
+                lengths.append(n)
+                if n > SENTENCE_WORDS:
                     add("warning", "long-sentence", ln["id"], f"{n} words: {sent[:70]}...")
+            phrase = max(PAUSE.split(ln.get("en", "")), key=lambda p: len(p.split()))
+            if len(phrase.split()) > BREATH_WORDS:
+                add("warning", "no-pause", ln["id"], f"{len(phrase.split())} words without a pause, a comma may help: {phrase[:70]}...")
+    share = sum(n > LONG_WORDS for n in lengths) / max(1, len(lengths))
+    if share > LONG_SHARE:
+        add("warning", "heavy-rhythm", "script", f"{share:.0%} of sentences are over {LONG_WORDS} words, mix in shorter ones")
     return out
 
 

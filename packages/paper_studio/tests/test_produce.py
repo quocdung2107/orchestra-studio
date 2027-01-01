@@ -38,10 +38,23 @@ def test_check_catches(code, breaks):
     assert code in _errors(s)
 
 
-def test_long_sentences_and_unsourced_facts_are_warnings():
+def _warnings(*texts):
     s = copy.deepcopy(SCRIPT)
-    s["scenes"][0]["lines"][0]["en"] = "word " * 25 + "end."
-    assert any(i.code == "long-sentence" and i.level == "warning" for i in check.check_script(s, KNOWN))
+    s["scenes"] = s["scenes"][:1]
+    s["scenes"][0]["lines"] = [{"id": f"L{i:03d}", "mood": "calm", "en": t, "vi": "x"} for i, t in enumerate(texts, 1)]
+    return {i.code for i in check.check_script(s, KNOWN) if i.level == "warning"}
+
+
+def test_length_rules_follow_rhythm_not_a_fixed_cap():
+    short = ["A short one."] * 9
+    clause = "word " * 13
+    assert _warnings(f"{clause.strip()}, {clause.strip()}.", *short) == set()  # 26 words with a pause: fine
+    assert _warnings("word " * 24 + "end.", *short) == {"no-pause"}
+    assert _warnings(f"{clause.strip()}, {clause.strip()}, {clause.strip()}.", *short) == {"long-sentence"}
+    assert _warnings(f"{clause.strip()}, {clause.strip()}.", "Short.", "Short.") == {"heavy-rhythm"}
+
+
+def test_unsourced_facts_are_warnings():
     facts = "| Claim | Status | Sources |\n|---|---|---|\n| Nine ships | Knowledge (Elvas) | — |\n| Born 1500 | OK | EoA |"
     assert [i.message for i in check.check_facts(facts)] == ["Nine ships"]
 
