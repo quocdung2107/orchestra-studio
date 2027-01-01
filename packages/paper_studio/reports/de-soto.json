@@ -1,0 +1,103 @@
+{
+ "slug": "de-soto",
+ "code": "EPA09",
+ "status": "ok",
+ "version": 1,
+ "content_key": "42bbe00adebc372e",
+ "finished_utc": "2027-01-01T06:03:14Z",
+ "warnings": 21,
+ "duration_s": 978.092,
+ "words": 2239,
+ "steps": [
+  {
+   "step": "characters",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "step": "voice",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "step": "stills",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "step": "render",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "step": "qa",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "step": "pack",
+   "skipped": false,
+   "seconds": 8.0
+  }
+ ],
+ "video": "EPA09_de_soto_v1.mp4",
+ "bytes": 279991581,
+ "sha256": "e07f9f4e408d5ee94fc6de3321be877175a5ed6a73bdfff1395a336b04f9b89e",
+ "qa": [
+  {
+   "id": "video",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "id": "size",
+   "ok": true,
+   "detail": "1920x1080"
+  },
+  {
+   "id": "fps",
+   "ok": true,
+   "detail": "24.00, want 24"
+  },
+  {
+   "id": "audio",
+   "ok": true,
+   "detail": "aac 2 channels"
+  },
+  {
+   "id": "duration",
+   "ok": true,
+   "detail": "file 979.1s, timeline 978.1s"
+  },
+  {
+   "id": "loudness",
+   "ok": true,
+   "detail": "-16.0 LUFS, want -18.0 to -14.0"
+  },
+  {
+   "id": "peak",
+   "ok": true,
+   "detail": "-1.1 dBFS"
+  },
+  {
+   "id": "no-black",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "no-silence",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "subtitles",
+   "ok": true,
+   "detail": "tracks ['eng', 'vie'], cues {'en': 105, 'vi': 105}, script lines 105"
+  },
+  {
+   "id": "decodes",
+   "ok": true,
+   "detail": "whole file read"
+  }
+ ]
+}

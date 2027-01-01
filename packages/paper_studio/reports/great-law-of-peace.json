@@ -1,0 +1,103 @@
+{
+ "slug": "great-law-of-peace",
+ "code": "EPA05",
+ "status": "ok",
+ "version": 1,
+ "content_key": "093e593bcbb18c76",
+ "finished_utc": "2027-01-01T21:02:22Z",
+ "warnings": 4,
+ "duration_s": 928.665,
+ "words": 2202,
+ "steps": [
+  {
+   "step": "characters",
+   "skipped": false,
+   "seconds": 16.6
+  },
+  {
+   "step": "voice",
+   "skipped": false,
+   "seconds": 326.1
+  },
+  {
+   "step": "stills",
+   "skipped": false,
+   "seconds": 130.6
+  },
+  {
+   "step": "render",
+   "skipped": false,
+   "seconds": 2103.8
+  },
+  {
+   "step": "qa",
+   "skipped": false,
+   "seconds": 68.5
+  },
+  {
+   "step": "pack",
+   "skipped": false,
+   "seconds": 6.7
+  }
+ ],
+ "video": "EPA05_great_law_of_peace_v1.mp4",
+ "bytes": 284311049,
+ "sha256": "298014b6d5cb3409b83b1b4ce4fb1ffc4070068749fbaad0a798c3115a840ddf",
+ "qa": [
+  {
+   "id": "video",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "id": "size",
+   "ok": true,
+   "detail": "1920x1080"
+  },
+  {
+   "id": "fps",
+   "ok": true,
+   "detail": "24.00, want 24"
+  },
+  {
+   "id": "audio",
+   "ok": true,
+   "detail": "aac 2 channels"
+  },
+  {
+   "id": "duration",
+   "ok": true,
+   "detail": "file 929.7s, timeline 928.7s"
+  },
+  {
+   "id": "loudness",
+   "ok": true,
+   "detail": "-16.0 LUFS, want -18.0 to -14.0"
+  },
+  {
+   "id": "peak",
+   "ok": true,
+   "detail": "-1.4 dBFS"
+  },
+  {
+   "id": "no-black",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "no-silence",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "subtitles",
+   "ok": true,
+   "detail": "tracks ['eng', 'vie'], cues {'en': 101, 'vi': 101}, script lines 101"
+  },
+  {
+   "id": "decodes",
+   "ok": true,
+   "detail": "whole file read"
+  }
+ ]
+}

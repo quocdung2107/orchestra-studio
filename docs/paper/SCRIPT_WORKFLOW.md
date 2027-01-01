@@ -41,7 +41,7 @@ B7 Danh sách asset cần có ──► B8 KHÓA KỊCH BẢN ──► (dựng 
 
 ### B4 — Lời kể song ngữ (`04_narration.md`)
 - **Claude viết:** bảng hai cột cho từng câu: **EN (bản chính, sẽ được đọc)** | **VI (để Dung đọc hiểu, không đọc lên)**. Mỗi câu có mã `N01, N02…`, mã beat, và mã nguồn `[S3]` nếu là câu khẳng định sự kiện.
-- **Quy tắc viết tiếng Anh:** câu ≤ 20 từ, từ vựng khoảng lớp 6–8, thì quá khứ đơn, tránh thành ngữ khó, không bạo lực chi tiết; chủ đề nhạy cảm (nô lệ, người bản địa, chiến tranh) nói thẳng, tôn trọng, không né tránh nhưng không giật gân (chuẩn biên tập do Dung chốt).
+- **Quy tắc viết tiếng Anh:** độ dài theo nhịp, không ép trần: phần lớn câu dưới 20 từ, câu dài hơn vẫn tốt nếu có dấu phẩy để nghỉ hơi (tránh quá 20 từ liền không dấu, và câu trên 35 từ); từ vựng khoảng lớp 6–8, thì quá khứ đơn, tránh thành ngữ khó, không bạo lực chi tiết; chủ đề nhạy cảm (nô lệ, người bản địa, chiến tranh) nói thẳng, tôn trọng, không né tránh nhưng không giật gân (chuẩn biên tập do Dung chốt).
 - **Thời lượng:** tính theo ~150 từ/phút (sẽ đo lại bằng giọng Kokoro thật ở S0).
 - **Cách Dung chỉnh:**
   - Sửa trực tiếp cột EN nếu muốn; **hoặc**

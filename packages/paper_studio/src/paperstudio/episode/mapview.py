@@ -7,9 +7,11 @@ reconstructions, good for storytelling, not for measurement.
 
 from __future__ import annotations
 
+import hashlib
 import itertools
 import json
 import math
+import os
 from pathlib import Path
 
 import numpy as np
@@ -82,10 +84,40 @@ def _poly(coords) -> list[tuple[float, float]]:
 
 
 class PaperMap:
-    def __init__(self, style: StylePack, geojson: Path, seed: int = 400, details: bool = False):
+    def __init__(self, style: StylePack, geojson: Path, seed: int = 400, details: bool | str = False, ice_age: bool = True):
         """details: True draws lakes, big rivers and today's state/province lines (Natural Earth 1:50m files next to
-        `geojson`); "water" draws only lakes and rivers (for periods where modern borders would be wrong)."""
+        `geojson`); "water" draws only lakes and rivers (for periods where modern borders would be wrong).
+        ice_age: also build the sea-level, ice and corridor layers (only the First Americans episode uses them).
+        With PAPERSTUDIO_CACHE set, finished layers are kept there, so only the first episode pays for the map."""
         self.style = style
+        self.label_font = font("type", 30)
+        self.base_lgm = self.ice = self.corridor = None
+        names = ["base", "base_lgm", "ice", "corridor"] if ice_age else ["base"]
+        cache = self._cache_dir(geojson, seed, details)
+        if cache and all((cache / f"{n}.npy").exists() for n in names):
+            for n in names:
+                setattr(self, n, Image.fromarray(np.load(cache / f"{n}.npy")))
+            return
+        self._build(geojson, seed, details, ice_age)
+        if cache:
+            cache.mkdir(parents=True, exist_ok=True)
+            for n in names:
+                tmp = cache / f"{n}.{os.getpid()}.tmp"
+                with tmp.open("wb") as f:
+                    np.save(f, np.asarray(getattr(self, n)))
+                tmp.replace(cache / f"{n}.npy")  # never leave a half-written layer behind
+
+    def _cache_dir(self, geojson: Path, seed: int, details) -> Path | None:
+        root = os.environ.get("PAPERSTUDIO_CACHE")
+        if not root:
+            return None
+        h = hashlib.sha1(f"{seed}|{details}|{self.style}".encode())
+        for f in [Path(__file__), Path(paper.__file__), *sorted(geojson.parent.glob("ne_50m_*.geojson"))]:
+            h.update(f.read_bytes())  # new code or new map data means a new map
+        return Path(root) / "maps" / h.hexdigest()[:16]
+
+    def _build(self, geojson: Path, seed: int, details, ice_age: bool) -> None:
+        style = self.style
         sea = paper.sheet((MW, MH), style.color("teal"), style, seed=seed)
         d = ImageDraw.Draw(sea)
         line = rgba(style, "teal_grey", 70)
@@ -124,20 +156,24 @@ class PaperMap:
                         ld.polygon(pts, fill=col)
         land_cut, pad = paper.paperize(land, style, seed=seed + 1, shadow=True, roughness=0.25)
         land_cut = land_cut.crop((pad, pad, pad + MW, pad + MH))
-        # the exposed shelf sits UNDER today's coastline, so it seems to rise out of the sea
-        shelf = self._cut_layer([_smooth(_poly(BERINGIA))], "#C9A46A", seed + 2, rough=0.6)
-        lgm = sea.copy()
-        lgm.alpha_composite(shelf)
-        lgm.alpha_composite(land_cut)
+        del land, ld
+        if ice_age:
+            # the exposed shelf sits UNDER today's coastline, so it seems to rise out of the sea
+            shelf = self._cut_layer([_smooth(_poly(BERINGIA))], "#C9A46A", seed + 2, rough=0.6)
+            lgm = sea.copy()
+            lgm.alpha_composite(shelf)
+            lgm.alpha_composite(land_cut)
+            self.base_lgm = lgm.convert("RGB")
+            del shelf, lgm
         sea.alpha_composite(land_cut)
+        del land_cut
         if details:
             self._draw_details(sea, geojson.parent, borders=details is True)
         self.base = sea.convert("RGB")
-        self.base_lgm = lgm.convert("RGB")
-        # Ice Age overlays (RGBA, map-sized)
-        self.ice = self._cut_layer([_smooth(_poly(LAURENTIDE)), _smooth(_poly(CORDILLERAN))], "cream", seed + 3, rough=0.8, tint="sky_light")
-        self.corridor = self._cut_layer([_smooth(_poly(CORRIDOR))], "parchment", seed + 4, rough=0.6, shadow=False)
-        self.label_font = font("type", 30)
+        del sea, d
+        if ice_age:  # overlays (RGBA, map-sized)
+            self.ice = self._cut_layer([_smooth(_poly(LAURENTIDE)), _smooth(_poly(CORDILLERAN))], "cream", seed + 3, rough=0.8, tint="sky_light")
+            self.corridor = self._cut_layer([_smooth(_poly(CORRIDOR))], "parchment", seed + 4, rough=0.6, shadow=False)
 
     def _lines(self, path: Path):
         if not path.exists():
@@ -208,6 +244,8 @@ class PaperMap:
         return max(0.0, cx - vw / 2), max(0.0, cy - vh / 2), vw, vh
 
     def render(self, center, zoom, ice: float = 0.0, beringia: float = 0.0, corridor: float = 0.0) -> tuple[Image.Image, callable]:
+        if self.ice is None and max(ice, beringia, corridor) > 0.01:
+            raise ValueError("this map was built without the Ice Age layers (ice_age=False)")
         x0, y0, vw, vh = self.view(center, zoom)
         box = (x0, y0, x0 + vw, y0 + vh)
         if beringia <= 0.01:

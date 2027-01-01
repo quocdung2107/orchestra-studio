@@ -10,6 +10,7 @@ the camera, so they stay sharp.
 from __future__ import annotations
 
 import math
+from zlib import crc32
 
 from PIL import Image, ImageDraw
 
@@ -385,7 +386,7 @@ class Inserts:
         cw = 60 + n * 250
         title = sp.get("title")
         ch = 300 + (60 if title else 0)
-        card = cut((cw, ch), lambda d: d.rectangle([0, 0, cw, ch], fill=rgba(st, "cream")), st, seed=hash(sp["line"]) % 97,
+        card = cut((cw, ch), lambda d: d.rectangle([0, 0, cw, ch], fill=rgba(st, "cream")), st, seed=crc32(sp["line"].encode()) % 97,
                    rough=0.8)
         icons = []
         for i, it in enumerate(items):

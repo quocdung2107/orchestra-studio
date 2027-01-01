@@ -4,6 +4,8 @@ rendered on its own (parallel chunks, re-renders of one scene)."""
 
 from __future__ import annotations
 
+from zlib import crc32
+
 from PIL import Image, ImageDraw
 
 from .. import paper
@@ -43,7 +45,7 @@ class Kinetic:
                 if rest:
                     d.text((w / 2, 46), f"CHAPTER {num}", font=font("type", 30), fill=rgba(self.style, "rust"), anchor="mm")
                 d.text((w / 2, 108 if rest else h / 2), rest or text, font=f, fill=rgba(self.style, "ink"), anchor="mm")
-            self._cache[key] = cut((w, h), draw, self.style, seed=hash(text) % 997, rough=0.9)
+            self._cache[key] = cut((w, h), draw, self.style, seed=crc32(text.encode()) % 997, rough=0.9)
         return self._cache[key]
 
     # ------------------------------------------------------------ kinetic styles
