@@ -36,3 +36,16 @@ jobs:
       - run: pnpm test
       - run: pnpm build
       - run: pnpm --filter @orchestra/desktop run build:electron
+
+  paper-studio:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/paper_studio
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run pytest
+      - run: uv run python -m paperstudio.produce.check

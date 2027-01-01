@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw
 from .style import StylePack
 
 
-def _box(a: np.ndarray, r: int, axis: int) -> np.ndarray:
+def _box_block(a: np.ndarray, r: int, axis: int) -> np.ndarray:
     pad = [(0, 0)] * a.ndim
     pad[axis] = (r + 1, r)
     c = np.cumsum(np.pad(a, pad, mode="edge"), axis=axis, dtype=np.float64)
@@ -20,6 +20,19 @@ def _box(a: np.ndarray, r: int, axis: int) -> np.ndarray:
     hi = np.take(c, np.arange(2 * r + 1, 2 * r + 1 + n), axis=axis)
     lo = np.take(c, np.arange(0, n), axis=axis)
     return ((hi - lo) / (2 * r + 1)).astype(np.float32)
+
+
+def _box(a: np.ndarray, r: int, axis: int, block: int = 512) -> np.ndarray:
+    """Box filter along one axis. Lines are independent, so big sheets go block by block: same numbers,
+    a fraction of the memory (the world map is 10800x4880)."""
+    other = 1 - axis
+    if a.shape[other] <= block:
+        return _box_block(a, r, axis)
+    out = np.empty(a.shape, np.float32)
+    for i in range(0, a.shape[other], block):
+        part = (slice(None), slice(i, i + block)) if axis == 0 else (slice(i, i + block), slice(None))
+        out[part] = _box_block(a[part], r, axis)
+    return out
 
 
 def _blur(a: np.ndarray, r: float) -> np.ndarray:
@@ -84,11 +97,14 @@ def torn_alpha(alpha: np.ndarray, style: StylePack, seed: int = 0, roughness: fl
     return out.astype(np.float32)
 
 
-def _bleed(rgb: np.ndarray, alpha: np.ndarray, r: float) -> np.ndarray:
+def _bleed(rgb: list[np.ndarray], alpha: np.ndarray, r: float) -> list[np.ndarray]:
     """Extend edge colours into transparent pixels so a tear that grows outward never shows black."""
-    w = _blur(alpha, r)
-    spread = np.dstack([_blur(rgb[..., i] * alpha, r) for i in range(3)]) / np.maximum(w, 1e-4)[..., None]
-    return np.where(alpha[..., None] > 0.99, rgb, spread)
+    w = np.maximum(_blur(alpha, r), 1e-4)
+    return [np.where(alpha > 0.99, c, _blur(c * alpha, r) / w) for c in rgb]
+
+
+def _u8(a: np.ndarray) -> Image.Image:
+    return Image.fromarray((a * 255).astype(np.uint8), "L")
 
 
 def paperize(im: Image.Image, style: StylePack, seed: int = 0, shadow: bool = True,
@@ -101,26 +117,35 @@ def paperize(im: Image.Image, style: StylePack, seed: int = 0, shadow: bool = Tr
     w, h = im.size
     base = Image.new("RGBA", (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0))
     base.paste(im.convert("RGBA"), (pad, pad))
-    arr = np.asarray(base, dtype=np.float32) / 255
-    a = torn_alpha(arr[..., 3], style, seed, roughness)
-    rgb = _bleed(arr[..., :3], arr[..., 3], style.edge["torn_amplitude_px"] + 2)
+    # one colour plane at a time: on the 53-megapixel world map, whole-image float arrays need ~8 GB
+    size = base.size
+    planes = [np.asarray(p, dtype=np.float32) / 255 for p in base.split()]
+    del base
+    a = torn_alpha(planes[3], style, seed, roughness)
+    rgb = _bleed(planes[:3], planes[3], style.edge["torn_amplitude_px"] + 2)
+    del planes
     # lighter fibrous fringe where the paper was torn
     fr = style.edge["fringe_px"]
     if fr > 0:
         inner = _blur((a > 0.5).astype(np.float32), fr)
         fringe = np.clip((1 - inner) * 2, 0, 1) * (a > 0.05)
-        rgb = rgb + (1 - rgb) * fringe[..., None] * style.edge["fringe_lighten"]
-    tex = texture(base.size, style, seed)
-    rgb = np.clip(rgb * tex[..., None], 0, 1)
-    paper = np.dstack([rgb, a])
-    out = Image.fromarray((paper * 255).astype(np.uint8), "RGBA")
+        del inner
+        for i in range(3):
+            rgb[i] = rgb[i] + (1 - rgb[i]) * fringe * style.edge["fringe_lighten"]
+        del fringe
+    tex = texture(size, style, seed)
+    for i in range(3):
+        rgb[i] = _u8(np.clip(rgb[i] * tex, 0, 1))
+    del tex
+    out = Image.merge("RGBA", [*rgb, _u8(a)])
     if not shadow:
         return out, pad
-    s_alpha = _blur(a, sh["blur_px"]) * sh["opacity"]
-    sc = np.array(style.color(sh["color"]), dtype=np.float32) / 255
-    s_img = np.dstack([np.broadcast_to(sc, a.shape + (3,)), s_alpha])
-    s = Image.fromarray((s_img * 255).astype(np.uint8), "RGBA")
-    canvas = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    s_alpha = _u8(_blur(a, sh["blur_px"]) * sh["opacity"])
+    del a, rgb
+    sc = (np.array(style.color(sh["color"]), dtype=np.float32) / 255 * 255).astype(np.uint8)
+    s = Image.new("RGBA", size, (*map(int, sc), 0))
+    s.putalpha(s_alpha)
+    canvas = Image.new("RGBA", size, (0, 0, 0, 0))
     canvas.alpha_composite(s, (int(ox), int(oy)))
     canvas.alpha_composite(out)
     return canvas, pad
@@ -132,5 +157,8 @@ def sheet(size: tuple[int, int], color: tuple[int, int, int], style: StylePack, 
     rng = np.random.default_rng(seed + 3)
     base = np.ones((h, w, 3), np.float32) * (np.array(color, np.float32) / 255)
     wash = 0.05 * _value_noise(h, w, 180, rng)[..., None]  # uneven watercolour wash
-    rgb = np.clip((base + wash) * texture(size, style, seed)[..., None], 0, 1)
+    base += wash
+    del wash
+    base *= texture(size, style, seed)[..., None]
+    rgb = np.clip(base, 0, 1, out=base)
     return Image.fromarray((rgb * 255).astype(np.uint8), "RGB").convert("RGBA")

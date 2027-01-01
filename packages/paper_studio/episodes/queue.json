@@ -1,0 +1,6 @@
+{
+ "render": ["phillis-wheatley", "great-law-of-peace", "kensington-runestone", "vikings-in-vinland", "ship-of-1492",
+            "two-worlds-1492", "mississippi-river", "columbian-exchange", "abigail-adams", "de-soto"],
+ "delivered_versions": {"first-americans": 4, "map-that-named-america": 4, "cahokia": 3, "washington-myths": 3, "mesa-verde": 3,
+                        "colonial-kitchen": 3, "chaco-canyon": 3, "ben-franklin": 3, "pocahontas": 3, "tisquantum": 3}
+}

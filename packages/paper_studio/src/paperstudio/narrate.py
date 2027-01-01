@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import time
 from pathlib import Path
@@ -41,9 +42,12 @@ class KokoroEngine:
     name = "kokoro-onnx (Kokoro-82M v1.0)"
 
     def __init__(self, model: str, voices: str, voice: str, lang: str):
+        import onnxruntime as ort
         from kokoro_onnx import Kokoro
 
-        self.k = Kokoro(model, voices)
+        opts = ort.SessionOptions()
+        opts.intra_op_num_threads = os.cpu_count() or 1  # some hosts default to one thread
+        self.k = Kokoro.from_session(ort.InferenceSession(model, opts, providers=["CPUExecutionProvider"]), voices)
         self.voice, self.lang = voice, lang
 
     def synthesize(self, text: str, speed: float) -> tuple[np.ndarray, int]:

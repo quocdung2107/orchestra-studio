@@ -24,10 +24,16 @@ from .templates import TEMPLATES
 _STATE: dict = {}
 
 
+def needs_ice_age(script: dict) -> bool:
+    """Only the First Americans scene kinds, or a map insert that asks for ice, use the Ice Age map layers."""
+    return any(sc["kind"] in SCENES and sc["kind"] not in TEMPLATES for sc in script["scenes"]) or any(
+        ins.get("ice") or ins.get("beringia") for sc in script["scenes"] for ins in sc.get("inserts", []))
+
+
 def build(ep: Path, work: Path, chars: Path, geo: Path, only: set[str] | None = None):
     script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
     tl = json.loads((work / "timeline.json").read_text(encoding="utf-8"))
-    ctx = Ctx(load(), chars, geo, map_details=script.get("map_details", False))
+    ctx = Ctx(load(), chars, geo, map_details=script.get("map_details", False), ice_age=needs_ice_age(script))
     scenes = []
     for sc, st in zip(script["scenes"], tl["scenes"], strict=True):
         if only and sc["id"] not in only:

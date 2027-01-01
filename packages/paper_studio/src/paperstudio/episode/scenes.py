@@ -100,8 +100,9 @@ def sew(t: float, seed: float = 0.0) -> Pose:
 class Ctx:
     """Shared, expensive things: style, characters, the paper map."""
 
-    def __init__(self, style: StylePack, chars: Path, geojson: Path, map_details: bool = False):
+    def __init__(self, style: StylePack, chars: Path, geojson: Path, map_details: bool = False, ice_age: bool = True):
         self.style, self.chars, self.geojson, self.map_details = style, chars, geojson, map_details
+        self.ice_age = ice_age
         self.kin = Kinetic(style)
         self._rigs: dict = {}
         self._map: PaperMap | None = None
@@ -115,7 +116,7 @@ class Ctx:
     @property
     def map(self) -> PaperMap:
         if self._map is None:
-            self._map = PaperMap(self.style, self.geojson, details=self.map_details)
+            self._map = PaperMap(self.style, self.geojson, details=self.map_details, ice_age=self.ice_age)
         return self._map
 
 
