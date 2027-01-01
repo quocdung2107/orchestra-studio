@@ -1,0 +1,103 @@
+{
+ "slug": "vikings-in-vinland",
+ "code": "EPA06",
+ "status": "ok",
+ "version": 1,
+ "content_key": "f268791667dea214",
+ "finished_utc": "2027-01-01T22:33:31Z",
+ "warnings": 3,
+ "duration_s": 920.623,
+ "words": 2186,
+ "steps": [
+  {
+   "step": "characters",
+   "skipped": false,
+   "seconds": 20.1
+  },
+  {
+   "step": "voice",
+   "skipped": false,
+   "seconds": 385.2
+  },
+  {
+   "step": "stills",
+   "skipped": false,
+   "seconds": 132.5
+  },
+  {
+   "step": "render",
+   "skipped": false,
+   "seconds": 2378.5
+  },
+  {
+   "step": "qa",
+   "skipped": false,
+   "seconds": 83.9
+  },
+  {
+   "step": "pack",
+   "skipped": false,
+   "seconds": 11.1
+  }
+ ],
+ "video": "EPA06_vikings_in_vinland_v1.mp4",
+ "bytes": 277411700,
+ "sha256": "50e57a245d5bd40d4923861696b3ed3a9bcd9674bdfd90dbdae79156ea3fc7fb",
+ "qa": [
+  {
+   "id": "video",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "id": "size",
+   "ok": true,
+   "detail": "1920x1080"
+  },
+  {
+   "id": "fps",
+   "ok": true,
+   "detail": "24.00, want 24"
+  },
+  {
+   "id": "audio",
+   "ok": true,
+   "detail": "aac 2 channels"
+  },
+  {
+   "id": "duration",
+   "ok": true,
+   "detail": "file 921.6s, timeline 920.6s"
+  },
+  {
+   "id": "loudness",
+   "ok": true,
+   "detail": "-16.1 LUFS, want -18.0 to -14.0"
+  },
+  {
+   "id": "peak",
+   "ok": true,
+   "detail": "-1.1 dBFS"
+  },
+  {
+   "id": "no-black",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "no-silence",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "subtitles",
+   "ok": true,
+   "detail": "tracks ['eng', 'vie'], cues {'en': 93, 'vi': 93}, script lines 93"
+  },
+  {
+   "id": "decodes",
+   "ok": true,
+   "detail": "whole file read"
+  }
+ ]
+}
