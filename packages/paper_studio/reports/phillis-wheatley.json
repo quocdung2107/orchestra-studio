@@ -1,0 +1,103 @@
+{
+ "slug": "phillis-wheatley",
+ "code": "EPB07",
+ "status": "ok",
+ "version": 1,
+ "content_key": "f7afe36b845e2304",
+ "finished_utc": "2027-01-01T20:18:09Z",
+ "warnings": 0,
+ "duration_s": 952.283,
+ "words": 2274,
+ "steps": [
+  {
+   "step": "characters",
+   "skipped": false,
+   "seconds": 13.6
+  },
+  {
+   "step": "voice",
+   "skipped": false,
+   "seconds": 350.6
+  },
+  {
+   "step": "stills",
+   "skipped": false,
+   "seconds": 143.1
+  },
+  {
+   "step": "render",
+   "skipped": false,
+   "seconds": 1595.6
+  },
+  {
+   "step": "qa",
+   "skipped": false,
+   "seconds": 64.0
+  },
+  {
+   "step": "pack",
+   "skipped": false,
+   "seconds": 3.8
+  }
+ ],
+ "video": "EPB07_phillis_wheatley_v1.mp4",
+ "bytes": 239604320,
+ "sha256": "dabee2655770376f1495286aca99d817baa02fd5162cf199f6a492f65f06a7f9",
+ "qa": [
+  {
+   "id": "video",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "id": "size",
+   "ok": true,
+   "detail": "1920x1080"
+  },
+  {
+   "id": "fps",
+   "ok": true,
+   "detail": "24.00, want 24"
+  },
+  {
+   "id": "audio",
+   "ok": true,
+   "detail": "aac 2 channels"
+  },
+  {
+   "id": "duration",
+   "ok": true,
+   "detail": "file 953.3s, timeline 952.3s"
+  },
+  {
+   "id": "loudness",
+   "ok": true,
+   "detail": "-16.0 LUFS, want -18.0 to -14.0"
+  },
+  {
+   "id": "peak",
+   "ok": true,
+   "detail": "-0.8 dBFS"
+  },
+  {
+   "id": "no-black",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "no-silence",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "id": "subtitles",
+   "ok": true,
+   "detail": "tracks ['eng', 'vie'], cues {'en': 102, 'vi': 102}, script lines 102"
+  },
+  {
+   "id": "decodes",
+   "ok": true,
+   "detail": "whole file read"
+  }
+ ]
+}
