@@ -108,6 +108,30 @@ def test_step_is_skipped_only_when_inputs_and_outputs_match(tmp_path):
         b.step("t", "k", [tmp_path / "never.txt"], lambda: None)
 
 
+def test_pack_has_the_names_the_uploader_looks_for(tmp_path):
+    from paperstudio.publish import upload
+
+    b = object.__new__(make.Build)
+    b.ep, b.video, b.chars, b.work, b.pack = tmp_path, tmp_path / "v.mp4", tmp_path, tmp_path / "w", tmp_path / "pack" / "EPA09_demo"
+    b.work.mkdir()
+    b.pack.mkdir(parents=True)
+    for lang in ("en", "vi"):
+        (b.work / f"subtitles.{lang}.srt").write_text("1")
+
+    def module(step, *args):  # what the real modules write
+        if step == "pack":
+            (b.pack / "metadata.json").write_text(json.dumps({"title_en": "a", "title_vi": "b", "tags": "c", "description_en": "d", "description_vi": "e"}))
+        else:
+            (b.pack / "thumbnail_4k.jpg").write_bytes(b"0" * (upload.THUMB_MAX + 1))  # too big: the small one must be found
+            (b.pack / "thumbnail_4k_1280.jpg").write_bytes(b"0")
+
+    b.module = module
+    b._pack(b.work / "subtitles.en.srt")
+    (tmp_path / "EPA09_demo_v1.mp4").write_bytes(b"0")
+    (item,) = upload.plan(tmp_path / "pack", tmp_path, None)
+    assert item["missing"] == [] and item["thumb"].name == "thumbnail_1280.jpg"
+
+
 def test_blocked_box_filter_gives_the_same_numbers():
     a = np.random.default_rng(3).random((130, 90)).astype(np.float32)
     for axis in (0, 1):

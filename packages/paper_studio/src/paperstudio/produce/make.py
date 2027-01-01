@@ -219,6 +219,8 @@ class Build:
     def _pack(self, srt: Path) -> None:
         self.module("pack", "paperstudio.publish.youtube", self.ep, srt, self.pack)
         self.module("thumbnail", "paperstudio.publish.thumbnail", self.ep, self.video, self.chars, self.pack / "thumbnail_4k.jpg")
+        # publish.thumbnail names its small copy after the big one; publish.upload looks for thumbnail_1280.jpg
+        (self.pack / "thumbnail_4k_1280.jpg").replace(self.pack / "thumbnail_1280.jpg")
         for lang in ("en", "vi"):
             shutil.copy(self.work / f"subtitles.{lang}.srt", self.pack)
 
